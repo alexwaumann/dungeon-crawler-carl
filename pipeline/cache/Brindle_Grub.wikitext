@@ -1,0 +1,45 @@
+{{Race_Infobox
+| image1 =Copper Chooper by Content office.jpg
+| caption-image1 = Art by u/Content_Office_2479, Reddit
+| type = Janitor Mob
+| class = 
+| floors = [[Second Floor]]
+| height = small
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+}}{{Quote | quote = “Did you read that description of the grubs?” I said as I wiped my foot on a cinderblock. I could barely feel the bottom of my soles. The sides of my foot were still as sensitive as ever. “We can’t just leave corpses lying around. Even their own corpses. Not in this part of the dungeon. From now on, we do our best to leave as little behind as possible.”<ref>{{ref|1|30}} (p. 251). Dandy House. Kindle Edition.</ref>}}
+'''Brindle Grubs''' are the janitor [[mobs|mob]] of the [[Second Floor]]. One to fifteen Brindle Grubs are spawned every time a corpse is created until their numbers cap out at 5,000 per quadrant. Destroying corpses prevents Brindle Grubs from leveling up but not from spawning, and eventually causes hoards of the mob to swarm crawlers, thus chasing crawlers out of otherwise secured neighborhoods.{{cite|1|37}}
+
+==Subtypes==
+===Brindle Grub===
+<blockquote>'''Brindle Grub. Level 2.'''
+<p>Have you ever found a dead, bloated, and decomposing body? Have ya poked it with a stick just to see what would wiggle out? Perhaps rubbed it with your bare foot? You know you’ve wanted to.</p>
+<p>Well, wonder no more. Here on the second floor, [[rats]] are yesterday’s news. Brindle Grubs are now all the rage, and janitor duty falls unto them. The more monsters you kill in an area, the more the grubs eat. The more the grubs eat, the bigger they get. Once you start finding them in the pupa stage, you best move on. Grubs are easy to kill. Their older siblings are not.<ref>{{ref|1|30}} (p. 249). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+At level 2, Brindle Grubs are fuzzy, fat, cat-sized worms with tortoiseshell-like black and brown coloring. They move slowly, make pitiful squeaking noises, and their squishy innards explode into white goo on impact.  They have no special attacks and are easy to kill, but killing them does not yield much experience.{{cite|1|30}}  Their corpses drop '''Brindle Grub Hemolymph''', a type of alchemy material.{{cite|1|30}}
+
+===Cow-Tailed Brindle Grub===
+<blockquote>'''Cow-Tailed Brindle Grub. Level 3.'''
+<p>The final form before they hit the pupa stage, the Cow-Tailed Brindle Grub is finally able to defend itself, kind of like the way a toddler holding a plastic baseball bat is able to defend himself.<ref name="1.40.348">{{ref|1|40}} (p. 348). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+Level 3 Grubs are roughly twice as large as Brindle Grubs, and armed with "long, pointed tails that they whipped ineffectively."<ref name="1.40.348"/>
+
+===Pupa Stage===
+<blockquote>'''Grub – Pupa Stage.'''<ref>{{ref|1|39}} (p. 340). Dandy House. Kindle Edition.</ref></blockquote>
+The grub pupae are wet, pulsating sacs and roughly the size of a [[human]] standing up; inside the sacs, red and yellow lights flash.{{cite|1|40}} A countdown timer (of at least 10 hours) appears above the mob and in the mobs' icon.{{cite|1|39}}  When the countdown reaches zero, the Brindle Grub emerges as a '''Brindled Vespa'''.  If the sac is destroyed before the timer expires, then "uncooked" human-sized creatures "vomit" from the sac and begin convulsing.{{cite|1|40}}
+
+===Brindled Vespa===
+The Brindled Vespa stage looks like a hornet that spit acid globs of white goo. The [[System AI]] determines that the proliferation of the mob is too high and halves the number on the floor. Additionally, the Brindle Grubs now only have a 50% chance of proceeding to the Pupa stage. {{cite|1|44}}
+
+==Trivia==
+The [[Rage Elemental]] on the [[Second Floor]] will disappear after consuming 666 souls. It tears through thousands of the grubs but does not disappear, indicating that the grubs may not have souls. {{cite|1|39}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 2]]
+[[Category:Janitor Mob]]

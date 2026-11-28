@@ -1,0 +1,41 @@
+{{Character_info
+| title1 = {{PAGENAME}}
+| image1 = Tally by Eric Wilson.jpg
+|caption-image1=Official art by Erik Wilson, Book 1 Chapter 9
+| species = [[Bopca Protector]]
+| height = approx. 3' + (91.4cm +)
+| titles = 
+| status = Alive (Presumed)
+| origin = Unspecified Bopca Planet
+| occupation = [[Safe Rooms|Safe Room]] Attendant
+| first_appearance = Book 1, Chapter 9
+| hair = brown (greenish)
+| eyes = black
+| level = 63
+}}{{Quote | quote = “It is a human scale. Now sit. Open boxes. Wait. Tally will bring you food, then you sleep.”<ref>{{ref|1|9}} (pp. 83-84). Dandy House. Kindle Edition.</ref>}}
+
+'''Tally''' is the first [[Bopca Protector]] that [[Carl]] and [[Donut]] meet inside the [[Dungeon]].{{cite|1|9}}
+
+==Description==
+Tally agreed to work for [[Borant Corporation]] to save his own home world from a [[transformation]].{{cite|1|14}}  He has worked for [[Borant Corporation]] for many [[cycles]], and has spent years learning to make Earth food.  He makes an ''awesome'' Murgh Vindaloo.{{cite|1|9}}
+
+On the [[First Floor]], Tally is the caretaker of a [[Safe Rooms|safe room]] near the [[Hoarder]]'s neighborhood; the safe room looks like a Polish fast-food restaurant, complete with a children's play area and pictures promoting hippopotamus and ferret plastic toys.  After level collapse, he will be assigned to random lower floors until [[crawler]] extinction.{{cite|1|9}}
+
+==Appearance==
+Barely taller than the countertop, Tally is a furry dwarf-like creature with so much hair on his face that his only discernable features are black eyes and veiny, red, bulbous nose.  His hair is brown with an almost green tinge, and he smells faintly like wet moss.  On the First Floor, he wears a blue apron, a plain paper hat, and a nametag.{{cite|1|9}}
+
+He speaks loudly, in clipped sentences, and with a Slavic accent.{{cite|1|9}}
+
+==Story==
+===Book 1===
+Tally is the caretaker of the first safe room that Carl and Donut find, some seven hours after they enter the Dungeon.  He grumbles that the Dungeon has opened early, but his biggest concern appears to be his lack of supplies.  He quickly warms to Carl when Carl tells him to make a food of his choice ([[Murgh Vindaloo]]), and immediately treats Donut like the royal princess she is.  After demolishing Tally's vindaloo, Carl decides to camp out in Tally's safe room for as long as possible.{{cite|1|9}} 
+
+Although Tally cannot talk about the [[Dungeon]], he advises Carl about safe rooms and [[Personal Space]] Upgrades.{{cite|1|10}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Floor 1]]
+{{Navbox Char}}

@@ -1,0 +1,43 @@
+{
+  "id": "mongo",
+  "name": "Mongo",
+  "say": "MONG-go",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 46 },
+  "tagline": "Tiny pink-feathered Mongoliensis Donut picks from a cage. Bites everyone.",
+  "aliases": [
+    { "text": "Mongoliensis" },
+    { "text": "Mungo" },
+    { "text": "Mongolian" },
+    { "text": "Royal Steed", "since": { "book": 1, "chapter": 47 } },
+    { "text": "velociraptor", "since": { "book": 1 } }
+  ],
+  "images": [{ "src": "mongo-1.webp" }],
+  "art": "A small young dinosaur, fluffed with bright pink, blue and red feathers, with beady reptilian eyes and a mouth full of tiny teeth. He is all attitude, mid-screech, possibly biting a cat on the nose.",
+  "chips": [
+    { "kind": "species", "value": "Mongoliensis" },
+    { "kind": "status", "value": "Hostile" },
+    { "kind": "status", "value": "Bonded", "since": { "book": 1, "chapter": 47 } },
+    { "kind": "role", "value": "Royal Steed", "since": { "book": 1, "chapter": 47 } },
+    { "kind": "owner", "value": "Princess Donut", "since": { "book": 1, "chapter": 47 } },
+    { "kind": "danger", "value": 2 },
+    { "kind": "level", "value": 1 },
+    { "kind": "level", "value": 10, "since": { "book": 2, "chapter": 12 } },
+    { "kind": "floor", "value": 2 },
+    { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 4 } }
+  ],
+  "facts": [
+    { "id": "cage", "text": "The reward room has ten cages and one key. Donut insists on his." },
+    { "id": "size", "text": "About seven inches tall, like raw chicken with a few pink feathers." },
+    { "id": "nose", "text": "Bites Donut on the nose within moments of meeting her." },
+    { "id": "bond", "text": "Bonds with Donut after she saves him from a brindled vespa.", "since": { "book": 1, "chapter": 47 } },
+    { "id": "biscuits", "text": "A food-crazy pack hunter. Pet biscuits make training possible.", "since": { "book": 1, "chapter": 47 } },
+    { "id": "earth-name", "text": "Odette confirms Earth called his species a velociraptor.", "since": { "book": 1 } }
+  ],
+  "links": [{ "to": "royal-court", "relation": "member-of", "since": { "book": 1, "chapter": 47 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Mongo",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Mongoliensis",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  ]
+}

@@ -1,0 +1,44 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 =Gary_Art_by_@mabus808.bsky.social.png
+| caption-image1 = Art by @mabus808, Bluesky
+| type = 
+| class = 
+| floors = [[First Floor]] [[Mob]]
+| height =
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| crawlers =
+| syndicate =
+| npcs =
+* [[Growler Gary]]
+}}<!--{{Quote | quote = }}-->
+'''{{PAGENAME}}''' are a [[race]] that are typically known for acting as police forces or for riot control. 
+
+<!--==Description==-->
+==Appearance==
+Shade Gnolls are a type of creature that looks similar to a hyenas.
+
+==Subraces==
+*Shade Gnoll (Growler Gary)
+
+==Dungeon Lore==
+The '''Shade Gnoll Riot Forces''' are a group of Gnolls that act as enforcers throughout the [[Syndicate]]. From the description of Katia's [[Enchanted Shade Gnoll Riot Forces Crowd Control Shield]]: 
+<blockquote><p>
+An outside force to come down and kick everything back into order, and maybe commit a few war crimes in the process just so the filth knows their place. One such outfit, trained specifically for this sort of situation, is the Shade Gnoll Riot Forces.{{cite|3|29}}</p></blockquote>
+
+==Story==
+===Book 1===
+Gnolls are a [[mob]] on the [[First Floor]]. [[Hekla]] is shown for the first time on [[Dungeon Crawler World: Earth]] killing them with her [[Enchanted Repeating Crossbow of the Scavenger Mother of Mothers]]. {{cite|1|20}}
+===Book 3===
+Gnolls are used as security forces on the [[Iron Tangle]], based at [[Untangling the Iron Tangle|station 75]]. They are all overrun and killed by ghouls. {{cite|3|21}}
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Syndicate Races]]

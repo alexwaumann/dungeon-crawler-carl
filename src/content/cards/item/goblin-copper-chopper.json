@@ -1,0 +1,21 @@
+{
+  "id": "goblin-copper-chopper",
+  "name": "Goblin Copper Chopper",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 16 },
+  "tagline": "Goblin-built steam motorcycle with a princess-sized sidecar.",
+  "aliases": [{ "text": "Copper Chopper" }, { "text": "the chopper" }, { "text": "the motorcycle" }],
+  "images": [{ "src": "goblin-copper-chopper-1.webp" }],
+  "art": "A steam-powered motorcycle welded from mismatched copper scrap, its seat an alligator skull topped with white fur and its sidecar a spring-mounted wheel with a fur-lined skull for a seat. A thumping engine sits in the middle of the chassis.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "status", "value": "Destroyed", "since": { "book": 1, "chapter": 40 } }],
+  "facts": [
+    { "id": "meth-deal", "text": "Built by Rory's goblins in trade for the Bad Llamas' meth stash." },
+    { "id": "skulls", "text": "The seat is a furry alligator skull; the sidecar seat, a smaller orc skull." },
+    { "id": "junk", "text": "Its description: a junkyard bike held together with chewing gum." },
+    { "id": "coal", "text": "Burns coal; start it by pedaling, and keep your legs off the hot engine.", "since": { "book": 1, "chapter": 21 } },
+    { "id": "speed", "text": "Cruises around 20 mph, though at speed the minimap sees less ahead.", "since": { "book": 1, "chapter": 21 } },
+    { "id": "finale", "text": "Tows the MOAB, then runs on alone into a stairwell and explodes.", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "links": [{ "to": "bad-llama", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Goblin_Copper_Chopper"]
+}

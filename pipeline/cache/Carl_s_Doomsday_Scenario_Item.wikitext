@@ -1,0 +1,37 @@
+{{Item
+|title=Carl’s Doomsday Scenario
+|image=
+|type=Unstable custom explosive
+|keywords=
+|effects=A 45 kilometer blast.
+|source=A [[Sheol Glass Reaper Case]] placed around an about to explode [[Soul Crystals|soul crystal]].
+|buy=
+|sell= "Pretty Damn Rare" Item
+}}
+
+<!--{{Quote | quote = }}-->
+
+'''Carl's Doomsday Scenario''' is a "Pretty Damn Rare"{{cite|3|7}} item that [[Carl]] created trying to solve the [[Fools Who Broke the Glass Quest]]. 
+
+==AI Description==
+<blockquote><p>
+'''Carl’s Doomsday Scenario'''<br>
+'''Type: Unstable custom explosive''' <br/>'''Effect: An explosion large enough to rattle the teeth of a god.'''<br/>'''Status: Explosion Imminent (3/1x10<sup>7</sup>)'''</p>
+<p>'''Created by a man who murders babies and steals rare collectibles from his elders, this device is powerful enough to level an entire city and all the suburbs around it. It is created by combining a massively overloaded [[Soul Crystals|soul crystal]] and a [[Sheol Glass Reaper Case]].'''</p>
+<p>'''Warning: This item can no longer be stabilized.'''<ref>{{ref|2|25}} (p. 329). Kindle Edition.</ref></blockquote>
+
+== Story ==
+===Book 2===
+During the (original) end of the [[Fools Who Broke the Glass Quest]] on the [[Third Floor]], [[Carl]] placed a [[Sheol Glass Reaper Case]] around an about-to-explode [[Soul Crystals|Soul Crystal]] and pulled the result into his [[inventory]]. 
+
+This would explode the millisecond Carl removed it from [[Carl/Inventory|Carl's inventory]], and create a 45 kilometer-wide (approximately 28 mi.<sup>2</sup>) explosion. 
+==References==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Explosives]]
+[[Category:Floor 3]]
+[[Category:Carl]]

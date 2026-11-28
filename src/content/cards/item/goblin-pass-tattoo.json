@@ -1,0 +1,25 @@
+{
+  "id": "goblin-pass-tattoo",
+  "name": "Pass Tattoos",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 6 },
+  "tagline": "Branded pass tattoos. Carl's Goblin Pass makes goblins stop attacking him.",
+  "aliases": [{ "text": "Goblin Pass" }, { "text": "Desperado Pass", "since": { "book": 1, "chapter": 19 } }, { "text": "pass tattoo" }],
+  "images": [{ "src": "goblin-pass-tattoo-1.webp" }],
+  "art": "A goblin-skull tattoo burned onto the inner forearm of a big man, showing straight through the sleeve of his leather jacket.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "owner", "value": "Donut", "since": { "book": 1, "chapter": 19 } }],
+  "facts": [
+    { "id": "skull", "text": "The Goblin Pass: a goblin skull burned onto Carl's inner left forearm." },
+    { "id": "hostility", "text": "Goblins stop attacking on sight, and he can cross their territory freely." },
+    { "id": "fairies", "text": "Catch: fairy-class foes deal him 20% more damage." },
+    { "id": "rory", "text": "It helps win over Rory's goblins, who stay neutral instead of attacking.", "since": { "book": 1, "chapter": 15 } },
+    {
+      "id": "desperado",
+      "text": "The Desperado Pass brands a bloody dagger on Carl's neck, a gold glow on Donut.",
+      "since": { "book": 1, "chapter": 19 }
+    },
+    { "id": "vanquisher", "text": "It opens the Desperado Club but bars them from the rival Vanquisher pass.", "since": { "book": 1, "chapter": 19 } }
+  ],
+  "links": [{ "to": "goblins", "relation": "see-also" }, { "to": "desperado-club", "relation": "see-also", "since": { "book": 1, "chapter": 19 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Goblin_Pass_Tattoo", "https://dungeon-crawler-carl.fandom.com/wiki/Desperado_Pass_Tattoo"]
+}

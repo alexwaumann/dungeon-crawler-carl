@@ -1,0 +1,79 @@
+{{SpoilH | 4}}
+{{Character info
+| name = Ifechi
+| image1 = Florin and Ifechi by johnrubio.jpg
+|caption-image1=Art by  by @johnrubio, Instagram
+| crawler_# =
+| crawler_id = 
+| aliases	=
+| origin = Earth: Nigeria {{cite|5|65}}
+| species = [[Human]] {{!}} Human
+| class = [[Physicker Class]]
+| occupation = Red Cross Medic
+| first_appearance = Book 1, Chapter 44
+| age =
+| height = 
+| weight = 
+| hair = Bald
+| eyes =
+| level = 29
+| highest_stat = 
+| skills = 
+| spells =
+| weapon = 
+| gear_head = 
+| gear_torso = 
+| gear_hands = 
+| gear_legs = 
+| gear_feet = 
+| titles = 
+| party = [[Le Mouvement]] (disbanded)
+| allies = [[Florin]]
+| enemies	= 
+| status = Deceased
+}}{{Quote | quote = “You should have met her. My Ife. She was amazing. A ray of light. She was the bravest, kindest person I’d ever met. She gave me hope." <small>-- [[Florin]]<ref>{{ref|4|33}} (p. 519). Dandy House. Kindle Edition.</ref></small>}}
+
+'''Ifechi''' was a medic in the Red Cross, and became one of the [[Dungeon]]'s [[Leaderboard|Top Ten]] Crawlers after partnering with [[Florin]].
+
+==Appearance==
+Dark-skinned, bald, and rail-thin, Ifechi had "stunningly beautiful" features.{{cite|4|4}}{{cite|5|65}}  She entered the Dungeon wearing a bright red shirt and a vest, carrying a medical bag emblazoned with the Red Cross logo over one shoulder.{{cite|4|4}}
+===Gallery===
+<gallery>
+Florin and Ifechi by johnrubio.jpg|thumb|Art by  by @johnrubio, Instagram
+Florin and Ifechi by Outfold.jpg|thumb|Art by u/OutFold, Reddit
+Ifechi by kid.webp|thumb|Art by u/Reign-Kid, Reddit
+Ifechi 2 by rcquintino.jpg|thumb|Art by u/rcquintino, Reddit
+Florin and Iffechi Art by @mabus808.bsky.social.png|thumb|Art by @mabus808.bsky.social
+</gallery>
+
+==Progression, Gear, and Skills==
+Ifechi was armed with a magical staff that summoned and flung ''a lot'' of leeches, which covered and quickly killed the targeted [[mobs]]. Once full of various mob-fluids, the leeches could be eaten to receive a variety of [[buff]]s.  As [[Mordecai]] explains:
+<blockquote>''“Fascinating,” Mordecai said. “I haven’t seen anything like that in a very long time. I thought they’d removed that [[spell]]. [[Crocodilian]]s have the ability to triple the effectiveness of any buffs they receive from eating creatures. He probably chose that race just because of her staff.”''<ref>{{ref|4|4}} (p. 67). Dandy House. Kindle Edition.</ref></blockquote>
+
+As of the [[Fifth Floor]], Ifechi's staff is in Florin's [[inventory]].{{cite|4|4}}
+
+==Story==
+===Pre-Dungeon===
+'''Ifechi''' and her twin sister were born in Nigeria.{{cite|5|65}}  Ifechi joined the Red Cross and entered the [[Dungeon]] with [[Le Mouvement]], a paramilitary group of 150 armed men who were most likely fighting in the Central African Republic (CAR) Civil War when the [[transformation]] occurred.{{cite|1|26}}<ref>[https://en.wikipedia.org/wiki/Movement_of_Central_African_Liberators_for_Justice Movement of Central African Liberators for Justice]. Wikipedia. Retrieved June 6, 2024.</ref>  
+
+===Book 1===
+By the end of the [[First Floor]], the group's numbers had been slashed down to 80 due to infighting.{{cite|1|31}}  On the [[Second Floor]], Ifechi was locked outside the Boss Chamber when the remaining members of Le Mouvement were slaughtered by a powerful [[Boss|City Boss]] slime monster. She was only safe because she did not go inside. The [[Dungeon Crawler World: Earth|recap episode]] showed a full minute of Ifechi sitting on the ground outside the chamber and crying.{{cite|1|44}} 
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+Ifechi makes the top 10 list, and [[Carl]] mistakes her for a man. He notes that she is traveling with [[Florin]] at this point. {{cite|3|3}}
+</p>}}
+
+===Book 4===
+{{Spoiler | book = 4 | spoiler =<p>
+Ifechi met and formed a [[party]] with [[Florin]] before the level collapsed, and received a magical staff that summons [[buff]]-giving leeches.  Although she was separated from Florin on the [[Third Floor]] for [[class]] and race selection, both crawlers chose their new attributes based on the other's skillset and reunited (with much hugging and sobbing) soon after. They had known each other for five days at most but were already close; Florin calls her "Ife."{{cite|4|4}}</p><p>
+Both Florin and Ifechi were ranked on the first [[Leaderboard]], and remained in the top ten until the end of the [[Fourth Floor]]. Ifechi was killed shortly before descending to the [[Fifth Floor]], while trying to protect Florin and an unnamed crawler from [[Lucia Mar]].{{cite|4|4}}  Florin was given credit for the kill.
+</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}} 
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]

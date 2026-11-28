@@ -1,0 +1,31 @@
+{
+  "id": "brindle-grub",
+  "name": "Brindle Grubs",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 30 },
+  "tagline": "Fat, squeaking grubs that clean up corpses on the Second Floor.",
+  "aliases": [
+    { "text": "Brindle Grub" },
+    { "text": "grubs" },
+    { "text": "Brendle grub" },
+    { "text": "Cow-Tailed Brindle Grub", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "images": [{ "src": "brindle-grub-1.webp" }],
+  "art": "Fat, segmented grubs swarming over a corpse in a cinder-block corridor, multiplying as they feed. They are the Second Floor's cleanup crew and they never stop coming.",
+  "chips": [
+    { "kind": "species", "value": "Grub" },
+    { "kind": "role", "value": "Janitor mob" },
+    { "kind": "floor", "value": 2 },
+    { "kind": "level", "value": 2 },
+    { "kind": "danger", "value": 1 }
+  ],
+  "facts": [
+    { "id": "soft", "text": "Cat-sized, slow and tortoiseshell-striped; they burst into white goo." },
+    { "id": "grow", "text": "The more corpses they eat, the bigger they get. Find pupae, move on." },
+    { "id": "rule", "text": "Carl's new rule: leave as few bodies behind as possible." },
+    { "id": "spawn", "text": "Every new corpse spawns up to fifteen, capped at 5,000 per quadrant.", "since": { "book": 1, "chapter": 37 } },
+    { "id": "vespa", "text": "Pupae hatch into Brindled Vespas, human-sized hornets that spit acid.", "since": { "book": 1, "chapter": 42 } }
+  ],
+  "links": [{ "to": "second-floor", "relation": "located-in" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Brindle_Grub", "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"]
+}

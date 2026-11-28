@@ -1,0 +1,51 @@
+{{Spells 
+|title1=Second Chance Spell
+| image1=Second Chance Spell.jpg
+|cost=10 mp
+|casting=Instant
+|target=Deceased creature at level
+* '''Lvl 1:''' Level < Caster
+* '''Lvl 5:''' Level ≤ Caster +5
+* '''Lvl 10:''' Level ≤ Caster +10
+|duration=* '''Lvl 1:''' Spell Level x 1 min.
+* '''Lvl 5:''' Spell Level x 2 min. (max 15)
+* '''Lvl 10:''' 15 min.
+|effect=Target becomes caster's Undead Minion
+}}{{Quote | quote = “Yeah,” I said. “But imagine raising one of those [[Danger Dingo|dingoes]] back from the dead and using it to kill another dingo. And then raising that one too. You’d be like the [[Lucia Mar]] kid with her two dogs, but yours will be zombie dogs.” 
+<br/>Her eyes got huge. “This is the best spell ever.”<ref>{{ref|1|30}} (p. 260). Dandy House. Kindle Edition.</ref>}}
+
+'''''Second Chance''''' is a necromancy [[spell]] that allows the caster to raise a lower-level monster from the dead and turn them into an undead minion.  The minion's level is 1/3 of its previous level (minimum level 1) and it will fight on the caster's side for a number of minutes equal to the spell's level.{{cite|2|7}}{{cite|1|30}}  As a minion, it can be targeted by minion spells such as [[Clockwork Triplicate]].
+
+==Description==
+When casting the spell, both the caster's body and the target's body glow neon purple.{{cite|1|32}}  A countdown timer appears above the minion's head, and the creature is labeled as (for example): '''Undead Minion of Crawler Princess Donut – Unvaccinated Clurichaun Consultant – Level 1.'''<ref>{{ref|1|32}} (p. 271). Dandy House. Kindle Edition.</ref>  The caster does not have an interface or any sort of controls, but can issue verbal commands at level one.{{cite|1|32}}
+
+Corpses cannot be looted while they are minions. {{cite|3|24}}
+
+If the caster's [[class]] amplifies [[Magic & Spells|magic]], such as in the [[Glass Cannon Class]], then both the monster's minimum level and the duration of the spell are doubled.{{cite|4|11}}
+
+==Levels==
+'''Level 5.''' At Level 5, the spell can target deceased creatures up to 5 levels higher than caster, and the duration increases to two minutes per spell level, with a max of approximately 10 minutes.{{cite|1|45}}{{cite|4|11}}
+
+'''Level 10.''' At Spell Level 10, the spell resurrects creatures up to 10 levels higher than the caster for a maximum of 15 minutes.{{cite|4|11}}
+
+==Story==
+===Book 1===
+[[Donut]] learns this spell from a [[tomes|tome]] she receives on the [[Second Floor]] from the [[Dungeon Book of the Floor Club]]. It is the first spell she learns from this "membership." {{cite|1|30}} She uses it on a [[Clurichaun]] corpse at the start of the floor, and after a couple groups, raises the skill to level 3. {{cite|1|32}}
+
+By the time they are in the chamber for the [[Kobold]] [[Ralph|boss fight]], Donut is level 5 in the spell. Carl briefly considers having her raise some of the dead [[Danger Dingo]]s that are in cages, but can't figure out how to open the cages. Before she can do anything, [[Ralph|their boss battle begins]]. {{cite|1|45}}
+
+===Book 2===
+At the start of the [[Third Floor]] Donut's ability in the spell is level 5. {{cite|2|5}}
+[[Donut]] and [[Carl]] use this spell in conjunction with [[Protective Shell Spell|Protective Shell]] to form one of their Special Plays, "Mold Lion." {{cite|2|9}}{{cite|2|20}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+Donut trains this spell when fighting [[Cornets]] on the [[Iron Tangle]]. She raises the spell to 7, allowing each monster to remain animated for 14 minutes. {{cite|3|6}} She practices with the spell again on the [[Babababoon]]s at [[Untangling the Iron Tangle|station 283]]. {{cite|3|16}} Donut casts this again during the [[Vermillion Line Rescue]] on [[Hekla]]'s corpse, followed by [[Clockwork Triplicate]]. {{cite|3|24}}
+</p>}}
+
+==References==
+<references />
+
+[[Category:Spells]]
+[[Category:Donut]]
+[[Category:Floor 2]]

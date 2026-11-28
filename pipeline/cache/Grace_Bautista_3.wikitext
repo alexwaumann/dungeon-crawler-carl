@@ -1,0 +1,43 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = 
+|caption-image1=
+| aliases = 
+| origin = Earth
+| occupation = 
+| first_appearance = Book 2, Chapter 6
+| species = [[Human]] {{!}} Large, tree-like creature
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 8
+| weapon = 
+| allies = [[Bautista]]
+| status = Deceased (Killed by [[Former Circus Lemur]] on the [[Third Floor]]
+}}{{Quote | quote = These three were sisters or close family members, and all three had died at the same time. I shook my head. Fuck this game. {{cite|2|6}}}}
+
+'''Grace Bautista'''  is [[Daniel Bautista|Daniel Bautista's]] sister. She was killed by a [[Former Circus Lemur|Circus Lemur]] in the Overcity.<ref name = "ref|2|6">{{Ref|2|6}}</ref> 
+
+== AI Description ==
+<blockquote><p>
+'''Corpse of Crawler Grace Bautista 3. Level 8. Killed by Former Circus Lemur.''' {{cite|2|6}}
+</p></blockquote>
+
+== Appearance ==
+The pile of corpses that includes Grace Bautista includes two [[Human]] corpses, and the corpse of a large, humanoid, tree-like race. The humans appear to be "Asian, perhaps Filipino". Grace is implied to be the tree-like corpse. The body is humanoid, but badly mishapen ("closer to an [https://lotr.fandom.com/wiki/Ents Ent from Lord of the Rings] than [https://marvelcinematicuniverse.fandom.com/wiki/Groot Groot from Guardians of the Galaxy]”), with her facial features resembling a human but her back is hunched, with an extra set of limbs emerging from her back. {{cite|2|6}} 
+==Story==
+===Book 2===
+Upon returning to the location of the pack of [[Former Circus Lemur]]s, [[Carl]] and [[Donut]] find the corpses of three [[Crawler]]s. The corpses are of Grace, Lea, and Nica, all with the last name [[Bautista]]. None of corpses have loot on them, indicating they may have been part of a larger group. One of the corpses is a tree-like corpse, implied to be the Grace Bautista of the description. Carl pries the [[Enchanted Anklet of the Fallen Oak]] off her leg, giving it to [[Donut]] to wear on her rear left ankle. {{cite|2|6}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 3]]
+{{Navbox Char}}

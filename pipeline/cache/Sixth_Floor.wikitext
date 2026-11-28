@@ -1,0 +1,377 @@
+{{SpoilH|5}}
+{{Dungeon Floor
+|floor_number=6
+|title1=The Hunting Grounds
+|image1=
+|caption-image1=
+|preceded_by=[[Fifth Floor|The Bubbles (Fifth Floor)]]
+|followed_by=[[Seventh Floor|The Great Race (Seventh Floor)]]
+|theme=Hunting Ground: overgrown jungle ruins used as a hunting reserve for outworld tourists
+|start_date=February 14
+|end_date=
+|duration=17 Days
+|exits=2,344
+|crawlers=85,223 (at start)
+|crawler_levels=50s to 60s
+|mob_levels=50+ (Hunters start at Level 50)
+|locations=*[[Zockau]]
+*High Elf Castle (The Sugar Cube)
+*[[Point Mongo]]
+*[[Fort Freedom]]
+*Liana Sector (Elf area) {{cite|2|6}}
+*[[Desperado Club]]
+*[[Club Vanquisher]]
+|quests=*[[Creeping Apocalypse|The Creeping Apocalypse]]
+*[[Vengeance of the Daughter Quest]]
+*[[Recital Quest|The Recital Quest]]
+|npcs=*[[Tsarina Signet]]
+*[[Imogen|Queen Imogen]]
+*[[Ferdinand]]
+*[[Kiwi]]
+*[[Big Tina]]
+*[[Areson the Wise]]
+*[[Juice Box]]
+*[[Orren]]
+|mobs=*[[Mongoliensis]]
+*[[Funeral Bell|Funeral Bells]]
+*[[Odious Creepers]]
+*[[Shambling Berserker|Shambling Berserkers]]
+|bosses=*[[Imogen|Queen Imogen]] (Country Boss)
+*[[Claude Sludgington the Fourth]] (Borough Boss)
+}}
+
+{{Quote|Like the third floor, this sixth floor is a Dungeon Crawler World tradition! It's the hunting grounds! This floor is almost identical in layout and size to the third floor, but the abandoned ruins have been claimed by hundreds of years of foliage. What secrets and mysteries lay hidden in the jungle? You'll have 17 days to find out! But this time, you won't be alone.|[[Cascadia]]{{cite|5|1}}}}
+
+The '''Sixth Floor''', known as '''The Hunting Grounds''', is the [[Dungeon]]'s second "Volcano Storyline" floor: a jungle-overgrown urban ruin where outworld tourists, known as [[Hunters]], pay to enter the dungeon and hunt [[crawlers]] for sport.{{cite|2|3}}
+
+==Introductory Announcement==
+<blockquote>''<small>Hello, Crawlers!</small>''
+
+''<small>Welcome to the sixth floor! We are so happy to have you here!</small>''
+
+''<small>Like the third floor, this sixth floor is a Dungeon Crawler World tradition! It's the hunting grounds! This floor is almost identical in layout and size to the third floor, but the abandoned ruins have been claimed by hundreds of years of foliage. What secrets and mysteries lay hidden in the jungle? You'll have 17 days to find out! But this time, you won't be alone.</small>''
+
+''<small>We currently have 360 hunters on deck, and they're raring to go. In a little less than 28 hours, they will be unleashed and will begin hunting you for your gear. Due to recent events, we are keeping registration open until the very last moment, and we expect that number of participants to double or even triple by the time they are released! But be warned! Some of these hunters have been here for weeks now, and even though they're currently sequestered, their minions and traps are still out there and waiting for you. A few of you have already found this out the hard way!</small>''
+
+''<small>Traditionally, all hunters start out at level 30 and are able to train themselves up as you make your way through the lower floors. It's no secret that you're here sooner than usual. In the spirit of fairness and as an incentive to gain more last-minute participants, we have given all hunters a bump of 20 levels, so they all start out at 50.</small>''
+
+''<small>We'll have more information about the hunt after the next recap message, but I wanted to thank you all for your participation. I know that last floor was tough, and we did lose a few more crawlers than we anticipated. We will all have to work together to make sure your incompetence doesn't continue.</small>''
+
+''<small>There are 2,344 exits leading to the seventh floor. There is at least one unguarded exit in the city of Zockau along with more in the valley beyond. In addition, some city boss and larger mobs will have an exit nearby. The rest are hidden, but should be easy to find. Your final sponsorship slots are now open to bidding. That's all for now. Now get out there and kill, kill, kill!{{cite|5|1}}</small>''</blockquote>
+
+==Description==
+The Hunting Grounds is the second of the [[Dungeon]]'s "Volcano Storyline" floors.{{cite|2|3}} It is one of six linked floors (the third, sixth, ninth, twelfth, fifteenth, and eighteenth) that share a common setting, come into existence at the same time, and remain in use while crawlers are elsewhere.{{cite|1|44}} The six are known as the [[Scolopendra]] Lair levels.{{cite|3|19}}
+
+In the dungeon's lore, these floors lie inside a massive, dormant volcano that once held a magical world of six layers. A great monster at the bottom of the volcano breathed out poison gas, killing or transforming 90% of the volcano world; the descendants of the survivors live in scattered villages, while the resulting monsters roam the ruins.{{cite|2|3}} The cataclysm is attributed to Scolopendra.{{cite|2|8}} For the NPCs of the Over City on the [[Third Floor]], the Hunting Grounds is the next level down.{{cite|2|3}} Before the cataclysm, this level was half metropolis, governed by a multi-race council, and half jungle, ruled by the [[Elf|High Elves]], with a river separating the two districts. The river still winds through the map and is now home to the [[Naiad|Naiads]].{{cite|5|5}} According to [[Juice Box]], the Hunting Grounds is also the ancient home of the [[Changeling|changelings]],{{cite|4|10}} whose people have been stranded on the [[Fifth Floor]] for generations.{{cite|4|15}}
+
+The floor mirrors the Over City geographically and politically, but its villages are larger and its original residents were wealthier.{{cite|2|3}} Centuries have passed since the cataclysm, and the abandoned ruins have been overtaken by dense jungle.{{cite|5|1}}{{cite|5|5}} According to past editions of the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], the map and political landscape are the same every season, but the monsters change.{{cite|5|5}} The floor covers roughly 100,000 square kilometers, measuring about 400 km north to south and 300 km east to west, with a river running some 500 km through it.{{cite|5|9}}
+
+The wilderness is guarded by lethal flora and fauna, and the remaining settlements are protected by high-level guards such as the [[Funeral Bell]] mushrooms.{{cite|5|2}} According to [[Mordecai]], collective mind-control plants kill crawlers by the hundreds every season, especially on the sixth floor.{{cite|2|10}}
+
+==Layout & Locations==
+[[File:Sixth Floor Map.png|thumb|''Map by u/Burnt_Out_Hippo, Reddit''|400x400px]]
+
+===Settlements===
+*[[Zockau]]
+*[[Point Mongo]] (formerly a Large Ursine Settlement)
+*Alucarda
+*Ferdinand Peak
+*Nipton
+*Prepotente town number 4
+*Prepotente town number 7
+*Medium dryad settlement
+*The high-elf castle
+
+===Notable Locations===
+'''Zockau:''' The floor's only named city and its capital, located in the north and overlooking a low-level valley where hunters train while crawlers work through the lower floors.{{cite|5|5}} All [[hunters]] are confined to the city during the 30-hour grace period at the start of the floor.{{cite|5|1}} When the hunters arrive, one of them always kills the city's NPC leader to take control, becoming its "Grand," and the city's guards attack crawlers on sight.{{cite|5|5}}
+
+'''High Elf Castle ("The Sugar Cube"):''' A massive, white, cubic fortress{{cite|5|56}} in the extreme southeast corner, within the thickest part of the jungle.{{cite|5|5}} [[Elle McGibbons|Elle]] dubs it the Sugar Cube.{{cite|5|66}} Ruled by the country boss [[Imogen|Queen Imogen]], it hosts the [[Butcher's Masquerade Ball|Butcher's Masquerade]].{{cite|5|56}}
+
+'''Liana Sector:''' A [[Elf|High Elf]] region on the elf side of the river,{{cite|5|8}} once ruled by the late High-Elf King Finian, father of the Elite [[Tsarina Signet]].{{cite|2|6}}
+
+'''Point Mongo:''' Originally a Large Ursine Settlement, a town of bear-like humanoids ([[Ursine]]) guarded by [[Funeral Bell]] mushrooms,{{cite|5|10}} which are level 95.{{cite|5|2}} After [[Donut]] kills the town's mayor,{{cite|5|10}} she takes control of the settlement and renames it Point Mongo.{{cite|5|11}}
+
+'''[[Desperado Club]]:''' The club contains a stairway marked "The Hunting Grounds" that opens once crawlers reach the sixth floor,{{cite|2|15}} and its High Rollers Roulette Table becomes available here.{{cite|3|9}}
+
+==Mechanics==
+'''Hunters:''' [[Hunters]] are intergalactic tourists who pay to enter the floor and hunt [[crawlers]]{{cite|2|3}} for their loot.{{cite|3|30}}{{cite|5|1}} They can sign up until the floor opens, traditionally start at level 30, and may begin arriving once crawlers reach the [[Third Floor]], training in designated mob areas in the meantime.{{cite|4|24}} This season, every hunter is boosted to start at level 50.{{cite|5|1}} Hunters do not have the usual tourist immortality;{{cite|2|3}} the Hunting Grounds is the only place in the game where tourists can truly die.{{cite|4|24}} Because hunting is expensive and dangerous, relatively few tourists take part, and a handful are killed every season.{{cite|2|3}} The hunters largely abide by agreements dividing hunting territories among syndicates and alliances.{{cite|5|15}}
+
+Most hunters are unaffiliated and come to win gear, which they sell to the factions of the ninth floor's [[Faction Wars (game)|Faction Wars]]; the factions sometimes send their own people as well.{{cite|4|24}} Hunters can also collect [[Leaderboard|bounties]] on crawlers.{{cite|4|34}} This season sees a record number of hunters, because an anonymous sponsor paid the entry fees for anyone who wanted to join.{{cite|4|33}} Crawlers who kill hunters can collect their severed hands, which act as currency at a prize counter during the [[Butcher's Masquerade Ball|Butcher's Masquerade]].{{cite|5|8}}
+
+'''Patron Slots:''' For this season, the [[Borant Corporation]] limits each crawler to three [[Sponsors|patrons]], with slots auctioned at the start of the fourth, fifth, and sixth floors.{{cite|1|31}} The sixth floor opens the final slot to bidding.{{cite|5|1}}
+
+'''Marked for Death:''' On the Scolopendra Lair levels, the [[Marked For Death Skill|Marked for Death]] skill granted by [[Enchanted Night Wyrm's Ring of Divine Suffering|Rings of Divine Suffering]] can mark any non-dungeon-generated combatant rather than only crawlers; on the sixth floor specifically, it has no cooldown and marks form instantly.{{cite|3|19}} Crawlers who own these rings are the first to be tracked down by hunters each season.{{cite|3|30}}
+
+'''The Blood Bar:''' When the [[Creeping Apocalypse Quest|Creeping Apocalypse]] quest fails, saferoom and personal space access for the rest of the floor switches to "tenth floor and below" rules, tracked by a "blood bar." The bar counts down while a crawler or hunter is in a safe area, and a full bar grants ten hours. If it reaches zero, the occupant is teleported outside and can't enter any saferoom, guildhall, or pub until it is refilled. The bar fills only by killing, and the filling is retroactive.{{cite|5|52}}
+
+{{Spoiler|book=7|spoiler=<p>Entering the [[Desperado Club]] or [[Club Vanquisher]] requires a full blood bar, but the bar doesn't drain while inside.{{cite|7|46}}</p>}}
+
+'''Subclass Selection:''' Certain [[Class|classes]] can specialize further on the sixth floor.{{cite|2|1}} For most crawlers this is optional,{{cite|4|33}} but a few classes, such as the [[Compensated Anarchist Class|Compensated Anarchist]], require a subclass upon descent.{{cite|2|2}} Crawlers make their selections in private booths off a large staging arena; [[Carl]] becomes an Agent Provocateur.{{cite|5|1}}
+
+'''Other Unlocks:''' The official guild system unlocks, allowing crawlers to organize parties and share personal-space upgrades without being in the same party.{{cite|4|33}} Tourists and factions can trade with crawlers through the system marketplace,{{cite|4|3}} and tier two [[Personal Space|personal space]] upgrades become available.{{cite|3|2}}
+
+'''Elite Storylines:''' [[Elite|Elites]] travel between the dungeon's urban floors acting out scripted dramas produced as their own shows, and when the Third Floor collapses, the important elites descend to the sixth floor.{{cite|2|7}} Most of these programs end on the sixth floor, and only a limited number are licensed to continue past it.{{cite|5|13}} The [[Vengeance of the Daughter Quest|Vengeance of the Daughter]]{{cite|2|11}} storyline, starring [[Tsarina Signet]], begins on the Third Floor{{cite|2|7}} and continues here as Signet seeks revenge on the [[Naiad Confederacy]];{{cite|5|15}} it is one of the few to secure an extension to the ninth floor.{{cite|5|13}}
+
+==Events & Quests==
+*'''Upon Entry to the Floor:''' Every crawler is sent to a staging arena to make specialization selections in individual booths, with ten minutes to choose.{{cite|5|1}}
+*'''Grace Period:''' The floor starts with a 30-hour grace period during which the [[hunters]] are confined to [[Zockau]]. Once it ends, they may leave the city and hunt crawlers.{{cite|5|1}}
+*[[CrawlCon]]{{cite|5|21}}
+*'''[[Creeping Apocalypse Quest|The Creeping Apocalypse]]:''' A mandatory world quest to kill fifty [[Odious Creepers]] before sunset,{{cite|5|48}} triggered when [[Miriam Dom]] dies at dawn.{{cite|5|47}} The quest fails.{{cite|5|52}}
+*'''Gehenna Bramble:''' As punishment for the failed quest, Gehenna Bramble spreads ten-meter walls of lethal, thorn-covered vines across the floor from the locations of the last two creepers. Only stairwells and saferooms are spared.{{cite|5|52}}
+*'''[[Butcher's Masquerade Ball|Butcher's Masquerade]]:''' The top 50 crawlers, each with a plus-one, and all remaining hunters{{cite|5|8}} attend a mandatory{{cite|5|37}} ball in the High Elf castle, beginning 30 hours before collapse.{{cite|5|56}}
+*[[Vengeance of the Daughter Quest]]
+*[[Recital Quest|The Recital Quest]]
+
+==Achievements==
+{|class="mw-collapsible fandom-table" style="width:100%"
+|+'''Achievements for Dungeon Crawling'''
+!Achievement
+!For
+!Reward
+|-
+|[[I Wanna Go Home Achievement]]
+|Teleporting to a [[Stairwells|Stairwell]] within the first 30 hours of floor open
+|Advice{{cite|5|6}}
+|-
+|[[You Crossed a Line You Didn't Even Know Was There Achievement]]
+|Used an artifact of Divine Suffering
+|Gold [[Junkie's Box]]{{cite|5|6}}
+|-
+|[[Hand that Claws the Master Achievement]]
+|Permanently killing a non-crawler biological
+|Gold [[Hunter-Killer Box]]{{cite|5|6}}
+|-
+|[[Mass Casualty Event Achievement]]
+|Caused more than 250 non-[[Mobs|mob]] casualties
+|Platinum [[Asshole's Box]]{{cite|5|6}}
+|-
+|[[Insurgent Achievement]]
+|Killed a target using an explosive trap
+|Gold [[Trapmaster Box]]{{cite|5|11}}
+|-
+|[[Double-Billed Achievement]]
+|Being one of the first 5 [[crawlers]] to be on two shows at once
+|Platinum [[Fan Box]]{{cite|5|12}}
+|-
+|[[Premature Questjaculation Achievement]]
+|Beating a quest before it starts
+|Nothing!{{cite|5|28}}
+|-
+|[[Uprooted Achievement]]
+|Causing a [[Rooted in Place Skill|rooted in place]] boss to move, then killing it
+|You already got a [[Boss Box]]{{cite|5|36}}
+|-
+|[[Bisected Achievement]]
+|Teleported into a solid object
+|Silver [[Lucky Bastard Box]]{{cite|5|36}}
+|-
+|[[Desecrated Achievement]]
+|Found a desecrated temple
+|No reward{{cite|5|36}}
+|-
+|[[Temple Defiler Achievement]]
+|Defiled a temple shrine
+|Gold [[Apostate Box]]{{cite|5|36}}
+|-
+|[[That's not how you use arrows, dumbass Achievement]]
+|Physically stabbed someone with an arrow
+|Gold [[Ranged Weapon Box]]{{cite|5|36}}
+|-
+|[[It itches when I pee Achievement]]
+|Infected another combatant with a venereal disease
+|[[Bronze Condom]]{{cite|5|36}}
+|-
+|[[This Little Piggy Made a Boom Boom! Achievement]]
+|Deployed a bomb using your foot
+|Gold [[Spicy Box]]{{cite|5|36}}
+|-
+|[[What Big Muscles You Have! Achievement]]
+|Base strength over 100
+|[[Swole Upgrade]] Benefit{{cite|5|36}}
+|-
+|[[B'sieging Achievement]]
+|Using siege equipment to attack a boss from afar
+|Silver [[Siege Master Box]]{{cite|5|51}}
+|-
+|[[Sex Pervert Achievement]]
+|Putting on a nipple ring
+|None{{cite|5|55}}
+|-
+|}
+
+'''System Message: the following achievements were for actions taken on the Sixth Floor, but were opened in ''[[The Eye of the Bedlam Bride (Book)|The Eye of the Bedlam Bride]]''.'''
+
+{|class="mw-collapsible mw-collapsed fandom-table" style="width:100%"
+|+'''Achievements on the Sixth Floor'''
+!Achievement
+!For
+!Reward
+|-
+|[[Oh shit! A country Boss! Achievement]]
+|Seeing a Country Boss
+|You know how this goes{{cite|6|2}}
+|-
+|[[Scourge Achievement]]
+|Collecting the most [[Hunters|hunter]] hands by the start of the Butcher's Masquerade
+|Legendary [[Hunter Champion Box]]{{cite|6|2}}
+|-
+|[[Marked for Life Achievement]]
+|Surviving after a god who marked you for death entered your realm
+|Platinum [[Apostate Box]]{{cite|6|2}}
+|-
+|[[Apex Predator Achievement]]
+|Killing the most [[Hunters]], including the very last one
+|Celestial [[Predator Box]]{{cite|6|2}}
+|-
+|[[Ménage à Quatro Achievement]]
+|Surviving Four Way Boss Battle
+|Platinum Orgy Guy Box{{cite|6|2}}
+|-
+|}
+
+==Named Hunters==
+{|class="fandom-table"
+|+
+!'''Name'''
+!'''Race'''
+!'''Level'''
+!'''Class'''
+!'''Affiliation'''
+!'''Killed by'''
+|-
+|[[Akland]]
+|Moon [[Elf]]
+|51
+|Artillery Specialist
+|[[Dream|The Dream]]
+|[[Carl]]
+|-
+|[[Arwick]]
+|[[Elf]]
+|
+|
+|[[Dream|The Dream]]
+|[[Areson the Wise]]{{cite|5|15}}
+|-
+|[[Bravvo]]
+|[[Yenk]]
+|50
+|
+|none
+|Carl
+|-
+|[[Chin'Dua]]
+|Draconian
+|50
+|Striver
+|none
+|Carl
+|-
+|[[Edict]]
+|[[Mantis]]
+|50
+|Merchant
+|[[Dark Hive|The Dark Hive]]
+|mobs
+|-
+|[[Fickler]]
+|
+|
+|
+|
+|unknown
+|-
+|[[Future Huntress]]
+|[[Orc|Wire-Haired Orc]]
+|50
+|[[Boring Ol' Fighter Class|Boring Ol' Fighter]]
+|[[Skull Empire|The Skull Empire]]
+|Carl
+|-
+|[[Haxor the Destroyer]]
+|[[Dreadnoughts|Dreadnought]]
+|50
+|Merchant
+|none
+|Carl
+|-
+|[[Iota]]
+|Crafter
+|50
+|Coin Tinker
+|The Crafter Alliance
+|Carl
+|-
+|[[JayGee]]
+|
+|
+|
+|
+|Carl
+|-
+|[[Ontario]]
+|
+|
+|
+|
+|unknown
+|-
+|[[Talent|The Talent]]
+|[[Orc]]
+|
+|
+|[[Skull Empire|The Skull Empire]]
+|self
+|-
+|[[Veeka]]
+|
+|
+|
+|
+|unknown
+|-
+|[[Vrah]]
+|[[Mantis]]
+|70
+|
+|[[Dark Hive|The Dark Hive]]
+|[[Mongo]] and [[Kiwi]]{{cite|5|75}}
+|-
+|[[Xindy]]
+|[[Mantis]]
+|61
+|Blood Tracker
+|[[Dark Hive|The Dark Hive]]
+|Carl{{cite|5|5}}{{cite|5|8}}
+|-
+|[[Zabit]]
+|[[Atoll]]
+|66
+|Beastmaster
+|
+|Carl
+|}
+
+==Story==
+Before the floor opens, [[Carl]] and his allies use the [[Gate of the Feral Gods]] to wipe out most of the merchants who supply the [[Ninth Floor]] factions, and Carl publicly dares the [[hunters]] to come and take his [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]].{{cite|4|34}} On the sixth floor, the ring makes Carl a major target.{{cite|5|5}}
+
+The vampire crawler [[Miriam Dom]] becomes stranded in daylight beside [[Prepotente]], who is paralyzed{{cite|5|44}} after a battle with the elite Viscount Fog.{{cite|5|47}} Feedback from the battle triggers Prepotente's own Ring of Divine Suffering, marking Miriam so that he can't heal while she lives, and Miriam lets the rising sun kill her.{{cite|5|47}} Her death triggers [[Creeping Apocalypse Quest|The Creeping Apocalypse]], a world quest pitting every crawler and hunter against fifty [[Odious Creepers]] and thousands of [[Shambling Berserker|Shambling Berserkers]].{{cite|5|48}} When the quest fails, the floor switches to blood bar rules, and Gehenna Bramble begins to consume the map.{{cite|5|52}}
+
+As the 17-day timer winds down, the top 50 crawlers and all surviving hunters are summoned to the [[Butcher's Masquerade Ball|Butcher's Masquerade]],{{cite|5|8}} a formal party in the High Elf castle hosted by [[Imogen|Queen Imogen]], during which crawlers and hunters are kept from harming one another.{{cite|5|56}} [[Tsarina Signet|Signet]] takes her own life beside her half-sister Imogen, and her death breaks the seal on the masquerade, ending its protections.{{cite|5|74}} [[Sledge|The Sledge]] casts the [[Zerzura Spell|Zerzura]] spell,{{cite|5|74}} which transfers a settlement and its NPCs one floor down.{{cite|5|56}} It sends the castle and its NPCs, including the changelings and Signet's tattoo warriors, to the ninth floor, leaving everyone else in a four-way boss battle.{{cite|5|76}} A Hole that [[Donut]] cast during the talent show lets [[Mongo]] and his fellow raptors reach the hunters' ballroom, and the battle ends with Imogen dead and every remaining hunter killed.{{cite|5|77}}
+
+{{Spoiler|book=7|spoiler=<p>The High Elf castle survives its trip to the ninth floor,{{cite|7|17}} along with many of its passengers, including [[Big Tina]],{{cite|7|13}} the were-castor [[Holger]],{{cite|7|20}} and the castle's former stablemaster, Kibben.{{cite|7|33}}</p>}}
+
+==Trivia==
+*The sixth floor is usually open for 30 days. [[Mordecai]] predicts that the season's accelerated pace will cut it to 11 or 12 days.{{cite|2|2}} The schedule is compressed because the [[Borant Corporation]] is under pressure to end the season quickly,{{cite|1|36}} and the floor ultimately runs for 17 days.{{cite|5|1}}
+*According to Mordecai, dropped loot becomes much better and more magical after the sixth floor.{{cite|4|9}}
+*This season's sixth floor has one of the lowest crawler casualty percentages in Dungeon Crawler World history, while the hunter casualty rate rises from a two percent average to over 25 percent.{{cite|5|56}}
+*Although the floor announcement describes the Hunting Grounds as almost identical in size to the [[Third Floor]],{{cite|5|1}} Katia's estimate of roughly 100,000 square kilometers{{cite|5|9}} is about a third of Mordecai's estimate for the Third Floor,{{cite|2|3}} and Mordecai had earlier described the Hunting Grounds as much bigger than the Third Floor.{{cite|2|15}}
+*Partway through the floor, Borant announces that a new floor, the Great Race, will be inserted as the seventh floor, and the originally planned seventh floor will become the eighth.{{cite|5|56}}
+
+==References==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 06}}
+[[Category:Dungeon Floors]]
+[[Category:Floor 6|Sixth Floor]]
+[[Category:Continuity Errors]]

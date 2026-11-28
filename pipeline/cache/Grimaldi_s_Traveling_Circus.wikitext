@@ -1,0 +1,53 @@
+{{Location
+| image = SBT Grimaldi Circus Official Art, Art by Dave Law.jpg
+| imagecaption = 
+| title = Grimaldi's Traveling Circus
+| type = Settlement / Fort
+| location = [[Dungeon]]: [[Third Floor]]
+| organization = [[Vengeance of the Daughter]]
+| species = * [[Grimaldi]]
+* [[Former Circus Lemur]]
+* [[Terror the Clown]]
+* [[Clammy the Clown]]
+* [[Mold Lion]]
+* [[Apollon the Mighty]]
+* [[Heather the Bear]]
+* [[Tsarina Signet]]
+| first = Book 2
+}}{{Quote | quote = The closer we came to the edge of the circus, the louder the calliope music. The music didn’t change. It was a slow, haunting oom-pah-pah, oom-pah-pah of a polka played at half speed.{{cite|2|6}}}}
+
+'''{{PAGENAME}}''' is a location on the [[Third Floor]] and the main setting for the first part of the [[Vengeance of the Daughter]] show. The circus is led by Ringmaster [[Grimaldi]] and is populated by the mutated forms of the circus crew after the cataclysm. [[Tsarina Signet]] used to be part of the group, but was cast out. 
+
+==Description==
+The circus consists of three massive tents surrounded by wagons, cages, and several other tents. The circus plays a slow polka on the calliope to entice curious [[crawlers]]. {{cite|2|6}}
+
+The circus consists of [[Former Circus Lemur]]s, giraffes, [[Terror the Clown|stilt clowns]], [[Clammy the Clown|fat clowns]], [[Mold Lion]]s, and [[Apollon the Mighty|ogres]]. There appear to be over a thousand of them.{{cite|2|6}} {{cite|2|7}}
+
+The entrance of the tent has a massive faded sign that reads "“Grimaldi’s World O’ Freaks, Admission One Gold Coin. No children or those with weak constitutions allowed.” Around the sign are other images showing the following attractions: 
+*“The [[Third Floor|Over City]]’s Fattest Woman”
+*“Garth, The Two-Headed [[Troglodyte]]”
+*“Tiny, The Amazing, Fire-Breathing [[Gnoll]]”
+*“[[Tsarina Signet]] and Her Amazing Battle Squad.” with a red crossed out circle reading "Wanted. Traitor"
+
+Around the circus is a 5 foot high battlement made of rocks, wood, and bones as well as medieval warfare devices. {{cite|2|6}}
+
+===Gallery===
+<gallery>
+Grimaldi Traveling Circus by OutFold.jpg|Art by u/OutFold, Reddit
+Signet FirePhantomX.webp|Art by u/FirePhantomX, Reddit
+Signet Art for @paul.j.art, Instagram.jpg|Art for @paul.j.art, Instagram
+Show must go on quest @danaortegaart.jpg|Art by @danaortegaart, Instagram
+</gallery> 
+==Story==
+===History===
+When [[Scolopendra]]'s attack hit, Grimaldi was in the middle of a show. He transformed into a vine while the rest of the crew got infected with the mold parasites, putting them under Grimaldi's control. If any of the crew members die, they return to the vine and are reborn the next day. {{cite|2|8}}
+===Book 2===
+Shortly after finding [[Grace Bautista 3]]'s corpse, [[Carl]] and [[Donut]] hear the calliope music and follow the sound. They spy on the circus making war preparations and attempt to stealthy sneak away to find a [[safe room]]. As they escape they are attacked by the cauldron mobs, and fall through the floor of a building. When they crawl out of the hole, they meet [[Tsarina Signet]]. {{cite|2|6}}
+
+The following night [[Tsarina Signet]] blackmails [[Carl]] into helping her attack Grimaldi's Circus again. She successfully casts her [[Ink Marauder Spell]] using [[Heather the Bear]]'s blood. They successfully storm the circus, but Signet is banished from the circus so she is unable to penetrate the outer tent. {{cite|2|9}}
+
+==References==
+<references />
+[[Category:Dungeon Locations]]
+[[Category:Dungeon Organizations]]
+[[Category:Floor 3]]

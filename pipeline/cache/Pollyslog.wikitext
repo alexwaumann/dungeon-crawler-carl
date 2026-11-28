@@ -1,0 +1,42 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Pollyslog by OutFold.jpeg
+| caption-image1 = Art by u/OutFold, Reddit
+| class = 
+| floors = [[Fourth Floor]]
+| type = 
+| height = Pretty Big
+| weight =
+| bonuses = Secrete acid from fingers
+| penalties =
+| natural_enemies =
+[[Kua-Tin]]
+}}
+'''{{PAGENAME}}''' are a [[Fourth Floor]] [[mobs|mob]] that can be [[Untangling the Iron Tangle|found at the Phantom Kangaroo station #84]] on the Yellow Line.{{cite|3|5}}
+
+==AI Description==
+<blockquote>
+'''Pollyslog. Level 22.'''
+
+Of all the monsters from prehistoric [[Kua-Tin]] mythology, the Pollyslogs are some of the most fearsome. They are strong, intelligent, and gigantic. At least compared to the kua-tin. So what I’m really saying is they’re moderately durable, dumb as a sack of pickled turnips, and, well, they are pretty big. They also secrete acid from their fingers, so you might want to watch out for that. {{cite|3|5}}
+</blockquote>
+
+==Appearance==
+The Pollyslog look like large, green-skinned fish-like humanoids. They have massive milk white eyes. {{cite|3|5}}
+
+At first the Pollyslogs appear lazy, uninterested in fighting. That changes when they realize they can't get onto the train and they start hissing and banging against the barricades.  {{cite|3|5}}
+===Gallery===
+<gallery>
+Pollyslog by OutFold.jpeg|Art by u/OutFold, Reddit
+</gallery> 
+
+==Story==
+===Book 3===
+*The [[Royal Court of Princess Donut]] encounters the Pollyslog mob type at station #84 on the Yellow Line. {{cite|3|4}}
+*[[Carl]] notes that due to the description he thinks the [[System AI]] is probably still mad at [[Borant]] over the [[Fools Who Broke the Glass Quest]] lawsuit that resulted in a veto, overturning its decision. {{cite|3|5}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

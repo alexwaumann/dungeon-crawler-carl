@@ -1,0 +1,98 @@
+{{Group
+|name=
+|image1=
+|caption-image1=
+|aliases=
+|part_of=[[Syndicate]]
+|type=Government
+|industry=
+|base_location=
+|first=Book 1, Chapter 43
+|status=Active
+|head=[[King Rust]] (Books 1-7) <br> [[Stalwart|King Stalwart]] (Book 7) <br> An unnamed child of Stalwart (Book 7) <br> [[Maestro|Prince Maestro]] (claimed, Book 7) <br> Unknown (Book 8)
+|members=
+* [[King Rust]]
+* [[Queen Consort Ugloo]]
+* [[Stalwart|Prince Stalwart]]
+* [[Formidable|Princess Formidable]]
+* [[Victory]]
+* Six children of [[Stalwart]]
+|former_members=
+* [[Maestro|Prince Maestro]]
+|sponsored_crawlers=
+* [[Katia Grim|Katia]] (via [[Formidable|Princess Formidable]])
+* [[Maggie My]] (via [[Maestro|Prince Maestro]] and [[Stalwart|Prince Stalwart]])
+* [[Chris Andrews|Chris Andrews 2]] (via [[Maestro|Prince Maestro]] and [[Stalwart|Prince Stalwart]])
+}}
+{{Quote|If the Orcish Supremacy is a child with a lemonade stand, the Skull Empire is the Wal-Mart corporation.|[[Zev]]{{cite|1|44}}}}
+
+The '''Skull Empire''' is a government in the [[Syndicate]] ruled by an [[Orc|orcish]] royal family. The family owns the [[Death Watch Extreme Dungeon Mayhem]] production{{cite|1|44}} and competes in [[Faction Wars (game)|Faction Wars]] on the [[Ninth Floor]] as the Skull Clan.{{cite|1|43}}
+
+==Description==
+The Skull Empire is one of the largest and oldest governments in the [[Syndicate]]. It is separate from the [[Orcish Supremacy]], a smaller orcish system ruled by the [[Tuskling|Tusklings]].{{cite|1|44}} Its royals resemble coarse-haired wild boars and are darker and bristlier than the bright-pink Tusklings.{{cite|1|42}} The empire spans multiple home systems and was once considered a strong ally of the [[Valtay Corporation]].{{cite|2|19}} It does not typically purchase deity sponsorships.{{cite|2|Epilogue}}
+
+The empire is ruled by [[King Rust]].{{cite|1|Epilogue}} He and his queen consort, [[Queen Consort Ugloo|Ugloo]],{{cite|2|19}} have at least three children: the crown prince, [[Stalwart|Prince Stalwart]], who owns [[Death Watch Extreme Dungeon Mayhem|Death Watch]]; [[Maestro|Prince Maestro]], who hosted it;{{cite|1|44}} and a daughter, whom Zev named as the remaining heir should Stalwart also be disowned.{{cite|2|20}}
+
+{{Spoiler|book=3|spoiler=<p>The daughter is [[Formidable|Princess Formidable]],{{cite|3|12}} the youngest of the three siblings.{{cite|3|29}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>The empire's holdings include the Gun-ya system and its publicly traded companies.{{cite|4|28}} By the [[Fifth Floor]], relations with the Valtay had broken down.{{cite|4|34}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The empire holds a seat on the [[Syndicate Council]].{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The empire has sold military hardware across the Syndicate for thousands of years.{{cite|7|Volteeg}} It also manufactures the security satellites that guard the system failsafes, and it builds a backdoor into all of its products so they cannot be used against it.{{cite|7|34}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The empire offers safe harbor to financial criminals in exchange for investment. One such investor, the [[Crest]] trillionaire [[Harry Tisch]], was described by [[Rosetta Thagra|Rosetta]] as the only reason the empire's economy had not collapsed.{{cite|8|88}}</p>}}
+
+==History==
+According to [[Maestro|Prince Maestro]], the royal family was present when the [[Syndicate]] created the [[Dungeon]] crawl. The Skull Clan has won six of the last ten [[Faction Wars (game)|Faction Wars]] and has placed in the top three every time.{{cite|1|43}}
+
+{{Spoiler|book=3|spoiler=<p>During the empire's early expansion, a system warlord hunted the local Lepus nearly to extinction; the survivors fled underground and devolved into the [[Cornets|cornets]] of the [[Fourth Floor]].{{cite|3|6}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>In past Faction Wars seasons, the empire often allied with the [[Reavers]] before the two turned on each other.{{cite|6|21}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The clan's run of wins ended when the [[Princess Posse]] won Faction Wars.{{cite|7|Epilogue}}</p>}}
+
+==Story==
+===Book 1===
+The empire's [[Death Watch Extreme Dungeon Mayhem|Death Watch]] production booked [[Carl]] and [[Donut]]{{cite|1|41}} for what [[Maestro|Prince Maestro]] billed as the show's first live broadcast. After Carl mocked Maestro on air,{{cite|1|42}} Maestro announced that he would meet the pair on the [[Ninth Floor]] as War Leader of the Skull Clan.{{cite|1|43}} An anonymous, explicit [[snick]] of the prince then circulated across the [[Syndicate]].{{cite|1|44}} [[King Rust]] arrived in Earth orbit, a royal spokesperson asked the public to stop mocking the prince, and Death Watch went on hiatus.{{cite|1|Epilogue}}
+
+===Book 2===
+Unrest broke out in several of the empire's home systems over the royal family's spending on the crawl, and Rust disowned Maestro and stripped his titles. After Carl urged the empire's citizens to rebel on [[Danger Zone with Ripper Wonton|Danger Zone]], a pulse from [[Stalwart|Prince Stalwart]]'s personal yacht destroyed a production trailer; Stalwart claimed the strike was lawful punishment for sedition.{{cite|2|19}} Carl and Donut had switched trailers at the last minute,{{cite|2|20}} and the strike instead killed the singer [[Manasa]], a [[Valtay Corporation|Valtay]] asset. The Valtay retaliated by destroying Stalwart's yacht, with [[Queen Consort Ugloo|Ugloo]] and Maestro presumed dead aboard, and the [[Prism Kingdom]] announced it would file a grievance with the Syndicate Court.{{cite|2|19}} Rust later purchased a deity sponsorship, which [[Odette]] guessed was for the war god [[Grull]].{{cite|2|Epilogue}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>By the [[Fourth Floor]], Stalwart and Rust were both believed to have entered the [[Dungeon]].{{cite|3|29}} [[Formidable|Princess Formidable]] became the sponsor of [[Katia Grim|Katia]],{{cite|3|12}} and her first benefactor box contained the [[Bolt of Ophiotaurus]], a weapon able to briefly suspend a deity's invulnerability.{{cite|3|29}}</p>
+<p>Maestro had survived and was credited by the system as Grull's sponsor. When Carl summoned the god during a city boss fight, Grull manifested with Maestro's face and attacked Carl until the party ejected him with a second summoning through a portal.{{cite|3|33}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Stalwart and Maestro held all four sponsor slots for [[Maggie My]] and [[Chris Andrews|Chris Andrews 2]], and supplied Maggie with a [[Celestial Grenade]] meant to summon the god [[Algos]] against Carl. The attempt failed when Katia petrified Maggie, who had taken over Chris's body as an [[Infiltrator]], with a bolt from Formidable, and Carl took the grenade.{{cite|4|14}}</p>
+<p>The empire also lost two court actions: a joint suit against Carl and the [[System AI|dungeon AI]], with Stalwart as first-named plaintiff,{{cite|4|28}} was dismissed for lack of standing,{{cite|4|26}} and its own request for an injunction failed. Carl named the empire's ninth-floor encampment as the target for a feral god,{{cite|4|33}} then instead flooded the city of [[Larracos]], destroying the faction markets the empire had planned to use.{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>The empire's [[hunters]] claimed Carl alongside the [[Dark Hive]].{{cite|5|15}} The empire had purchased a license letting its hunters pursue any top-ten crawler and had paid for first crack at Carl, but all three hunters it sent died without success.{{cite|5|25}}</p>
+<p>When [[Faction Wars (game)|Faction Wars]] voting opened, the empire and the [[Princess Posse]] were the only two of nine teams to vote to remove the safety protections for faction sponsors on the ninth floor.{{cite|5|77}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Stalwart represented the empire at [[Cascadia]]'s fifth preproduction meeting.{{cite|6|21}} On the [[Syndicate Council]], Formidable demanded that the system failsafe be triggered immediately; Prime Minister [[Glory]] refused, and the council voted to mute her.{{cite|6|Epilogue}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>The empire competed from the King's Point, the map's only pre-built castle,{{cite|7|14}} and its soldiers wore black flags bearing a silver orc skull.{{cite|7|32}} The system refers to the team as both the Bone Clan and the Skull Clan.{{cite|7|Volteeg}} It formed a truce with the Operatic Collective that six other teams joined; the eight, known as the Bloc, declared war on [[Team Retribution]] and the Princess Posse.{{cite|7|1}} Stalwart served as warlord, while Maestro piloted Grull in the [[Celestial Ascendency]]; Rust joined the clan at the last minute as a war chief.{{cite|7|32}}</p>
+<p>Rust requested a parlay with Carl,{{cite|7|32}} asking him to persuade Formidable not to trigger the failsafe; Carl negotiated a withdrawal instead. As Rust returned, [[Rosetta Thagra|Rosetta]] killed him.{{cite|7|34}} She then drained his accounts,{{cite|7|35}} using his ring and eye to authorize the transfer.{{cite|7|36}} Stalwart briefly ruled as king{{cite|7|37}} until Operation Ruin broke the King's Point,{{cite|7|60}} and he was killed while fleeing.{{cite|7|61}} Team Retribution took the clan's assets.{{cite|7|62}}</p>
+<p>Formidable seized one of her father's cruisers and broadcast the empire's backdoor secret to the Syndicate.{{cite|7|34}} [[Epitome Tagg]] later reported that the Dream had deactivated all Skull Empire hardware in its fleet, that Rust's reserves had been drained, and that the empire faced civil war.{{cite|7|43}}</p>
+<p>[[Victory]], Ugloo's half-sister, had arranged with the [[Open Intellect Pacifist Action Network|Open Intellect Pacifist Network]] for the destruction of a yacht carrying Stalwart's children, one of whom had become king on Stalwart's death.{{cite|7|Rosetta}} The yacht was destroyed during the space battle,{{cite|7|Epilogue}} and Victory was named the Syndicate's acting prime minister.{{cite|7|86}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>By the [[Eleventh Floor]], the royal family no longer ran the empire, and its current ruler is not identified. Following the death of [[D'nadia|Empress D'Nadia]], the empire absorbed the real estate holdings of a Prism-controlled group.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>}}
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Governments]]
+[[Category:Factions]]
+[[Category:Syndicate]]
+[[Category:Syndicate Organizations]]
+[[Category:Faction Wars]]
+[[Category:Crawler Sponsors]]
+[[Category:Floor 2]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]

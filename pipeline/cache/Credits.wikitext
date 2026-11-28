@@ -1,0 +1,3 @@
+{{Glossary Entry 
+| Title = Credits
+| Definition = '''Credits''' are the currency used in [[Syndicate]] Space.  They are distinct and different from [[Gold]].}}

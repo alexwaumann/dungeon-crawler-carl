@@ -1,0 +1,61 @@
+{{SpoilH|3}}
+{{Location
+| title = Nothing
+| image = Nothing.png
+| imagecaption = Art by u/DrSpiderman, Reddit
+| map = 
+| mapcaption = 
+| type = Pocket Dimension
+| system = 
+| planet = 
+| location = Dungeon
+| species = 
+| organization = 
+| characters = 
+| first = Book 3, Chapter 9
+}}
+
+{{Quote|Yeah, the Nothing sure is something.|[[Tito]]{{cite|3|9}}}}
+
+The '''Nothing''' is a realm connected to the games of chance in the [[Desperado Club]] casino; a player who lands on its space falls through the floor into it.{{cite|3|9}}
+{{Spoiler|book=4|spoiler=It is a dimension that imprisons [[feral]] gods,{{cite|4|15}} demons,{{cite|4|34}} and other banished beings,{{cite|4|24}} and anything trapped inside for long is driven insane.{{cite|4|20}}}}
+
+==Description==
+The Nothing first appears as a result on games of chance in the [[Desperado Club]] casino. On the Wheel of Fortune, the red "Nothing!" space is the only result that occupies two slots, and it remains on the wheel even when a maximum bet replaces most of the other losing spaces with prizes. The roulette table has its own Nothing! spot; when the ball lands there, the floor opens beneath the losing player and drops them into darkness, and a ghostly, clawed arm briefly rises from the hole before dissipating into smoke.{{cite|3|9}}
+{{Spoiler|book=4|spoiler=<p>In the setting's mythology, the Nothing predates the world. When the pantheon created the world, it banished the primordial [[feral]] gods into the dimension, and the banishment drove them mad.{{cite|4|15}} The Nothing has since held banished gods and lesser deities{{cite|4|24}} as well as demons.{{cite|4|34}} It is also the "inbetween" that travelers pass through when a magical gate carries them from one place to another.{{cite|4|16}}</p><p>All of its prisoners are mad and want to escape; some impersonate others in order to get themselves summoned.{{cite|4|21}} Anything trapped inside for more than a few minutes goes insane,{{cite|4|20}} and travelers with weak constitutions who linger while passing through a gate, or who stand too close to an open portal, can also be marked by feral madness.{{cite|4|23}} An escaped feral god can devastate the world it enters.{{cite|4|15}}</p><p>The artifact called the [[Gate of the Feral Gods]] tears a hole into the Nothing each time it opens a gate between two places; when the gate closes, an ancient feral god comes through on the side where it was opened.{{cite|4|15}} The opening left behind remains a two-way portal into the Nothing until a creature comes through, and the gate's Winding Box component can also open a portal directly to the Nothing.{{cite|4|23}}</p>}}
+{{Spoiler|book=6|spoiler=<p>The term "feral" refers to having been touched by the Nothing.{{cite|6|33}} Its entrances are normally one-way, with rare exceptions such as the opening left behind by the Gate of the Feral Gods.{{cite|6|32}}</p>}}
+{{Spoiler|book=7|spoiler=<p>Any crawler or NPC who has entered the Nothing and survived carries the rare "Damned" status. By long-standing game tradition, temple doors that only a god's adherents can open will also open for the damned.{{cite|7|52}} An escaped prisoner is usually dealt with by the god or goddess who banished them.{{cite|7|64}}</p>}}
+{{Spoiler|book=8|spoiler=<p>In one version of the dungeon's mythology, the current pantheon banished some of the older gods who preceded it to the Nothing.{{cite|8|69}} The Nothing was designed as a toss-and-forget system for problematic entities and doubles as a pocket dimension within the dungeon's lore. Because so many storylines and artifacts rely on it, the dungeon's separate catchall holding area for stored entities had become a redundant backup.{{cite|8|83}}</p>}}
+
+==Known Prisoners==
+{{Spoiler|book=4|spoiler=<ul><li>[[Samantha]] (Psamathe), a minor deity banished by her father after she took up with an ancient king, imprisoned along with her sand-ooze familiar.{{cite|4|24}}</li><li>A demonic harem, including the sisters [[Slit]] and [[Gash]], cast into the Nothing during the original Ascendency.{{cite|4|34}}</li><li>[[Yarilo]], the banished god of Lust.{{cite|4|21}}</li><li>[[Orthrus]], the two-headed puppy of the fire god [[Emberus]], pulled into the Nothing by accident.{{cite|4|28}} His innocence left him unaffected by its madness.{{cite|4|29}}</li></ul>}}
+{{Spoiler|book=5|spoiler=<ul><li>Yarilo was banished by [[Apito]] at the first [[Butcher's Masquerade Ball|Butcher's Masquerade]] after he broke its sacred peace.{{cite|5|65}}</li></ul>}}
+{{Spoiler|book=6|spoiler=<ul><li>The harem sisters are demons of [[Sheol]], banished to the Nothing by one of its four crown princes.{{cite|6|61}} Their number includes [[Minge]], Slit's younger sister.{{cite|6|33}}</li><li>Orthrus's time in the Nothing left his memory unreliable.{{cite|6|18}}</li><li>[[Inle]], a deaf and mute Orisha and former healing god, is one of only two of his pantheon to have spent time in the Nothing.{{cite|6|15}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>[[Krakaren|Krakaren Prime]], banished for her desire for domination.{{cite|7|71}}</li></ul>}}
+{{Spoiler|book=8|spoiler=<ul><li>Tem, who was killed by [[Odette]] the moment he emerged after the Nothing broke.{{cite|8|32}}</li></ul>}}
+
+==Story==
+===Book 3===
+On the [[Fourth Floor]], [[Carl]] places a maximum bet on the [[Desperado Club]]'s Wheel of Fortune, leaving "Nothing!" as one of only two losing spaces on the wheel. During the spin, an NPC at the neighboring roulette table lands on Nothing! and falls screaming through the floor, and the croupier, [[Tito]], confirms that the same fate awaits anyone who lands on the wheel's Nothing! space. Carl's spin lands on a prize.{{cite|3|9}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Carl uses the completed [[Gate of the Feral Gods]] to teleport off the sea floor, releasing a feral god from the Nothing.{{cite|4|27}} The god is [[Orthrus]], the lost puppy of the fire god [[Emberus]], who soon rampages across the floor searching for him.{{cite|4|28}}</p><p>At the end of the floor, the demon [[Slit]] escapes and hunts for the disembodied head of [[Samantha]], which Carl has been carrying, until Samantha's mother kills her.{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Queen [[Imogen]]'s [[Butcher's Masquerade Ball|Butcher's Masquerade]] is held under a celestial peace seal: if anyone attempts violence, the ground opens and everyone involved in breaching the peace is fed into the Nothing.{{cite|5|65}} According to Imogen's half-sister, [[Tsarina Signet|Signet]], every masquerade has ended with the Nothing being fed.{{cite|5|68}}</p><p>Signet deliberately breaks the seal by cutting her own throat, and the floor tears open and pulls her into the Nothing. Before the opening closes, a distant voice calls out, "Psamathe, we are coming."{{cite|5|74}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Samantha's arrival in the Desperado Club casino coincides with a gambler losing and being pulled into the Nothing. The portal tears as it opens and stays open, and [[Minge]], Slit's younger sister, pulls herself out into the club.{{cite|6|33}} The level-225 Minor Feral Demon rampages through the building hunting for Psamathe{{cite|6|32}} until the club's vorpals kill her.{{cite|6|33}} The system AI later observes that the prison has been breached, and not for the first time.{{cite|6|54}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], during [[Faction Wars (game)|Faction Wars]], Samantha uses her status as one of the damned to open the sealed door of a temple of Khepri.{{cite|7|52}} Soon after General [[Elle McGibbons|Elle]] of the [[Princess Posse]] opens the Gate of the Feral Gods, the feral god [[Meatus]] escapes the Nothing.{{cite|7|59}} When the gate's abandoned portal later times out, [[Yarilo]] emerges{{cite|7|63}} and pursues Samantha, whom he blames for his banishment.{{cite|7|64}} Mortal on this floor, Yarilo is killed by the god [[Harpocrates]].{{cite|7|73}}</p><p>At the end of the floor, [[Juice Box]] leaves the Ninth Floor by jumping into a permanent portal to the Nothing made from the broken Winding Box. The former crawler [[Justice Light]] then drops a bijou fairy trap tethered to the [[Twelfth Floor]] and a demon trap full of evicted demons into the portal. Four planes fold together, the Nothing breaks, and it begins draining into the Halls of the Ascendency (Twelfth Floor), Sheol ([[Fifteenth Floor]]), and Scolopendra's Lair ([[Eighteenth Floor]]), where [[Scolopendra]] stirs.{{cite|7|87}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>After the break, the Nothing's inhabitants pour into three levels of the game, some of them entities not seen since the earliest days of Dungeon Crawler World. Those that invade the Twelfth Floor appear to be the weakest, while the Eighteenth Floor becomes a scene of ongoing slaughter, with [[Kyryap]] and [[Krakaren|Krakaren Prime]] among the new arrivals.{{cite|8|28}}</p><p>The Desperado Club's casino games lose their Nothing spots, which are replaced by new penalties.{{cite|8|55}} A two-slot "Nothing" space later appears on the top-floor Wheel of Fortune, but because the real Nothing is gone, its portal drops anyone who enters into the dungeon's catchall holding area, which Carl and his allies plan to use as an exit.{{cite|8|79}} Carl's implant identifies it as a one-way portal to a stasis chamber.{{cite|8|85}}</p>}}
+
+==References==
+<references />
+
+[[Category:Locations]]
+[[Category:Dungeon Locations]]
+[[Category:Dungeon Lore]]

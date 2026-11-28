@@ -1,0 +1,129 @@
+{{Character info
+|name=
+|image1=Grull Art by anonymous copy.jpg
+|caption-image1=
+|aliases=War God Grull, the Exalted Grull
+|origin=Celestial Ascendency
+|occupation=God of War
+|first_appearance=Book 1, Chapter 25
+|crawler_id=
+|crawler_#=
+|species=[[Gods|God]]
+|class=
+|age=
+|height=About four stories (summoned form)
+|weight=
+|hair=
+|eyes=
+|level=250 (Book 3, Ch 32)
+|highest_stat=
+|skills=
+|spells=*Heat breath
+|weapon=*Double-headed axe
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=*Flaming horseshoes
+|gear=
+|titles=*God of War
+*Trueborn Heir to the Celestial Ascendency
+|party=
+|guild=
+|organizations=[[Celestial Ascendency]]
+|patrons=[[Maestro]]
+|gods=
+|allies=*[[Taranis]] (father)
+*[[Apito]] (mother)
+*Maestro
+*[[Skull Empire]]
+|enemies=*[[Pawna]]
+*[[Carl]]
+*[[Donut]]
+*[[Corcunda]]
+*[[Dong Quixote]]
+|status=Alive
+|injuries=
+|conditions=Invulnerable below the [[Twelfth Floor]]
+}}
+
+{{Quote|Trust me on this. You don't want to do that.|Enchanted War Gauntlet of the Exalted Grull{{cite|1|25}}}}
+
+'''Grull''' is a war [[Gods|god]] worshipped by horse-like [[mobs]] in the [[Dungeon]]. [[Carl]]'s [[Enchanted War Gauntlet of the Exalted Grull]] has a chance to summon him when it strikes one of his adherents.{{cite|1|25}}
+
+==AI Description==
+{{Spoiler|book=3|spoiler=<blockquote>'''War God Grull. Level 250. Sponsored by Prince Maestro of the Skull Empire.'''
+
+'''Warning: This is a deity. He is invulnerable on this floor.'''
+
+'''''This god has been involuntarily summoned to this location. Summoning rules apply.'''''
+
+'''The child of Taranis and Apito, Grull, the god of war, is one of the few trueborn heirs to the Celestial Ascendency. But with an angry streak as long as a horse's cock, Taranis worries his son may not be the best choice to rule the heavens. Plus his worshippers tend to be donkeys and other equine-themed creatures. It's a bit unsettling, even to a god.'''
+
+'''Grull cannot die. But even if he could, would it really matter? At level 250, he could raze this entire floor in a day.'''
+
+'''I hope you said your prayers and brought the lube, because you about to get fucked from here to eternity.'''{{cite|3|33}}</blockquote>}}
+
+==Description==
+According to [[Mordecai]], Grull's adherents include horses, centaurs, and tikbalangs, and llama-type creatures may pray to him after the [[Third Floor]]. His worshippers smear themselves in blue makeup and talk incessantly about wenches and dying gloriously in battle. Mordecai also states that there are no real gods in the [[Dungeon]], only those who pay for the privilege.{{cite|1|25}}
+
+{{Spoiler|book=3|spoiler=<p>[[ManTauR|Mantaurs]] are among his most visible followers.{{cite|3|11}} Grull is a sanctum-tier deity{{cite|3|32}} and a sponsored god on the current season of ''[[Dungeon Crawler World]]''.{{cite|3|33}} According to the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], gods are invulnerable below the [[Twelfth Floor]] and can only be summoned into a physical vessel, usually a mob. A summoned Grull swells to fill whatever chamber holds him, and an involuntary summoning leaves him free to destroy anything in reach.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>[[Pawna]], the goddess of peace, is Grull's sister and his arch enemy within the pantheon.{{cite|4|2}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Through [[Carl]]'s [[Scavenger's Daughter Upgrade Patch|Scavenger's Daughter Patch]], which grants a temporary buff or debuff for each new god he encounters,{{cite|7|54}} Grull's presence doubles the power of the strongest attack of every nearby four-legged creature, friend or enemy.{{cite|8|66}}</p>}}
+
+==Appearance==
+{{Spoiler|book=3|spoiler=<p>Grull is a black-skinned, heavily muscled minotaur and centaur hybrid, with the torso and head of a bull on the body of a horse and a gold ring through his snout. His summoned form stands about four stories tall, which [[Carl]] takes to be a miniature of his true self. He carries a smoking, double-headed axe roughly the size of a passenger jet, with a handle that appears to be a living oak tree and a head of still-molten metal. His hooves are shod in flaming horseshoes.{{cite|3|33}}</p>}}
+
+===Gallery===
+<gallery>
+Grull Art by anonymous copy.jpg|Art by anonymous
+</gallery>
+
+==History==
+{{Spoiler|book=3|spoiler=<p>Grull is the child of [[Taranis]] and [[Apito]], and one of the few trueborn heirs to the [[Celestial Ascendency]]. His temper leads his father to doubt he should ever rule the heavens.{{cite|3|33}} The Ascendency runs as its own game on the [[Twelfth Floor]], separate from [[Faction Wars (game)|Faction Wars]], though individual gods are sometimes summoned away from it.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>The first [[Butcher's Masquerade Ball|Butcher's Masquerade]] was held in the Halls of Ascendency, thrown by Grull's parents as a night of respite for their feuding children. Grull asked why it was called a masquerade when no one wore masks; Apito's answer, that the masks are the smiles and goodwill the guests present to one another, is treated as sacred gospel by the [[Elf|elves]]. The peace ended when [[Yarilo]], god of lust, broke it, and every mortal and demigod in attendance was killed in the fighting that followed.{{cite|5|65}}</p>}}
+
+==Story==
+===Book 1===
+[[Carl]] receives the [[Enchanted War Gauntlet of the Exalted Grull]] on the [[First Floor]] in the Gold Brawler Box awarded for the [[Two Chicks at the Same Time Achievement|Two Chicks at the Same Time]] achievement. The gauntlet warns that striking an adherent of the war god has a 1.5% chance to transfigure the target into the deity himself.{{cite|1|25}}
+
+===Book 2===
+Before the [[Fourth Floor]] opens, [[Odette]] warns Carl that Grull's celebrants will begin appearing on the next floor. She adds that [[King Rust]] of the [[Skull Empire]], which does not usually buy deity sponsorships, has just purchased one, and guesses that it is Grull.{{cite|2|Epilogue}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>Carl nearly summons Grull while fighting [[Gore-Gore]], a [[ManTauR]] neighborhood boss and adherent of the war god. The gauntlet's chance proves cumulative, rising with every punch, and Carl kills Gore-Gore before the ten-second summoning timer runs out.{{cite|3|11}}</p>
+<p>[[Katia Grim|Katia]]'s sponsor sends her the [[Bolt of Ophiotaurus]], which pauses a deity's invulnerability for fifteen seconds if shot into the god's eye.{{cite|3|29}}</p>
+<p>On the last day of the floor, Carl deliberately punches a mantaur guard until the summoning begins, intending to throw the god through an interdiction cart's portal at the [[Station Mimic|Mimic Rex]] occupying Trainyard E.{{cite|3|32}} The system frames the encounter as a Death Challenge between Grull and the city boss to kill Carl. Grull's sponsor is revealed to be [[Maestro|Prince Maestro]], presumed dead but in fact brought into the [[Dungeon]] by his brother beforehand. Grull splits the boss in half with a single swing, then hunts Carl across the yard, at one point stepping on him; Carl survives thanks to [[Mordecai's Special Brew]]. [[Elle McGibbons|Elle]] and Katia draw the god's attention, and a second guard, kept alive by [[Li Na]], is punched into summoning range and thrown into the portal with one second remaining, pulling Grull away mid-attack.{{cite|3|33}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Surviving the encounter earns Carl the [[Let There Be Chaos Achievement|Let There Be Chaos]], [[Divine Epiphany Achievement|Divine Epiphany]], [[Indomitable Achievement|Indomitable]], and [[Smushed for Daddy Achievement|Smushed for Daddy]] achievements. Divine Epiphany adds a god tab to his interface with the option to worship Grull, which he refuses. Indomitable rewards him with a Legendary Deity's Box containing [[Pawna's Tears]].{{cite|4|2}}</p>
+<p>When Carl pledges himself to a god during a fight on the [[Fifth Floor]], the god tab offers only Grull or [[Emberus]], and he chooses Emberus.{{cite|4|31}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Carl has [[Donut]] train the [[Laundry Day Spell]] for weeks as a counter to Grull, based on research suggesting that a level 15 armor-removing spell can strip a god's driver without first breaking the god's invulnerability. The technique is first used after the [[Butcher's Masquerade Ball|Butcher's Masquerade]], when Donut, boosted by the Pawna's Tears from the Grull fight, strips [[Circe Took]] out of the goddess [[Diwata]].{{cite|5|76}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>While Prince Maestro is driving Grull, he cannot play in [[Faction Wars (game)|Faction Wars]].{{cite|7|32}} After the fight at [[Club Vanquisher]], the [[Varg Vikernes Achievement]] bans Carl from every temple except those of Emberus and the gods who have named him a friend of the church; Grull is on that list.{{cite|7|57}} An emergency rule change later requires every sponsored deity summoned off the [[Twelfth Floor]] to appear driven by its sponsor.{{cite|7|61}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>The mantaur [[Corcunda]] loses his devotion to Grull after being split in half.{{cite|8|58}} During Heat 5 of the [[Tenth Floor]] races, moments after [[Corky]] and [[Porky]] are recombined into Corcunda, a god's marked-for-death symbol appears over him and Grull enters the realm.{{cite|8|65}}</p>
+<p>Maestro, still driving the god, ignores Corcunda and goes after Carl, revealing that he made Carl a friend of Grull's temple in order to find him faster. Donut uses the Laundry Day Spell to eject Maestro from the god. Freed of his driver, Grull turns on Corcunda, declaring that he has failed in his faith. Corcunda charges the god with [[Dong Quixote]] on his back, and Dong's lance strikes Grull, who calls it a good death before returning to the Twelfth Floor.{{cite|8|66}} Dong{{cite|8|67}} and Corcunda{{cite|8|71}} both die in the charge.</p>}}
+
+==Trivia==
+{{Spoiler|book=3|spoiler=<ul><li>According to [[Mordecai]], an involuntary summoning lasts a number of seconds equal to the god's level plus the vessel's level. Grull at level 250 inside a level 40 [[ManTauR|mantaur]] therefore lasts 290 seconds.{{cite|3|32}}</li><li>The [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] records the theory that gods are Soul Armor, worn by off-world drivers the way the [[Valtay]] wear their hosts, and that a spell such as the [[Laundry Day Spell]] could strip the driver out.{{cite|3|32}}</li><li>Grull's mantaur worshippers reference the heavy metal band Manowar. The author's note at the end of Book 2 promises "ManOwaR-obsessed mantaurs" and signs off with the Manowar song title "Hail and Kill,"{{cite|2|Afterword}} which [[Gore-Gore]] uses as a battle cry.{{cite|3|11}}</li></ul>}}
+
+{{Spoiler|book=4|spoiler=<ul><li>[[Emberus]], the god Carl chose over Grull, is the youngest brother of [[Taranis]], making him Grull's uncle.{{cite|4|31}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Deities]]
+[[Category:Floor 1]]
+[[Category:Floor 4]]
+[[Category:Floor 10]]

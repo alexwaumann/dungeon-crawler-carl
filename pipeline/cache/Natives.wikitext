@@ -1,0 +1,7 @@
+{{Glossary Entry
+|Title = Natives
+|Definition = '''Natives''' are survivors of a planetwide collection (i.e. a [[Transformation]]) who do ''not'' choose to enter the [[Dungeon]] and become [[Crawler | crawlers]].<ref>{{ref|4|epilogue}}</ref>  These survivors may "mine and utilize any remaining and naturally-occurring resources," and their [[wetware | implants]] are scrambled to prevent bounty hunters from collecting them for the [[Walk-On List]], but they will receive no further assistance from the [[Syndicate]].{{cite|1|1}}{{cite|4|epi}}  Most Natives die shortly after the crawl begins; in fact, the "attrition rate of natives oftentimes mirrored that of the crawl, though on a slower scale."<ref>{{ref|4|epi}} (p. 561). Dandy House. Kindle Edition.</ref> 
+
+Due to Syndicate legislation, Aliens cannot approach or interact with Natives until after the crawl.{{cite|3|20}}  The planet is locked down for multiple generations.{{cite|4|epi}}
+
+:<small>See Also: [[Crawler|Crawler Mechanics]] • [[Collected]] • [[:Category:Earth Characters]]</small>}}<noinclude>[[Category:Syndicate Laws]]</noinclude>

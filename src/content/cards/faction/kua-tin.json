@@ -1,0 +1,28 @@
+{
+  "id": "kua-tin",
+  "name": "The Kua-Tin",
+  "say": "KWAH-tin",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 2 },
+  "tagline": "Fish-like alien species that owns the Borant Corporation.",
+  "aliases": [
+    { "text": "Kua-Tin" },
+    { "text": "Kuatin" },
+    { "text": "Kwa-tin" },
+    { "text": "fish-heads" },
+    { "text": "mudskippers", "since": { "book": 1, "chapter": 29 } }
+  ],
+  "images": [{ "src": "kua-tin-1.webp" }],
+  "art": "Fish-like demonic figures carved into the iron stairs and giant door of the first dungeon entrance. In person they are small water-breathing aliens who need helmets or rebreathers outside water.",
+  "chips": [{ "kind": "role", "value": "Borant's owners" }],
+  "facts": [
+    { "id": "carvings", "text": "Carved as huge, menacing fish-demons on the dungeon entrance door." },
+    { "id": "owners", "text": "Dominant species of the Borant System and principal owners of Borant." },
+    { "id": "disliked", "text": "Their government is widely disliked; Odette calls them mud skippers.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "admins", "text": "Their admins arrive with a pop and a puddle, and the cameras cut out.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "tiny", "text": "Actually about two feet tall, needing a rebreather or water suit out of water.", "since": { "book": 1, "chapter": 36 } },
+    { "id": "bloom", "text": "Ruled by the Bloom, an ultranationalist party that bankrupted their system.", "since": { "book": 1, "chapter": 36 } }
+  ],
+  "links": [{ "to": "borant-corporation", "relation": "owns" }, { "to": "the-dungeon", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Kua-Tin"]
+}

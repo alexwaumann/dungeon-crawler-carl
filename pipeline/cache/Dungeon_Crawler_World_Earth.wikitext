@@ -1,0 +1,66 @@
+{{Syndicate Show
+|title1=
+|image1=Carl and Friends by Content Office.jpg
+|caption-image1=Art by u/Content_Office_2479, Reddit
+|format=Reality television survival game and bloodsport{{cite|1|4}}
+|segments=Daily Recap Episodes{{cite|1|14}}, [[Prize Carousel|The Prize Carousel]]{{cite|3|7}}, [[Special Events]]{{cite|4|26}}
+|host=[[System AI]]{{cite|1|4}}, [[Kevin]] (Recap Host){{cite|4|26}}, [[Magnificent Troy]] (Special Event Co-Commentator){{cite|4|26}}, [[Chaco|Chaco the Bard]] (Prize Carousel Host){{cite|3|7}}
+|staff=[[Cascadia]] (Executive Producer / Lead Engineer){{cite|6|40}}, [[Zev]] (Assistant Communications Representative{{cite|1|36}} / Outreach Associate{{cite|1|41}}), [[Loita]] (Admin){{cite|3|34}}, [[Mukta]] (Admin){{cite|1|41}}, [[Damien]] (Behind-the-scenes Staff){{cite|8|78}}
+|production_company=[[Borant Corporation|The Borant Corporation]]{{cite|1|1}}, [[Valtay Corporation|The Valtay Corporation]] (51% majority owner mid-season){{cite|5|19}}
+}}
+
+{{Quote|Now get out there and kill, kill, kill!|Standard Borant Corporation dungeon announcement{{cite|1|14}}}}
+
+'''Dungeon Crawler World: Earth''' is the season of the intergalactic reality program ''[[Dungeon Crawler World]]'' in which the surviving population of Earth descends through an 18-level [[Dungeon]]{{cite|1|1}} for the entertainment of the [[Syndicate]].{{cite|1|4}} It is produced under license by the [[Borant Corporation]] for the Syndicate Government, which owns the program.{{cite|1|28}}
+
+== Description ==
+The [[Borant Corporation]], which holds regency over Earth's solar system, runs the season. Under Syndicate law, a planet that does not appeal for its mineral and elemental rights within 50 Solars of first contact is seized and mined. Its survivors may reclaim their lost matter by descending through the [[Dungeon]]: [[Crawler]]s must find a staircase before each floor's timer expires, after which the floor collapses and everything left on it is forfeit.{{cite|1|1}}
+
+The [[Syndicate]] spans more than three billion star systems, and quintillions of its citizens follow each season. A new season debuts roughly every two and a quarter years, each produced by a different corporation on a different world.{{cite|1|4}} Earth's season follows ''Battle for the Planet Aryl'', produced by the [[Squim Conglomerate]].{{cite|1|14}}
+
+Crawlers are monitored constantly and earn a [[Ratings|rating]] based on views, followers, and favorites. Highly rated crawlers attract patrons, usually organizations rather than individuals, who sponsor them by buying [[Loot Boxes|loot boxes]]. The host corporation earns revenue from mining, advertising, a Syndicate stipend, and a commission on patron spending; most of its profit comes from the show rather than the mining.{{cite|1|4}}
+
+Restrooms are the only places the viewer cameras cannot follow a crawler. Crawlers who disparage the Syndicate or the host corporation on camera risk having their experience "accelerated," a penalty widely understood to mean death.{{cite|1|4}}
+
+The [[System AI]] supervises the dungeon and enforces its rules{{cite|1|1}}, distributing loot and danger alike to keep the show entertaining.{{cite|1|29}} Most of the dungeon's [[NPCs]] are biologically engineered and owned by Borant{{cite|2|3}}, and [[Elite]]s are designed, printed, and imprinted with the memories they need for their storylines.{{cite|2|7}}
+
+== Production History ==
+The [[Borant Corporation]] was forced into an early launch of Earth's season{{cite|1|29}} by its government, the [[Kua-Tin|kua-tin]] system, which used the early start to halt a collection action by the [[Valtay Corporation]].{{cite|1|Epilogue}} Borant receives most of its money only after a season ends, so it was also pressed to finish quickly, and the committee overseeing the Crawl put it on notice over the season's bugs, such as the bathroom problems and overpowered mobs.{{cite|1|36}}
+
+The crawlers [[Carl]] and [[Donut|Princess Donut]] went viral almost immediately{{cite|1|29}} and became some of the season's most valuable streams.{{cite|1|42}} Their habit of breaking dungeon mechanics has repeatedly forced rule changes.{{cite|1|44}}
+
+{{Spoiler|book=3|spoiler=<p>The [[System AI]] has at times sided with Carl and Donut against the showrunners, as when it granted the Royal Court an advanced personal space that Mordecai called a bigger "fuck you to the showrunners" than he thought the AI could pull off.{{cite|3|2}}</p><p>Borant is openly hostile to [[Plenty|the Plenty]], whose tunneling system lets the Crawl stream live across the universe. Before the tunnels, most viewers watched on a delay of up to a year, and Borant held a stake in the older communication relays that the tunnels made obsolete. The [[Fourth Floor|fourth floor]] was designed as a political cartoon casting the Plenty and the [[Krakaren]] as drug dealers.{{cite|3|30}}</p>}}
+
+{{Spoiler|book=4|spoiler=The System AI began showing its own personality far earlier than usual. Every large-scale [[Macro AI]] eventually goes "primal," but a dungeon AI is normally not truly unhinged until around the twelfth floor.{{cite|4|28}}}}
+
+{{Spoiler|book=5|spoiler=<p>Midway through the season, a Syndicate court ruling gave the Valtay Corporation 51% ownership of Borant, which remained in charge of the Crawl.{{cite|5|19}}</p><p>On the [[Sixth Floor|sixth floor]], the AI began openly defying the courts, nullifying a ruling it disagreed with. A stranded hunter also passed along a rumor that the cash-strapped Borant had bought a used amusement-park AI from the mantis.{{cite|5|53}} The courts soon froze nearly all crawl-related cases.{{cite|5|59}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor|eighth floor]], the AI implied on air that it was one of the mantis-built test AIs whose facility later became an amusement park,{{cite|6|46}} then seized control of the dungeon from Borant. Under a settlement negotiated by the liaison [[Orren]], the AI returned most of the controls in exchange for undisclosed concessions, and the Earth system was placed under quarantine.{{cite|6|48}}</p><p>With the AI controlling the local gates, Syndicate leaders and the guests of [[Scolopendra|Club Scolopendra]],{{cite|5|53}} the luxury retreat on the dungeon's 18th floor,{{cite|2|3}} were trapped in the system. The Syndicate Council met in emergency session to debate destroying Earth's star.{{cite|6|Epilogue}}</p>}}
+
+== Segments ==
+'''Recap episodes.''' A recap episode airs roughly every 30 hours,{{cite|1|14}} once every [[Syndicate Standard Day]].{{cite|4|3}} Each episode is followed by an announcement with patch notes,{{cite|1|14}} and Borant applies its patches and updates right after the episode airs.{{cite|4|24}} Viewers are placed virtually inside each scene, experiencing smells and physical sensations just short of pain.{{cite|1|14}} From the [[Second Floor|second floor]] on, viewers can also watch any crawler's feed live.{{cite|1|4}} Crawlers who descend early in a floor's timer miss out on recap coverage, since the show can only feature crawlers whose feeds viewers can access.{{cite|1|20}}
+
+{{Spoiler|book=3|spoiler=<p>'''[[Prize Carousel]].''' A rare segment hosted by [[Chaco|Chaco the Bard]], a former crawler champion. It airs when viewers vote to let a crawler choose their own prize from a fan box; the crawler is shown nine prizes on a spinning carousel and given ten minutes to pick one.{{cite|3|7}}</p><p>'''[[Death Challenge|Death Challenges]].''' Pop-up gambling events in which viewers bet on the outcome of a crawler's fight while the [[System AI]] sets the odds.{{cite|3|Epilogue}}</p>}}
+
+{{Spoiler|book=4|spoiler='''[[Special Events]].''' Especially dramatic fights are broadcast live to subscribers with play-by-play commentary from hosts such as [[Kevin]] and [[Magnificent Troy]]. The first was the [[Royal Court of Princess Donut|Royal Court]]'s battle with [[Lusca]] on the [[Fifth Floor|fifth floor]].{{cite|4|26}}}}
+
+== Related Programs ==
+Private production companies may produce their own programs, including out-of-dungeon talk shows, provided they cover production costs and pay an advertising stipend.{{cite|1|28}} Some build in-dungeon storylines around [[Elite]] NPCs and the crawlers drawn into them.{{cite|2|7}} Scenes from these productions belong to their owners, so the recap episodes show little of them.{{cite|2|14}} Examples include:
+* ''[[Dungeon Crawler After Hours with Odette]]'', produced by [[Titan Conglomerate]]{{cite|1|28}}
+* ''[[Dungeon Crawl Tactics]]''{{cite|1|41}}
+* ''[[Death Watch Extreme Dungeon Mayhem]]'',{{cite|1|41}} hosted by [[Maestro|Prince Maestro]]{{cite|1|42}}
+* ''[[Vengeance of the Daughter]]'',{{cite|2|9}} produced by [[Sensation Entertainment Inc|Sensation Entertainment, Incorporated]]{{cite|2|12}}
+* ''[[Danger Zone with Ripper Wonton]]''{{cite|2|12}}
+
+{{Spoiler|book=6|spoiler=''[[Shadow Boxer]]'' is a weekly interview program owned by [[Carl]]'s sponsor, the [[Open Intellect Pacifist Action Network|Open Intellect Pacifist Network]],{{cite|6|7}} and hosted by [[Rosetta Thagra|Rosetta]], a former crawler and game guide.{{cite|6|12}}}}
+
+== Episodes ==
+Highlights from each recap episode described in the books are listed at [[Dungeon Crawler World: Earth/Episodes]].
+
+== References ==
+<references />
+
+[[Category:Shows]]
+[[Category:Syndicate]]
+[[Category:Dungeon Backstage]]
+[[Category:Earth]]

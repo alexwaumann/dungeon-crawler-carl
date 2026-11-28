@@ -1,0 +1,123 @@
+{{Quote|But ultimately, it's all about the patrons.|[[Mordecai]]{{cite|1|4}}}}
+
+'''Sponsors''', also called patrons or benefactors, are the [[Syndicate]] organizations and individuals who bankroll a [[crawler]] by buying [[Loot Boxes|loot boxes]] on that crawler's behalf. The arrangement is advertising rather than charity: the [[Borant Corporation]] takes a commission on every credit a patron spends.{{cite|1|4}}
+
+==Description==
+Patrons are usually organizations rather than individuals, and they watch for crawlers accumulating favorites, since association with a popular crawler is advertising. They are the fourth figure tracked on the [[Ratings]] screen of the [[Heads-Up Display (HUD)|crawler interface]].{{cite|1|4}} A separate market, deity sponsorship, backs one of the [[gods]] rather than a crawler.{{cite|1|44}}
+
+==Acquiring a Patron==
+Patronage rules are set per season, and [[Borant Corporation|Borant]] announced the current terms at the opening of the [[Second Floor|second floor]].{{cite|1|31}} Every [[crawler]] is limited to three patrons; all three spots are auctioned for one day upon the induction of the [[Fourth Floor|fourth]], [[Fifth Floor|fifth]], and [[Sixth Floor|sixth]] floors; benefactors may transfer their patronage at their own discretion from the [[Seventh Floor|seventh floor]] onward; and bidding opens at one [[Credits|credit]] per spot, so virtually every surviving crawler ends the auction with patrons. Bids above the standard patronage fee return to the patron as loot box discounts, and bids below it are charged back as a surcharge on boxes.{{cite|1|31}}
+
+Sponsors historically wait for the fourth floor, since race and class selection on the [[Third Floor|third floor]] can gut a crawler's popularity overnight.{{cite|1|29}} Early bids may be placed from the start of that floor{{cite|2|7}}, and a mid-floor patch introduced an unexplained mechanism called collective bidding.{{cite|2|13}}
+
+{{Spoiler|book=3|spoiler=<p>The first auction opens on arrival at the fourth floor, with a 45-hour window announced against the crawler's crawler ID.{{cite|3|1}} A Sponsorship tab is added to the [[Heads-Up Display (HUD)|crawler interface]] and populates when bidding closes, listing a crawler's sponsors, the organizations they represent, and any other crawlers they sponsor.{{cite|3|8}} Communication runs one way: a crawler may message a sponsor from a notes section inside the tab{{cite|3|13}}, but a sponsor cannot reply.{{cite|3|8}} The award arrives as an admin notice naming the sponsor.{{cite|3|11}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>The second round opens the same way on arrival at the fifth floor.{{cite|4|1}} Because sponsors watch the feed, a crawler who wants something specific can lobby for it aloud.{{cite|4|2}} Client counts vary enormously, from roughly 500 crawlers at once down to a single one.{{cite|4|7}} A group opposed to the crawl may buy a slot purely for the advertising and never send a box at all.{{cite|4|8}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>The third and final round opens on arrival at the sixth floor{{cite|5|1}} and sets a bidding record.{{cite|5|21}} A patron may not speak to their crawler directly, which would breach the sponsorship contract.{{cite|5|33}}</p>
+<p>A sponsorship can also end outside the auction cycle. When the [[Valtay Corporation]] acquired a controlling stake in the company running the crawl, the resulting conflict of interest voided its sponsorship immediately and triggered a special 60-hour replacement auction, with all previously awarded prizes retained.{{cite|5|19}} That auction then had to be rerun, because the winning bidder could not pay.{{cite|5|40}}</p>
+<p>From the seventh floor onward, sponsors may sell their stakes outright, and Borant warns crawlers that an inactive or stingy sponsor is probably holding the slot in order to sell it.{{cite|5|21}} A showrunner may also contest a gift, though one such appeal was denied.{{cite|5|63}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The transfer right is exercised without consulting the crawler: [[Donut]] learned that her patron had sold her sponsorship on to another party from a notification that arrived in the middle of a card battle.{{cite|6|29}} Valtay rules require a [[liaison]] to attend any occasion on which a crawler might be alone with a sponsor{{cite|6|12}}, including media appearances on programs a sponsor owns.{{cite|6|7}}</p>
+<p>A slot can be frozen rather than reauctioned. When one of [[Carl]]'s patrons was declared a fugitive organization and its assets seized, the slot was frozen with them.{{cite|6|51}}</p>}}
+
+==Benefactor Boxes==
+Patrons sponsor a crawler chiefly by buying boxes for them. Each box type comes in six quality tiers: bronze, silver, gold, platinum, legendary, and celestial, and most patrons can afford only silver or gold. Only a patron can send a [[Benefactor Box]], which holds the rarest items in the game, including technology from the patron's home world that the [[Dungeon]] itself will never generate.{{cite|1|4}}
+
+{{Spoiler|book=3|spoiler=<p>Boxes arrive branded with the sponsor's mark and slogan, and delivery is not instant; when the entire dungeon acquired sponsors at once, fulfillment backed up, and [[Borant Corporation|Borant]] gave priority to boxes carrying an emergency delivery fee.{{cite|3|13}} Viewers watching a sponsored crawler's feed periodically see commercials produced by that sponsor.{{cite|3|11}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>A sufficiently wealthy patron may commission a unique item built around a specific crawler's fighting style and inscribed with the sponsor's name.{{cite|4|34}} Borant also brokers product placement, under which a sponsor sends a product sample dressed up as an ordinary benefactor box, free of charge to the sponsor. The crawler is expected to interact with the product repeatedly, refrain from disparaging it, and appear on a program discussing it{{cite|4|7}}, and the sponsor must build a self-destruct into the sample so the crawler cannot reach its internal components.{{cite|4|15}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Sponsors routinely attach a restriction binding an item to its recipient, which [[Mordecai]] describes as standard practice to stop other crawlers from murdering the recipient for the gear.{{cite|5|60}} Written notes may accompany a box; notes are billed by the character, and anything insufficiently vague is translated into code by the system before it arrives.{{cite|5|55}}</p>
+<p>A patron may also route a gift to a crawler it does not back. Five [[Apothecary]] boxes reached five different clients, each carrying a note instructing the recipient to hand the contents to [[Donut]].{{cite|5|63}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A [[liaison]] can seize a Benefactor Box in transit, though one such seizure arrived overridden by [[Syndicate]] rule.{{cite|6|48}} Loot recovered by following a sponsor's directions belongs to the crawler, on the settled caselaw of Grixist Swarm v. Syndicate Council, though communication devices and neural enhancers acquired as found loot are carved out.{{cite|6|51}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Sponsors buy access to gods as well as gear. [[Prepotente]] worships the [[Midnight Epicure]] because his sponsors sent him the ability to do so in a benefactor box, the same sort of gift the [[Skull Empire]] once used to point [[Maggie My]] at a deity of their choosing.{{cite|8|70}}</p>}}
+
+==Notable Patrons==
+No member of the [[Royal Court of Princess Donut|Royal Court]] holds a patron across the first three floors, since the first auction does not open until the [[Fourth Floor|fourth floor]] is inducted.{{cite|1|31}}
+
+{{Spoiler|book=3|spoiler=<p>Every crawler in the dungeon acquired a sponsor in the first round, a first in the history of [[Dungeon Crawler World]].{{cite|3|13}}</p>
+<ul><li>The '''[[Valtay Corporation]]''' backs [[Carl]].{{cite|3|11}}</li>
+<li>'''[[D'nadia|Princess D'nadia]]''' of the [[Prism Kingdom]] backs [[Donut]].{{cite|3|12}}</li>
+<li>'''[[Formidable|Princess Formidable]]''' of the [[Skull Empire]] backs [[Katia Grim|Katia]].{{cite|3|12}}</li>
+<li>'''[[Jaxbrin Amusements, Limited|Jaxbrin Amusements]]''' backs [[Bautista]] and manufactures the collectible summoning figures he fights with.{{cite|3|29}}</li>
+<li>'''[[Odette]]'s crab ranch''' backs [[Hekla]] and most of [[Brynhild's Daughters]], and sends them nothing at all.{{cite|3|24}}</li></ul>}}
+
+{{Spoiler|book=4|spoiler=<ul><li>The '''[[Open Intellect Pacifist Action Network]], Intergalactic NFC''' backs Carl and no one else; the suffix stands for Not for Conquest, marking the group as unaffiliated with any system government and exempt from taxes.{{cite|4|7}}</li>
+<li>'''[[Veriluxx RealPet Companions]]''' backs Donut{{cite|4|7}} and treats the arrangement as a marketing channel for a line of robotic Donut dolls.{{cite|4|19}}</li>
+<li>The '''[[Squim Conglomerate]]''' backs Katia, alongside roughly 500 other crawlers.{{cite|4|7}}</li>
+<li>'''[[Maestro|Prince Maestro]]''' and Crown Prince '''[[Stalwart]]''' of the Skull Empire back both [[Maggie My]] and [[Chris Andrews|Chris]], sending weapons aimed at Carl.{{cite|4|14}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>The '''[[Apothecary]]''' takes the third slot for Carl, Donut, Katia, [[Prepotente]], [[Miriam Dom]], [[Lucia Mar]], [[Elle McGibbons|Elle]], [[Imani]], and both [[Popov Brothers (Maxim & Dmitri)|Popov brothers]]; Carl identifies them as the [[Krakaren]] collective mind.{{cite|5|16}}</li>
+<li>The '''[[Plenty]]''' replace the Valtay as Carl's first sponsor after the regency change and back only three crawlers, all ranked near the top.{{cite|5|41}} [[Mordecai]] reads their opening gift to Carl and the Apothecary's matching gift to Donut the same day as outright coordination between the two.{{cite|5|43}}</li>
+<li>The '''Valtay Corporation''' is removed by automatic operation of the conflict-of-interest rule.{{cite|5|19}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>'''[[Long Haul Biological Waste Management Solutions]]''' buys Donut's original sponsorship from Empress D'nadia partway through the floor{{cite|6|29}} and is run by the same people behind the Open Intellect Pacifist Action Network.{{cite|6|Epilogue}}</li>
+<li>The '''Open Intellect Pacifist Action Network''' has its slot frozen after the organization is declared fugitive and its assets seized.{{cite|6|51}}</li>
+<li>The '''[[Nebular|Nebulars]]''' back [[Sister Ines]] as both sponsor and bard patron.{{cite|6|55}}</li>
+<li>The '''Plenty''' are confirmed as the caprid sponsor.{{cite|6|12}}</li>
+<li>'''Princess Formidable''' continues sponsoring Katia from outside the dungeon.{{cite|6|19}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>'''Long Haul Biological Waste Management Solutions''' delivers a celestial box holding the commissioned [[Tiara of a Thousand Lights]]{{cite|7|3}}, then loses the slot to a conflict-of-interest cancellation as its own former crawlers arrive to fight for Donut.{{cite|7|11}}</li>
+<li>The '''Apothecary''' keeps delivering across the whole floor{{cite|7|86}}, while Donut's other two slots stay empty or dormant.{{cite|7|75}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>The '''[[Donut Holes]]''', the second of Donut's fan clubs, win the auction for her open sponsorship; the award is immediately litigated.{{cite|8|Interlude Chandra}}</li>
+<li>The '''Plenty''' took their sponsorship of Carl at their partner's request rather than on their own judgment, over the objection of their matriarch [[Gamori]].{{cite|8|29}}</li></ul>}}
+
+==Patron Economy==
+Patronage is the dungeon's principal revenue stream. [[Borant Corporation|Borant]]'s income breaks down into mining proceeds, advertising, a stipend from the [[Syndicate]] government, and a commission on every credit a patron spends, and [[Mordecai]] states that the mining operation is a pretext.{{cite|1|4}} None of that money arrives until the season closes.{{cite|1|36}}
+
+The box tax lands on the host rather than the patron. A showrunner owes the Syndicate on every non-sponsored box it hands out, with only a small seasonal allowance of free celestial boxes before the bill starts climbing, while a sponsored box is the patron's expense.{{cite|2|Epilogue}}
+
+{{Spoiler|book=4|spoiler=<p>Sponsorship revenue acts as a brake on the dungeon's lethality. When crawlers found an escape that risked summoning extinction-level deities, Borant permitted the exploit but blocked the worst of the summonings, citing the floor of sponsorship bidding still to come.{{cite|4|33}} The [[System AI]]'s formal duty is to monitor prohibited speech against the sponsors.{{cite|4|28}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>A patron's interest is not always the crawler's survival. The last entry [[Everly]] left in the [[Dungeon Anarchist's Cookbook (Item)|cookbook]] concludes that her own sponsor had been steering her toward a death that would be watched and remembered.{{cite|5|55}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The Syndicate pays enormous sums in advance for use of the tunnel system that carries the broadcast, none of which was refunded when an entire floor was skipped. Mordecai reads that skipped floor as a maneuver engineered to profit the [[Apothecary]] and the [[Plenty]] at the expense of the [[Valtay Corporation]] and the Syndicate as a whole.{{cite|6|2}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The tunnel network itself was built by the Plenty, who alone can shut it down, so the entire broadcast runs on infrastructure owned by one of the sponsors.{{cite|8|28}}</p>}}
+
+==Deity Sponsorship==
+''For the deities themselves, see [[Gods]].''
+
+A second market sells sponsorship of a deity rather than support of a crawler, and it can be aimed at crawlers rather than at helping them. [[Zev]] notes that a foreign government angered by a crawler can do very little to them before the sixth floor, unless that government springs for a deity sponsorship.{{cite|1|44}} [[King Rust]] of the [[Skull Empire]] spends heavily on one before the fourth floor opens, and [[Odette]] suspects it is aimed squarely at [[Carl]].{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<p>The purchase buys control of the god and a seat in the [[Celestial Ascendency]] rather than mere association, and a sponsor is named on the broadcast whenever their god appears.{{cite|3|32}}{{cite|3|33}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>A deity sponsorship is bought per season rather than held permanently.{{cite|4|31}} Worshipping a sponsored god means answering to that god's sponsor: the cookbook records a crawler who took a goddess as his patron only to find that the alien who had paid for her treated the worship as directed at himself.{{cite|4|30}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A sponsored god's aura displays the sponsor's name, with a green dot beside it when the sponsor is present and actively driving the god, and the [[System AI]] is legally forbidden from monitoring Ascendency sponsor communications.{{cite|6|Prologue}} Cheating on the sponsor's side is punished separately: one sponsor who took a bribe drew a multi-season suspension and a permanent ban from driving [[Dodola]] again.{{cite|6|37}} Some deities act as patrons of performers rather than of crawlers, and [[Ysalte]] is one of the few who will sponsor a bard, asking nothing in return.{{cite|6|66}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>A sponsorship constrains the deity's personality, and only an unsponsored god shows its true nature. A deity whose sponsor is removed cannot be sponsored again for the remainder of the season.{{cite|7|76}} Making a god act against that nature is explicitly cheating under [[Faction Wars (game)|Faction Wars]] rules{{cite|7|55}}, and a conscription potion strong enough to press a god into a mortal army will not work on a sponsored one.{{cite|7|69}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Catchall deities with broad but weak portfolios are rarely sponsored, since they fare poorly in the Ascendency{{cite|8|53}}, though a god passed over at the start of a season can still be bought later.{{cite|8|41}}</p>}}
+
+==Trivia==
+*[[Mordecai]] accumulated nearly 30 million followers and four patrons during his own crawl, and credits that support as the only reason he survived.{{cite|1|4}}
+*[[Odette]]'s five sponsors were a record at the time of her crawl.{{cite|1|29}}
+
+{{Spoiler|book=4|spoiler=<ul><li>[[Donut]] holds the record for the highest sponsorship bid in the history of the series, beating out both [[Carl]] and [[Prepotente]].{{cite|4|7}}</li></ul>}}
+
+==Speculation==
+*Collective bidding may be pooled patronage. Patrons are capped at three per [[crawler]]{{cite|1|31}}, and a mid-floor patch introduced an unexplained collective bidding mechanism.{{cite|2|13}} A system letting several parties combine funds behind one spot would let small backers reach popular crawlers without raising the cap.
+
+{{Spoiler|book=5|spoiler=<ul><li>The [[Apothecary]] may have bought the leaderboard to lock rivals out. A single backer took the third slot on nine of the strongest crawlers in one round{{cite|5|16}} and coordinated its gifts with a second sponsor{{cite|5|43}}, cornering the highest-value feeds among the likely survivors.</li></ul>}}
+
+==See also==
+*[[Benefactor Box]]
+*[[Celestial Ascendency]]
+*[[Gods]]
+*[[:Category:Crawler Sponsors]]
+
+==References==
+<references />
+
+[[Category:Dungeon Mechanics]]
+[[Category:Dungeon Backstage]]
+[[Category:Crawler Mechanics]]
+[[Category:Crawler Interface]]
+[[Category:Crawler Sponsors]]
+[[Category:Sponsors]]
+[[Category:Syndicate]]

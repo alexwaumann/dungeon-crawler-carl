@@ -1,0 +1,41 @@
+{{Race_Infobox
+| image1 =Danger Dingo by Erik Wilson.png
+| caption-image1 = Official art by Erik Wilson, Book 1 Chapter 46
+| type = Dungeon Mob
+| floors = [[Second Floor]]
+| height = approx. 27.5" (69.85 cm)
+| weight = approx. 120-230 lbs (54.4 - 104kg)
+}}{{Quote | quote = “Cocker spaniels deserve to have their corpses desecrated.”<ref>{{ref|1|30}} (p. 252). Dandy House. Kindle Edition.</ref>}}
+
+'''Danger Dingoes''' are a canine [[mob]] on the [[Second Floor]].
+
+==AI Description==
+The AI approximated a terrible Australian accent. 
+<blockquote>'''Danger Dingo. Level 5.'''
+<p>These aren’t the cute, cuddly, baby-eating puppies from the land down under. No, mate. The Danger Dingo features a stronger body, sharper teeth, and a penchant for black metal bands such as [https://www.metal-archives.com/bands/Dimmu_Borgir/69 Dimmu Borgir] and [https://www.metal-archives.com/bands/Satyricon/341 Satyricon]. Where there are dingoes, their Kobold riders and slave masters usually aren’t far behind.<ref>{{ref|1|30}} (pp. 251-252). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Description==
+Danger Dingoes are roughly the size of mastiffs (which typically stand 2' 6"+ tall and weigh 120-230 lbs<ref>[https://www.petmd.com/dog/breeds/mastiff Mastiffs]. PetMD.com.</ref>), with absurdly long and sharp fangs that make them look "almost prehistoric."  The fur on their faces looks like heavy metal corpse paint.{{cite|1|30}}
+
+When killed, they drop "Poor Dingo Pelts" and/or a few [[gold]] coins.{{cite|1|30}}
+===Gallery===
+<gallery>
+Danger Dingo by Erik Wilson.png|Official art by Erik Wilson, Book 1 Chapter 46
+Danger Dingos by OutFold.webp|thumb|[[Kobold]] riding [[Danger Dingo]], Art by u/OutFold, Reddit
+</gallery>
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] fight a group of these on the [[Second Floor]]. Some of them have [[Kobold]]'s riding on their back. {{cite|1|30}}
+
+While on [[Death Watch Extreme Dungeon Mayhem]], Donut retorts to [[Maggie My]]:
+<blockquote><p>
+Maggie growled. “I am going to find you, and I am going to watch you die. You and the fucking cat.”<br>
+...<br>
+“Don’t bring me into this,” Donut said, raising a paw in defense. “I’m not the one who went all danger dingo on my own kid.” {{cite|1|43}}
+</p></blockquote>
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 2]]

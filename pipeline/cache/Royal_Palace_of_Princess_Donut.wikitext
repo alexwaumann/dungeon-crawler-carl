@@ -1,0 +1,88 @@
+{{Location
+| title = {{PAGENAME}}
+| image = Royal Palace of Princess Donut by GPDavix.webp
+| imagecaption = Art by @gpdavix_art, Instagram
+| map = 
+| type = Personal Space
+| location = [[Dungeon]] [[Safe Rooms]]
+| organization = [[Royal Court of Princess Donut]]
+| first = Book 3, Chapter 3
+}}<!--{{Quote | quote = <small></small>}}-->
+
+The [[Personal Space]] for the [[Royal Court of Princess Donut]].
+
+==Layout==
+At the start of the [[Fourth Floor]], the team has a level 5 personal space. Donut places the following rooms: 
+*Kitchen (with [[Food Box]])
+*Couch area
+*[[Training Room]] (1/3 of entire space)
+*[[Enhanced Crafting Studio]] (1/4 of entire space)
+
+==Upgrades==
+===Floor 3===
+[[Carl]], [[Donut]] and [[Katia Grim]] combine their level 3 personal spaces together to make a level 5 space. 
+They purchase the following upgrades: 
+* [[Ultra-Stabilized Size-Adjustable Race-Adjustable Alleviating Sleep Apparatus]]
+*[[Upgraded Shower]]
+*[[Enhanced Crafting Studio]]
+[[File:Carl's room CastleCloverArt.jpg|thumb|353x353px|Art by@CastleCloverArt, Instagram]]
+In the [[Enhanced Crafting Studio]]: 
+{| class="fandom-table"
+|+Table Levels per Floor
+!
+!Floor 4
+!Floor 5
+!Floor 6
+!Floor 7
+!Floor 8
+!Floor 9
+|-
+|[[Alchemy Table]]
+|1- -> 3
+|4
+|5
+|6
+|7 + 2 -->9
+|10
+|-
+|[[Sapper's Table]]
+|1-->3
+|
+|
+|
+|
+|
+|-
+|[[Engineer's Table]]
+|2
+|
+|
+|
+|
+|
+|-
+|[[Makeup Table]]
+|1-->3
+|4
+|(Leaves with Katia)
+|
+|
+|
+|-
+|[[Armorer's Workshop]]
+|1
+|
+|
+|
+|
+|
+|}
+
+
+==Story==
+== References ==
+<references />
+
+[[Category:Dungeon Locations]]
+[[Category:Personal Spaces]]
+[[Category:Locations]]

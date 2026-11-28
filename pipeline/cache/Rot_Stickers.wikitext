@@ -1,0 +1,23 @@
+{{Race Infobox
+| type = Mob
+| image1 = Rot Sticker Art by @frayedfables, Instagram.webp
+| caption-image1 =  Art by @frayedfables, Instagram
+| floors = [[First Floor]]
+| height = small
+| bonuses = * Self-Destruct, inflict [[Take Down Effect]]
+}}
+
+'''Rot Stickers''' are a [[Dungeon]] [[mobs|mob]] found on the [[First Floor]], where they're generally levels 1-2.  
+
+==Description==
+Rot Stickers are small, round, "black-hued ravioli"-like monsters capable of running on walls and ceilings.  They chitter loudly as they approach, and "suicide bomb" [[crawler]]s and attempt to attach to their target's body.  Three seconds after attaching, they explode; each blast inflicts the [[Take Down Effect]] and feels like "getting hit with a sledgehammer."<ref>{{ref|1|19}} (p. 143). Kindle Edition.</ref>
+
+Once the target is knocked down, the rot stickers swarm.{{cite|1|19}}
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] find a saferoom in a neighborhood of rot stickers to open their achievements from killing the [[Goblins|Goblin]] chieftain. {{cite|1|19}}
+
+==References==
+<references />
+[[Category:Mob Types]][[Category:Floor 1]]

@@ -1,0 +1,5 @@
+{{Glossary Entry
+|Title=Gold
+|Definition='''Gold coins''' are the currency used inside the [[Dungeon]]. [[Mobs]] begin dropping gold on the [[Second Floor]], and stores begin appearing on the [[Third Floor]]. See [[Gold]] for more.{{cite|1|4}}}}
+[[Category:Glossary Entries]]
+[[Category:Dungeon Mechanics]]

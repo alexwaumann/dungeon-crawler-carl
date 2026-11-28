@@ -1,0 +1,20 @@
+{
+  "note": "Read by `npm run art`. `hold`: portraits in pipeline/art/ that must NOT be imported because they show something that is not safe at any position the card's art brief allows; remove the entry once the image has been redrawn. `dated`: portraits that are right but show a look the reader first sees after the card unlocks; they are imported with this since instead of the card's firstSeen.",
+  "hold": {
+    "valtay": "Shows worms wriggling around the emblem: their parasite nature is a Book 7 reveal. Card is Book 1 ch47; redraw without the worms.",
+    "third-floor": "Shows the Over City ruins and circus tent (Book 2 ch2). Card is Book 1 ch3; its art asks for a closed stairwell door marked 3.",
+    "fourth-floor": "Shows the subway tangle and train (Book 3 ch1). Card is Book 1 ch4; its art asks for a closed stairwell door marked 4.",
+    "personal-space": "Shows the furnished apartment with cat tree (Book 3 ch3). Card is Book 1 ch9; its art asks for a blank locked doorway.",
+    "safe-rooms": "Shows the fast-food interior with the Bopca cook (first seen Book 1 ch9). Card is Book 1 ch8; its art asks for a glowing door.",
+    "desperado-club": "Shows the nightclub interior with casino tables (first seen Book 2 ch15). Card is Book 1 ch19; its art suggests just the dagger pass tattoo."
+  },
+  "dated": {
+    "rage-elemental": { "since": { "book": 1, "chapter": 38 }, "why": "Its look is first described in ch38 (card unlocks at ch31)." },
+    "second-floor": { "since": { "book": 1, "chapter": 30 }, "why": "Its cinder-block halls are first described in ch30 (card unlocks at ch27)." },
+    "maestro": { "since": { "book": 1, "chapter": 42 }, "why": "First seen, and shown to be an orc, in ch42 (card unlocks at ch41)." },
+    "odette": { "since": { "book": 1, "chapter": 28 }, "why": "Her on-air costume is first seen in ch28 (card unlocks at ch27)." },
+    "zev": { "since": { "book": 1, "chapter": 36 }, "why": "Her spacesuit is described in ch36 (card unlocks at ch35)." },
+    "frank-q": { "since": { "book": 1, "chapter": 20 }, "why": "First met in ch20 (card unlocks at ch13, when he is only named)." },
+    "andrews-brothers": { "since": { "book": 1, "chapter": 22 }, "why": "First met in ch22 (card unlocks at ch21, through their signs)." }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "le-mouvement",
+  "name": "Le Mouvement",
+  "say": "luh moov-MAHN",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 31 },
+  "tagline": "Big, heavily armed crawler party featured on the show's recaps.",
+  "aliases": [{ "text": "Le Mouvement" }, { "text": "Le Movement" }, { "text": "Lemouvement" }],
+  "images": [{ "src": "le-mouvement-1.webp" }],
+  "art": "A large band of armed soldiers moving in formation through a dungeon hall, shown on a recap as one of the season's strongest early groups.",
+  "chips": [{ "kind": "role", "value": "Crawler party" }, { "kind": "status", "value": "Wiped out", "since": { "book": 1, "chapter": 44 } }],
+  "facts": [
+    { "id": "soldiers", "text": "Around 150 soldiers with AK-47s, plus at least one Red Cross worker." },
+    { "id": "recap", "text": "One of the strongest groups the official recap shows off." },
+    { "id": "strife", "text": "Infighting cuts them to about 80, some with player-killer skulls." },
+    { "id": "ammo", "text": "Down to about 500 rounds of ammunition." },
+    { "id": "boss", "text": "Wiped out by a giant Jell-O-like city boss in sewer tubes.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "survivor", "text": "One member, locked outside the arena, is the lone survivor.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [{ "to": "dungeon-crawler-world-show", "relation": "see-also" }, { "to": "second-floor", "relation": "located-in" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Le_Mouvement"]
+}

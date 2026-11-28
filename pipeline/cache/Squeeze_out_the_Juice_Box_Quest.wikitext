@@ -1,0 +1,51 @@
+{{DISPLAYTITLE:Squeeze Out the Juice Box}}
+{{SpoilH | 4}}
+{{Quest
+|title=Squeeze Out the Juice Box
+|floor= [[Fifth Floor]]
+|rewards=
+Platinum [[Quest Box]]
+|image=
+|type=
+|duration=
+|hosts=
+|participants=
+|previous=
+|next=
+}}
+
+<!--
+The [[System AI]] assigns the '''{{PAGENAME}}'''  [[quests|quest]] to [[Carl]] on the [[Fifth Floor]]. 
+"{{PAGENAME}}" requires
+-->
+
+==Quest==
+<blockquote><p>
+'''New Quest. Squeeze out the Juice Box.'''</p><p>
+
+That mischievous [[Changeling]] prostitute appears to be more important to this story than you first thought. It also appears she's rather fond of her brothers and sisters, many of whom are currently outside, mixed in with the poor, oblivious [[Dromedarian|Dromedarians]], preparing to die in a desperate attempt to destroy all the incoming bombs with flak. If this town is bombed, they will not succeed. They will not even come close to succeeding.</p><p>
+
+To win this quest, you must save Hump Town from the inevitable bombardment, which will occur when the timer reaches zero.</p><p>
+
+'''''Reward''''': You will receive a [[Quest Box|Platinum Quest Box]].</p><p>
+
+In addition, all crawlers in this quadrant will receive a permanent fifty percent charisma bonus during any future interactions with Changelings.</p><p>
+
+You'll also receive my undying respect, because there is no way in hell even you can pull this one off.{{cite|4|10}}
+</p></blockquote>
+
+==Quest Status==
+<blockquote><p>
+'''Quest Complete. Squeeze out the Juice Box.'''</p><p>
+
+So, if we're being technical here, you "won" the quest. You "saved" Hump Town from the bombardment. Congratulations. If I was allowed to upgrade your prize, I would. Maybe. I dunno. Actually, you know what? No. No, I wouldn't. Fuck you.</p><p>
+
+'''''Reward''''': You've received a Platinum Quest Box. {{cite|4|12}}
+</p></blockquote>
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Quests]]
+[[Category:Floor 5]]

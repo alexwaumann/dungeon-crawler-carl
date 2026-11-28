@@ -1,0 +1,159 @@
+{{SpoilH|7}}
+{{Dungeon Floor
+|title1=Faction Wars
+|image1=9th floor.png
+|caption-image1=Map by u/Burnt_Out_Hippo, Reddit
+|preceded_by=[[Eighth Floor]] ("The Ghosts of Earth"){{cite|6|1}}
+|followed_by=[[Tenth Floor]] ("Don't Come in Last"){{cite|8|1}}
+|theme=[[Faction Wars (game)|Faction Wars]]{{cite|7|1}}
+|start_date=
+|end_date=
+|duration=30 Days, or 90 hours after a winner is declared, whichever is sooner{{cite|7|1}}
+|exits=293 stairwell chambers{{cite|7|1}}
+|crawlers=32,429 at start{{cite|7|1}}<br>20,221 survivors at end{{cite|7|85}}
+|crawler_levels=
+|mob_levels=
+|locations=*[[Larracos]]
+*Shanty Town
+*Plains of Larracos
+*King's Point
+*Fortress of Unyielding Power and Authority
+*[[Desperado Club]]
+*[[Club Vanquisher]]
+*[[Midnight Market]]
+*Piccadilly Theater
+*Larracos College of Magic
+*Area 52
+|quests=*[[Bedlam Bride Quest|The Bedlam Bride]]
+*[[Find Out Who Killed My Son Quest|Find Out Who Killed My Son]]
+*[[Kill Hellik Quest|Kill Hellik]]
+*[[This is How the Gristle Grinds Quest|This is How the Gristle Grinds]]
+|npcs=*[[Juice Box]]
+*[[Ferdinand]]
+*[[Arief]]
+*[[Victory]]
+*[[Drick]]
+*[[Milk]]
+*[[Orren]]
+|mobs=*Zarogoths{{cite|7|69}}
+*[[Flesher|Fleshers]]{{cite|7|69}}
+|bosses=*[[Scolopendra]]{{cite|7|87}}
+*[[Emberus]]{{cite|7|84}}
+}}
+{{Quote|Crawlers don't get involved in winning or losing faction wars. They ride out the ninth floor like it's a tornado passing by overhead. They keep their heads down, and they pray it doesn't sweep them away.|[[Mordecai]]{{cite|3|30}}}}
+The '''Ninth Floor''' is the battlefield level of the [[Dungeon]], themed around [[Faction Wars (game)|Faction Wars]], in which rival armies fight for control of the capital city of [[Larracos]] while [[Crawler|crawlers]] try to survive around them.{{cite|7|1}} In the Earth season, Faction Wars was won by the [[Princess Posse]], the team fielded by [[Carl]] and [[Donut]].{{cite|7|85}}
+
+==Introductory Announcement==
+<blockquote><small>''Hello, Crawlers!'' 
+
+''Welcome, welcome to the ninth floor! Only current crawlers can hear this message. There's a separate announcement going out to all the other individual teams and those ungrateful NPC upstarts, plus we'll have a wide message go out to all the participants once the festivities begin!'' 
+
+''First off, I must say wow. A whole lot of you have made it this far, and I can't tell you enough how excited people are to see how all this is going to play out.'' 
+
+''This is Faction Wars. I'm sure by now you've heard how this works. Because of some recent developments, a few things have changed, so please pay attention. It's still pretty straightforward and simple, but I am required to tell you what's going on, no matter what I think. But hey, someone told me you guys have an expression that's quite appropriate in this situation. "The show must go on." ''
+
+''Anyway, there are ten teams total. Nine attacking teams and one defending team, the NPCs, who have decided to call themselves Team Retribution. They are headquartered in Larracos. Everyone else is spread out like a pie with Larracos in the center. ''
+
+''The basic goal of Faction Wars is simple. Capture the castle in the center. Normally, you crawlers don't really need to know much about this stuff. This floor is no different than the Hunting Grounds or the Over City. Once the ceasefire ends, you are teleported out of the city if you haven't left already. You just need to survive. You can join in on the action if you like. Each of the factions will have recruiters throughout town, and you can freely enlist in any army you would like during the ceasefire, assuming they'll have you. Volunteers are oftentimes treated with respect and given plenty of equipment and loot and are considered valuable members of the team. Sometimes, well-regarded volunteers will find themselves remembered and rewarded with employment after their time in the dungeon is complete, should they survive. You might want to keep that in mind. ''
+
+''If you don't want to join in on the fun, that's okay, too. You're more than welcome to attempt to flee out into the woods beyond the plains of Larracos. I should warn you. Each team is quite adept at finding and hunting down wayward crawlers, and they have the ability to compel you to join their army as conscripts. ''
+
+''Either way, the battles will commence in sixty hours. At this point, only members of Team Retribution, unaffiliated NPCs, and allies of Team Retribution will be allowed to stay within the city. All the other teams will be kicked out. The battles will begin. This next part is a change, so pay attention. ''
+
+''The city will remain inaccessible until four teams remain. When four teams remain, the final phase, "The Peeling of Larracos" will commence. ''
+
+''Once this final phase begins, the defending team will win if they hold for a full week. Any attacking team needs to hold the throne room only for six hours to win Faction Wars. If the defending team regains the room, they'll still need to wait the full week. ''
+
+''Only individual teams, not alliances, will be allowed to take the throne room. Any team who controls the throne room will have access to the city defense system. If the throne room changes hands to an attacking team, there will be a half-hour grace period. ''
+
+''Attacking teams will be eliminated if the warlord or warlords are killed, or if the throne room of their primary base is taken and held for a period of six hours. Soldiers of an eliminated team are traditionally given the option to join the new team or be slaughtered. ''
+
+''There are 293 stairwell chambers seeded throughout. The stairwells, however, will not open until Faction Wars is either won, or there are 30 hours left to floor collapse, whichever happens first. ''
+
+''That's it for now. More rules will be clarified later, should it be necessary. I would say enjoy Larracos while you can, but you guys already trashed the place before you even got here. Also, if you find yourselves bored, the playing field's size was greatly expanded recently, and new mobs have been seeded in the outer reaches of the forests. So there's plenty of training to be had. ''
+
+''Now get out there and kill, kill, kill.''{{cite|7|1}}</small></blockquote>
+
+==Overview==
+The Ninth Floor is one of six linked floors, along with the [[Third Floor|third]], [[Sixth Floor|sixth]], [[Twelfth Floor|twelfth]], [[Fifteenth Floor|fifteenth]], and [[Eighteenth Floor|eighteenth]], which share a setting and come into existence at the same time.{{cite|1|44}} These are known as the Scolopendra Lair levels{{cite|3|19}} or, more loosely, the "volcano" floors.{{cite|4|24}}{{cite|4|33}} It is the largest floor in the [[Dungeon]].{{cite|5|9}}
+
+It is also the deadliest floor of an ordinary crawl. No crawl had reached full [[Crawler|crawler]] extinction before the ninth floor, but extinction on the floor itself is common.{{cite|1|44}} On average, just under 8,000 crawlers reach it, and fewer than 1,000 usually survive to the [[Tenth Floor]].{{cite|6|61}}
+
+==Faction Wars==
+''Main article: [[Faction Wars (game)|Faction Wars]]''
+
+Faction Wars is a ''[[Dungeon Crawler World]]'' tradition{{cite|1|43}} in which factions controlled by dynastic families and other [[Syndicate]] powers{{cite|3|32}} buy places{{cite|2|Epilogue}} in a war for [[Larracos]], the capital of the disputed lands.{{cite|3|9}} [[Crawler|Crawlers]] are not the focus of the game.{{cite|1|44}} They may enlist with any army during the opening ceasefire or flee into the forests, but any team can compel them into service through [[Conscription Spell|conscription]].{{cite|7|1}} The game runs in four phases: the Ceasefire, the Ramp-Up, Open Hostilities, and the Peeling of Larracos.{{cite|7|14}}
+
+==Layout and Locations==
+The Ninth Floor is shaped like a wagon wheel,{{cite|7|14}} with [[Larracos]] at the hub and nine roughly equal, pie-shaped territories radiating outward.{{cite|4|24}} The flat expanse around the city is the Plains of Larracos.{{cite|7|14}} Beyond it lie rolling hills, pre-dug trenches, and a deep forest whose monsters grow more dangerous farther from the city.{{cite|4|24}} A large river serves as a territorial border{{cite|7|56}} and passes through Shanty Town before plunging into the city,{{cite|7|14}} where it becomes a waterfall descending from ring to ring.{{cite|7|8}}
+
+Larracos is an inverted, funnel-shaped cone dug deep into the ground, with a castle at the bottom.{{cite|4|24}} It is conventionally described as having sixty-six levels, numbered from the bottom up.{{cite|7|8}} The city was built by the Semeru dwarves, who remain the non-combatant caretakers of its castle.{{cite|4|33}} Its levels hold theaters, museums, colleges, temples, stores, and pleasure districts,{{cite|4|33}} while the faction and mercenary markets lie deep in the city near the castle.{{cite|4|24}} By tradition, none of the city's NPCs or buildings survive the fighting,{{cite|4|33}} and it is razed every season.{{cite|4|34}}
+
+Shanty Town, an NPC settlement of shacks{{cite|7|50}} just outside the city, is not counted as part of Larracos proper.{{cite|4|24}} The previous season's winner chooses its starting territory and almost always claims King's Point, a narrow, defensible territory with a pre-built castle,{{cite|4|24}} the only one on the floor, set atop a small, rocky mountain.{{cite|7|14}} Every other faction builds its stronghold from the ground up.{{cite|4|24}} The floor has two entrances to [[Club Vanquisher]]: one inside the city, and one hidden in a temple that changes each season.{{cite|7|50}} The [[Desperado Club]] connects to the floor through a spiral staircase in its casino.{{cite|3|9}}{{cite|4|23}}
+
+===The Semeru and the All Tree===
+According to the fable underlying the volcano floors, the Semeru dug the pit that became Larracos in search of the gods they believed lay beneath them, and stopped when they reached the roots of the '''All Tree''', a single tree so vast it connects everything.{{cite|7|7}} Their castle is built along those roots.{{cite|6|54}} [[Scolopendra|Scolopendra's]] [[Nine-Tier Attack|nine-tier attack]] later reduced the Semeru from millions to fewer than ten thousand, though the structures inside the pit were left untouched.{{cite|7|7}}
+
+The Semeru worship a single goddess, [[Ysalte]],{{cite|6|64}}{{cite|6|66}} who has only one temple in the [[Dungeon]] and usually appears near the end of Faction Wars.{{cite|6|64}} She did not appear in the Earth season, having been killed on the [[Eighth Floor]].{{cite|6|69}}
+
+==Story==
+
+===Prelude===
+Because the linked floors open together, the Ninth Floor came into existence shortly after the [[Third Floor]],{{cite|2|2}} and the factions began building their armies and fortifications long before any [[Crawler|crawlers]] arrived.{{cite|4|24}}
+
+In the final minutes of the [[Fifth Floor]], [[Carl]] and [[Katia Grim|Katia]] opened the [[Gate of the Feral Gods]] inside the faction market at the bottom of [[Larracos]], flooding the city and destroying its markets. Because no new worker NPCs can be added once a level is created, the merchants could not be replaced, and the factions lost their only way to buy crawler gear.{{cite|4|34}}
+
+At the end of the [[Sixth Floor]], [[Sledge|The Sledge]] cast the [[Zerzura Spell]] on a half-destroyed elf castle.{{cite|5|74}}{{cite|5|76}} On the Scolopendra Lair levels the spell skips floors,{{cite|5|56}} so the castle landed directly on the Ninth Floor, carrying the [[Changeling|changelings]], the Sledge, and [[Ferdinand]] with it.{{cite|5|74}}{{cite|5|76}} It came down in the [[Lemig Sortion]]'s territory.{{cite|6|22}}
+
+===Changes to the Earth Season===
+Two regular teams withdrew before the season: the Dreadnoughts, whose army was wiped out by the flood,{{cite|5|1}} and the Burrowers. Their places went to the [[Prism Kingdom]] and the [[Princess Posse]], a crowdfunded team fielded by Carl and [[Donut]].{{cite|5|77}}
+
+Three further changes were decided by audience vote late on the Eighth Floor.{{cite|6|72}} The safety protections shielding faction sponsors from death, which the Posse had put to a vote,{{cite|5|77}} were removed with 98% in favor.{{cite|6|72}} A tenth team of NPCs, based in Larracos under co-warlords [[Juice Box]] and Sir Ferdinand, was added with 52%.{{cite|6|72}} This team named itself [[Team Retribution]].{{cite|7|1}} The playing field was enlarged for the extra combatants with 68%,{{cite|6|72}} and new mobs were seeded in the outer forests.{{cite|7|1}}
+
+Roughly 150,000 outside mercenaries were admitted at the last minute,{{cite|6|Epilogue}} about 20,000 to each of the eight sponsored teams.{{cite|7|11}} The Princess Posse was reinforced instead by just over 50,000 former crawlers.{{cite|6|Epilogue}}{{cite|7|11}}
+
+Ten teams took the field: the defending Team Retribution and nine attackers,{{cite|7|1}} in spot order{{cite|6|21}} the Bone Clan of the [[Skull Empire]], the Operatic Collective, the Princess Posse, the [[Blood Sultanate]], the Prism Kingdom, [[Dream|The Dream]], the Lemig Sortion, [[Viceroys|The Madness]], and [[Reavers|The Reavers]].{{cite|7|1}} Within hours, every attacker except the Posse joined a truce as [[the Bloc]] and declared war on the Posse and Team Retribution.{{cite|7|1}}
+
+===The Ceasefire===
+The Princess Posse held Spot Three on the Plains of Larracos,{{cite|7|1}} where it built the Fortress of Unyielding Power and Authority.{{cite|7|13}}{{cite|7|14}} Carl also bought the mayorship of Shanty Town from Sir Ferdinand.{{cite|7|10}} After a scheme to drag Carl into the Sortion's headquarters backfired,{{cite|7|17}}{{cite|7|19}} Commander Stockade of the Lemig Sortion killed himself, making the Sortion the first team eliminated; its assets passed to The Madness.{{cite|7|19}}
+
+===The Ramp-Up===
+The Posse eliminated the Prism Kingdom by taking its stronghold and killing Empress [[D'nadia|D'Nadia]].{{cite|7|27}} It then eliminated the Blood Sultanate by killing Princess [[Vinata]] inside [[Club Vanquisher]].{{cite|7|50}}{{cite|7|55}} Shortly afterward, an explosion{{cite|7|Volteeg}} killed Warlord Hortense and eliminated the Operatic Collective.{{cite|7|35}}
+
+===Open Hostilities===
+After a bombing run stripped the shields over King's Point, the Semeru agitated the lava tubes beneath the mountain into an eruption far larger than planned.{{cite|7|60}}{{cite|7|61}} With lava abatement interrupted, a river of lava crept toward the edge of the funnel,{{cite|7|69}}{{cite|7|70}} and the city's waterfall stopped.{{cite|7|70}} [[Stalwart]], warlord of the Bone Clan, was killed by his own conscripted [[War Mage|war mages]],{{cite|7|61}}{{cite|7|62}} eliminating the clan and passing its assets to Team Retribution.{{cite|7|62}} The war mages declared themselves independent as the [[War Mage Rebellion]].{{cite|7|62}}
+
+Several [[Gods|gods]] entered the battlefield during this phase, including [[Meatus]] and [[Harpocrates]],{{cite|7|59}} [[Eris]],{{cite|7|61}} and [[Yarilo]].{{cite|7|63}} Eris lifted nearly every soldier on the floor, along with most of the NPC population of Larracos, into a single enormous battle formation.{{cite|7|65}}
+
+===The Peeling of Larracos===
+Carl killed Architect [[Houston]] of The Madness, bringing the field down to four teams and opening the city.{{cite|7|68}} The War Mage Rebellion, granted formal standing at the same moment,{{cite|7|68}} occupied Team Retribution's throne room{{cite|7|69}} and flooded the city with Zarogoths.{{cite|7|69}}{{cite|7|70}} It had come only to recover the [[Scavanger Myth|Scavenger's Daughter]] from the castle,{{cite|7|73}} and once it had done so it left the realm and was declared defeated.{{cite|7|78}}
+
+The god [[Emberus]] then entered the realm{{cite|7|83}} and threatened to incinerate the floor within sixty-six minutes.{{cite|7|84}} The Posse eliminated The Dream by killing Warlord [[Epitome Tagg]].{{cite|7|84}} The Sledge then cast the Zerzura Spell on Larracos itself, moving the city and Shanty Town to the [[Twelfth Floor]] with the Semeru, the changelings, and thousands of citizens aboard. Juice Box and Sir Ferdinand went with it, which the system ruled an abandonment of their posts, and the Posse won Faction Wars.{{cite|7|85}} A total of 20,221 crawlers survived to reach the [[Tenth Floor]].{{cite|7|85}}
+
+===Aftermath===
+Where the city had stood, only a bare pit remained, floored with dead roots that crumbled at a touch.{{cite|7|86}} Emberus burned the rest of the floor minutes later.{{cite|7|87}} Beneath the Fortress of Unyielding Power and Authority, the former crawler [[Justice Light]] used a portal into the [[Nothing]], built from the broken winding box of the Gate of the Feral Gods, to fold four planes together. He died seconds later, the Nothing drained into neighboring planes including Scolopendra's Lair, and [[Scolopendra]] awakened.{{cite|7|87}}
+
+==Mobs, Bosses and Deities==
+[[Faction Wars (game)|Faction Wars]] has no single floor [[Boss|boss]]; the threats come from the warring armies, the forest [[Mobs|mobs]], and the [[Gods|deities]] that intrude on the battlefield. [[Elite|Elites]] also appear on the floor, which hosts several running stories spanning multiple seasons;{{cite|2|7}} the right to send elites here is a coveted reward.{{cite|5|13}}
+
+[[Flesher|Fleshers]], created from fallen soldiers by the [[War Mage]] spell [[You're Not Done Yet Spell|You're Not Done Yet]], are a staple of the floor's mass combat.{{cite|3|12}} In the Earth season, the [[War Mage Rebellion]] also mass-produced Zarogoths, Level 50 generated mobs,{{cite|7|69}}{{cite|7|70}} from a soul-crystal generator{{cite|7|69}} inside the Piccadilly Theater.{{cite|7|70}}
+
+In an ordinary season, the battlefields outside [[Larracos]] are the only place gods and demons are involuntarily summoned, and late in the game demons can seize the dead; in the Earth season these events began early, on the [[Eighth Floor]].{{cite|6|54}} Gods who appeared on the floor include [[Meatus]], [[Harpocrates]],{{cite|7|59}} [[Eris]],{{cite|7|61}} [[Yarilo]],{{cite|7|63}} [[Khepri]], [[Hellik]],{{cite|7|54}} [[Emberus]],{{cite|7|83}} and [[Eileithyia]].{{cite|7|86}} [[Scolopendra]], the [[Dungeon|Dungeon's]] ultimate boss, stirred during the floor{{cite|7|42}} and woke at its end.{{cite|7|87}}
+
+==Trivia==
+*The [[Marked For Death Skill|Marked for Death]] skill works differently on the Ninth Floor: it is the only floor where a crawler may hold more than one mark at a time.{{cite|3|19}}
+*Tier-three guild hall purchases, such as teleport portals{{cite|5|21}} and full-refresh beds,{{cite|5|32}} cannot be bought until the Ninth Floor.
+
+==Speculation==
+*'''Origin of Larracos:''' [[Priestly]] theorized that the detail of the city suggests it is a copy of a real place rather than a procedurally generated asset.{{cite|4|33}}
+*'''The Semeru's culpability:''' Accounts of [[Scolopendra|Scolopendra's]] first waking conflict. The [[System AI]] states that the Semeru are not to blame and stopped digging when they reached the All Tree,{{cite|7|7}} while Priestly records that the digging itself woke the boss.{{cite|4|33}}
+
+==References==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 09}}
+[[Category:Dungeon Floors]]
+[[Category:Floor 9]]
+[[Category:Ninth Floor]]
+[[Category:Faction Wars]]
+[[Category:Dungeon Lore]]

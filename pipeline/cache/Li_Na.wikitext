@@ -1,0 +1,152 @@
+{{Character info
+|name=
+|image1=Li Na 2nd.png
+|caption-image1=
+|aliases=
+|origin=China, Earth
+|occupation=
+|first_appearance=Book 1, Chapter 42
+|crawler_id=
+|crawler_#=
+|species=[[Human]] {{!}} [[Changbi Demon]]
+|class=Slave Driver Class
+|age=
+|height=
+|weight=
+|hair=Black
+|eyes=Dark
+|level=87 (Book 7, Ch 77)
+|highest_stat=All at 300
+|skills=*Profane Iron
+*Dark Purpose (Level 15)
+*Defile Soul
+*Bleeding Horror
+*Succulent Decay
+*Smoke form
+*Tracking
+*Flight
+*Damned status
+|spells=*Preserve Injury
+*Deadly Bloom
+|weapon=*Chains
+|gear_head=
+|gear_torso=*White and red robe
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=[[Team Li Na]]
+|guild=[[Safehome Yolanda]]
+|organizations=*[[Princess Posse]] (107th White Dragons)
+|patrons=
+|gods=None
+|allies=*[[Li Jun]]
+*[[Zhang]]
+*[[Royal Court of Princess Donut]]
+|enemies=*[[Eva Sigrid]]
+*[[Lucia Mar]]
+|status=Alive
+|injuries=*One eye replaced with the [[Engine of Tomorrow]]
+|conditions=*Immunity to acid attacks
+*Left to Fester
+}}
+
+{{Quote|She's my best friend's sister. She's like my own sister.|[[Zhang]]{{cite|1|42}}}}
+
+'''Li Na''' is a [[crawler]] from China{{cite|2|25}} on [[Dungeon Crawler World: Earth]] who entered the [[Dungeon]] alongside her brother [[Li Jun]] and his best friend [[Zhang]].{{cite|1|42}}
+
+==Description==
+Li Na entered the [[Dungeon]] with her brother [[Li Jun]], his best friend [[Zhang]], and the manager of the warehouse where the two men worked; she was the only member of the party who did not work there. Zhang considers her family.{{cite|1|42}}
+
+{{Spoiler|book=3|spoiler=<p>She is intelligent, intense, and pragmatic. She speaks rarely, usually to point out a flaw in a plan, and others tend to listen when she does.{{cite|3|32}} She once mutilated a captive to make him easier to control.{{cite|3|33}} Zhang is in love with her.{{cite|3|27}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Other crawlers regard her as exceptionally dangerous. [[Elle McGibbons|Elle]] is frightened of her,{{cite|5|36}} and [[Bautista]] ranks her second only to [[Eva Sigrid|Eva]] for most dangerous among the crawlers in the dungeon.{{cite|5|Epilogue}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Zhang describes her before the dungeon as practical and humorless, though she would smile at her brother and at him, and he identifies her decision to install her dead brother's mechanical eye in place of her own as a turning point. Other assessments differ: [[Carl]] concludes she was always a sociopath, [[Tran]] says she does not kill for pleasure but has lost her humanity, and [[Donut]] insists she is a person rather than a weapon.{{cite|8|54}}</p>}}
+
+==Appearance==
+{{Spoiler|book=3|spoiler=<p>Before the [[Dungeon]], Li Na was slight and mousy. As a [[Changbi Demon|Changbi]], she retains a trace of her former face but is taller and much thinner, with deathly pale skin, a deeply ridged brow, a mouth about twice its former width, and short black horns. She has black hair and dark eyes, and wears a flowing white and red robe with long, wide sleeves, from which her chains hang and drag as she walks.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>After her brother's death, she replaced one of her own eyes with his [[Engine of Tomorrow]],{{cite|7|69}} which resembles a miniature clockwork engine{{cite|7|57}} and allows her to slow time and move at great speed.{{cite|7|71}} By the end of [[Faction Wars (game)|Faction Wars]], she could fly, surrounded by wing-like ethereal chains and a black and purple glow.{{cite|7|82}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], she kept her natural eye closed while the mechanical eye twitched and zoomed, its gears visibly spinning.{{cite|8|61}}</p>}}
+
+===Gallery===
+<gallery>
+Li na Art by @becca.bird artwork, Instagram.png|Art by @becca.bird_artwork, Instagram
+Li Na by firebreathingmermaid.jpg|Art by u/firebreathingmermaid, Reddit
+Li Na 2nd.png|u/Mashermello
+Zhang and Li Jun Li Na.png|The Trio, u/Mashermello
+Li Na Art by Mstang Thompson, Facebook.jpg|Art by Mstang Thompson, Facebook
+Li Na Art by u-Meldinar, Reddit.jpg|Art by u/Meldinar, Reddit
+Li Na Art by u-rcquintino, Reddit.webp|Art by u/rcquintino, Reddit
+Li Na Art by @mechinizm, Reddit.png|Art by @mechinizm, Reddit
+Li Na Art by u-the doodlemancer, Reddit.jpg|Art by u/the_doodlemancer, Reddit
+Li Na Art by Entropy.jpg|Art by Entropy
+</gallery>
+
+==Story==
+
+===Book 1===
+On the [[Second Floor]], troglodytes chased Li Na's unarmored party, which included her brother [[Li Jun]] and [[Zhang]], into a cluster of hatching [[Brindle Grub|Brindled Vespas]]. Li Jun and Zhang were pulled into the Death Watch segment of [[Death Watch Extreme Dungeon Mayhem]], where [[Carl]] and [[Donut]] were VIP guests. When the host sent the two men back into the scene, they followed Carl's advice: they grabbed Li Na and their manager, and the party ran straight through the troglodytes to a safe room.{{cite|1|42}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>By the [[Fourth Floor]], she had taken a demon-like race and fought with chains.{{cite|3|3}} Her party was stranded on the Vermillion line until the [[Vermillion Line Rescue]] by the [[Royal Court of Princess Donut|Royal Court]],{{cite|3|21}} which returned them in time for the [[Stairwell Fight on the Fourth Floor]].{{cite|3|24}}</p>
+<p>During the fight, she volunteered to escort Carl's portal cart mission, proposed using the cart to provoke a [[Boss|province boss]] into teleporting itself into the abyss, and knocked a [[ManTauR|mantaur]] neighborhood boss unconscious with a chain lasso.{{cite|3|32}} When Carl fell through the portal into Trainyard E, she followed with Li Jun, Donut, and [[Mongo]], bringing a second mantaur whose limbs she had amputated, healing it after each cut to keep it alive.{{cite|3|33}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], her team cleared every castle in their bubble except a final underwater one,{{cite|4|20}} which she and Li Jun took by defeating a crab monster. The siblings then stayed behind to observe a neighboring bubble for Carl.{{cite|4|33}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], she joined [[Katia Grim|Katia]]'s group and tracked [[Eva Sigrid|Eva]] despite Eva's apparent resistance to magical tracking,{{cite|5|21}} then shadowed the team Eva had joined.{{cite|5|36}} When the crawlers began hunting the hunters, she served as forward scout for every raid, using her racial sight to identify targets' divine affiliations;{{cite|5|60}} this kept Carl from accidentally killing worshippers of [[Emberus]].{{cite|5|61}} She also captured the settlement near the elven border that became the crawlers' muster point.{{cite|5|63}}</p>
+<p>At the [[Butcher's Masquerade Ball|Butcher's Masquerade]], she helped shield [[Lucia Mar]] from hunters{{cite|5|72}} and fought [[Imogen|Queen Imogen]]'s mantis nymphs with her chains.{{cite|5|75}} In the Epilogue, she accompanied Katia as a bodyguard during the confrontation with the wounded Eva. She cast Preserve Injury to prevent Eva from healing, pointed out Eva's escape ring, and told Katia to kill her.{{cite|5|Epilogue}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Her party began the [[Eighth Floor]] in Beijing.{{cite|6|1}} After Carl announced a way to save keyless crawlers, she pledged her help{{cite|6|62}} and was among the crawlers who came to Cuba.{{cite|6|63}} In a card battle at the FOCSA building against the goddess [[Ysalte]], she deployed the level 80 Xing Tian totem{{cite|6|67}} and summoned a dragon,{{cite|6|68}} fighting until her cards ran out.{{cite|6|70}} As the building burned, she collected the healing potions dropped by [[Shi Maria]] and distributed them.{{cite|6|71}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], she initially could not be recruited into the [[Princess Posse]], because Donut confers rank by touch and Li Na cannot be touched.{{cite|7|5}} After [[Mordecai]] brewed a potion negating aura effects, she took charge of the defenses around Shanty Town{{cite|7|14}} and was later given command of the 107th White Dragons and of captured off-worlders.{{cite|7|29}}</p>
+<p>During the assault on [[Club Vanquisher]], she used an Extend Aura synergy tower to broadcast her Dread auras into the building despite the Ramp-Up magic ban, causing mass casualties and rapidly leveling the auras.{{cite|7|51}} She later obtained Carl's spare [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]], after which the brig of untrusted off-world prisoners was emptied of all but one.{{cite|7|57}}</p>
+<p>After Li Jun died luring away the god Harpocrates,{{cite|7|68}} she installed his [[Engine of Tomorrow]] in her own eye socket.{{cite|7|69}} Using a Hell-Kissed Potion of Conscription,{{cite|7|71}} she brought the level 250 Harpocrates into the Posse under her direct control{{cite|7|72}} and rode him as he killed the god Yarilo.{{cite|7|73}} In the final assault, she built a lattice of ethereal chains through which Donut's [[Astral Paw Spell|Astral Paw]] repeatedly struck thousands of enemy soldiers and the god Meatus.{{cite|7|76}} Because she had marked the entire formation with the ring, she gained experience from every kill and became the first crawler to max every base stat at 300.{{cite|7|77}} Three of the eighteen marked targets escaped to the eighteenth floor, leaving her permanently unable to heal.{{cite|7|82}} She descended the stairs without speaking to anyone.{{cite|7|86}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], she raced with Zhang on an octopus-like mount{{cite|8|15}} named Torpedo,{{cite|8|54}} killing five rival teams in the first heat.{{cite|8|17}} In a later heat, one of her dreads caused the other teams to turn on each other.{{cite|8|51}} Between races she remained poisoned{{cite|8|52}} and stopped speaking to Zhang entirely.{{cite|8|54}}</p>
+<p>Carl proposed transferring her out of the dungeon, a plan that depended partly on her inability to worship a deity.{{cite|8|54}} Her Left to Fester condition would worsen on the next floor but would stop progressing at the [[Pineapple Cabaret (Location)|Pineapple Cabaret]].{{cite|8|55}} She tacitly agreed.{{cite|8|59}}</p>
+<p>Before leaving, she cast a Deadly Bloom dread trap on a cactus so that [[Safehome Yolanda]] could tell whether she arrived safely. She was sealed in a pet carrier, absorbed by the cleaner bot Suckira, sold through the shop interface, and released inside the Cabaret by the former crawler [[Herot]]. She told Zhang she had imagined the two of them married; in her farewell, she told him he had nothing to apologize for and asked him never to lose his smile. Zhang then activated the transfer himself.{{cite|8|61}} A single flower bloomed on the cactus, signaling that she had arrived and that the route was safe,{{cite|8|67}} and 227 more crawlers followed her out.{{cite|8|73}}</p>}}
+
+==Progression==
+{{Spoiler|book=3|spoiler=<ul><li>Race [[Changbi Demon]], Slave Driver Class, level 30</li><li>At least four chains, including one that catches fire, one that throws wind blades, and one that immobilizes mobs</li><li>A chain lasso that knocks a target unconscious for one minute, usable five times before resting</li><li>A touch attack causing full-body pain and loss of bodily control</li><li>Immunity to acid attacks, granted by her class{{cite|3|32}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>Magical tracking{{cite|5|21}}</li><li>Smoke form{{cite|5|36}}</li><li>Racial sight revealing a target's divine affiliation, and at close range the specific god{{cite|5|60}}</li><li>A spell able to knock several targets unconscious at once, and a "leaking boils" spell{{cite|5|62}}</li><li>Preserve Injury, which prevents a target from healing</li><li>A touch dangerous even to allies{{cite|5|Epilogue}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Innately possessed every effect of the [[Enchanted Nipple Ring of the Defiler|Nipple Ring of the Defiler]]</li><li>A robe upgrade increasing her chain-throwing ability{{cite|6|3}}</li><li>Ranked ninth on the [[Eighth Floor]] leaderboard{{cite|6|8}}</li><li>A mystic card that halved deck draw time{{cite|6|11}}</li><li>A twenty-card deck, including the Xing Tian totem and a Legendary Master{{cite|6|67}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Dark Purpose, trained from level 4 to 15, followed by Defile Soul{{cite|7|51}}</li><li>Bleeding Horror, trained to 15, followed by Succulent Decay; Damned status, allowing her to open barred temple doors{{cite|7|52}}</li><li>Profane Iron, a once-daily skill that tears dozens of chains from the user's flesh, ten of which she can control for roughly ninety seconds{{cite|7|55}}</li><li>Level 84, second on the top ten list, after Club Vanquisher{{cite|7|56}}</li><li>[[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]]{{cite|7|57}}</li><li>[[Engine of Tomorrow]]{{cite|7|69}}</li><li>Level 87, with all base stats at 300{{cite|7|77}}</li><li>Flight and new hunting skills{{cite|7|78}}</li><li>Permanently unable to heal{{cite|7|82}}</li></ul>}}
+
+==Trivia==
+*In a [https://www.youtube.com/watch?v=GiGJ-ySE1DY video discussion], author Matt Dinniman and audiobook narrator Jeff Hays rated Jeff's voice for Li Na as "D tier."
+
+{{Spoiler|book=3|spoiler=<ul><li>Li Na, [[Li Jun]], and [[Zhang]] all sought acid immunity when choosing their classes, a consequence of the [[Brindle Grub]] incident on the [[Second Floor]].</li><li>[[Carl]]'s narration renders her name as both "Li Na" and "Li-Na."{{cite|3|32}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>She juggled knives with Li Jun and Zhang in the [[Butcher's Masquerade Ball|Butcher's Masquerade]] talent show.{{cite|5|73}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>A profile episode about Li Na aired while [[Odette]] traveled to Earth orbit.{{cite|6|13}}</li><li>As a demon race, she risks drawing demons to her by scent.{{cite|6|33}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>She declined the Necklace of Indelible Woe rather than risk losing her level 15 dreads.{{cite|7|57}}</li><li>She delivered the Hell-Kissed Potion of Conscription to Harpocrates by tying it to a sluggalo, Sneaky Tyler C, who reportedly exploded on contact.{{cite|7|82}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>The guild lost its level 5 pet stables when she left.{{cite|8|69}}</li><li>With Li Na gone, [[Donut]] became the strongest crawler in the dungeon by far.{{cite|8|85}}</li><li>The AI includes her among the players vying for the Ascendency throne, despite her having left the dungeon.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</li></ul>}}
+
+==Speculation==
+{{Spoiler|book=8|spoiler=<p>Her inclusion among the Ascendency contenders may indicate that the [[Pineapple Cabaret (Location)|Pineapple Cabaret]] is not a dead end.{{cite|8|Epilogue Interlude: Prime Minister Victory}} The AI warned crawlers to beware exits that seem too good to be true moments before [[Mordecai]] confirmed her safe arrival.{{cite|8|67}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 2]]

@@ -1,0 +1,62 @@
+{{Quote|Twenty-five percent! Highway robbery.|[[Carl]]{{cite|1|44}}}}
+
+'''Gold''', counted in '''gold coins''' (also called '''gold pieces'''), is the currency [[Crawler]]s use inside the [[Dungeon]]. [[Mobs]] begin dropping it on the [[Second Floor]], and Shops where it can be spent begin appearing on the [[Third Floor]].{{cite|1|4}}
+
+== Description ==
+From the [[Third Floor]] onward, stores randomly populate the map, and [[Crawler]]s can trade gold with one another and with friendly [[mobs]].{{cite|1|4}}
+
+Gold is tied to the economy outside the [[Dungeon]] through an exchange rate with [[Credits]]. Under the "gold to credit exchange rate" named in the reward text for the [[Dungeonpreneur Achievement|Dungeonpreneur]] achievement, a crawler who survives the dungeon continues to collect royalties, converted to credits, for the rest of their life.{{cite|1|35}} Crawlers are otherwise not supposed to receive anything with credit value.{{cite|4|28}} The showrunners take a small cut of all purchases made in the dungeon.{{cite|3|2}}
+
+Money earned is one of the factors, along with views, favorites, and levels, that determine a crawler's position on the [[Leaderboard]]; the exact formula is unknown.{{cite|2|Epilogue}}
+
+{{Spoiler|book=5|spoiler=<p>The exchange also applies to [[Hunters]]. When a floor collapses, a hunter keeps only what is in their inventory, cannot sell it, and receives its credit-to-gold exchange value instead, which one hunter calls "practically nothing."{{cite|5|69}}</p>}}
+
+== Earning gold ==
+=== Mob drops and loot boxes ===
+On the early floors, most [[mobs]] drop only a few coins, and until around the [[Sixth Floor]], when opponents become better equipped, most worthwhile loot comes from [[Loot Boxes]] instead.{{cite|3|6}} The first gold [[Carl]] and [[Donut]] find is a pair of coins dropped by a [[Danger Dingo]] on the [[Second Floor]].{{cite|1|30}} Stronger enemies can carry far more; the city elf Vicente on the [[Third Floor]] carries almost 1,500.{{cite|2|17}} Early loot box payouts include five gold pieces in an Asshole Box and 100 in a silver Boss Box,{{cite|1|30}} and the Platinum Quest Boxes Carl and Donut receive on the Third Floor hold 5,000 apiece.{{cite|2|13}}
+
+{{Spoiler|book=5|spoiler=<p>The hunter [[Talent|The Talent]] carries almost 75,000 gold pieces, the most Carl has found on one body.{{cite|5|25}} Killing [[Hunters]] on the Sixth Floor earns Hunter-Killer boxes holding a growing amount of gold: Carl's first 34 boxes start at 1,000 gold and each holds 1,000 more than the last, for a total of 595,000.{{cite|5|8}}</p>}}
+
+=== Selling ===
+Selling loot to merchants is a major source of gold. General stores buy almost anything, but merchants have limited funds, so a crawler with a lot to sell may need to spread sales across several stores. A high [[Player Stats#Charisma|Charisma]] raises sale values.{{cite|2|14}} Small village shops do not buy items.{{cite|2|3}} After a day of selling non-magical junk across five general stores, Carl and Donut's combined funds reach about 50,000 gold.{{cite|2|14}}
+
+A [[Personal Space]] can be upgraded with a marketplace interface. Before the Sixth Floor, it works like a general store, with sales made to an AI storekeeper at the crawler's Charisma-adjusted value and no haggling. Bid auctions open on the Sixth Floor, when tourists and the factions gain access and begin buying magical loot. Because the faction armies of the [[Ninth Floor]] buy their gear in person rather than through the interface, the sixth through eighth floors are the most profitable for selling gear.{{cite|4|3}} Crawlers can also list items for private sale to one another, though the interface blocks trades below 50% of an item's value.{{cite|4|10}}
+
+=== Classes and royalties ===
+Some [[Class|Classes]] earn gold directly. The [[Artist Alley Mogul Class|Artist Alley Mogul]] receives a 25% discount at all stores, a 15% bonus to money earned from sales, and 10% interest on all coins upon descending to the next floor; Donut gains every benefit of the class except the discount, the Shield spell, and the Pathfinder skill through her [[Character Actor Skill|Character Actor]] skill.{{cite|2|1}} The [[Prizefighter Class|Prizefighter]] class earns gold equal to the floor number for every mob killed with a punch.{{cite|2|2}}
+
+The [[Dungeonpreneur Achievement|Dungeonpreneur]] achievement, which Carl earns by inventing [[Carl's Jug O'Boom|Carl's Jug O' Boom]], pays the inventor one gold coin for every kill other crawlers make with the device.{{cite|1|35}} Royalties are collected through the ACCOUNTS tab of the crawler interface. The kill count updates once daily, each cash-out costs two gold coins plus a 25% deposit fee, and undeposited funds are forfeited upon death.{{cite|1|44}}
+
+=== Bounties ===
+Each crawler on the top-10 [[Leaderboard]] carries a bounty in gold, awarded in a loot box to whoever kills them. A listed crawler who survives the floor receives 10% of their own bounty when it collapses, a percentage that rises each floor.{{cite|3|3}} Entering a stairwell while on the top 10 also applies a (x2) modifier to every later bounty against that crawler.{{cite|4|1}}
+
+{{Spoiler|book=8|spoiler=<p>By the [[Eleventh Floor]], with fewer than 30 crawlers left, the leaderboard is suspended and the bounty system is no longer active.{{cite|8|88}}</p>}}
+
+== Spending gold ==
+=== Shops and prices ===
+Prices vary by store. Small village shops are overpriced,{{cite|2|3}} and general stores charge about three times as much for basics as specialty shops do. A high [[Player Stats#Charisma|Charisma]] lowers prices,{{cite|2|14}} though Charisma bonuses do not work on half-Djinn merchants such as [[Quint]].{{cite|2|15}} [[Safe Rooms|Safe Room]] stores also sell workbenches such as the [[Sapper's Table]].{{cite|1|19}}
+
+=== Lodging, property, and guilds ===
+Starting on the [[Third Floor]], saferoom pubs charge for rooms and food; the Belly-Rubbed Pug charges ten gold a night.{{cite|2|4}}
+
+[[Personal Space]]s are sold by saferoom [[Bopca]]s starting on the [[Fourth Floor]]. Location managers set a "fixed" price, usually starting around 40,000 gold, with about 25% room for negotiation below it. The system will not let a Bopca go lower, and talking one down earns extra negotiation skill experience.{{cite|3|2}} Upgrades add further costs; a cleaner bot, one of the least expensive environmental upgrades, costs 25,000 gold.{{cite|3|30}}
+
+The [[Guilds|guild system]], which opens on the [[Sixth Floor]], is costly enough that the system suggests selling unwanted gear on the market to afford it.{{cite|4|33}} A guild charter, bought from a Bopca, starts at 500,000 gold, and sharing upgrades or experience between members carries additional fees.{{cite|5|8}}
+
+=== Services and obligations ===
+Training guilds charge for sessions,{{cite|2|1}} with costs rising steeply at higher skill levels.{{cite|3|14}}
+
+{{Spoiler|book=4|spoiler=<p>Followers of the god [[Emberus]] must toss five percent of all looted gold into his shrine.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A boon from Emberus later raises Carl's tithe from 5% to 10%.{{cite|6|47}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Mercenaries hired in the [[Desperado Club]] charge a daily rate, which must still be paid for the rest of the floor if the mercenary dies.{{cite|5|6}}</p>}}
+
+== Notable prices ==
+Recorded prices for items and services, organized by book, are listed at [[Gold/Prices]].
+
+== References ==
+<references />
+
+[[Category:Dungeon Mechanics]]
+[[Category:Floor 2]]

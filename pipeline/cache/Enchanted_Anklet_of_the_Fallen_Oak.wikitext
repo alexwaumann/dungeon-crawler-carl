@@ -1,0 +1,36 @@
+[[Category:Needs photo]]
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title={{PAGENAME}}
+|type=Bracelet
+|image=Enchanted Anklet of the Fallen Oak.png
+|imagecaption=
+|keywords= Fallen Oak
+|effects=
+* +1 Dexterity
+* +1 Constitution
+* +3 to the skill [[Double Tap Skill]]
+|source=looted from [[Grace Bautista 3]]'s corpse
+}}{{Quote | quote = “Wood?” she said. “What is this, the 70s? Anklets are for the foot model, not me." <small>[[Donut]]</small> {{cite|2|6}}}}
+'''{{PAGENAME}}'''  is a bracelet found by [[Donut]] on the [[Third Floor]] from the corpse of [[Grace Bautista 3]]. {{cite|2|6}}
+== AI Description ==
+<blockquote><p>
+'''Enchanted Anklet of the Fallen Oak.'''</p><p>
+Imbues wearer with +1 [[Dexterity]], +1 [[Constitution]], and gives +3 to the skill [[Double Tap Skill]]. It’s also an anklet. One would think anklets enhance the beauty of feet like toe rings do, but they are excessive, jangly distractions that make you look too garish. {{cite|2|6}}
+</p></blockquote>
+==Description==
+The anklet is made of wood with three little beads attached to it. The beads make a quiet noise when shook, similar to seed pods. {{cite|2|6}}
+==Story==
+===Book 2===
+[[Carl]] loots this anklet off the corpse of [[Grace Bautista 3]] who was killed by [[Former Circus Lemur]]s on the [[Third Floor]]. He gives it to [[Donut]] for the [[constitution]] buff. She complains but puts it on her back left foot. It resizes itself to fit her ankle, and is mostly hidden by her fluffy fur. {{cite|2|6}}
+
+The [[201st Security Group Militia]] assumes since Donut is wearing the anklet, she must be the mythical "[[Oak Fell Class|Oak Fell]]", a being similar to an antichrist to their goddess [[Apito]]. {{cite|2|20}}
+
+==References==
+<references />
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Jewelry]]
+[[Category:Floor 3]]
+{{DEFAULTSORT:Anklet_of_the_Fallen_Oak}}

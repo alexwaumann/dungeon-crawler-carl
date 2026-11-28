@@ -1,0 +1,27 @@
+{
+  "id": "hoarder",
+  "name": "The Hoarder",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 11 },
+  "tagline": "First boss: a giant, frightened woman buried in a mountain of junk.",
+  "aliases": [{ "text": "Hoarder" }, { "text": "Hoarder boss" }, { "text": "garbage troll" }],
+  "images": [{ "src": "hoarder-1.webp" }],
+  "art": "A bloated, fifteen-foot human woman with black hair, slumped among towering piles of transplanted Earth junk, pleading and reaching rather than attacking. Bugs pour from her mouth onto the trash heaps.",
+  "chips": [
+    { "kind": "role", "value": "Neighborhood boss" },
+    { "kind": "level", "value": 7 },
+    { "kind": "floor", "value": 1 },
+    { "kind": "danger", "value": 2 },
+    { "kind": "status", "value": "Dead" }
+  ],
+  "facts": [
+    { "id": "pleads", "text": "Pleads in Spanish and spits Scatterers rather than fighting." },
+    { "id": "person", "text": "Carl realises she was a woman caught at home when it all began." },
+    { "id": "leash", "text": "Carl drags her down with a dog chain from the trash, then uses fists." },
+    { "id": "loot", "text": "Drops a Neighborhood Map; her killers get Bronze Boss Boxes.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "human-stock", "text": "Mordecai confirms some bosses are built from human stock.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "weakness", "text": "Her weak spot: kill a bug mid-exit and it chokes her.", "since": { "book": 1, "chapter": 25 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "boss-of" }, { "to": "scatterer", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Hoarder"]
+}

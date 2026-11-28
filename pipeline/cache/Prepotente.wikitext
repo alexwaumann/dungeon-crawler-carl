@@ -1,0 +1,312 @@
+{{Character info
+|name=Prepotente Lorenzo De La Rosa
+|image1=Prepotente Official.png
+|caption-image1=Official art by Luciano Fleitas
+|aliases=Pony
+|origin=Earth: Italy
+|occupation=[[Crawler]]
+|first_appearance=Book 2, Chapter 14
+|crawler_id=Prepotente
+|crawler_#=
+|species=Boer Goat {{!}} [[Caprid]]
+|class='''3rd:''' [[Forsaken Aerialist Class|Forsaken Aerialist]] <br> '''6th:''' [[Profane Vitiate Class|Profane Vitiate]]
+|age=
+|height=Between 1 and 2.5 meters
+|weight=
+|hair=Brown and white
+|eyes=Goat eyes
+|level=100 (Book 7, Ch 77)
+|highest_stat=
+|skills=* [[Iron Stomach Skill|Iron Stomach]]
+|spells=
+|weapon=Wand
+|gear_head=
+|gear_torso=* Dark robe
+|gear_hands=* [[Opposite Day Ring]]
+|gear_legs=
+|gear_feet=* Boots of Kiznet's Final Flight
+|gear=
+|titles=
+|party=[[Carl]]'s party
+|guild=[[Princess Posse]]
+|organizations=
+|patrons=* [[Apothecary]]
+* [[Plenty]]
+|gods=[[Midnight Epicure|The Midnight Epicure]]
+|allies=* [[Bianca]]
+* [[Carl]]
+* [[Donut]]
+* [[Jurgen]]
+* [[Miriam Dom]]
+|enemies=* [[Blood Sultanate]] ([[Naga]])
+* [[Cascadia]]
+* Viscount Fog
+* [[Taranis]]
+* [[Vinata]]
+|status=Alive
+|injuries=
+|conditions=
+}}
+
+{{Quote|It appeared the goat had undergone a similar transformation as Donut, though I wasn't sure if it talked or not. It wielded a double-headed axe and occasionally screamed for no reason.|[[Carl]]{{cite|2|14}}}}
+
+'''Prepotente Lorenzo De La Rosa''' is a [[Crawler]] from Italy in [[Dungeon Crawler World: Earth]]. Originally one of [[Miriam Dom]]'s goats,{{cite|2|Epilogue}} he was transformed into a bipedal [[Caprid]]{{cite|2|14}} and became one of the dungeon's [[Leaderboard|Top Ten]] crawlers.{{cite|2|Epilogue}}
+
+== Description ==
+Prepotente was one of the roughly fifteen{{cite|1|47}} Boer goats{{cite|2|14}} that [[Miriam Dom]] brought into the [[Dungeon]].{{cite|2|Epilogue}} By the [[Third Floor]], an [[Enhanced Pet Biscuit]] had transformed him into a bipedal [[Caprid]].{{cite|2|14}}
+
+{{Spoiler|book=3|spoiler=<p>By his own account, Prepotente and [[Donut]] are the only remaining Earth creatures in the dungeon to have gained true sapience. He speaks grandly, is often condescending toward [[Carl]], and is prone to threats and sudden, short screams. Miriam, who says he was ornery even before his transformation, disciplines him like a child: a strike with her staff, then a kiss on the spot.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>He and Miriam fight as a team: Miriam briefly knocks a target unconscious with a spell,{{cite|4|5}} and Prepotente stacks potions and spells to extend the effect.{{cite|4|4}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>He is skilled at spotting and disarming traps,{{cite|5|6}} and according to Miriam, he compounds simple, low-power spells into far stronger effects.{{cite|5|47}} He is dependent on Miriam, whom he calls "mother,"{{cite|5|5}} and becomes hysterical when separated from her.{{cite|5|47}} After her death, he is driven by grief{{cite|5|48}} and a desire for revenge.{{cite|5|49}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>He worships [[Midnight Epicure|the Midnight Epicure]].{{cite|7|52}} His [[Iron Stomach Skill|Iron Stomach]] skill lets him eat magical items to permanently raise his intelligence.{{cite|7|56}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>His transformation came from the "Smarty-Pants" benefit, a path-two outcome of the Party Companion subtree, which granted sapience and an upright Caprid form roughly one to two-and-a-half meters tall. Unlike Donut, he did not receive an enhanced memory of human culture and social norms; Miriam had been teaching him these before her death.{{cite|8|16}} His frequent bouts of blubbering are a caprid trait.{{cite|8|29}} He learned of the Midnight Epicure from a participant on ''[[Plenty of Plenty]]''.{{cite|8|70}}</p>}}
+
+== Appearance ==
+Before his transformation, Prepotente was a brown-and-white Boer goat; as a [[Caprid]], he walks upright on two legs.{{cite|2|14}}
+
+{{Spoiler|book=3|spoiler=<p>He has human-like fingers tipped with long, curled, black fingernails, and he speaks with a nasal British accent.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>He smells like a barn.{{cite|5|6}} Though he first fought in full armor,{{cite|2|14}} he later wears a dark robe.{{cite|5|47}} A faded, glowing tattoo of a satanic goat on the back of one hand{{cite|5|6}} matches the symbol of [[Midnight Epicure|the Midnight Epicure]].{{cite|5|43}} Wearing the [[Enchanted Night Wyrm's Ring of Divine Suffering]] leaves him with a [[Night Wyrm's Nasty Little Web of Suffering]] tattoo on his left elbow.{{cite|5|47}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>His hair is wiry like an ordinary goat's, unlike the silky black coat of the caprid [[Harbinger]].{{cite|6|12}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>He wears [[Apito]]'s [[Memorial Crystal]] on a silver chain inside his robe.{{cite|8|70}}</p>}}
+
+=== Gallery ===
+See also: [[Fan Art for Prepotente]]
+<gallery>
+Prepotente Official.png|Official art by Luciano Fleitas
+Soda pop by Meldinar.jpg|Art by u/Meldinar, Reddit
+Prepotente by MrsMentals.webp|Art by Amber Vincent, u/MrsMentals, Reddit
+Prepotente Tattoo by Josh Vargas.jpg|Tattoo @thebookguy3, Instagram; art by Libby Inman @libberosis, Instagram
+</gallery>
+
+== Story ==
+=== Book 1 ===
+Prepotente is not named in Book 1. On the [[Second Floor]], [[Mordecai]] tells [[Carl]] about a woman who brought roughly fifteen goats into the [[Dungeon]], all of whom are still alive.{{cite|1|47}} The woman is later identified as [[Miriam Dom]].{{cite|2|Epilogue}}
+
+=== Book 2 ===
+On the [[Third Floor]], a recap episode shows that five of Miriam's goats remain: three unchanged and two transformed by [[Enhanced Pet Biscuit|Enhanced Pet Biscuits]]. One walks on two legs beside her in armor, wielding a double-headed axe; the other has become a horse-sized [[Hellspawn Familiar|hellspawn familiar]], later known as [[Bianca]].{{cite|2|14}} At the end of the floor, Prepotente ranks third on the [[Leaderboard|Top Ten]] list as a level-27 [[Caprid]] [[Forsaken Aerialist Class|Forsaken Aerialist]].{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>A recap at the start of the [[Fourth Floor]] identifies Prepotente as the caprid traveling with Miriam.{{cite|3|3}} He later climbs to second place on the Top Ten list.{{cite|3|25}}</p><p>On the floor's final day, Carl's group teleports away a [[Boss|Province Boss]] that Prepotente had entranced and was slowly killing, costing him the kill. He greets [[Donut]] warmly but insults Carl ("I should have known such a colossal fuck-up could only be perpetrated by such a colossal dolt") and threatens [[Imani]] until Miriam strikes him with her staff. At her insistence, he apologizes, and the pair leave.{{cite|3|32}} The goat team then loses a second province boss kill to [[Quan Ch]].{{cite|3|Epilogue}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Prepotente panics and runs off when Miriam is briefly pulled away to appear on ''[[Dungeon Sidekicks]]''. While searching for him, Miriam is cursed and becomes a [[Vampire]].{{cite|4|20}} When [[Club Vanquisher]] revokes her membership, Prepotente unleashes Bianca in the club's main lounge, earning the trio a "Holy Crusade Bounty."{{cite|4|25}} He later kills a level-150 feral god, becoming the highest-level crawler in the dungeon.{{cite|4|33}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Prepotente and Miriam rescue Carl{{cite|5|5}} after his bombing of the hunter town of Zockau disrupts their plans and a debuffed crossbow bolt leaves him comatose.{{cite|5|6}} When Carl calls him "Pony," a name only Miriam may use, Prepotente bursts into tears.{{cite|5|6}} By this point, he is a level-55 [[Profane Vitiate Class|Profane Vitiate]].{{cite|5|6}} He is sponsored by [[Apothecary|the Apothecary]]{{cite|5|16}} and later by the [[Plenty]].{{cite|5|43}}</p><p>When Viscount Fog attacks Miriam, Prepotente reads the [[Community Pool]] scroll to transfer her curse onto Fog. The spell rebounds between Prepotente's [[Opposite Day Ring]] and a similar ring of Fog's{{cite|5|47}} until both are paralyzed.{{cite|5|44}} Fog is killed by the resulting Cursed Light Walker debuff, but Prepotente's [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]] activates during the exchange and marks Miriam.{{cite|5|47}}</p><p>Miriam defends the paralyzed Prepotente for two days{{cite|5|44}} before calling Carl for help.{{cite|5|43}} Knowing her death will cure everyone she has infected, she asks Carl to protect Prepotente and allows the dawn to kill her.{{cite|5|47}} When Prepotente recovers, he swallows the ring and weeps: "She was going to play piano for me like she used to. She was going to sing me my special song."{{cite|5|48}} He vows that no one responsible for her death will survive.{{cite|5|49}}</p><p>Afterward, the Plenty grant him a boost worth about ten levels and fifty stat points.{{cite|5|52}} In the hunt for the [[Odious Creepers]] unleashed by Miriam's death,{{cite|5|48}} he kills more of them than any other crawler.{{cite|5|52}} At the [[Butcher's Masquerade Ball|Butcher's Masquerade]], he is the top-ranked crawler{{cite|5|76}} and trades the last charge of his safe-space wand for a turn leading Carl's party.{{cite|5|75}} He deals the killing blow to Queen [[Imogen]], but [[Osvaldo]] steals a [[Memorial Crystal]] from her body. Prepotente descends at level 71.{{cite|5|77}}</p><p>In the [[Seventh Floor]]'s starting chamber, Prepotente leaves the party, having deduced that the level is built like a giant Prince Rupert's drop. Using a hammer and the [[Enchanted Stick of Cascadia Screams|Enchanted Stick of Cascadia's Screams]] borrowed from Donut, he taps the glass wall, whispering, "You're a good boy, my sweet little Pony." The entire level shatters, sweeping every crawler into the stairwells.{{cite|5|Epilogue}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>Prepotente begins the [[Eighth Floor]] alone in the Bahamas{{cite|6|1}} and belongs to no guild.{{cite|6|20}} His destruction of the Seventh Floor accelerates the schedule for [[Faction Wars (game)|Faction Wars]],{{cite|6|7}} with thousands of alien ships arriving early in Earth orbit.{{cite|6|21}} He tops the floor's first Top Ten list.{{cite|6|8}}</p><p>On ''[[Shadow Boxer]]'', Carl meets [[Harbinger]], a caprid liaison from the Plenty,{{cite|6|12}} who says he is working to have Carl and "the caprid" removed from the crawl.{{cite|6|13}}</p><p>Prepotente secures a stairwell key.{{cite|6|48}} Before descending, he tells Carl that he has decided not to kill him for letting his mother hurt herself; instead, Carl's penance will be to help him take revenge on "the true culprits."{{cite|6|64}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>When Faction Wars begins on the [[Ninth Floor]], Prepotente declines to join Carl's army until he has settled a score with the lead producer of ''Blood Hunter''.{{cite|7|18}} The show's studio belongs to the [[Naga]] of the [[Blood Sultanate]].{{cite|7|44}} He destroys much of the naga's army before they have him jailed as an unofficial agent of Carl's side.{{cite|7|45}}</p><p>He then joins Carl's army as a Colonel. At level 99, he is the highest-level crawler in the dungeon, and he tearfully admits to Carl that he has been lonely.{{cite|7|48}} For the raid on Princess [[Vinata]], he provides a map of Club Vanquisher's secret passages,{{cite|7|50}} which he obtained on the Fifth Floor from the former crawler [[Milk]].{{cite|7|25}} He escapes Vinata's trap with [[Katia Grim|Katia]]{{cite|7|54}} and is one of five crawlers awarded a Celestial box for the attack.{{cite|7|56}}</p><p>For the rest of the war, he shields Carl's troops from the psionic attacks of the Madness.{{cite|7|64}} He reaches level 100,{{cite|7|77}} and [[Apito]]'s Memorial Crystal passes from Osvaldo to him.{{cite|7|78}} Before the floor collapses, he shows Carl where the war god [[Emberus]] is waiting, then messages "I love you" as he enters the stairwell.{{cite|7|86}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], a series of races, Prepotente is paired with [[Jurgen]]{{cite|8|3}} and rides a Perriso named Sweety.{{cite|8|14}} He warns that killing opponents will force crawler-versus-crawler races,{{cite|8|3}} a theory that proves mostly correct.{{cite|8|17}} He considers using a unique Enhanced Pet Biscuit, "The Paramour," to make Ragazzaccia, his girlfriend before the dungeon, fall in love with him, but Donut talks him out of it.{{cite|8|16}}</p><p>His quest from [[Midnight Epicure|the Midnight Epicure]], which sent him after the Memorial Crystal, now tells him only to keep it; he will know when to use it.{{cite|8|70}} During the sixth heat, he abandons the race at the sight of Miriam playing the piano,{{cite|8|76}} a vision of the life she might have led as a concert pianist had she never known him. After Carl comforts him, Prepotente lets Carl call him "Pony."{{cite|8|77}} He later learns that the crystal protects anyone in the same building or on the same mount, and that it has begun to charge.{{cite|8|82}}</p><p>On the [[Eleventh Floor]], he leads the Parade of Horribles beneath a float of the Midnight Epicure and sings "In the Air Tonight."{{cite|8|92}} In the battle against [[Scolopendra]], the crystal shelters twenty-two crawlers in a single RV,{{cite|8|95}} and Sweety is killed.{{cite|8|96}} At the end of the battle, the god [[Taranis]] electrocutes Prepotente and takes the crystal.{{cite|8|98}}</p>}}
+
+== Progression ==
+=== Third Floor: The Over City ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|
+|27{{cite|2|Epilogue}}
+|-
+|Leaderboard Rank
+|n/a
+|3 (Bounty: 400,000){{cite|2|Epilogue}}
+|-
+|Race
+|[[Caprid]]{{cite|2|Epilogue}}
+|
+|-
+|Class
+|[[Forsaken Aerialist Class|Forsaken Aerialist]]{{cite|2|Epilogue}}
+|
+|-
+|Equipped Gear
+|
+* Full armor
+* Double-headed axe{{cite|2|14}}
+|
+|}
+
+=== Fourth Floor: The Iron Tangle ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|27{{cite|3|3}}
+|34{{cite|3|25}}
+|-
+|Leaderboard Rank
+|3 (Bounty: 400,000){{cite|3|3}}
+|2 (Bounty: 500,000){{cite|3|25}}
+|}
+
+=== Fifth Floor: Bubbles ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|35{{cite|4|4}}
+|55{{cite|4|34}}
+|-
+|Leaderboard Rank
+|3 (Bounty: 400,000 x2){{cite|4|4}}
+|3 (Bounty: 400,000 x2){{cite|4|34}}
+|}
+
+=== Sixth Floor: Hunting Grounds ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|55{{cite|5|6}}
+|71{{cite|5|77}}
+|-
+|Leaderboard Rank
+|3 (Bounty: 400,000 x3){{cite|5|8}}
+|1{{cite|5|76}} (Bounty: 1.2 million){{cite|5|47}}
+|-
+|Patrons
+|
+* [[Apothecary|The Apothecary]]{{cite|5|16}}
+* [[Plenty]]{{cite|5|43}}
+|
+|-
+|Class Change
+|[[Profane Vitiate Class|Profane Vitiate]]{{cite|5|6}}
+|
+|-
+|Benefits
+|
+* [[Plenty]] benefactor boost (~10 levels, ~50 stat points){{cite|5|52}}
+|
+|-
+|Equipped Gear
+|
+* [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]]{{cite|5|47}} (later eaten){{cite|5|48}}
+* [[Opposite Day Ring]]{{cite|5|47}}
+* A wand that creates a 1x1 meter safe space for 3 minutes{{cite|5|49}}
+* A magical spray applicator for herbicide{{cite|5|49}}
+* Boots of Kiznet's Final Flight (inherited from Miriam){{cite|5|Epilogue}}
+|
+|}
+
+=== Eighth Floor: The Ghosts of Earth ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Leaderboard Rank
+|1{{cite|6|8}}
+|
+|}
+
+=== Ninth Floor: Faction Wars ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|99{{cite|7|48}}
+|100{{cite|7|77}}
+|-
+|Leaderboard Rank
+|
+|3{{cite|7|56}}
+|-
+|Army Rank
+|Colonel{{cite|7|48}}
+|
+|-
+|Skills
+|
+* [[Iron Stomach Skill|Iron Stomach]]{{cite|7|56}}
+|
+|-
+|Equipped Gear
+|
+* Divine saddle (on Bianca){{cite|7|56}}
+* [[Memorial Crystal]] ([[Apito]]){{cite|7|78}}
+|
+|}
+
+=== Tenth Floor ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Partner
+|[[Jurgen]]{{cite|8|3}}
+|
+|-
+|Mount
+|Sweety (Perriso){{cite|8|14}}
+|
+|-
+|Equipped Gear
+|
+* [[Memorial Crystal]] ([[Apito]]){{cite|8|70}}
+|
+* [[Memorial Crystal]] ([[Apito]]), 11.1% charged{{cite|8|82}}
+|}
+
+=== Eleventh Floor ===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Mount
+|Sweety (Perriso){{cite|8|90}}
+|Killed{{cite|8|96}}
+|-
+|Equipped Gear
+|
+* [[Memorial Crystal]] ([[Apito]]){{cite|8|95}}
+|
+* Stolen by [[Taranis]]{{cite|8|98}}
+|}
+
+== Trivia ==
+* Author Matt Dinniman and audiobook narrator Jeff Hays have described Hays's performance of Prepotente as an "[https://www.youtube.com/watch?v=GiGJ-ySE1DY A-tier voice]."
+{{Spoiler|book=5|spoiler=<ul><li>According to [[Miriam Dom|Miriam]], his name means "stubborn."{{cite|5|47}}</li></ul>}}
+{{Spoiler|book=6|spoiler=<ul><li>After he broke the [[Seventh Floor]], nearly every crawler received a Gold Prepotente Box: a gold-painted wooden replica of his head that screams when opened.{{cite|6|40}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>He drinks potions by hand rather than through the interface, and says a good one tastes similar to Crodino, an Italian non-alcoholic aperitif.{{cite|7|50}}</li></ul>}}
+{{Spoiler|book=8|spoiler=<ul><li>He loves Earth sodas, which he insists are better from a tap,{{cite|8|15}} and buys around two hundred of them in a single order.{{cite|8|37}}{{cite|8|39}}</li></ul>}}
+
+== Speculation ==
+{{Spoiler|book=5|spoiler=<p>Soon after [[Miriam Dom|Miriam]]'s death, [[Donut]] wonders whether the [[Plenty]] wanted her dead, and [[Carl]] is almost certain Prepotente believes the same.{{cite|5|49}} The Plenty go on to give the grieving Prepotente a lavish boost.{{cite|5|52}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>[[Harbinger]] does not name "the caprid" he is working to have removed from the crawl; the description fits Prepotente.{{cite|6|13}}</p>}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 3]]

@@ -1,0 +1,27 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Achievement
+|title1= {{PAGENAME}}
+|floor=
+|for= Completing [[Fools Who Broke the Glass Quest]]
+|reward= [[Celestial]] [[Quest Box]]
+|image1=Bandit (1964).png
+|caption-image1=Bandit from the 1964 cartoon "Jonny Quest"
+}}
+
+'''{{PAGENAME}}''' is an [[achievement]] awarded to all crawlers who survived the [[Fools Who Broke the Glass Quest]]. However due to a veto filed by the [[Borant Corporation]], only [[Quan Ch]] got to keep the reward. All other participants get the [[Cuck Aquaman Achievement]].
+
+== AI Description ==
+<blockquote><p>
+'''New achievement! Bandit!'''<br>
+Screw Hadji. Hadji was a little bitch, anyway. You have completed a quest, but it was completed in a way unusual enough to trigger the Bandit Achievement! Unlike the real Bandit, who is usually instrumental in helping Jonny Quest complete his tasks, you didn't actually do anything to deserve this prize. But that's okay because you're still getting it. This is one of the rare achievements that can be rewarded more than once.</p><p>
+''Reward:'' Your Platinum [[Quest Box]] has been upgraded two times to a Celestial [[Quest Box]]! {{cite|2|epilogue}}
+</p></blockquote>
+
+== References ==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Achievements]]
+[[Category:Floor 3]]

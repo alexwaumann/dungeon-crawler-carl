@@ -1,0 +1,69 @@
+System Message: For the Princess [[Donut]] Fan Club, please see [[Princess Posse Fan Club]].
+{{SpoilH|5}}
+{{Group
+|name=The Princess Posse
+|image1=Princess Posse or Death by MrSuppish V2.jpg
+|caption-image1=Art by u/MrSuppish, Reddit
+|aliases=The Princess Posse, sponsored by the Society for the Eradication of Cocker Spaniels (TSECS), NFC<br>Princess Posse Enterprises, NFC{{cite|5|77}}
+|part_of=[[Society for the Eradication of Cocker Spaniels]]
+|type=Faction{{cite|5|77}} (Non-profit conglomerate){{cite|6|21}}
+|industry=
+|base_location=Spot Three, Plains of Larracos{{cite|7|14}}
+|first=Book 5, Chapter 77
+|status=Victorious / Active{{cite|7|85}}
+|head=Co-Warlords [[Carl]] and [[Donut|Princess Donut]]{{cite|5|77}}
+|members=[[Florin]], [[Katia Grim|Katia]], [[Louis]], [[Elle McGibbons|Elle]], [[Imani]], [[Bautista]], [[Tipid]], [[Rosetta Thagra|Rosetta]], [[Boomer]], [[Jurgen]], [[Bodi]], [[Li Na]], [[Li Jun]], [[Tran]], [[Britney]] (Generals/Officers){{cite|7|5}}; [[Victory]] (Adjutant){{cite|6|36}}; 50,000+ former crawlers{{cite|6|Epilogue}}; [[Bomo]], [[Sledge]], [[Very Sullen]], [[Dong Quixote]], [[Splash Zone]], [[Bucket Boy]], [[Doctor Bones]], [[Jamal]] (Personal Guard){{cite|7|20}}
+|former_members=
+|sponsored_crawlers=
+}}
+{{Quote|It's called crowd-funding, honey. Look it up.|Princess [[Donut]]{{cite|5|77}}}}
+'''The Princess Posse''' is Team #3 in the [[Ninth Floor]] [[Faction Wars (game)|Faction Wars]] of ''[[Dungeon Crawler World: Earth]]''. Co-led by [[Crawler|crawlers]] [[Carl]] and [[Donut|Princess Donut]], the team was crowd-funded by Donut's fans and is sponsored by the [[Society for the Eradication of Cocker Spaniels]] (TSECS).{{cite|5|77}}
+
+==Description==
+The Princess Posse is a non-profit corporation doing business as Princess Posse Enterprises, [[NFC]]. [[Carl]] and [[Donut]] serve as its co-warlords, with full administrative and voting access in [[Faction Wars (game)|Faction Wars]].{{cite|5|77}}
+
+{{Spoiler|book=6|spoiler=<p>More than 50,000 former crawlers joined the team, smuggled into the game aboard the Homecoming Queen, a repurposed garbage freighter flown by [[Tipid]] and [[Rosetta Thagra|Rosetta]].{{cite|6|Epilogue}}</p><p>Each team is assigned an adjutant, a neutral third-party observer.{{cite|6|21}} The Posse's adjutant is Baroness [[Victory]], an orc attorney and judge from the [[Skull Empire]].{{cite|6|36}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The army combined crawlers, former crawlers, and dungeon-born NPCs, including sluggalos and the former strippers [[Dong Quixote]] and [[Splash Zone]].{{cite|7|20}} Donut made the core group officers, and [[Florin]] set up the rank structure. Most of the core group became generals, who could recruit troops and grant lower ranks, while the former strippers became sergeants first class commanding base troops such as the sluggalos, now called Legionnaires.{{cite|7|5}}</p><p>The army was divided into battalions, which were split into platoons and squads.{{cite|7|15}} The battalions were the 101st Crocodiles (led by Florin), 102nd Bulwark ([[Tran]]), 103rd Recon Legionnaires, 104th Naughty Little Piggies (Tipid), 105th Scream Warriors, 106th Bloody Leeches ([[Boomer]]), and 107th White Dragons ([[Li Na]]).{{cite|7|29}} [[Jurgen]] commanded the 105th,{{cite|7|20}} and [[Bodi]] later led the 103rd.{{cite|7|64}}</p>}}
+
+[[File:Faction Battalions by Dinniman.jpg|thumb|400x400px|[https://x.com/mattdinniman/status/1855501208473272635 Art posted by Matt Dinniman, X]]]
+
+==History==
+===Background===
+On the [[First Floor]], [[Donut]] equipped the [[Enchanted Crown of the Sepsis Whore]], which permanently placed her in the royal line of succession for the [[Blood Sultanate]], one of the factions of the [[Ninth Floor]].{{cite|1|7}} Out-worlders who fight in [[Faction Wars (game)|Faction Wars]] were originally covered by a protection package: if they died, they were simply removed from the game.{{cite|2|15}}
+
+On the [[Fifth Floor]], [[Carl]], Donut, and [[Katia Grim|Katia]] used the [[Gate of the Feral Gods]] to flood [[Larracos]], the ninth-floor city housing the faction market, destroying the markets that sponsors relied on to outfit their troops.{{cite|4|34}}
+
+===Formation===
+The flooding of Larracos wiped out the entire army of the [[Dreadnoughts]], who then abandoned their stake in Faction Wars.{{cite|5|1}} When the [[Burrowers]] also withdrew, two spots opened. One went to [[D'nadia|Empress D'Nadia]]'s [[Prism Kingdom]]; the other went to the Princess Posse. Because the team qualified as a significant existing participant, it paid only part of the usual entry fee. It was assigned Spot Three, which came with no mercenaries.{{cite|5|77}}
+
+The team's first troops arrived by spell. [[Zerzura Spell|Zerzura]] transfers a town and its NPCs one floor down; on the Scolopendra levels, it moves them from the sixth floor directly to the ninth.{{cite|5|56}} During the [[Butcher's Masquerade Ball]], Carl's bodyguard [[Sledge|the Sledge]] cast it on the high elf castle, where the changelings had taken shelter,{{cite|5|58}} sending them, the Sledge, and [[Ferdinand]] to the ninth floor.{{cite|5|74}} The system later confirmed these as the Posse's first troops.{{cite|5|77}}
+
+Under its contract, the team's first action item was a proposal to remove the safety protections for out-worlder combatants. With the vote at two to seven (only the Posse and the [[Skull Empire]] in favor), Carl used the feed to urge citizens of the Operatic Collective, the [[Lemig Sortion]], and the Viceroys, the three factions whose populations vote on government spending, to change their teams' votes.{{cite|5|77}}
+
+{{Spoiler|book=6|spoiler=<p>The elf castle landed in the middle of the Lemig Sortion's battlefield, killing half of its army.{{cite|6|12}} Six of the other teams (the Operatic Collective, the Blood Sultanate, [[Dream|the Dream]], the Lemig Sortion, [[Madness|the Madness]], and [[Reavers|the Reavers]]) later tried to abdicate their spots, but the system denied the requests because the Earth system was under quarantine.{{cite|6|48}}</p><p>When Carl and Donut were forced into the eighth-floor stairwell early, Carl used the team's first Emergency Action Item to hand all pending votes to the viewers, since the warlords could no longer vote and the other teams were refusing to. The proposal to remove the safety protections passed with 98% of the audience vote, meaning out-worlder combatants could now permanently die in the game. A second Posse proposal passed with 52%, creating a tenth team of NPCs based in Larracos and co-led by [[Juice Box]] and Ferdinand.{{cite|6|72}}</p><p>On the eve of the games, the AI allowed the eight sponsored teams to bring in more than 150,000 mercenaries, tasked with killing the crawlers, especially the two warlords.{{cite|6|Epilogue}}</p>}}
+
+==Story==
+{{Spoiler|book=7|spoiler=<p>The Princess Posse based itself in Spot Three on the Plains of [[Larracos]].{{cite|7|14}} The changelings and flesh golems had built a hilltop stronghold,{{cite|7|12}} which the AI named the Fortress of Unyielding Power and Authority, or FUPA, over [[Donut]]'s objections.{{cite|7|13}}</p><p>The eight other sponsored teams formed a truce called "the Bloc" and declared war on both the Princess Posse and [[Team Retribution]], the NPC team co-led by [[Juice Box]] and [[Ferdinand]]. The Posse formed a truce with Team Retribution in response.{{cite|7|1}}</p><p>The [[Lemig Sortion]], fielded as the Democratic Sortion,{{cite|7|17}} fell first when its commander's death was ruled a psychosis-induced suicide,{{cite|7|19}} followed by the Operatic Collective, whose warlord's death was ruled either an accident or a fragging.{{cite|7|35}} [[Mongo]] killed [[D'nadia|Empress D'Nadia]], and the [[Prism Kingdom]]'s assets were awarded to the Posse.{{cite|7|27}} The [[Blood Sultanate]] fell when Kandy "Bigs" Newton of the Posse killed the Sepsis Whore; the Sultanate's assets were split between its surviving blood relatives, Donut and [[Katia Grim|Katia]], and forfeited to the Posse.{{cite|7|55}} [[Stalwart|War Chief Stalwart]] of the Bone Clan was killed by members of the War Mage Rebellion,{{cite|7|62}} and [[Carl]] was credited with the deaths of [[Houston|Architect Houston]] of [[Madness|the Madness]]{{cite|7|68}} and Warlord Fang of [[Reavers|the Reavers]].{{cite|7|80}} [[Dream|The Dream]] fell with the death of Epitome Tagg.{{cite|7|84}}</p><p>The Madness's defeat triggered the final "Peeling of Larracos" phase. An emergency action item from [[Agatha]]'s War Mage Rebellion ruled that only one team could win and that every soldier and warlord of a defeated team still on the battlefield would die.{{cite|7|68}} [[Sledge|The Sledge]] then cast Zerzura again, transferring Larracos, Shanty Town, and their NPCs to the [[Twelfth Floor]]. When Juice Box and Ferdinand left the realm, Team Retribution forfeited, and the Princess Posse was declared the winner of [[Faction Wars (game)|Faction Wars]].{{cite|7|85}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Carl had executed [[Rishi]], the Blood Sultanate's representative.{{cite|8|10}} His widow, Princess [[Chandra]], invoked Widow's Rights, a naga law that lets a royal widow claim her husband's killer as her new husband, and used the claim to seize the Princess Posse's accounts, including the Faction Wars prize money.{{cite|8|Chandra}} Chandra went into hiding but continued filing motions.{{cite|8|Quasar}}</p>}}
+
+==Trivia==
+Although [[Donut]] is a co-warlord of the Princess Posse, the [[Enchanted Crown of the Sepsis Whore]] permanently placed her in the line of succession for the rival [[Blood Sultanate]],{{cite|1|7}} a status that outlasted the crown itself, which crumbled at the end of the [[Third Floor]].{{cite|2|25}} The system flagged the conflict when the team formed.{{cite|5|77}}
+
+The team shares its name with Donut's fan base, which chose "the Princess Posse" over "the Donut Holes" on the [[Fourth Floor]].{{cite|3|20}} See [[Princess Posse Fan Club]].
+
+{{Spoiler|book=6|spoiler=<p>The system rejected one of Donut's proposed action items before it reached a vote: renaming Crown Prince [[Stalwart]] "Captain Enormous."{{cite|6|35}}</p><p>Donut admitted that she took the team's rallying cry ("the Princess Posse doesn't leave anybody behind") from a movie.{{cite|6|62}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The team's airship, the Party Planner, is a tilt-rotor stealth light bomber that [[Louis]] received in a celestial loot box.{{cite|7|6}}</p><p>Two elves in the 103rd Recon Legionnaires, Griffin and Morales, got matching neck tattoos of a flaming-skull human/cat hybrid with the words "Princess Posse or Death."{{cite|7|15}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Because the Posse won by forfeit, Carl received the "Default Winner!" achievement.{{cite|8|10}}</p>}}
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Factions]]
+[[Category:Faction Wars]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]

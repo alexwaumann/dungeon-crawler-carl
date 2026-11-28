@@ -1,0 +1,21 @@
+{
+  "id": "decoder-cat-shows",
+  "name": "Cat-Show Titles (GC, BWR, NW)",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 7 },
+  "tagline": "Why Donut's full name reads like a trophy cabinet.",
+  "aliases": [{ "text": "GC" }, { "text": "BWR" }, { "text": "NW" }, { "text": "Grand Champion" }, { "text": "Queen Anne Chonk" }, { "text": "show cat" }],
+  "images": [],
+  "art": "A rosette-covered show bench with a trophy-heavy Persian cat and a judge's ribbon. The title card behind her is longer than her tail.",
+  "chips": [{ "kind": "theme", "value": "Cat shows" }],
+  "facts": [
+    { "id": "full-title", "text": "Her full show name: GC, BWR, NW Princess Donut the Queen Anne Chonk." },
+    { "id": "gc", "text": "GC stands for Grand Champion, a top title in pedigreed cat shows." },
+    { "id": "nw", "text": "NW means National Winner, one of the best cats in the country that year." },
+    { "id": "bwr", "text": "BWR stands for Breed Winner Regional, another prize from the show circuit." },
+    { "id": "prefix", "text": "Show cats wear their titles in front of their registered names, like knighthoods." },
+    { "id": "chonk", "text": "'Chonk' is internet slang for a gloriously round cat." }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Donut", "https://en.wikipedia.org/wiki/Cat_show"]
+}

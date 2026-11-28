@@ -1,0 +1,261 @@
+{{Group
+|name=
+|image1=Desperado Club by Ondrej Hrdina.png
+|caption-image1=Official Art by Ondrej Hrdina
+|aliases=
+|part_of=[[Dungeon]]
+|type=Nightclub
+|industry=
+|base_location=Urban floors of the [[Dungeon]]
+|first=Book 1, Chapter 19
+|status=Operational
+|head=
+*[[Hamed]] (Manager)
+*[[Orren]] (Former Manager)
+*[[Astrid]] (Former Assistant Manager)
+|members=
+*[[Carl]], [[Donut]], [[Katia Grim]]
+*[[Imani]], [[Elle McGibbons]]
+*[[Bautista]]
+*[[Chris Andrews]]
+*[[Florin]]
+*[[Li Na]]
+*[[Samantha]]
+|former_members=
+*[[Lucia Mar]]
+|sponsored_crawlers=
+}}
+{{Quote|This place is like your Las Vegas Strip mixed in with Mardi Gras and the discos of the 1970s.|[[Mordecai]]{{cite|2|15}}}}
+The '''Desperado Club''' is a members-only nightclub and entertainment complex found on the urban floors of the [[Dungeon]].{{cite|2|15}} One of the two main clubs open to [[Crawler|crawlers]], alongside [[Club Vanquisher]], it offers dancing, drinking, gambling, shopping, and rogue-themed [[guilds]].{{cite|2|15}}
+
+==Description==
+Desperado Club entrances appear in multiple towns on each floor, though they are harder to find on the [[Fourth Floor|fourth]] and [[Fifth Floor|fifth]] floors.{{cite|2|15}} Each entrance begins with a public pub open to locals. No pass is needed to enter it, and [[Crawler|crawlers]] without access can pick up quests there to earn one. A red, glittering door at the back of the pub opens into a vestibule, where the bouncer [[Clarabelle]] guards the members-only club. The club itself exists in a pocket dimension, like a guild hall, so every entrance on a floor opens into the same space. Patrons always exit through the door they entered, so the club cannot be used for fast travel.{{cite|2|15}}
+
+[[Mordecai]] describes the club as easier to get into than [[Club Vanquisher]], and access to one generally bars a crawler from the other.{{cite|2|15}} The club's logo is a dagger,{{cite|2|13}} and its tagline is "So fun it hurts."{{cite|2|12}} [[Pets & Dungeon Familiars|Pets]] are prohibited inside, though the club keeps a "playroom" for familiars whose safety is not guaranteed.{{cite|2|14}}
+
+{{Spoiler|book=3|spoiler=On the [[Fourth Floor|Iron Tangle]], a club entrance can be found at any transfer station whose number ends in 1; stations ending in 9 hold a Club Vanquisher instead.{{cite|3|6}} These entrances look like tiny dive bars with small neon signs,{{cite|3|7}} and the public pub is reduced to a small, station-only bar.{{cite|3|8}}}}
+
+===Exterior===
+The club's exterior changes from floor to floor. On the [[Third Floor]], it was a six-story, 1920s New York Art Deco building a full street long,{{cite|2|15}} with its glowing neon logo spinning on a tower above.{{cite|2|12}} It was the largest building in town.{{cite|2|18}}
+
+{{Spoiler|book=4|spoiler=In [[Hump Town]] on the fifth floor, the club was a single-story building{{cite|4|3}} on Hump Street.{{cite|4|2}}}}
+
+{{Spoiler|book=5|spoiler=In the hunter town of [[Zockau]] on the [[Sixth Floor|Hunting Grounds]], the three-story entrance resembled a 1950s drive-in diner, with a concrete archway, twin sweeping spotlights, a sign spelled out in lightbulbs, and a statue of the dagger logo spinning on the roof.{{cite|5|5}}}}
+
+{{Spoiler|book=7|spoiler=On the fourth level of the city of [[Larracos]] on the ninth floor, the club was a square, concrete 1960s modernist building raised on pillars, set among Renaissance-France architecture beneath a Las Vegas-style neon arrow.{{cite|7|8}}}}
+
+==Layout==
+The members-only club descends through three main levels, which open to [[Crawler|crawlers]] as they progress. The top level opens on the [[Third Floor]], and the much larger middle level, the Hunting Grounds, opens on the [[Sixth Floor]].{{cite|2|15}}
+
+{{Spoiler|book=3|spoiler=The third level, Larracos, takes its name from the capital city of the disputed lands fought over in [[Faction Wars (game)|Faction Wars]]. Until the factions are allowed to start conquering each other on the [[Ninth Floor]], their commanders train their units while the rest of the soldiers party at the club, gambling with credits instead of gold.{{cite|3|9}}}}
+
+[[File:DCC06 Desperado Club.png|thumb|A map of the Desperado Club's layout.]]
+
+===Top Level===
+The main room is a loud, smoke-filled dance hall with pounding dubstep, flashing lights, and a retro-futuristic look reminiscent of ''Blade Runner''. On [[Carl]] and [[Donut]]'s first visit, about 200 patrons filled it, nearly all of them generated "bot" [[NPCs]] (see [[#Backfill NPCs|Backfill NPCs]]). The main room is not a [[safe room]], though its security is good; the bouncers don't patrol the club's other areas, except the casino.{{cite|2|15}}
+
+Rooms branching off the main room, most marked with floating neon signs, include:
+*'''Bitches''' and the '''[[Penis Parade]]''': strip clubs and brothels for patrons who prefer women and men, respectively.{{cite|2|15}}
+*'''Jobs''': rogue-themed gigs such as NPC assassination and theft quests.{{cite|2|15}}
+*'''The [[Silk Road]]''': a marketplace of merchant stalls,{{cite|2|15}} mirrored on the level below.{{cite|2|16}}
+*'''Guild-O-Rama''': a hallway of rogue-themed guild rooms, including an explosives guild; more specialized guilds open on later floors.{{cite|2|15}}
+*'''The Pharmacist''': a drug dealer, originally [[Quint]], selling substances such as [[Blitz Sticks|blitz sticks]].{{cite|2|15}}
+*'''The [[Casino]]''' and '''The Hunting Grounds''' stairs, both closed when the club first opens on the third floor.{{cite|2|15}}
+*Restrooms, the familiar playroom, and an unmarked staff back room guarded by a rock-monster bouncer.{{cite|2|15}}
+
+{{Spoiler|book=3|spoiler=<p>The casino opens on the [[Fourth Floor]],{{cite|3|8}} along with a hallway of specialized rogue guilds such as Lockpicking, Sleight of Hand, and [[Dodge Skill|Dodge]].{{cite|3|9}}</p><p>The casino offers Earth-based games: six card tables, a roulette table, a craps table, and a vertical Wheel of Fortune, but no slot machines. Eight tuxedoed crocodilian guards watch the floor. The Wheel of Fortune costs 10,000 gold a spin, and a little over half its spaces are punishments, such as "Vomit blood for ten minutes straight"; every bet above the minimum swaps a punishment space for a prize. A player who lands on the roulette table's "Nothing!" space drops through a trap door into the [[Nothing]]. A separate High Rollers Roulette Table opens on the sixth floor, and a pair of guarded spiral staircases by the casino entrance lead down to the lower levels.{{cite|3|9}}</p>}}
+
+{{Spoiler|book=8|spoiler=By the tenth floor, the top level had been remodeled under [[Hamed]]. A live band plays jazz in place of the old EDM, the generated patrons are a monstrous mix rather than young and attractive, and the guards are mostly orcs, hobgoblins, and trolls. The casino was redecorated with gold leaf, chandeliers, and murals.{{cite|8|85}} With the Nothing itself broken,{{cite|8|79}} the Wheel of Fortune's "Nothing" space now leads to a stasis chamber.{{cite|8|85}}}}
+
+===Lower Levels===
+{{Spoiler|book=4|spoiler=The casino holds a gate to the Plains of Larracos on the ninth floor, but it is closed to crawlers, who can't travel between floors.{{cite|4|23}} The Larracos level's credit tables are also off-limits to crawlers.{{cite|4|28}}}}
+
+{{Spoiler|book=5|spoiler=<p>The Hunting Grounds level is far bigger and more upscale than the top level, with carpeted halls, red wallpaper, and ornately framed portraits of fairies. It holds a long main bar, a full restaurant, a casino, the Silk Pavilion market, and a hallway of skill guilds. Its crocodilian guards are more polite than those upstairs but have enhanced strength. The Larracos level holds the club's hotel and main casino, and a separate venue, the Cosmic Lounge, has its own entry rules.{{cite|5|58}}</p><p>A secret stairwell connects the levels' women's bathrooms, reached through a hidden latch in the toilet tank of the top level's last stall. Crawlers who try to continue past the Hunting Grounds toward Larracos are stopped by the system.{{cite|5|58}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the eighth floor, the Hunting Grounds level's main room is a large sit-down restaurant with its own dance floor, and its casino is much larger than the one upstairs and includes slot machines.{{cite|6|22}} A side hallway leads to the bathrooms, the guilds, and the Badger Bar,{{cite|6|22}} where the porsuk [[Charles]] tends bar; past it, a merchant hall holds a gnome jeweler and a Meat Shields mercenary office.{{cite|6|31}} This level's strip clubs include the Penis Palace{{cite|6|11}} and the Girls of Ill Refute.{{cite|6|33}} The bottom Larracos level is guarded by the Sai.{{cite|6|31}}</p><p>The club also hides a network of secrets. The entrance to the [[Guild of Suffering]] is hidden in the Penis Parade,{{cite|6|19}} through a portal in its last back cubicle.{{cite|6|23}} Secret passages connect hidden drug dens and a covert potion market on the middle level.{{cite|6|24}} A hidden corridor behind the middle level's shops ends at the abandoned practice arena of the defunct Demon Tamer's Guild,{{cite|6|31}} where management kept its [[Vorpal|vorpals]].{{cite|6|33}}</p>}}
+
+{{Spoiler|book=7|spoiler=The middle level holds another hidden market, the Gray Market.{{cite|7|4}} The Cosmic Lounge sits in the club's basement;{{cite|7|46}} outworlders can use it to transfer straight to the eighteenth floor, unless they are a warlord or tied to a Faction Wars team.{{cite|7|2}}}}
+
+==Mechanics==
+===Desperado Pass===
+Membership in the club proper requires a [[Desperado Pass Tattoo|Desperado Pass]], a magical tattoo of a dagger dripping blood that the system burns onto the crawler's body; its placement varies from [[crawler]] to crawler.{{cite|1|19}} Like other pass tattoos, it can't be hidden without a coverup sleeve, and it shows through any armor.{{cite|1|6}} Because the club doesn't allow "goody-two-shoes," holding the pass locks a crawler out of the Cleric, Paladin, and some monk classes at class selection. Conversely, some classes, such as the [[Compensated Anarchist Class|Compensated Anarchist]], list club access among their benefits.{{cite|2|2}} The pass's description reads:
+
+<blockquote>'''Great. Now you're running with the type of kids who sit in the back of the bus. What would your mother say?<br>This pass allows access to the Desperado Club.<br>Warning: Holding a Desperado Pass negates the ability to obtain a Vanquisher pass.'''{{cite|1|19}}</blockquote>
+
+===Privacy Bubbles===
+Inside the club, a patron can draw a circle in the air above their head to form a privacy bubble, which filters out about 95% of the music and allows conversation without shouting. Poking the bubble pops it. According to [[Mordecai]], this is the most basic of several types of privacy bubble, and most clubs offer it or a similar spell.{{cite|2|15}}
+
+===Backfill NPCs===
+Most of the club's apparent crowd are bots rather than real [[NPCs]]; according to Mordecai, any young, buff, or beautiful half-naked creature is likely one. Patrons can dance with bots or pay to sleep with them, but bots can hold only rudimentary conversations and don't exist outside the club. Whenever a real NPC or crawler enters, a bot disappears, and vice versa.{{cite|2|15}}
+
+===Private Security===
+{{Spoiler|book=3|spoiler=Beginning on the [[Fourth Floor]], the club offers private security: two bodyguards who accompany a crawler anywhere in the club, for 300 gold per crawler or 500 gold for a pair, per visit. If a crawler spends more than that at the tables, their next visit's security is free.{{cite|3|8}} While the club otherwise guarantees no one's safety, management takes failures by its hired guards seriously.{{cite|3|9}}}}
+
+===Entrance Bars===
+{{Spoiler|book=4|spoiler=Each location's access runs through its public entry pub, and a location whose pub has been destroyed loses its access to the club.{{cite|4|33}} The same happens if the NPCs working the pub are killed, since worker NPCs can't be replaced once a floor has been created.{{cite|4|34}}}}
+
+===Level Access===
+{{Spoiler|book=5|spoiler=Crawlers, along with managers such as Mordecai, always enter on the top level, while NPC members enter on the level matching the floor they come from and can't move up or down. After the attack on [[Zockau]], hunters were banned from the top level. Visitors may enter only through the front door, and only when they meet the floor's requirements; on the sixth floor, a crawler's blood bar must be full to get in, though it doesn't drain inside. Hump Town's changelings could visit the clubs on the sixth floor because they can emulate a pass.{{cite|5|58}}}}
+
+{{Spoiler|book=6|spoiler=On the eighth floor, crawlers enter on the Hunting Grounds level instead of the top level.{{cite|6|22}}}}
+
+==History==
+On the [[Third Floor]], the club revoked [[Lucia Mar]]'s membership after her two dogs went berserk in the familiar playroom, killing two attendants and another pet.{{cite|2|15}}
+
+{{Spoiler|book=3|spoiler=<p>A level-125 Bloodlust Sprite named [[Astrid]] served as the club's Assistant Manager. A hand-sized fairy in a tuxedo, she commanded the bouncers and, unlike most club staff, was not a non-combatant.{{cite|3|9}} Lucia Mar was banned for life; she tried to get back in several times but was turned away.{{cite|3|8}}</p><p>On the [[Fourth Floor]], [[Ji-Hoon]] stabbed [[Donut]] on the dance floor after a woman stunned her hired bodyguards. Astrid apologized on management's behalf and granted Donut and [[Carl]] complimentary private security for all future visits.{{cite|3|9}} Later, [[Chris Andrews]] killed [[Frank Q]] at the bar and was banned from the club.{{cite|3|20}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>[[Orren]], a Valtay [[Syndicate]] liaison who investigates incidents such as admin deaths, kept an office in the club.{{cite|4|19}} It was later revealed that [[Maggie My]], having taken over Chris's body, was the one who killed Frank.{{cite|4|14}}</p><p>When Carl flooded the city of [[Larracos]] at the end of the [[Fifth Floor]], the deaths of the NPCs at the ninth floor's entrance bar cut off the sponsors' and faction armies' access to the club.{{cite|4|34}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>During Carl's attack on [[Zockau]], the club's entire facade collapsed, trapping the hunters who had fled inside.{{cite|5|5}} The town's mayor refused to approve rebuilding the entrance bar, and seven of the trapped hunters died, five at the hands of bouncers. Off-world visitors on the Larracos level were likewise stranded while the flooded city drained.{{cite|5|58}}</p><p>Orren kept his office at the club until the end of the [[Sixth Floor]], when he was pulled out.{{cite|5|59}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Orren's cover within the dungeon was as the club's manager, with Astrid as his co-manager.{{cite|6|48}}</p><p>On the [[Eighth Floor]], during [[Katia Grim|Katia]] and Carl's attempt on Astrid's life, [[Samantha]] wandered into the middle level's casino.{{cite|6|32}} A player lost at one of the tables just as she passed, and when the opening to the [[Nothing]] tore, [[Minge]] pulled herself out.{{cite|6|33}} The level-225 minor feral demon slaughtered the crocodilian guards and the Sai, Astrid gave the order to release the [[Vorpal|vorpals]], and Carl and Katia killed Astrid in the chaos.{{cite|6|32}} The vorpals eventually killed Minge, by which point the middle level was in ruins, with a hole in its ceiling and the casino on fire.{{cite|6|33}} The club was then temporarily closed.{{cite|6|34}}</p><p>The closure ejected the faction officials stranded on the Larracos level, most of whom were devoured in the still-flooded city.{{cite|6|35}} Club entrances were marked "Closed for emergency renovations"{{cite|6|38}} while reconstruction proceeded.{{cite|6|51}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The club reopened on the [[Ninth Floor]] under a hand-painted "Grand Re-Opening. Under New Management" sign.{{cite|7|8}} The new manager was [[Hamed]], better known as the Night Wyrm, the leader of the [[Guild of Suffering]] and Astrid's husband. [[Clarabelle]] kept her job, but the surviving cretin and Sai guards were fired and shipped off to the mercenary markets.{{cite|7|10}} Under Hamed, crawlers were banned from the club, though NPCs could still enter, and security was heavily increased with his own bodyguards.{{cite|7|10}}</p><p>The NPC faction team used the club's entrance bar, the Headlamp Colonnade, as a base, with a back office run by the gnoll Hunger Hammy.{{cite|7|8}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], several of the dancers Carl had hired, including [[Splash Zone]], [[Gluteus Maxx]], and [[Doctor Bones]], went to the club for an audience with Hamed{{cite|8|55}} and stopped responding to messages.{{cite|8|59}} Like [[Damascus Steel]] and [[Anaconda]] before them, they appeared to have joined him.{{cite|8|85}}</p><p>The club's new Wheel of Fortune croupier, Mitch Fiorelli, was an enforcer for an unnamed party.{{cite|8|85}} He was in fact a level-120 adolescent Shadow Mimic who had eaten the real Mitch and taken his place, sent to undermine Hamed, and much of the top-level casino's furniture, machines, and patrons were mimics waiting in ambush. When Carl's group of crawlers revealed the trap, the mimics attacked and were killed, and Donut killed Fiorelli after he admitted that the mimics had planned to capture crawlers to gain control of the [[Pineapple Cabaret (Location)|Pineapple Cabaret]].{{cite|8|86}}</p>}}
+
+==Story==
+[[Carl]] and [[Donut]] became members on the [[First Floor]]. They blew up a goblin workshop to kill its neighborhood boss, and the blast also killed the goblin infants and other non-combatants inside.{{cite|1|18}} The resulting [[You Monster! Achievement|You Monster!]] and [[War Criminal Achievement|War Criminal]] achievements each awarded them an [[Asshole's Box]], and one of these boxes branded each of them with a [[Desperado Pass Tattoo|Desperado Pass]]: Donut's over her right shoulder blade and Carl's on his neck.{{cite|1|19}} On the [[Second Floor]], another Asshole's Box gave Carl three drink tickets redeemable at the club.{{cite|1|30}}
+
+On the [[Third Floor]], [[Mordecai]] forbade the pair from visiting without an escort.{{cite|2|14}} On their first visit, Mordecai traded three bottles of [[Rev-Up Toilet-Grade Moonshine|Rev-Up moonshine]] to [[Quint]] for a pharmaceutical starter kit and an anti-alcohol potion,{{cite|2|15}} and the pair visited the [[Silk Road]], where Carl discussed explosives with the hobgoblin merchant [[Pustule]].{{cite|2|16}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Carl and Donut visited without Mordecai to meet [[Imani]] and [[Elle McGibbons]], hiring the level-35 cretins [[Bomo]] and [[Sledge|The Sledge]] as private security.{{cite|3|8}} The club became a regular stop, where Donut trained in the Dodge guild and Carl built an information network by swapping chat details with other crawlers.{{cite|3|14}} After the battle with [[Hekla]], [[Katia Grim]] obtained her own pass from a loot box.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], the team added a third cretin bodyguard, [[Very Sullen]].{{cite|4|8}} After the death of Administrator [[Loita]], Carl and Donut were teleported into [[Orren]]'s office in the club for questioning.{{cite|4|19}}</p><p>The club became the hub of Carl's plan to rescue crawlers trapped in sealed bubbles. Each qualifying group needed a member with club access, who received the gate pieces inside their own bubble's club, opened a portal to [[Hump Town]], and then returned the pieces through the club for the next group.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>At the start of the [[Sixth Floor]], Carl and his attorney, [[Quasar]], secured four of the club's cretin bouncers as bodyguards for floors six through eight: Bomo and The Sledge for Carl and Donut, Very Sullen for Katia, and [[Clay-ton]] for [[Chris Andrews|Chris]].{{cite|5|3}}</p><p>On a later visit, [[Clarabelle]] told Carl and Donut about the secret stairwell. On the level below, Carl killed a hunter in the men's room, and [[Astrid]] stopped him by boiling his blood.{{cite|5|58}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>To complete Katia's sealed box, she and Carl took a [[Guild of Suffering]] job from the [[Hamed|Night Wyrm]]: kill Astrid.{{cite|6|19}} Carl entered the guild through a back cubicle in the [[Penis Parade]],{{cite|6|23}} and Katia gave [[Samantha]] a stick-and-poke tattoo of the club's logo{{cite|6|57}} to get her inside.{{cite|6|31}}</p><p>After Astrid's death, [[Damascus Steel]] revealed that Astrid and Hamed were his and [[Anaconda]]'s parents. At his urging, Carl hired the Penis Parade crew through [[Rosemarie]] on a two-floor Meat Shields contract.{{cite|6|34}}</p>}}
+
+{{Spoiler|book=7|spoiler=After the death of King Rust,{{cite|7|34}} Carl was summoned to Orren's old office in the club.{{cite|7|35}}}}
+
+{{Spoiler|book=8|spoiler=On the tenth floor, Carl planned to send several allies to safety through the club's casino,{{cite|8|38}} using the Wheel of Fortune's "Nothing" portal to deposit them in a holding area that [[Herot]] could reach from the [[Pineapple Cabaret (Location)|Pineapple Cabaret]].{{cite|8|79}} Transformed into a dachshund, Carl led about thirty crawlers in through the Hairpin entrance bar.{{cite|8|84}} Inside, Clay-ton, now the house band's bassist, persuaded the guards to let them pass, and Chris and [[Britney]] went through the portal before the mimic ambush.{{cite|8|85}}}}
+
+==Employees==
+{| class="sortable mw-collapsible mw-collapsed fandom-table"
+|+Employees of the Desperado Club (contains spoilers through Book 8)
+!Name
+!Role
+|-
+|[[Clarabelle]]
+|Front Door Bouncer
+|-
+|[[Astrid]]
+|Assistant Manager
+|-
+|[[Orren]]
+|Manager
+|-
+|[[Hamed]]
+|Manager
+|-
+|[[Sledge]]
+|Private Security
+|-
+|[[Bomo]]
+|Private Security
+|-
+|[[Clay-ton]]
+|Private Security; later bassist in the house band
+|-
+|[[Very Sullen]]
+|Private Security
+|-
+|[[Walter]]
+|Bouncer, Larracos Level
+|-
+|Klonder
+|Guard
+|-
+|Igor
+|Casino Guard
+|-
+|[[Quint]]
+|Pharmacist
+|-
+|[[Charles]]
+|Bartender, Badger Bar
+|-
+|[[Tito]]
+|Wheel of Fortune Croupier
+|-
+|Mitch Fiorelli
+|Wheel of Fortune Croupier
+|-
+|[[Rosemarie]]
+|Meat Shields Manager, Top Level
+|-
+|Hunger Hammy
+|Manager, Headlamp Colonnade Entrance Bar
+|-
+|[[Rosetta Thagra|Rosetta]]
+|Mercenary Merchant (former)
+|-
+|[[Pustule]]
+|Explosives Merchant at Silk Road
+|-
+|[[Anaconda]]
+|Stripper at Penis Parade
+|-
+|[[Damascus Steel]]
+|Stripper at Penis Parade
+|-
+|[[Dong Quixote]]
+|Stripper at Penis Parade
+|-
+|[[Gluteus Maxx]]
+|Stripper at Penis Parade
+|-
+|[[Splash Zone]]
+|Stripper at Penis Parade
+|-
+|[[Author Steve Rowland]]
+|Stripper at Penis Parade
+|-
+|[[Doctor Bones]]
+|DJ at Penis Parade
+|-
+|[[Bucket Boy]]
+|Tip Collector at Penis Parade
+|-
+|[[Darla No-Dentures]]
+|Stripper at Bitches
+|-
+|[[Patty Pump-It-Up]]
+|Stripper at Bitches
+|-
+|[[Tuesday Two For One|Tuesday Two-For-One]]
+|Stripper at Bitches
+|-
+|[[Snail Trail]]
+|Stripper at Bitches
+|-
+|[[Grandma Sticky]]
+|Stripper at Bitches
+|}
+
+==Trivia==
+*The "drink tickets" awarded from loot boxes place quotation marks around the word "drink."{{cite|1|30}}
+*[[Mordecai]] held a Desperado Pass early in his own crawl, and the staff know him well.{{cite|2|15}}
+
+{{Spoiler|book=5|spoiler=<ul><li>The club was designed by [[Hurk]], a fish-man regular of the CrawlCon panel circuit.{{cite|5|31}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>Several seasons earlier, the Pony Boy Guild was attached to the club. When a fight between two crawlers spilled into the [[Penis Parade]], a stray spell split the dancer Corcunda in two; with the guild's help, both halves went on working at the club as Corky and Porky.{{cite|8|24}}</li></ul>}}
+
+==Gallery==
+<gallery>
+Desperado club.webp|Official Logo of the Desperado Club
+Desperado Club Logo.jpg|Art by u/Remarkable-Oil-9407, Reddit
+Desperado drinks.png|Art by u/Mashermello
+Shirley Temple Art by sealestial-k.webp|Art by @sealestial-k, Tumblr
+</gallery>
+
+==References==
+<references />
+
+[[Category:Desperado Club]]
+[[Category:Groups]]
+[[Category:Dungeon Organizations]]
+[[Category:Locations]]
+[[Category:Dungeon Locations]]
+[[Category:Floor 3]]

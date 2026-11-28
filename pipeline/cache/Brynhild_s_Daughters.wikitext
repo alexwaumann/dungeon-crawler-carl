@@ -1,0 +1,74 @@
+{{Group
+|name=
+|image1=Brynhild's Daughters by Andrew Mar.webp
+|caption-image1=Art by @andrewmar.bsky.social, Bluesky
+|aliases=The Daughters, Hekla's team
+|part_of=
+|type=[[Party]]
+|industry=
+|base_location=
+|first=Book 1, Chapter 39
+|status=Disbanded
+|head=* [[Hekla]] (founder)
+* [[Eva Sigrid]] (successor)
+|members=
+|former_members=* [[Hekla]]
+* [[Eva Sigrid]]
+* [[Silfa]]
+* [[Katia Grim]]
+* [[Sadie]]
+|sponsored_crawlers=
+}}
+
+{{Quote|Hekla is so cool. She's like Xena Warrior Princess, but better.|[[Donut]]{{cite|2|21}}}}
+'''Brynhild's Daughters''' is an all-female [[party]] of [[Crawler|crawlers]] founded and led by [[Hekla]] and themed after Norse shieldmaiden imagery.{{cite|1|39}} The party operated separately from the [[Royal Court of Princess Donut]].{{cite|2|19}}
+
+==Description==
+The party formed around [[Hekla]] and her [[Enchanted Repeating Crossbow of the Scavenger Mother of Mothers|enchanted repeating crossbow]], a weapon the [[System AI]] curated her loot to complement, outfitting her in Nordic shieldmaiden gear.{{cite|1|39}} It grew from a handful of women on the [[First Floor]]{{cite|1|31}} into a large standing group of female [[Crawler|crawlers]] drawn together by Hekla personally rather than by any shared origin.{{cite|1|39}}
+
+{{Spoiler|book=3|spoiler=<p>By the [[Fourth Floor]] the party numbered roughly thirty, and membership was not restricted to humans. The roster included [[Katia Grim]], a Doppelganger Monster Truck Driver{{cite|2|21}}; [[Eva Sigrid]], a half-nagini half-orc Nimblefoot Enforcer{{cite|3|21}}; and [[Silfa]], a Wisteria Fairy Holistic Healer{{cite|3|22}} who fought alongside her own two daughters, both mages.{{cite|3|24}} According to Katia Grim, the all-female roster was a matter of practice rather than policy.{{cite|3|18}}</p>
+<p>Hekla commanded directly, with Eva Sigrid serving as her lieutenant and enforcer. Hekla had reached level 33 while the rest of the team averaged around level 25, a gap [[Carl]] attributed to the diminishing experience returns of sharing kills across so large a group.{{cite|3|21}} The team was built around Hekla's ranged output and leaned heavily toward healers and mages with no dedicated tank, an arrangement Carl judged effective on the early floors but unsustainable deeper in the [[Dungeon]]; her crossbow gains 25 percent damage and firing speed for every female in the wielder's party, up to thirty.{{cite|3|25}} The party maintained two combined personal spaces but lacked the third it would have needed to whitelist visitors.{{cite|3|21}}</p>}}
+
+==History==
+[[Hekla]] appeared on the recap episodes alone during the first days of the crawl, fighting with an enchanted crossbow that shot firebolts.{{cite|1|20}} In the closing hours of the [[First Floor]] she teamed up with three other women, and the four of them killed a yeti [[Boss|Borough Boss]] before descending.{{cite|1|31}} The party was named on air on the [[Second Floor]], by which point it had grown into an ever-expanding crowd of female warriors; the name was chosen by the party itself rather than assigned by the [[System AI]] or the showrunners.{{cite|1|39}}
+
+On the [[Third Floor]] the Daughters were scattered on arrival, because their members had different game guides and so emerged from character selection at different points across the Over City.{{cite|2|7}} Hekla regrouped most of the party over the following days and arranged for the members she could not recover to be looked after by other crawlers;{{cite|2|19}} [[Katia Grim]] joined the [[Royal Court of Princess Donut]] for shared experience in the meantime.{{cite|2|21}} Hekla closed the floor second on the leaderboard at level 28, carrying a bounty of 500,000 gold.{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<p>Several core members knew each other before the collapse. Hekla worked as a psychiatrist in Reykjavik and counted [[Eva Sigrid]], an economics professor, among her patients; Katia Grim, an art teacher,{{cite|2|21}} ate lunch with Eva Sigrid at their university.{{cite|3|21}} Katia Grim entered the [[Dungeon]] with Eva Sigrid, and the two joined the Daughters together.{{cite|3|18}}</p>}}
+
+==Story==
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>The Daughters escaped the [[Fourth Floor|Iron Tangle]] trainyards through the employee portal at substation H, after [[Sadie]] cast Glass Prison on the [[Kravyad]] anchoring it, and reached station 60. They had found an idle Vermillion Line subway train nearby, and [[Hekla]] shot its engineer and took both the train and its route map.{{cite|3|21}} [[Katia Grim]] then whitelisted the party into the [[Royal Palace of Princess Donut]] through her attached personal space, and Hekla asked the [[Royal Court of Princess Donut|Royal Court]] to assist in the [[Vermillion Line Rescue]] of more than 1000 crawlers at station 101.{{cite|3|21}}</p>
+<p>During the run, Hekla shot Katia Grim twice with Dirty Little Phased Bolts,{{cite|3|22}} invisible ammunition that drains a victim's health while hiding the entry wound and denying the shooter a player-killer mark,{{cite|3|23}} and [[Eva Sigrid]] ordered [[Silfa]] to stop healing her.{{cite|3|24}} Eva Sigrid later said the goal had been to provoke [[Carl]]'s temper rather than to kill Katia Grim outright;{{cite|3|23}} Carl concluded that the plan was for him to kill Silfa in a rage, giving the Daughters cause to kill him and leaving [[Donut]] and her manager with nowhere to go but their party.{{cite|3|24}}</p>
+<p>The plan collapsed when Donut spotted the bolts and Carl pulled them free.{{cite|3|22}} In the argument that followed, Katia Grim used her Rush ability on Eva Sigrid, missed, and instead killed Hekla against the interior wall of the engine car, becoming the first crawler of the season to kill a member of the top ten and claim a bounty.{{cite|3|23}} Eva Sigrid became the new leader, and members began leaving rather than follow her; Silfa told Carl the group had no equipment, no personal space and no sponsor support left,{{cite|3|24}} and by the time the train reached station 75 the party was effectively disbanded.{{cite|3|25}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Katia Grim set out to gather the surviving Daughters into a protected party of her own before Eva Sigrid could reassemble them. She was too late for Silfa, who rejoined Eva Sigrid along with her two daughters; all three were killed.{{cite|4|33}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Eva Sigrid's reconstituted team was largely wiped out by the [[Odious Creepers]] on the [[Sixth Floor|Hunting Grounds]],{{cite|5|51}} and no former Daughters remained with her by the end of the floor.{{cite|5|52}}</p>}}
+
+==Pop Culture==
+[[Hekla]] and her crossbow were recap-episode material from the second day of the crawl,{{cite|1|20}} and the Daughters became a broadcast favorite from the moment the party was named on air, in a segment that included a short history of Hekla's home country of Iceland.{{cite|1|39}} Hekla was the first crawler shown during the third-floor race and class selection special, emerging from the guild as an Amazonian Shieldmaiden,{{cite|2|7}} and she later sat as a panelist on [[Danger Zone with Ripper Wonton|Danger Zone]] alongside [[Carl]] and [[Donut]].{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>The recap episode following Hekla's death was given over entirely to a tribute special, covering her entry into the dungeon, her rise and the gathering of the Daughters. It cut [[Katia Grim]]'s killing blow as an act of rage rather than the accident it was.{{cite|3|25}}</p>}}
+
+==Trivia==
+{{Spoiler|book=3|spoiler=<ul><li>Most of the party, [[Hekla]] included, drew the same sponsor, described by [[Katia Grim]] as an interstellar ranch{{cite|3|12}} and by [[Silfa]] as a crab ranch. It never sent them anything, despite the party's ranking.{{cite|3|24}} [[Odette]] later acknowledged that the sponsorship of Hekla had been hers rather than her husband's.{{cite|3|Epilogue}}</li><li>The party's outreach associate was [[Loita]], a Bloom party member who attempted to claim [[Carl]], [[Donut]] and Katia Grim's account from [[Zev]] after Hekla's death, on the grounds that she had represented Katia Grim first.{{cite|3|25}}</li></ul>}}
+
+==Speculation==
+{{Spoiler|book=3|spoiler=<p>[[Carl]] concluded that the female-scaling enchantment on the [[Enchanted Repeating Crossbow of the Scavenger Mother of Mothers]] is the real reason [[Hekla]] surrounded herself with women, which would make the party's defining trait a weapon optimization rather than a philosophy.{{cite|3|25}}</p>
+<p>Carl also suspected that Hekla's plan called for sacrificing [[Eva Sigrid]] as well as [[Silfa]]; Silfa herself confirmed that her two mage daughters had been posted outside the engine car with orders to kill Carl first if anything went wrong.{{cite|3|24}}</p>}}
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Parties]]
+[[Category:Dungeon Organizations]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]

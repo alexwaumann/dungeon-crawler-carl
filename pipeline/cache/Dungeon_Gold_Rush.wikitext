@@ -1,0 +1,38 @@
+[[Category:Needs photo]]
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+ | title         = Dungeon Gold Rush
+ | image         = Dungeon Gold Rush.png
+ | type          = Consumable
+ | effects       = 20 possible outcomes
+ | source        = Platinum [[Lucky Bastard Box]]
+}}{{Quote | quote = “Yeah, don’t use this,” I said. “Not until we talk about it some. The last thing we need is you scratching off a symbol that’ll quadruple the next mob’s strength.”<ref name="1.39.336" />}}
+'''Dungeon Gold Rush''' is a lottery ticket given to [[Donut]] on the [[Second Floor]] for the [[Like a Moth to the Flame Achievement]] in a Platinum [[Lucky Bastard Box]].
+==AI Description==
+<blockquote>'''Dungeon Gold Rush!''' 
+<p>Scratch off one spot, and depending on the symbol revealed, your next attack against a mob will have varying effects! Guaranteed laughs! One hour cooldown between scratches.<ref name="1.39.336">{{ref|1|39}} (p. 336). Dandy House. Kindle Edition.</ref></p></blockquote>
+==Description==
+It has six scratch-off spots which may reveal any of about twenty (20) possible symbols correlating to such outcomes as 5,000 [[gold]] coin, double damage, mob splits in two, mob is invulnerable for 30 seconds, and more.{{cite|1|39}}
+
+Known Outcomes: (Most of the results are good) {{cite|1|39}}
+1) Mob drops 5,000 coins 
+2) Damage against Mob is doubled
+3) Mob splits in two
+4) Mob is invulnerable for 30 seconds
+
+[[Crawler]]s must wait one hour between scratching off spots, and will receive an error if they attempt to use the ticket inside [[Safe Rooms]].{{cite|1|39}}
+===Appearance===
+The card is a red and green cardboard scratch-off lottery ticket featuring a small graphic of a troll throwing gold coins into the air.  
+
+
+==Story==
+===Book 1===
+On the [[Second Floor]], [[Donut]] receives a single Dungeon Gold Rush ticket in a Platinum [[Lucky Bastard Box]] awarded for the [[Like a Moth to the Flame Achievement]] after fighting the [[Rage Elemental]].{{cite|1|39}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Utility Items]]

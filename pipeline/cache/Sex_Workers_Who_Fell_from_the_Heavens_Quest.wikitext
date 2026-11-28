@@ -1,0 +1,38 @@
+{{DISPLAYTITLE:The Sex Workers Who Fell from the Heavens}}
+{{Quest
+|title=The Sex Workers Who Fell from the Heavens
+|image=Sex Workers who fell from the heavens.jpg
+|imagecaption=Illustration by Erik Wilson, Official Art
+|floor= [[Third Floor]]
+|rewards=Silver [[Quest Box]]
+|type=
+|duration=
+|hosts=
+|participants=
+|previous=
+|next=
+}}{{Quote | quote = '''Pile of Dead Hookers.'''<br>
+'''Well, isn’t this awkward?''' <small>[[System AI]]</small> {{cite|2|14}}}}
+
+[[GumGum]] gives the '''{{PAGENAME}}''' [[quests|quest]] to [[Carl]] and [[Donut]] on the [[Third Floor]].
+
+==Quest==
+<blockquote>
+'''New Quest. The Sex Workers Who Fell from the Heavens.'''
+
+Prostitutes. Escorts. Street Walkers. Ladies of the Night.
+
+It doesn't matter how you describe them because these chicks are dead. Very dead. And every morning, several more of them appear scattered throughout the village. Nobody knows who they are or where they come from. Find out why.
+
+'''''Reward''''': You will receive a [[Quest Box|Silver Quest Box]].{{cite|2|14}}
+</blockquote>
+
+==Quest Status==
+Quest Complete.{{cite|2|24}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Quests]]
+[[Category:Floor 3]]

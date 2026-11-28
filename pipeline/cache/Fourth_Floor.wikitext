@@ -1,0 +1,267 @@
+{{SpoilH|3}}
+{{Dungeon Floor
+|title1=The Iron Tangle
+|image1=Welcome to the fourth floor by OutFold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|preceded_by=[[Third Floor]]
+|followed_by=[[Fifth Floor]]
+|theme=Trains
+|start_date=January 21
+|end_date=
+|duration=10 Days
+|exits=9,375
+|crawlers=389,441
+|crawler_levels=
+|mob_levels=
+|locations=
+*[[Trainyard]]
+*[[Abyss]] Station
+*Station 60
+|quests=
+*[[Levi is on the Menu Quest]]
+|npcs=
+*[[Limp Richard]] (general store, Station 83)
+*[[Wendita]] (saferoom attendant, Station 83)
+*[[Vernon]] (Yellow Line conductor)
+*[[Pierre]] (Yellow Line porter)
+*[[Fire Brandy]] (firewoman, Nightmare Express)
+*[[Widget]] (grease gremlin, Trainyard)
+*[[Madison]] (human resources, Trainyard)
+*[[Tizquick]] (Mango Line conductor)
+*[[Growler Gary]] (bartender, The Downward Dog)
+*[[Gore-Gore]] (Ochre Line engineer)
+|mobs=
+*[[Drek]]
+*[[Jikininki]]
+*[[Psycho Sticker]]
+*[[Cave Mudge Bonker]]
+*[[Shock Chomper]]
+*[[Pollyslog]]
+*[[Literal Fire Ants]]
+*[[Cornets]]
+*[[Zlurpies]]
+*[[Kravyad]]
+*[[Wall Monitor|Wall monitor lizards]]
+*[[Gross Atomizers]]
+*[[Razor Fox]]
+*[[Krakaren Crotch Dumplings]]
+*Skinned Mollies
+*Snakeheads
+*[[Festering Ghoul]]s
+*[[Wrath Ghouls]]
+*[[Blister Ghoul]]s
+*[[Babababoon]]s
+*[[Shambling Berserker]]s
+*Krakaren Juvenile Clonelings
+|bosses=
+*[[Krakaren Clone (Fourth Floor)]]
+*[[Pooka]]
+*[[Station Mimic]]
+*Festering Ghoul Amalgam
+}}
+{{Quote|They weren't kidding when they named this thing 'the Iron Tangle.' My head hurts already. I hate math.|[[Carl]]{{cite|3|4}}}}
+''See also: [[Untangling the Iron Tangle]]''
+
+The '''Fourth Floor''', known as the '''Iron Tangle''', is the fourth floor of the [[Dungeon|World Dungeon]].{{cite|3|1}} It is a vast subterranean network of interwoven subway and railway lines designed as a large-scale puzzle for [[Crawler|crawlers]].{{cite|3|Preface}}
+
+==Introductory Announcement==
+<blockquote>
+''Hello Crawlers. Welcome to the fourth floor!''
+
+''We are so very excited to introduce you to what is being hailed a genius feat of engineering. We call it the Iron Tangle. The trick is to find the stairwells. There are a lot of them out there, but where? Let's see how many of you figure it out.''
+
+''This is important. This is not a permanent change, but it is a new rule for this level only. You may not go down early this level. The stairwells will open six hours prior to collapse, and that's it. Again, you may not go down early this floor. Now have fun out there. These train things are so nifty. We never had anything like it on our world.''
+
+''Patron bidding is active, and we are very happy with the results so far. You will get a notification when your bidding has concluded. We'll have more info on that later.''
+
+''You will notice that the leaderboard has finally populated. Congratulations to everybody on the list. As you can see, each member of the top 10 has a bounty after their names. That means hunting season is open! Isn't that exciting? If you kill one, you will receive a loot box containing the reward. If you are on the leaderboard, don't worry, you get to join in on the fun, too. If you survive the floor, you will receive 10% of your own bounty upon floor collapse. That percentage goes up each floor.''
+
+''Finally, we'd like to address the especially high mortality rate of the third floor. This occurred due to a high instance of group quests gone bad. While the number of crawlers are still in the acceptable range, we are all concerned about early extinction. That does not mean we will be letting up. So quit sucking. It's as simple as that.''
+
+''Now get out there, ride the rails, and kill, kill, kill!''{{cite|3|3}}</blockquote>
+
+==Description==
+[[File:Fourth Floor Mobs by OutFold.jpg|thumb|Fourth Floor Mobs, Art by u/OutFold, Reddit]]
+The Iron Tangle is a network of thousands of interconnected train tubes, platforms, and transit stations.{{cite|3|1}} It is served by colored train lines, such as the Red, Yellow, and Ochre Lines,{{cite|3|2}} and by special named trains such as the [[Nightmare Express]].{{cite|3|4}} Colored-line trains run one way, ascending the line and never returning.{{cite|3|2}} Named trains run in loops and are the only trains that carry crawlers back down to lower-numbered stations.{{cite|3|14}}
+
+Transfer stations hold [[Safe Rooms|safe rooms]] and let crawlers switch lines in search of the floor's [[stairwells]].{{cite|3|2}} When a colored-line train reaches the end of its line, only its engine car passes through a portal back to the depot;{{cite|3|11}} the remaining cars are dumped into the [[Abyss]], a burning pit at the center of the network.{{cite|3|15}}
+
+The track layout is a three-dimensional maze. [[Train yard|Trainyard]]s sit at regular intervals along the outer edges, while the colored lines loop around, over, and under one another toward the Abyss.{{cite|3|25}} Each line is a tube, or "noodle," with track running along its outside.{{cite|3|30}} The hollow interiors of these tubes serve as emergency escape tunnels,{{cite|3|31}} where "down" is always toward the nearest interior wall.{{cite|3|32}} Seen from above, the named lines trace the logo of the [[Syndicate]], and the system as a whole is a simplified map of the galaxy, with the Abyss as the galactic center and the tracks representing the original wormhole paths.{{cite|3|30}}
+
+The trains are run by NPC employees, including dwarven conductors, Grapple porters,{{cite|3|5}} and ManTauR engineers,{{cite|3|11}} who black out at the end of every run and reawaken at the trainyard to start over.{{cite|3|5}} Many believe they have families waiting at the employee dormitories of Station 60, but neither the families nor the dormitories exist.{{cite|3|18}}
+
+{{Spoiler|book=4|spoiler=<p>Unlike the NPCs of earlier floors, the Iron Tangle's employees were fully brainwashed and did not know they were inside a dungeon. Because their world was so obviously artificial, the illusion broke easily, which allowed the [[Royal Court of Princess Donut|Royal Court]] to recruit a few of them.{{cite|4|10}}</p>}}
+
+[[Mordecai]] had warned that from the fourth floor onward, stairwells would no longer spawn at random but would be reachable only through [[Quest|quests]] or by defeating [[Boss|bosses]].{{cite|1|4}}{{cite|1|21}} On the Iron Tangle, every stairwell station was occupied by ghouls, monsters, or bosses.{{cite|3|22}}{{cite|3|28}}
+
+==Layout==
+[[File:The iron tangle map.png|alt=The Iron Tangle line map|frameless|500x500px|right]]
+Travel time between stations varies from a minute or two to twenty minutes or more, and a full colored-line run from station 11 to station 435 takes three days.{{cite|3|5}} Early stations are close together, while later ones can be very far apart.{{cite|3|12}}
+[[File:Floor 4 map by Burnt Out Hippo.webp|thumb|''Map by u/Burnt_Out_Hippo, Reddit'']]
+
+<blockquote>"stations 11 through 72 were each about a city block or two apart from one another. We could walk that distance unhindered in a few hours. That was good to know. By comparison, stations 300 and 301 looked to be about 40 or 50 miles apart."{{cite|3|12}}</blockquote>
+
+===Station Numbering===
+*'''[[Trainyard]]''' at station 10.{{cite|3|5}}
+*'''[[Stairwells]]''' at stations 12, 24, 36, 48, and 72 on any colored line.{{cite|3|2}}
+*'''[[Safe Rooms|Saferooms]]''' at transfer stations,{{cite|3|2}} all of which are prime-numbered.{{cite|3|9}} Transfer stations also host vendors such as [[Limp Richard]].{{cite|3|2}}
+*'''Exit-only caverns''' every five stations, where monsters receive [[Rev-Up Vitamin Shots]].{{cite|3|12}}
+*'''[[Desperado Club]]''' entrances at transfer stations ending in 1.{{cite|3|6}}
+*'''[[Club Vanquisher]]''' at transfer stations ending in 9.{{cite|3|6}}
+*'''Station 60''', the supposed employee dormitories.{{cite|3|18}}
+*'''Terminus Station''' at 433, the last transit station,{{cite|3|16}} home to a [[Station Mimic]].{{cite|3|17}}
+*'''Out of service''' at 434.{{cite|3|5}}
+*'''End of the Line''' at 435,{{cite|3|5}} where employees depart through a portal back to the depot.{{cite|3|11}}
+*'''[[Abyss|Abyss Station]]''' at 436, reachable only by certain named trains.{{cite|3|4}}{{cite|3|15}}
+
+===Colored Lines===
+[[File:Iron tangle.png|thumb]]
+Colored-line trains are ordinary subway cars; the first car the Royal Court rode was identified as a Moscow Metro car.{{cite|3|1}} Each line has hundreds of trains on its track at any given moment.{{cite|3|5}} The first car belongs to the engineer, the fifth is the employee break room, and the tenth is the porters' car, which doubles as the line's reward room. There, each crawler may claim one prize per line by choosing a numbered suitcase, some of which are traps.{{cite|3|5}} The fifteenth car holds [[Jikininki]] janitor ghouls.{{cite|3|1}}
+
+Each run resets the train to its starting state. Monsters leave the train every five stops and will break into cars 10 and 15, but not car 5.{{cite|3|5}} The showrunners also use [[Control Sigil]]s to stop specific types of mobs from passing certain points.{{cite|3|6}} Engineers stay locked in their cabs.{{cite|3|11}} Engineer keys are line-specific, with Red, Yellow, and Ochre Line keys all appearing,{{cite|3|1}}{{cite|3|4}}{{cite|3|12}} while a Steam Engineer's Key grants access to all 400 steam-type trains.{{cite|3|14}}
+
+Known colored lines: Red, Orange, Yellow, Indigo, Emerald, Azure, Purple, Brown, Mauve, Green, Tangerine, Plum, Winter Sky, Ochre, [https://en.wikipedia.org/wiki/Fulvous Fulvous], Camel, Cobalt, Puce, Vermillion, Mango, Amaranth, Pink, [https://en.wikipedia.org/wiki/Sinopia Sinopia], [https://encycolorpedia.com/e3f988 Mindaro], [https://en.wikipedia.org/wiki/Grullo Grullo], and [https://encycolorpedia.com/39a78e Zomp].
+
+===Named Trains===
+*''[[Nightmare Express]]'': A black steam locomotive running a figure eight every hour and a half, with five stops that include Abyss Station 436.{{cite|3|4}}{{cite|3|5}} It pulls about forty cars, fourteen of them holding giant monsters, and its boiler is stoked by the lesser demon [[Fire Brandy]].{{cite|3|14}}
+*''[[Dismemberment Limited]]'': A two-car maglev monorail with a 48-minute loop. Its engineer, [[Levi the 7th]], is the subject of the [[Levi is on the Menu Quest]].{{cite|3|12}}
+*''Eviscerator'': Its stops include Cobalt Station 271.{{cite|3|15}}
+*''Misery'': Its stops include a station 317.{{cite|3|3}}
+*''Escape Velocity'': Loops back to the low-numbered stairwell stations.{{cite|3|17}}{{cite|3|18}}
+*''Homeward Bound'': An employee-only train{{cite|3|17}} meant to serve Station 60, which probably never ran.{{cite|3|18}}
+
+==Locations==
+*'''The [[Abyss]] (Station 436):''' A flaming pit at least a mile across, ringed with iron catwalks and lined with portals. Colored-line trains emerge from these portals and fall into the pit, forming a mountain of burning wreckage.{{cite|3|15}} Wall monitors haunt the walls of the pit.{{cite|3|27}}
+*'''[[Trainyard]]s:''' Yards spaced at regular intervals along the outer edges of the network,{{cite|3|25}} where engine cars are parked and serviced.{{cite|3|17}}
+*'''Employee Lines and Substation E:''' Off-the-books tracks and stations used only by NPC employees, usually free of mobs.{{cite|3|17}}
+*'''Station 60:''' Supposedly a sprawling station of employee dormitories and businesses; in reality, a single decrepit platform.{{cite|3|18}}
+*'''Interdiction Station:''' A cavern housing the hobgoblin crash interdiction teams and their gnoll security escorts,{{cite|3|26}} with an armory, a repair shop, a saferoom, and [[Growler Gary]]'s bar, The Downward Dog.{{cite|3|25}}
+
+==Mechanics==
+*'''Stairwell Count:''' 18,750 [[Stairwells|stairwells]] lead down to the fourth floor,{{cite|1|1}} and 9,375 lead from it to the [[Fifth Floor]].{{cite|1|1}}{{cite|3|1}}
+*'''Restricted Descent:''' Crawlers may not leave the floor early; the stairwells open only six hours before the level collapses.{{cite|3|3}} Because every crawler arrives past station 80{{cite|3|15}} and the colored lines only run upward,{{cite|3|2}} reaching a stairwell requires finding a way back down the line.{{cite|3|15}}
+*'''Stairwell Guardians:''' Each stairwell station holds its own threat: [[Jikininki]] at station 12, [[Wrath Ghouls]] at station 36, a province boss at station 48, and [[Blister Ghoul]]s at station 72,{{cite|3|22}} with Krakaren Juvenile Clonelings later holding station 24.{{cite|3|28}}{{cite|3|31}} The ghouls at stations 12 and 72 are produced by soul crystal-powered generators.{{cite|3|22}}
+*'''Ghoul Amalgams:''' When too many [[Festering Ghoul]]s gather, they merge into a single province boss; the first appeared at station 48.{{cite|3|22}} Wrath ghouls form a similar boss if allowed to congregate.{{cite|3|28}}
+*'''Monster Pathing:''' Every five stops, mobs disembark and collect race-specific drug vials from [[Pooka]]s, goblin-like Neighborhood Bosses, then take a one-way portal back to their starting stations. Mobs that miss their fix change physically, so interrupting the trains sets off a chain reaction along the line.{{cite|3|12}}
+*'''Souvenir Hats:''' The [[Train Conductor's Souvenir Hat]] every crawler receives on arrival lets the wearer pass through the employee portals at the end of the line{{cite|3|15}} and the portals inside the Abyss to reach a trainyard.{{cite|3|25}}
+*'''Momentum:''' Momentum-based crawlers have an advantage on the moving trains.{{cite|3|1}}
+
+===Systems Introduced on This Floor===
+*'''[[Personal Space]]s:''' Inter-dimensional bases that can be bought and upgraded in safe rooms starting on this floor, and that party members can link together.{{cite|3|2}}{{cite|3|3}} Because crafting tables are placed inside personal spaces, crawlers cannot use them before this floor.{{cite|1|30}}{{cite|1|44}}
+*'''Patron Auctions:''' One [[Sponsors|patron]] slot is auctioned at the start of each of the fourth, fifth, and sixth floors.{{cite|1|31}} Bidding on each crawler opens the moment they arrive.{{cite|3|1}}{{cite|3|3}}
+*'''Leaderboard Bounties:''' Killing a top-10 crawler on the [[Leaderboard|leaderboard]] awards a loot box containing their bounty, and leaderboard crawlers who survive the floor receive 10% of their own bounty.{{cite|3|3}}
+*'''System Protection:''' Dungeon employees, tourists, and select NPCs are covered by a system-based protection package. They can still be wounded and die, but death removes them from the game and transfers their body out of the dungeon. Crawlers are not covered.{{cite|2|16}}
+*'''Gods:''' Gods do not appear until the fourth floor.{{cite|2|3}} An involuntarily summoned deity lasts as many seconds as the vessel's level plus the god's own level.{{cite|3|32}}
+
+{{Spoiler|book=4|spoiler=<ul><li>'''Psionic Classes:''' Crawlers with psionic skills excelled on the fourth floor.{{cite|4|7}}</li></ul>}}
+
+==Events & Quests==
+*[[Levi is on the Menu Quest]]
+*[[Vermillion Line Rescue]]
+*[[End of the Line Rescue]]
+*[[Stairwell Fight on the Fourth Floor]]
+*'''Self-Destruct:''' With one day left, management announces that the system has broken down, blames the [[Krakaren]], and initiates a self-destruct sequence.{{cite|3|31}}
+
+==Story==
+[[Carl]], [[Donut]], [[Mongo]], and [[Katia Grim|Katia]] arrive in the last car of a moving Red Line train.{{cite|3|1}} They spend their early days grinding through the trains, setting up their [[Personal Space|personal space]], and mapping the rail lines.{{cite|3|2}}{{cite|3|3}} Carl manufactures his first derailment by crashing an Ochre Line train.{{cite|3|10}}{{cite|3|11}}
+
+Carl later hijacks the [[Nightmare Express]]{{cite|3|14}} and rides it to station 436, discovering the [[Abyss]].{{cite|3|15}} There he realizes the souvenir hats can carry crawlers through the end-of-line portals and shares the discovery with every crawler on his chat list.{{cite|3|15}} As the trains stop running and ghouls overrun the system, hundreds of crawlers are stranded at the end of the line.{{cite|3|20}}{{cite|3|25}} Using repair carts fitted with portal scoops,{{cite|3|26}}{{cite|3|27}} the [[Royal Court of Princess Donut|Royal Court]] rescues just over 1,400 of them.{{cite|3|28}}
+
+By mapping the lines, Katia and [[Mordecai]] determine that the floor's layout is a scaled-down map of the galaxy.{{cite|3|30}} With one day left, the system initiates a self-destruct sequence, sending everyone through the emergency escape tunnels toward the stairwells.{{cite|3|31}}
+
+In the floor's final battle, Carl summons the god [[Grull]] and uses a portal cart to send him into Trainyard E, where Grull kills the [[Station Mimic]].{{cite|3|33}} [[Fire Brandy]] then drives the bomb-laden Nightmare Express into the Abyss, triggering explosions that overload the ghoul generators, and the crawlers holding station 36 descend to the [[Fifth Floor]].{{cite|3|34}}
+
+{{Spoiler|book=4|spoiler=<p>The explosion killed every wall monitor in the Abyss{{cite|4|2}} and detonated the soul crystals across the Tangle, opening the floor so crawlers could escape.{{cite|4|4}}</p><p>Tens of thousands of crawlers died in the floor's final hours alone.{{cite|4|1}} Of the 389,441 crawlers who arrived on the fourth floor,{{cite|3|1}} just over 178,000 reached the fifth.{{cite|4|1}}</p>}}
+
+==Achievements==
+The [[They like me! They really like me! Achievement|They Like Me! They Really Like Me! Achievement]] and the [[Cuck Aquaman Achievement]] were opened at the start of this floor but awarded for actions on the [[Third Floor]], so they are listed there.{{cite|3|2}}
+
+{|class="mw-collapsible fandom-table" style="width:100%"
+|+'''Achievements for the Fourth Floor'''
+!Achievement
+!For
+!Reward
+|-
+|[[I'm on a train Achievement]]
+|Being on a train
+|[[Train Conductor's Souvenir Hat]]
+|-
+|[[Welcome to the Neighborhood! Achievement]]
+|Bought a [[Personal Space]]
+|You own a home now
+|-
+|[[Well-Rested! Achievement]]
+|Used a well rest bed
+|Receive [[Good Rest Buff]] bonus when using the bed
+|-
+|[[Martha Stewart Achievement]]
+|Used a [[Crafting]] table for the first time
+|Bronze [[Crafter's Box]]
+|-
+|[[Locomotive Breath Achievement]]
+|Derailed a train
+|Gold [[Engineering Box]]
+|-
+|[[Kept A Rollin' Achievement]]
+|Driving a Train
+|You get to drive a train
+|-
+|[[Three Cheers for Slaughter Achievement]]
+|Killed three boss monsters with same attack
+|Platinum [[Big Daddy Box]]
+|-
+|[[Mentally Unstable Clothing Hoarder Achievement]]
+|Have over 500 of same piece of clothing
+|We don't reward weird behavior
+|-
+|}
+
+The following achievements were awarded for actions on the fourth floor but opened in ''[[The Gate of the Feral Gods (Book)|Gate of the Feral Gods]]''.{{cite|4|2}}
+
+{|class="mw-collapsible mw-collapsed fandom-table" style="width:100%"
+|+'''Achievements'''
+!Achievement
+!For
+!Reward
+|-
+|[[Let There Be Chaos Achievement]]
+|Summoning a [[God]]
+|None
+|-
+|[[Divine Epiphany Achievement]]
+|Seen a deity
+|Option to worship [[Grull]]
+|-
+|[[Indomitable Achievement]]
+|Been physically attacked by a god
+|Legendary [[Deity's Box]]
+|-
+|[[Smushed for Daddy Achievement]]
+|Been stepped on by Grull
+|Platinum [[Spicy Box]]
+|-
+|[[Hail Mary Achievement]]
+|Initiated attack that caused 100 casualties 100 km away
+|Gold [[Sniper's Box]]
+|-
+|[[Extinction Event Achievement]]
+|Killed every [[Wall Monitor]] on the floor
+|Platinum [[Asshole's Box]]
+|-
+|}
+
+==Trivia==
+*The Iron Tangle is a political cartoon by the [[Borant Corporation]] that depicts the [[Krakaren]] and the [[Plenty]] as drug dealers addicting the galaxy to the Plenty's proprietary tunneling-communication technology.{{cite|3|30}}
+*The six [[Station Mimic]]s{{cite|3|17}} represent an early [[Syndicate]] story about the H'lene system, which set up six trap waystations near the galactic center to rob and eat travelers.{{cite|3|30}}
+*The ''Escape Velocity'' line is named after the ship that discovered the wormhole to the system where the events leading to the Syndicate's founding took place.{{cite|3|30}}
+*The stairwell door leading down from the third floor reads: "Entrance to the fourth floor. This is where the real fun begins. Mind the gap."{{cite|2|25}}
+*In the previous Borant season, the fourth floor took place inside a living creature, with crawlers moving through its intestines. It was poorly received by viewers.{{cite|2|14}}
+
+{{Spoiler|book=8|spoiler=<ul><li>A mysterious broadcast that took over nearly every screen opened with a scrolling view resembling a map of the Iron Tangle, which Rosetta identified as a visual representation of a tunnel node.{{cite|8|89}}</li></ul>}}
+
+==References==
+<references />
+
+[[Category:Dungeon Floors]]
+[[Category:Floor 4|Fourth Floor]]
+{{DEFAULTSORT:Dungeon Floor 04}}

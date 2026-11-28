@@ -1,0 +1,48 @@
+{{Quote | quote = “Using the chat is quite enjoyable to me. Now I understand why Miss Beatrice was always on her phone. I wish it was connected to the internet. I think I'd have a lot of fun on the internet.”<ref>{{ref|1|15}} (p. 123). Dandy House. Kindle Edition.</ref>}} 
+The '''Chat''' allows [[crawlers]] to interact with other crawlers, [[NPCs]], and [[Borant Corporation]] outreach associates while inside the [[Dungeon]] and its [[System AI]]-controlled [[Enhancement Zones]]. After completing the [[tutorial]], crawlers may access the chat using the "Messaging Menu" or [[Party#Party Menu|Party Menu]] in their [[Heads-Up Display (HUD)|interface]].  
+
+:<small>See Also: [[Crawler | Crawler Mechanics]] • [[Party|Party Mechanics]] • [[Heads-Up Display (HUD)]]</small>
+
+==Messaging Menu==
+Although the '''Messaging Menu''' is not shown during the [[tutorial]] (which introduces group chat as a feature exclusive to the [[Party#Party Menu|Party Menu]]), it appears to be the only chat interface used on later floors.{{cite|3|8}}  
+
+==Chat Mechanics==
+When a crawler first begins to use the party chat, a virtual keyboard materializes in front of them; however, most crawlers soon learn that they can simply focus on the chat window and think the words they want to send.{{cite|1|15}}{{cite|1|20}} Receiving a message feels like a "haptic buzz" in the brain.{{cite|1|15}}
+
+When the Dungeon opens, viewers cannot see private chats between crawlers; however, [[Borant Corporation]] and the [[System AI]] can.{{cite|1|40}}
+
+===Chats with Admins===
+After crawlers are entered into the [[Borant Corporation#Communications Department|Crawler Assisted Outreach Program]] and assigned a PR agent, the PR agent can create a special chat in the Messaging Menu.{{cite|1|36}} 
+
+The admin has the ability to close the chat at any time, which causes the chat to disappear from the crawler's log. The crawler cannot respond to or open a new chat with the admin until the admin re-opens the connection.{{cite|1|41}}  [[Zev]] never closes the chat, so [[Carl]] and [[Donut]] can message her at any time.
+
+===Chats with Crawlers===
+Crawlers may use the Chat function to initiate chats with fellow crawlers, regardless of whether or not they share a [[party]] or [[guild]]. With the exception of special circumstances (e.g. Quest Chats), crawlers who do not share a Party must physically shake hands or fist-bump before they can begin communicating by chat.{{cite|2|21}}  Once two crawlers have each other's contact information, they can add each other to group chats.
+
+====Deceased Crawlers====
+When a crawler is killed, any messages from that crawler are automatically moved to a folder in the top corner of the interface called '''Messages from deceased Crawlers.'''  Any unread or new messages are still visible, but a strike appears through the <s>Crawler's name</s>.{{cite|3|3}}  The message is followed by a System notification:
+<blockquote>'''''Note: This message is from a deceased crawler. When you close this message, the crawler will be removed from your message list.''''' <br/>'''''Hey, at least you’re still kickin’.'''<ref>{{ref|3|3}} (p. 56). Dandy House. Kindle Edition.</ref></blockquote>
+
+===Chats with NPCs===
+[[Manager Benefit|Managers]] have private protected chats with their crawlers which are not accessible to viewers.  
+
+Intelligent NPCs, including those currently employed in clubs such as the [[Desperado Club]], can also communicate by chat; however, crawlers may need to teach them how to use the Chat feature first.{{cite|3|20}}
+
+===God Messages===
+God messages have a faint golden glow, and are read in the [[gods|god's]] voice.{{cite|4|32}}  These messages vanish as soon as the crawler closes them, but can be copied and pasted into the scratchpad. Gods and god sponsors can send messages to crawlers who worship them or who are actively engaged in [[quests|quest]] for them.  The [[System AI]] cannot monitor god messages, but it and the host company can view the crawler's responses to the message.{{cite|6|17}}
+
+===Quest Chats===
+All crawlers engaged in a group [[quests|quest]] are lumped into a Quest Chat, which - similar to Discord - lists all participants on one side of the screen.{{cite|2|24}}  The party designated to host the group chat has the ability to remove or silence users from the chat.{{cite|2|epilogue}}
+
+==Scratchpad==
+The standard Messaging Menu contains a '''scratchpad'''.  The scratchpad is a single page, but allows crawlers to copy/paste notifications, take notes, record recipes, or even make crude drawings and diagrams.{{cite|3|8}}{{cite|4|13}}
+
+Items such as the ''[[Dungeon Anarchist's Cookbook (Book)|Dungeon Anarchist's Cookbook]]'' or [[Coffee Shop Author Kit]] may add an additional page to the crawler's scratchpad.  The page appears as a second (or third or fourth) tab, and typically allows the crawler to add text or diagrams to the item.{{cite|4|13}}
+
+==Rule Changes==
+At the end of the [[Fourth Floor]], viewers can, for a fee view the messages between crawlers. {{cite|3|29}}
+
+==References==
+<references />
+
+[[Category:Crawler Interface]]

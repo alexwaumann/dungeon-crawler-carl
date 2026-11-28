@@ -1,0 +1,34 @@
+{{Class
+| title1 = {{PAGENAME}}
+| type = Swordsman
+| prerequisites =
+Use Sword as primary weapon (Assumed)
+| crawlers =
+* [[Daniel Bautista]]
+* [[Tran]]
+* [[Burcu]]
+| image1 =
+| subclass_of =
+| stats =
+| skills =
+| effects =
+| benefits =
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' is a [[Class]] offered on the [[Third Floor]]. 
+
+<!--==AI Description==-->
+
+==Story==
+
+[[Daniel Bautista]] chooses this as his class during Third Floor Class selection.
+
+[[Tran]] chooses this as his class during Third Floor Class selection.
+
+[[Burcu]] chooses this as her class during Third Floor Class selection.
+
+
+==References==
+<references />
+
+[[Category:Classes]]

@@ -1,0 +1,25 @@
+{
+  "id": "bigboi-boxers",
+  "name": "Enchanted BigBoi Boxers",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 35 },
+  "tagline": "Self-sizing white boxers with little red hearts. Carl's pants now.",
+  "aliases": [{ "text": "BigBoi Boxers" }, { "text": "Big Boy Boxers" }, { "text": "the heart boxers" }],
+  "images": [{ "src": "bigboi-boxers-1.webp" }],
+  "art": "A pair of white boxer shorts covered in little red hearts, held up by a disappointed man looking at the ceiling. They are the only pants the dungeon will give him.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "boss-box", "text": "Bronze Boss Box prize for killing the Krakaren Clone." },
+    { "id": "hulk", "text": "Made for size-changing were-creatures, so they never rip." },
+    { "id": "bonuses", "text": "+2 Constitution and a level-15 Protective Shell once every 30 hours." },
+    { "id": "old-pair", "text": "His scorched old boxers fall apart in his hands as he swaps." },
+    { "id": "shell", "text": "Their Protective Shell holds off the Rage Elemental while Meadow Lark escapes.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "upgrade", "text": "Upgraded on the Third Floor: more stats, plus a perk that bans pants.", "since": { "book": 2, "chapter": 13 } }
+  ],
+  "links": [
+    { "to": "krakaren-clone", "relation": "see-also" },
+    { "to": "bosses", "relation": "see-also" },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_BigBoi_Boxers"]
+}

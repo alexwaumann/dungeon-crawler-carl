@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import SearchPage from '../components/SearchPage';
+---
+<Base active="search">
+  <SearchPage client:only="preact">
+    <div slot="fallback" class="loading">Booting HUD…</div>
+  </SearchPage>
+</Base>

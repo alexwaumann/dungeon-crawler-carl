@@ -1,0 +1,48 @@
+{{SpoilH | 2}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = Magistrate Featherfall
+| image1 = SBT Official Art Featherfall Art by Dave Law.jpg
+|caption-image1=SBT Official Art Featherfall, Art by Dave Law
+| origin = 
+| occupation = 
+| first_appearance = Book 2
+| species = [[Skyfowl]]
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| skills = 
+| spells = 
+| titles = Magistrate
+| organizations = Mayor of [[Medium Skyfowl Settlement]]
+| status = Dead
+| conditions = 
+}}{{Quote | quote = “How did we get credit for killing that guy when he was like this?” Donut whispered. “He looks like he’s been dead a long time.” {{cite|2|22}}}}
+
+'''{{PAGENAME}}'''  is the magistrate of the medium [[Skyfowl]] settlement on the [[Third Floor]].
+== AI Description ==
+<blockquote><p>Lootable Corpse. Former Magistrate Featherfall. Dark Cleric. Level 32.{{cite|2|22}}
+</p></blockquote>
+== Description ==
+As Magistrate, he is effectively the mayor of the [[Medium Skyfowl Settlement]]. Before the cataclysm, the [[Skyfowl]] ruled the whole [[Over City]] and he would have had to report to a regional governor, who would report to a royal chancellor, who would report to someone in [[Larracos|a city on the 9th floor]]. {{cite|2|18}}
+
+Fitz mentions that Magistrate Featherfall is a black cleric who can control the undead. {{cite|2|17}} 
+== Appearance ==
+[[File:Magistrate Featherfall.png|thumb]]
+When Carl and Donut explore the wreckage of the administrative building, they find the mumified corpse of Magistrate Featherfall, strapped upside down to a circular constructruction. His body is tied to the structure with old rope, with his featherless wings covered in goosebumped gray skin. His cracked beak and milky white eyes leak a clear fluid. {{cite|2|22}}
+
+==Story==
+===Book 2===
+Halfway through the [[Third Floor]] [[Carl]] and [[Donut]] go into the [[Medium Skyfowl Settlement]] that has [[Magistrate Featherfall]] as the mayor. As they are working on the [[Sex Workers Who Fell from the Heavens Quest]], they find [[GumGum]]'s body surrounded by [[Krasue]]. {{cite|2|16}} On her body they find both a [[Mysterious Letter]] written in the language of necromancers, and a [[Gate Pass]] from Magistrate Featherfall. Fitz, the bartender of the [[Safe Rooms|One Eyed Narwal]], mentions how Featherfall is a black cleric who can control the undead. Carl and Donut decide to investigate. {{cite|2|17}}
+
+After they blow up the administrative building, Carl and Donut go exploring in the wreckage. There they find Magistrate Featherfall's withered corpse strapped to a round ritual structure. He had been clearly dead for a while. {{cite|2|22}}
+
+==References==
+<references />
+
+[[Category:Floor 3]]
+[[Category:NPCs]]
+{{Navbox Char}}

@@ -1,0 +1,48 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = [[File:Clammy the clown by LordBinah.jpg|thumb|Art by u/LordBinah, Reddit]]
+|caption-image1=Art by u/LordBinah, Reddit
+| origin = Dungeon
+| occupation = Clown for [[Grimaldi's Traveling Circus]]
+| first_appearance = Book 2, Chapter 9
+| species = 
+| class = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 9
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = Fingernails
+| titles = 
+| organizations = [[Grimaldi's Traveling Circus]]
+| allies = [[Grimaldi]]
+| enemies = 
+| status = 
+| conditions = 
+}}{{Quote | quote = ''Oh fuck, oh fuck, oh fuck,'' I kept thinking as I inched my way forward. <small>[[Carl]]</small> {{cite|2|10}}}}
+
+'''{{PAGENAME}}'''  is a clown in [[Grimaldi's Traveling Circus]]. Carl comes across him when entering the circus tent as he and [[Tsarina Signet]] attack the circus.
+
+== AI Description ==
+<blockquote><p>
+'''Clammy the Clown – Level 9'''</p><p>
+With a face not even a mother could love, the circus was the perfect escape for the young, portly boy who would grow to become Clammy the Clown. An expert at tumbling and with a solid work ethic, Grimaldi was happy to add Clammy to the family.</p><p>
+Kids always love the fat clowns. They’re jolly. They’re happy. They make you laugh. The resurrected Clammy clones still exhibit all of these qualities. Except, perhaps, the making you laugh part. They sure are happy and jolly when they’re eating you, though. {{cite|2|9}}
+</p></blockquote>
+<!--== Description ==-->
+== Appearance ==
+Carl describes Clammy the Clown as shorter than him (<6'3") but almost three times as wide. He wears a brightly colored but filthy pink and blue gown with a white ruffle on the neck. His main body is lumpy and mishappen. His face is human like, but with pointed teeth, covered in thick red white and blue grease paint. Clammy's main weapon appears to be long overgrown fingernails. {{cite|2|10}}
+==Story==
+===Book 2===
+[[Carl]] encounters Clammy upon entry to [[Grimaldi's Traveling Circus]] when he and [[Tsarina Signet]] attack the circus on the second night of the [[Third Floor]]. Carl enters the Big Top Tent, holding out a [[Big Top Ticket]] as he does so. Clammy leans over, smells the ticket, then lets Carl pass. {{cite|2|10}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 3]]
+[[Category:NPCs]]

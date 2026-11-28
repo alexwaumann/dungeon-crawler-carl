@@ -1,0 +1,34 @@
+{{Character_info
+| origin = Earth: Wenatchee, WA
+| image1 = Jack Art by @frayedfables, Instagram.webp
+|caption-image1=Art by @frayedfables, Instagram
+| species = Human
+| level = 1
+| party = [[Meadow Lark]]
+| status = Deceased
+}}{{Quote | quote = “He really did have a weird-looking dick." <small>--[[Chris Andrews]]<ref>Dinniman, Matt. Dungeon Crawler Carl: A LitRPG/Gamelit Adventure (p. 338). Dandy House. Kindle Edition.</ref></small>}}
+'''Jack''' is a deceased [[Crawler]] and former patient of Meadow Lark Care Facility.
+
+==Description==
+Jack was an older man who wore a too-small Cincinnati Bengals hat on his "bulbous head," and used a walker to navigate the [[Dungeon]].<ref name="ref|1|38">{{ref|1|38}}</ref><ref name=":0"/>  He frequently poked at [[Meadow Lark]]'s female patients (none of whom were named Marybeth) and asked, "You still alive, Marybeth?"  
+
+He had a nasty habit of whipping out his large purple, veiny, oily-looking uncircumcised penis and peeing in the dungeon hallways.<ref name=":0">{{ref|1|31}}</ref><ref>{{ref|1|39}}</ref>  After [[Cascadia]] announces that crawlers who urinate in the halls will summon a [[Rage Elemental]], [[Brandon Andrews]] specifically states that they need to warn Jack.<ref name=":0"/>
+
+==Story==
+===Book 1===
+While [[Carl]] and [[Donut]] are attempting to escort Meadow Lark to the [[Second Floor]] stairwell, Jack drops his pants and pees directly on the wall.  [[Yolanda Martinez]] shoots Jack in the head with an arrow, killing him, but it is too late; Jack has already summoned a Rage Elemental to their location.<ref name="ref|1|38"/>
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+[[Elle McGibbons]] mentions how Jack pissing on the wall is not something one forgets, even if she had dementia at the time. {{cite|3|8}}
+</p>}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 2]]
+
+{{Navbox Char}}

@@ -1,0 +1,123 @@
+{{Character info
+|name=
+|image1=D'nadia Art by @andrewmar.bsky.social, Bluesky.webp
+|caption-image1=Art by @andrewmar.bsky.social, Bluesky
+|aliases=Princess D'nadia, Empress D'nadia
+|origin=[[Prism Kingdom]]
+|occupation=*Monarch of the [[Prism Kingdom]]
+*[[Sponsors|Crawler sponsor]]
+*Warlord of the Prism Kingdom Clan, [[Faction Wars (game)|Faction Wars]]
+*Talk show panelist
+|first_appearance=Book 2, Chapter 19
+|crawler_id=
+|crawler_#=
+|species=[[Saccathian]]
+|class=
+|age=
+|height=Taller than Carl
+|weight=
+|hair=
+|eyes=
+|level=
+|highest_stat=Intelligence (Book 7, Ch 26)
+|skills=
+|spells=*Ice spells
+*Water spells
+|weapon=*Magical crossbow
+*Concealed pulse pistol
+*Concealed knife
+|gear_head=*Crown granting water spells
+|gear_torso=*Gown with three built-in tech shield modules
+|gear_hands=*Teleport-to-safety ring
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=*Princess of the [[Prism Kingdom]] (Books 2 to 4)
+*Empress of the [[Prism Kingdom]] (Books 5 to 7)
+*Warlord of the Prism Kingdom Clan (Books 6 to 7)
+|party=
+|guild=
+|organizations=*[[Prism Kingdom]]
+*[[Syndicate]]
+*[[The Bloc|Bloc]]
+|patrons=
+|gods=
+|allies=*[[Manasa]]
+|enemies=*[[Skull Empire]]
+*[[Carl]]
+*[[Donut]]
+*[[Mongo]]
+*[[Princess Posse]]
+|status=Deceased
+|injuries=Severed tentacle
+|conditions=Marked for Death (Ring of Divine Suffering)
+}}
+{{Quote|She was my friend. For countless years, she'd been my friend.|D'nadia{{cite|2|19}}}}
+
+'''D'nadia''' is a [[Saccathian]] and the Princess of the [[Prism Kingdom]], a small kingdom, though she herself is a powerful force in certain trade circles. A regular guest on ''[[Danger Zone with Ripper Wonton]]'', she publicly condemned the [[Skull Empire]] after an assassination attempt aimed at [[Carl]] and [[Donut]] killed her longtime friend [[Manasa]] instead.{{cite|2|19}}
+
+==Description==
+D'nadia is a member of the [[Saccathian]] race, whose members are commonly called Sacs. She is outspoken on [[Syndicate]] politics; in a debt dispute between the [[Valtay Corporation]] and [[Borant Corporation|Borant]], she sided with the Valtay while expressing distaste for both. She trumpets through her facial tentacles when amused and is physically demonstrative, repeatedly reaching for [[Carl]]'s hand during a panel appearance. When the comedian [[Tucker]] discussed the murder of her friend [[Manasa]] in purely political terms, she rebuked him and reminded him that their friend had just been killed.{{cite|2|19}}
+
+==Appearance==
+D'nadia has a cephalopod face with a tangle of squid-like tentacles hanging from it; [[Carl]] compared her to a human-sized Cthulhu. Her skin is bumpy and gray, her hands are webbed claws, and she cries black oil. On the ''[[Danger Zone with Ripper Wonton|Danger Zone]]'' panel, she wore a crown and a long, flowing dress that hid the shape of her body.{{cite|2|19}}
+
+{{Spoiler|book=5|spoiler=<p>She stands taller than Carl. At the [[Butcher's Masquerade Ball|Butcher's Masquerade]], she appeared by projection in a glittering purple gown with unnatural lumps suggesting additional tentacles.{{cite|5|66}} Her facial tentacles work something like elephant trunks; she drinks by dipping one into a glass and drawing the liquid up.{{cite|5|67}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Beneath the gown, her body is green-tinged and covered in tentacles. Like other [[Saccathian|Saccathians]], she has two human-like arms along with several other limbs, no two exactly alike. Her blood is blue.{{cite|7|26}}</p>}}
+
+==History==
+D'nadia had been close friends with the singer [[Manasa]] for many years.{{cite|2|19}}
+
+{{Spoiler|book=4|spoiler=<p>The [[Prism Kingdom|Prism]] was raising money for a buy-in bid. The Saccathian bounty hunter [[Gennrik]] said his family took on work on Earth's surface partly to help fund it.{{cite|4|Epilogue}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>After her father retired, D'nadia became Empress of the Prism.{{cite|5|66}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>She was the last living heir of her dynasty, a small but powerful trading house.{{cite|7|27}}</p>}}
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] first meet D'nadia on the [[Third Floor]], when they appear alongside [[Hekla]] on an episode of ''[[Danger Zone with Ripper Wonton]]''; she had asked to sit beside them. When Carl told unhappy citizens of the [[Skull Empire]] to throw out their rulers, she clapped and trumpeted her approval.{{cite|2|19}}
+
+Shortly afterward, a pulse fired from [[Stalwart|Prince Stalwart]]'s yacht struck the production trailer holding the singer [[Manasa]], who had swapped trailers with the crawlers; the shot had been meant for them. D'nadia wept once Manasa's death was confirmed, then announced that the [[Prism Kingdom]] officially condemned the Skull Empire and would file a grievance with the [[Syndicate Criminal Justice|Syndicate Court]].{{cite|2|19}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>D'nadia becomes Donut's [[Sponsors|sponsor]] on the [[Fourth Floor]] when Donut reaches level 28.{{cite|3|12}} Her first [[Benefactor Box]] held the [[Prism Industries Capacitating and Focusing Goggles]], a signed special edition subtitled "The Princess Donut," which turned Donut's [[Magic Missile]] into a laser.{{cite|3|15}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], D'nadia sponsored five additional crawlers.{{cite|4|7}} Her next box for Donut, a bronze box,{{cite|4|8}} arrived empty, but the goggles received an upgrade allowing Donut to read the surface and subsurface temperature of anything she looked at, a tool for detecting changelings.{{cite|4|9}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>D'nadia served as one of three judges for the talent show and pet contest at the [[Butcher's Masquerade Ball|Butcher's Masquerade]] on the [[Sixth Floor]], attending by projection from orbit. She described the judging role, which counted her as part of the production, as a technicality. She warned Donut not to expect favoritism and told Carl that his attorney and new corporation had nearly ruined her buy-in bid.{{cite|5|66}}</p>
+<p>[[Tsarina Signet|Signet]] spent much of the evening at the judges' table.{{cite|5|72}} D'nadia told her that the whole universe was watching, that the goddess presiding over the party was controlled by [[Circe Took]], and that Signet's mother and fallen comrades had never been real. She added that she was sorry Carl would not survive the night, as she had looked forward to meeting him on the battlefield outside [[Larracos]].{{cite|5|73}}</p>
+<p>The Prism claimed one of two open [[Ninth Floor]] [[Faction Wars (game)|Faction Wars]] positions; the other went to Carl and Donut's non-profit corporation, the [[Princess Posse]].{{cite|5|77}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>D'nadia attended the fifth Faction Wars pre-production meeting as warlord of the Prism Kingdom Clan,{{cite|6|21}} fleeing when [[Juice Box]] set off a detonator at the table.{{cite|6|22}}</p>
+<p>During the [[Eighth Floor]], she sold Donut's sponsorship to Long Haul Biological Waste Management Solutions.{{cite|6|29}} On [[Odette]]'s show, Odette revealed that D'nadia had filed three emergency action items, all rejected by the [[System AI]]: deleting every [[NPCs|NPC]] on the Larracos level, barring crawlers from Faction Wars in any capacity, and removing the Princess Posse from the game or deleting Carl and Donut. Donut, who had considered D'nadia a friend, began to suspect that she had voted against [[Mongo]] in the pet show.{{cite|6|35}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the ninth floor, the Prism held spot five{{cite|7|20}} and joined [[The Bloc|the Bloc]], the truce uniting every team except the Princess Posse.{{cite|7|1}} D'nadia committed most of her force to the southern front between the Posse and her headquarters.{{cite|7|22}} After that front collapsed, Carl and Donut flew to the Prism headquarters, the smallest of any team's. According to [[Rosetta Thagra|Rosetta]], D'nadia had spent all her money reaching the floor, and the officers she expected refused to come once the quarantine took effect.{{cite|7|25}}</p>
+<p>In a throne room without a throne, attended by the Prism's adjutant [[Nihit]], D'nadia fought with a magical crossbow and a concealed pulse pistol, protected by three shield modules in her gown. She kept her health from topping off so that she could not be marked with the [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]]. Clockwork duplicates of Mongo broke through the shields and severed the tentacle holding the knife she used to keep herself injured, after which Carl healed her to full and marked her. She pleaded with them, reminding Donut of the goggles and claiming she had acted for her people. Donut talked Carl out of killing her himself and instead told D'nadia that Mongo wished to express his disappointment at how she had judged him in the pet show.{{cite|7|26}}</p>
+<p>The system credited the kill to Mongo, declared the Prism defeated, and awarded all of its assets to the Princess Posse.{{cite|7|27}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>Within days of D'nadia's death, the Skull Empire absorbed the real estate holdings of a Prism-controlled holding group, including residential habitat complexes in the Makoka Cloud asteroid field.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>}}
+
+==Trivia==
+{{Spoiler|book=7|spoiler=<p>Killing D'nadia earned [[Carl]] the achievement [[Gavrilo Princip Achievement|Gavrilo Princip]], named for the assassin whose shot triggered the First World War, along with a Legendary [[1914 Box|1914 box]].{{cite|7|27}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:Sponsors]]
+[[Category:Crawler Sponsors]]
+[[Category:Syndicate]]
+[[Category:Faction Wars]]
+[[Category:Floor 3]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]

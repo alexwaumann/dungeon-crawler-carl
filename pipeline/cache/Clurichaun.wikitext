@@ -1,0 +1,42 @@
+[[Category:Needs photo]]
+{{Race Infobox
+| image1 = Clurichaun.png
+| type = Dungeon [[Mobs]]
+| class = [[Fairy]]-class
+| floors = [[Second Floor]]
+| height = Small
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations = [[Rev-Up]]
+| crawlers =
+| syndicate =
+| npcs =
+}}<!--{{Quote | quote = }}-->
+'''Clurichaun''' are a [[fairy]]-class [[mobs|mob]] on the [[Second Floor]].  
+==AI Description==
+<blockquote>'''Unvaccinated Clurichaun Rev-Up Consultant – Level 3.''' <br />'''If you hear banjo music, run.'''
+<p>Clurichauns are distant, hillbilly relatives of the Leprechauns. And while the Leprechauns are said to guard vast piles of [[gold]], the only thing Clurichauns might hoard are Polaroids of their own sisters sitting on the can and questionable business schemes. This particular sect is of the unvaccinated variety. Don’t let them sneeze on you.<ref>{{ref|1|32}} (p. 270). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+These low-level clurichaun have ruddy cheeks and incessantly runny noses, and wear tattered, patched green overalls and pilgrim-style buckled shoes.  They are armed with [[Slingshot]]s and little bags of rocks, but may opt to grapple instead; they can move impossibly fast. If a crawler comes in contact with an unvaccinated clurichaun, their skin will be covered in an oily, lime green residue, and they will be infected with the [[Taint]] for five minutes.{{cite|1|32}}
+
+Unvaccinated clurichaun corpses ooze a clear toxic liquid.  Their corpses drop slingshots, ammunition, single bottles of [[Rev-Up Toilet-Grade Moonshine]], and occasional [[Rev-Up]] pamphlets.{{cite|1|32}}
+
+==Appearance==
+Small and troll-like with humanoid bodies and oversized heads, Clurichaun are marked by curly black hair, hooked noses, small feet, and very few teeth.  They make a puglike gurgling noise when attack.{{cite|1|32}}
+===Gallery===
+<gallery type>
+File:Clurichaun.png 
+</gallery>
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] come across a group of three Unvaccinated Clurichaun Rev-Up Consultants at the start of the [[Second Floor]]. Carl is worried that they might be toxic and have something similar to Donut's [[Sepsis Debuff]] (from the [[Enchanted Crown of the Sepsis Whore]]) so she kills all the mobs from a distance using her [[Magic Missile]]. Afterwards she practices her [[Second Chance Spell]] on one of the bodies. {{cite|1|32}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 2]]

@@ -1,0 +1,27 @@
+{
+  "id": "decoder-loot-gacha",
+  "name": "Loot Boxes and Gacha",
+  "type": "decoder",
+  "tagline": "Paying or playing for a random prize, like a slot machine.",
+  "aliases": [
+    { "text": "gacha" },
+    { "text": "loot box" },
+    { "text": "RNG" },
+    { "text": "random number generator" },
+    { "text": "drop" },
+    { "text": "loot table" }
+  ],
+  "images": [],
+  "art": "A slot machine shaped like a treasure chest, coins going in, rarity-colored light spilling out. A gambler stares hopefully.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "gacha", "text": "Gacha is named for Japanese capsule-toy machines: pay, crank, get something random." },
+    { "id": "loot-box", "text": "Loot boxes are sealed random rewards, sold for real money in many games." },
+    { "id": "rarity", "text": "Prizes come in color-coded rarity tiers; the best are deliberately scarce." },
+    { "id": "rng", "text": "RNG ('random number generator') is gamer slang for luck." },
+    { "id": "drop", "text": "A drop is loot a monster leaves; its loot table lists what's possible." },
+    { "id": "rigged", "text": "Odette says the dungeon's loot isn't truly random; the AI tilts it.", "since": { "book": 1, "chapter": 29 } }
+  ],
+  "links": [{ "to": "odette", "relation": "see-also", "since": { "book": 1, "chapter": 29 } }],
+  "sources": ["https://en.wikipedia.org/wiki/Gacha_game", "https://en.wikipedia.org/wiki/Loot_box", "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"]
+}

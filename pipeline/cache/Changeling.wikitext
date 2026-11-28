@@ -1,0 +1,103 @@
+{{Race Infobox
+|title1=
+|image1=
+|caption-image1=
+|type=Crawler Race Option, Dungeon NPC, Mob
+|class=
+|floors=[[Third Floor]], [[Fifth Floor]], [[Sixth Floor]], [[Ninth Floor]], [[Twelfth Floor]]
+|height=Variable
+|weight=Variable
+|bonuses=
+*Shifts into any race physically touched, inheriting some of its abilities
+*Race Shifter skill for those born to the race
+*The most powerful can shift a single body part in isolation
+|penalties=
+*Facsimiles are imperfect
+*Crawler changelings may shift only once every ten minutes
+*Reduced chance of full power when emulating stronger creatures
+*Touching a shadow mimic makes a changeling violently ill
+*Compression Sickness in resettled populations
+|deities=
+|natural_enemies=Shadow Mimics
+|organizations=
+*Changeling Principals
+*[[Team Retribution]]
+|crawlers=[[Mordecai]]
+|syndicate=
+|npcs=
+*[[Mordecai]]
+*[[Juice Box]]
+*[[Henrik]]
+*[[Ruby]]
+*[[Skarn]]
+*[[Pearson]]
+*[[Svern]]
+*Jessica
+*Namico
+}}
+
+{{Quote|As a changeling, I can switch to any race that I have physically touched, with a few caveats.|[[Mordecai]]{{cite|2|21}}}}
+
+'''Changeling''' is a race of shapeshifters, available to [[Crawler|crawlers]] as a race option on the [[Third Floor]] and found throughout the [[Dungeon]] as [[NPCs]], [[mobs]], and [[Game Guide|game guides]].
+
+==Description==
+A changeling can switch into any race it has physically touched and inherits part of that race's abilities. This distinguishes it from a [[doppelgänger]], which sculpts each feature by hand from a fixed pool of mass and gains only the appearance of the copied form.{{cite|2|21}} The copy is not always as good as the original.{{cite|2|2}}
+
+{{Spoiler|book=4|spoiler=<p>Changelings call the set of forms they have touched their library.{{cite|4|2}} Because a changeling's mass varies widely between forms, it can take a winged shape and fly, which a doppelganger of comparable size cannot.{{cite|4|3}} Mass limits still apply, though they are far looser than a doppelganger's, and the stronger the creature emulated, the lower the chance of manifesting its full power. Shifting at will is tracked as the Race Shifter skill, which is unique to those born to the race; crawlers who select Changeling at race selection may shift only once every ten minutes. A native changeling with a high Race Shifter level can chain abilities across several forms in quick succession.{{cite|4|5}} Powerful changelings can also conceal their level from the interface.{{cite|4|10}}</p>
+<p>A disguised changeling can be exposed in several ways. Unconsciousness sometimes forces a reversion to base form.{{cite|4|6}} Under a heat overlay, a changeling reads almost identically to the race it imitates except at the head, because its brain runs much hotter.{{cite|4|7}} Some cultures maintain detection spells, such as the touch-based spell used by the [[Dirigible Gnome|dirigible gnomes]], which flashes blue on contact.{{cite|4|11}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The most powerful changelings can shift almost instantly, as [[Juice Box]] did in a flash at the warlord council{{cite|7|43}} and later so quickly that [[Carl]] missed the change.{{cite|7|79}} They can also change one part of the body in isolation, such as swapping only the head while holding an unrelated shape below the neck.{{cite|7|Justice Light}} Touch also works as a sense: Juice Box can feel the form a body would give her, which allowed her to detect pieces of [[Epitome Tagg]] in the mechanical heart and lungs implanted in [[Louis]].{{cite|7|80}}</p>
+<p>The level the interface reports for a changeling changes with its shape, and the true level of a powerful one cannot be reliably read, even in base form. Juice Box was listed at level 35 in human form{{cite|7|9}} and at level 120 in her base shape shortly afterward.{{cite|7|10}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>[[Mordecai]] identifies changelings, doppelgangers, and mimics as the three basic types of shapeshifter in the [[Dungeon]], with most others being variations of one of them. Shadow Mimics are the changelings' mortal enemies: touching one makes a changeling violently ill, and shadow mimics find changelings delicious. Unlike a changeling, a mimic takes on only the shape of what it copies, not its powers.{{cite|8|7}} The system describes shadow mimics as the counter to their archenemies, the changeling principals.{{cite|8|86}}</p>}}
+
+==Appearance==
+{{Spoiler|book=4|spoiler=<p>A changeling's true form is a small, gray, featureless humanoid without eyes or nose, resembling a person wearing a body sock.{{cite|4|2}} Shapeshifters can be distinguished by the way they change: a [[doppelgänger]] forms itself like clay, a mimic's change begins at the mouth and moves outward, and an adult changeling assumes a generic version of the chosen race before adjusting individual features.{{cite|4|5}} Shifting appears as features lumping together and forming up, more clumsily in the young, and clothing shifts along with the body. The system tag above the changeling's head changes to match the assumed race.{{cite|4|2}}</p>}}
+
+==Subraces==
+{{Spoiler|book=4|spoiler=<p>Young changelings are tagged as Changeling Juveniles and hold a form more clumsily than adults.{{cite|4|2}}</p>
+<p>The Changeling Principals are a rare sect within changeling culture. [[Mordecai]] describes the sect as a cult devoted to assembling a complete library of forms by hunting rare creatures.{{cite|4|6}} [[Juice Box]], whose brother [[Henrik]] was a Principal, disputes that characterization, stating that the sect is searching for one creature in particular.{{cite|4|15}} In base form, a Principal is smaller than the shape it was wearing, and its round head pulses with a sapphire luminescence. A Principal is killed by destroying the glowing brain in its head; one that dies untransformed shrivels, leaving only the head intact, which can be used to brew a potion.{{cite|4|6}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>With practice, a juvenile can hold an adult frame and hide its age; [[Skarn]] passed as an adult scout.{{cite|7|25}}</p>}}
+
+==Culture==
+{{Spoiler|book=4|spoiler=<p>Orphaned children are absorbed by the community; [[Juice Box]] told [[Carl]] that orphans will always have a home in [[Hump Town]].{{cite|4|17}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Changeling marriage takes place in two stages. The small wedding is a short private ceremony, without rings or an officiant, in which the couple whisper improvised vows to each other; it is the legally binding stage and includes signing divorce papers that expire after a month. The Confirmation follows about a month later as a large public celebration in which the vows are repeated aloud. The interval gives couples in arranged marriages time to annul without consequence.{{cite|7|10}}</p>}}
+
+==Story==
+[[Mordecai]] was born a [[skyfowl]] and became a changeling on reaching the [[Third Floor|third floor]] during his own crawl.{{cite|1|3}} He lost the ability to choose his own shape when he became a [[Game Guide|game guide]];{{cite|2|21}} his form is reassigned each time his guildhall is moved and is always a type of [[Mobs|mob]] from the current floor.{{cite|1|3}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor|fifth floor]], a community of changelings sheltered among the [[Dromedarian|dromedarians]] of [[Hump Town]] after a [[Dirigible Gnome|dirigible gnome]] bombing raid destroyed their own settlement.{{cite|4|2}} The dromedarians took them in on the condition that they not take dromedarian form outside the town's bars.{{cite|4|10}} A cell of Principals nevertheless replaced dromedarians in the town hall guard{{cite|4|6}} and the town's leadership, where their leader [[Henrik]] took the place of the dromedarian whose name he used,{{cite|4|10}} murdering at least some of those they impersonated.{{cite|4|7}} The Principals held the flesh mechanic [[Wynne]] in an attempt to give the ghost [[Quetzalcoatlus]] physical flesh,{{cite|4|6}} so that Henrik could touch her and gain her ability to alter plants.{{cite|4|15}}</p>
+<p>After [[Carl]]'s party saved the town from a gnome bombing, every crawler in the quadrant received a permanent fifty percent charisma bonus in dealings with changelings.{{cite|4|13}} Six Principals, Henrik among them, were later found dead aboard the Akula, killed by Quetzalcoatlus.{{cite|4|26}} Survivors of a later [[Orthrus]] attack on Hump Town were evacuated to the [[Sixth Floor|sixth floor]] through a portal.{{cite|4|33}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>The evacuated changelings settled in a village on the Hunting Grounds.{{cite|5|8}} With the Gehenna Bramble closing in, their only escape was the [[Zerzura Spell|Zerzura]] spell, which transfers an entire town one floor down;{{cite|5|56}} because every other settlement in the forest had been razed, it was cast on the [[High Elf Castle|high elves' castle]].{{cite|5|58}} During the [[Butcher's Masquerade Ball|Butcher's Masquerade]], changelings were to enter disguised as elves{{cite|5|67}} and, when mantises overran their airship, became birds and then mantises to seize the castle's sentinel towers,{{cite|5|72}} and the survivors transferred with the castle to the [[Ninth Floor|ninth floor]].{{cite|5|76}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The changelings who transferred with the castle counted as part of Carl's team{{cite|6|22}} and began building a stronghold on its behalf.{{cite|6|12}} [[Juice Box]] declined to join, instead demanding that her people be given their own team with the same protections and rights as the outworlder factions.{{cite|6|22}} The [[Princess Posse]]'s proposal for a tenth team of NPCs passed an audience vote at the end of the floor; it was designated the Home Team, based in [[Larracos]], with Juice Box and [[Ferdinand|Sir Ferdinand]] as co-warlords.{{cite|6|72}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The NPC team named itself [[Team Retribution]] and defended Larracos.{{cite|7|1}} According to [[Odette]], it was the first NPC team ever to compete in [[Faction Wars (game)|Faction Wars]].{{cite|7|43}} By [[Arief]]'s account, changelings had reached the inner circle of nearly every enemy base, supplying the alliance's intelligence network.{{cite|7|8}} When Zerzura was cast a second time, Larracos and its changeling population transferred to the [[Twelfth Floor|twelfth floor]], while Juice Box left the realm, ending Team Retribution.{{cite|7|85}}</p>}}
+
+==Dungeon Lore==
+{{Spoiler|book=4|spoiler=<p>The changelings of the [[Fifth Floor]] are not native to that world.{{cite|4|15}} They consider the [[Sixth Floor|sixth floor]], the Hunting Grounds, their ancient home; a way home had existed, but [[Juice Box]] said it was lost when the town hall fell.{{cite|4|10}}</p>
+<p>Their bodies never fully adapted, and the resulting defects have compounded with each generation. One birth in four produces a child with [[Compression Sickness]], and those born with it are sterile. [[Henrik]] believed a food source supplying the missing nutrients could prevent future defects.{{cite|4|15}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>[[Carl]]'s narration attributes Compression Sickness to the parents not receiving proper nutrition on their new world. An afflicted changeling can still shift but is always missing parts of whatever form it takes; in human form, [[Ruby]] has no arms and a sunken-in head.{{cite|6|20}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>[[Justice Light]] attributed a loosening of the limits on what the Hump Town changelings can copy to the aborted [[Quetzalcoatlus]] quest, after finding one holding the shape of a procedurally generated [[sluggalo]], a type he had assumed class A and B NPC changelings could not copy. With this gating removed, the changelings on the ninth floor can mimic nearly anything they touch and are regaining memories of their past iterations; Juice Box believes she has lived at least 400 lives.{{cite|7|Justice Light}}</p>
+<p>Justice Light concluded that the changelings' true purpose is to physically touch the gods. Juice Box told him three changelings had been lost in the attempt, and that the only one who has touched a deity is, in her word, "wrong."{{cite|7|Justice Light}}</p>
+<p>At the warlord council, Juice Box accused the outworlders of implanting memories in her people and giving their children imaginary diseases, then took the shape of a tall black figure with tentacles for arms and hundreds of root-like legs.{{cite|7|43}} [[Houston|Architect Houston]] described the shape as one way of personifying the [[Nothing]], which he also called the Beautiful Place, and held it to be a trans-dimensional entity rather than a deity.{{cite|7|44}} Before his death, Houston told Carl that the changelings are the key to the Beautiful Place.{{cite|7|68}}</p>}}
+
+==Trivia==
+{{Spoiler|book=4|spoiler=<ul><li>The [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] characterizes changelings as thieving and backstabbing, and [[Mordecai]], himself a changeling, warns against trusting them.{{cite|4|1}}</li></ul>}}
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Crawler Races]]
+[[Category:Mob Types]]
+[[Category:Floor 3]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]
+[[Category:Floor 12]]

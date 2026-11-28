@@ -1,0 +1,28 @@
+{{CategoryH | Glossary of '''Dungeon Terms'''}}<center>See Also: [[Glossary of Syndicate Terms]]</center>
+
+__TOC__
+{{:Attuned}}
+{{:Glossary:Benefit}}
+{{:Glossary:Buff}}
+{{:Glossary:Class}}
+{{:Glossary:Debuff}}
+{{:Divine}}
+{{:Heirloom}}
+{{:Feral}}
+{{:Fleeting}}
+{{:Glossary:Gold}}
+{{:Glossary:Guilds}}
+{{:Glossary:Mobs}}
+{{:Phased}}
+{{:Sapient}}
+{{:Scrolls}}
+{{:Tomes}}
+{{:Unique}}
+{{:Vorpal}}
+{{:Warrior's}}
+
+==References==
+<references />
+
+[[Category:Glossary Entries | {{PAGENAME}}]][[Category:Dungeon Mechanics]][[Category:Dungeon | {{PAGENAME}}]]
+[[Category:Status Effects| {{PAGENAME}}]]

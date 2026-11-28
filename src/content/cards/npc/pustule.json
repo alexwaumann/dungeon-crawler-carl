@@ -1,0 +1,26 @@
+{
+  "id": "pustule",
+  "name": "Pustule and the Hobgoblins",
+  "say": "PUS-tyool",
+  "type": "npc",
+  "firstSeen": { "book": 2, "chapter": 16 },
+  "tagline": "Hobgoblin explosives dealer on the Desperado Club's Silk Road.",
+  "aliases": [{ "text": "Pustule" }, { "text": "hobgoblin" }, { "text": "hobgoblins" }],
+  "images": [{ "src": "pustule-1.webp" }],
+  "art": "A six-foot, muscular hobgoblin merchant with an oozing sore on her face, wearing a threadbare pink T-shirt showing a unicorn in sunglasses. She is ugly, smells of rot and has a surprisingly feminine voice.",
+  "chips": [{ "kind": "species", "value": "Hobgoblin" }, { "kind": "role", "value": "Explosives merchant" }, { "kind": "level", "value": 30 }],
+  "facts": [
+    { "id": "shop", "text": "Sells Carl round Hob-Lobber bombs and dynamite; Mordecai makes the introduction." },
+    { "id": "look", "text": "Six feet of muscle, an oozing face sore and a unicorn T-shirt." },
+    { "id": "hearing", "text": "Overhears every rude thing Donut whispers about her looks." },
+    { "id": "race", "text": "Hobgoblins were one of Carl's race options; Donut is glad he passed." },
+    { "id": "repeat", "text": "Carl comes back for impact-fused Hob-Lobbers and smoke curtains.", "since": { "book": 2, "chapter": 21 } }
+  ],
+  "links": [
+    { "to": "desperado-club", "relation": "located-in" },
+    { "to": "goblin-dynamite", "relation": "see-also" },
+    { "to": "races-and-classes", "relation": "see-also" },
+    { "to": "goblins", "relation": "see-also" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Pustule", "https://dungeon-crawler-carl.fandom.com/wiki/Hobgoblin"]
+}

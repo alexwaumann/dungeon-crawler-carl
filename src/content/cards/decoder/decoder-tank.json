@@ -1,0 +1,28 @@
+{
+  "id": "decoder-tank",
+  "name": "Tank, DPS and Healer",
+  "type": "decoder",
+  "tagline": "The three classic party jobs: soak hits, deal damage, keep everyone alive.",
+  "aliases": [{ "text": "tank" }, { "text": "tanking" }, { "text": "DPS" }, { "text": "damage per second" }, { "text": "healer" }, { "text": "support" }],
+  "images": [],
+  "art": "Three adventurers in a classic formation: an armored shield-bearer in front, an attacker behind, a healer at the back. Icons above them name their jobs.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "tank", "text": "The tank stands in front and takes the hits so others don't." },
+    { "id": "dps", "text": "DPS ('damage per second') players are there to deal as much damage as possible." },
+    { "id": "healer", "text": "The healer restores health, which makes them a favorite target." },
+    { "id": "trinity", "text": "Gamers call the trio the 'holy trinity' of party design." },
+    {
+      "id": "donut-range",
+      "text": "Donut's low Constitution keeps her out of melee, so she fights from range.",
+      "since": { "book": 1, "chapter": 7 }
+    },
+    { "id": "xp-split", "text": "Party experience is split partly by role, including tanking and healing.", "since": { "book": 1, "chapter": 8 } }
+  ],
+  "links": [{ "to": "royal-court", "relation": "see-also", "since": { "book": 1, "chapter": 7 } }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tank_(video_games)",
+    "https://en.wikipedia.org/wiki/Glossary_of_video_game_terms",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Party"
+  ]
+}

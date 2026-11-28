@@ -1,0 +1,2 @@
+{{Glossary Entry| Title = Heirloom
+|Definition = '''Heirloom''' is an item [[:Category:Keywords|keyword]] that has not been officially defined, but appears to mean that an item has passed between [[crawler]]s from multiple [[Dungeon]]s (i.e. the ''[[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]]'').<ref>{{ref|4|3}} (p. 41). Dandy House. Kindle Edition.</ref>}}<noinclude>[[Category:Keywords]]</noinclude>

@@ -1,0 +1,27 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Achievement
+|title1= {{PAGENAME}}
+|floor= [[Third Floor]]
+|for=One quadrillion views
+|reward= Gold [[Fan Box]]
+|image1=One quad views.png
+}}
+
+The '''{{PAGENAME}}''' is an [[achievement]] awarded to [[Carl]] when he reaches one quadrillion views. Donut also received the achievement. {{cite|2|13}}
+
+== AI Description ==
+<blockquote>
+'''New Achievement! One Quadrillion!'''
+
+You are one of the first ten crawlers to have achieved one quadrillion views! That means one of two things. You're either one of the best crawlers in the game, or you're such a hot mess people can't wait to see you fail.
+
+''Reward:'' You have received a Gold [[Fan Box]]! {{cite|2|13}}
+
+''Admin Note:'' You have received your first Fan Box. Fan boxes contain items that are voted for by those who follow your progress. Once a box is received, you may not open it for thirty hours while the fans vote for the contents.'''
+</blockquote>
+
+== References ==
+<references />
+
+[[Category:Achievements]]
+[[Category:Floor 3]]

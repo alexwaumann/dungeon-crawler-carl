@@ -1,0 +1,29 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Achievement
+|title1= {{PAGENAME}}
+|floor= [[Third Floor]]
+|for= Losing a Court Battle
+|reward= Platinum [[It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box]]
+|image1=Cuck Aquaman.jpg
+}}
+'''{{PAGENAME}}''' is an [[achievement]] awarded to all participants of the [[Fools Who Broke the Glass Quest]] (except [[Quan Ch]]) for getting their Celestial [[Quest Box]] vetoed by the [[Borant Corporation]].
+
+Carl opens this achievement in a [[Safe Rooms|safe room]] on the [[Fourth Floor]]. 
+
+== AI Description ==
+<blockquote>
+You got fucked by a fish. You've done something so spectacularly controversial, courts and lawyers had to get involved. The end result was *my* decision being overturned. 
+
+''Reward:'' You've received a Platinum [[It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box]].{{cite|3|2}}
+</blockquote>
+
+== References ==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Achievements]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]

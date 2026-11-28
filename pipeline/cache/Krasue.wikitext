@@ -1,0 +1,47 @@
+{{SpoilH | 2}}
+{{Race Infobox
+| image1 =Krasue by Oudnoud.png
+| caption-image1 = Art by u/Oudnoud, Reddit
+| type = 
+| class = 
+| floors =
+| height =
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| crawlers =
+| syndicate =
+| npcs =
+}}{{Quote | quote = “We’d stepped into a serial killer’s wet dream.” {{cite|2|22}}}}
+'''{{PAGENAME}}''' are a [[mob]] on the [[Third Floor]]. They are associated with the [[Sex Workers Who Fell from the Heavens Quest]]. 
+
+==AI Description==
+<blockquote><p>
+'''Krasue. Level 16.'''</p><p>
+Holy crap! These things are terrifying! Who comes up with this shit?</p><p>
+Said to be the undead shell of a woman who lived a life of sin, Krasue roam the dark places, hiding their hideous true form. They are ravenous, and they devour the blood of the unsuspecting. In other words, these things are flying heads who are also vampires. And, they bring their organs along because… Well, nobody knows why. Probably just because it’s really gross.</p><p>
+You may kill the head and trailing organs to fend her off, but this mob doesn’t truly die until you find and destroy the rest of her corpse. You will not earn experience for killing this mob until it is dead-dead. Not just dead.</p><p>
+'''Warning: '''This is a ghost-class mob. They are only injured with magic or magical items. {{cite|2|16}}
+</p></blockquote>
+==Appearance==
+Krasue appear as floating female heads with the entrails of the bodies hanging below. {{cite|2|16}} 
+
+Their original bodies look like limp corpses with heads pulled off, hanging six inches below the necks with tendrils of arteries and chunks of bone keeping them attached to the bodies. {{cite|2|22}}
+===Gallery===
+<gallery>
+Krasue by Erik Wilson.jpg|Official art by Erik Wilson, Book 2
+Krasue by OutFold.jpg|Art by u/OutFold, Reddit
+Krasue by Oudnoud.png|thumb|Art by u/Oudnoud, Reddit
+</gallery> 
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] chase after [[Mongo]] into an alley in the [[Medium Skyfowl Settlement]] and three Krasue above [[GumGum]]'s body. {{cite|2|16}} After blowing up (and subsequently entering) the administrative building at night, they open the door in the Magistrate's office to find a room covered in blood, with 30 bodies of various species of women, all of whom had been turned into [[Krasue]]. The corpse of [[Magistrate Featherfall]] is in the middle of the room. Since the room is [[Muted Debuff|muted]] to spells, [[Mongo]] goes into the room and bites the head off some of the corpses. He accidently wakes the corpses up, cause the group to retreat. Carl uses his [[Fireball or Custard?]] ticket and gets a level 15 fireball, incinerating the monsters and destroying what was left of the building. {{cite|2|22}}
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 3]]

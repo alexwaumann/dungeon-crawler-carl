@@ -1,0 +1,30 @@
+{{SpoilH | 3}}
+{{Item
+|title=Ultra-Stabilized, Size-Adjustable, Race-Adjustable Alleviating Sleep Apparatus
+|image=Carl's room CastleCloverArt.jpg
+|imagecaption=Art by@CastleCloverArt, Instagram
+|type=[[Personal Space]] Upgrade|effects=* full rest after 2 hours sleep
+* 30 hours of [[Good Rest Buff]] bonus|source=[[Dungeon]] Market|buy=250,000 Gold}}
+
+{{Quote | quote = “So we only have to sleep for two hours now?” I asked. I was both fascinated and horrified at the idea.<ref>{{ref|3|2}} (p. 40). Dandy House. Kindle Edition.</ref>}}
+
+The '''Ultra-Stabilized, Size-Adjustable, Race-Adjustable Alleviating Sleep Apparatus''' is a Tier-1 [[Personal Space]] Bed Upgrade available on the [[Fourth Floor]]. <ref name="3.02">{{ref|3|2}}</ref> 
+
+==Description==
+The "Sleep Apparatus" is the best Bed Upgrade available before the [[Sixth Floor]].  Crawlers will feel fully rested after only two hours of sleep, and receive the [[Good Rest Buff]] for 30 hours.  It can be purchased for 250,000 gold or with an environmental upgrade coupon (such as those distributed in the [[It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box]]).<ref name="3.02"/>
+
+It looks like a regular, queen-sized bed; however, the mattress is semi-transparent and looks like Jello, and there are no sheets or pillows.{{cite|3|3}}
+
+==Story==
+===Book 3===
+[[Mordecai]] purchases this item for the [[Royal Court of Princess Donut]]'s [[Royal Palace of Princess Donut|personal space]] shortly after the [[Party]] arrives on the [[Fourth Floor]].  The "Good Rest" bonus becomes one of their daily buffs.<ref name="3.02"/>
+
+===Book 5===
+{{Spoiler | book = 5 | spoiler = The Sleep Apparatus is upgraded to the [[Instacot 60]] after the Royal Court joins the [[Safehome Yolanda]] [[Guilds | Guild]] on the [[Sixth Floor]].  As a result, the party now receives the [[Great Rest]] bonus.<ref>{{ref|5|21}}</ref>}}
+
+==References==
+<references />
+
+[[Category:Personal Spaces]]
+[[Category:Status Effects]]
+{{Navbox Items}}

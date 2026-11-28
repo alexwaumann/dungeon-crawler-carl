@@ -1,0 +1,28 @@
+{
+  "id": "decoder-grinding",
+  "name": "Grinding, XP and Leveling",
+  "type": "decoder",
+  "tagline": "Fighting easy monsters over and over to level up.",
+  "aliases": [
+    { "text": "grinding" },
+    { "text": "grind" },
+    { "text": "XP" },
+    { "text": "EXP" },
+    { "text": "experience" },
+    { "text": "leveling" },
+    { "text": "level up" }
+  ],
+  "images": [],
+  "art": "A tired hero swinging at the hundredth identical small monster while an experience bar inches forward. A 'LEVEL UP!' burst waits at the end.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "xp", "text": "XP (experience points) come from kills and deeds; fill the bar to gain a level." },
+    { "id": "level", "text": "Each level makes a character tougher and unlocks new abilities." },
+    { "id": "grind", "text": "Grinding is safe, repetitive XP farming, a chore games are famous for." },
+    { "id": "curve", "text": "Later levels need far more XP, so each one takes longer." },
+    { "id": "unlock", "text": "Carl can't earn experience at all until he kills his first mob.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "scatterers", "text": "Carl and Donut grind Scatterers until both reach level 5.", "since": { "book": 1, "chapter": 10 } }
+  ],
+  "links": [{ "to": "scatterer", "relation": "see-also", "since": { "book": 1, "chapter": 10 } }],
+  "sources": ["https://en.wikipedia.org/wiki/Grinding_(video_games)", "https://dungeon-crawler-carl.fandom.com/wiki/Achievement"]
+}

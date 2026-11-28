@@ -1,0 +1,58 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = Pustule by OutFold.jpg
+| caption-image1 = Art by u/OutFold, Reddit
+| aliases = 
+| origin = 
+| occupation = Proprietor of the [[Silk Road|Hobgobs and Boom Sticks]]
+| first_appearance = Book 2, Chapter 16
+| species = [[Hobgoblin]]
+| class = 
+| age = 
+| height = About 6' (182.9 cm)
+| weight = 
+| hair = 
+| eyes = 
+| level = 30
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| party = 
+| guild = 
+| organizations = 
+| patrons = 
+| gods = 
+| allies = 
+| enemies = 
+| status = Alive
+| conditions = 
+}}{{Quote | quote = “Carl,” Donut whispered. “She’s ugly. Like really ugly.”
+<br>
+“She also has excellent hearing,” the hobgoblin said, her voice surprisingly feminine.{{cite|2|16}}}}
+
+'''{{PAGENAME}}''' is a [[hobgoblin]] NPC and the proprietor of the [[Silk Road|Hobgobs and Boom Sticks]] in the [[Silk Road]] at the [[Desperado Club]]. She sold [[Hobgoblin Hob-Lobber]] and [[Goblin Dynamite]] to [[Carl]].
+
+<!--==Description==-->
+==Appearance==
+Pustule is a large, muscular hobgoblin about six feet tall. Carl notes that she is remarkably ugly. On her face is an open, oozing sore, leaking black and green ooze onto her threadbare pink tee that shows a unicorn with sunglasses. She smells like rot. Carl notes she has a remarkably feminine voice.{{cite|2|16}}
+
+==Story==
+===Book 2===
+[[Mordecai]] takes [[Carl]] and [[Donut]] to the [[Silk Road]] on their first visit to the [[Desperado Club]]. She tells him the difference between [[Goblin Smoke Bomb]]s and [[Hobgoblin Smoke Curtain]]s. He asks about round explosives and she sells him some [[Hobgoblin Hob-Lobber]]s.{{cite|2|16}}
+
+Before they go back to investigate the administrative building in the [[Medium Skyfowl Settlement]] at night, Carl stops in again and purchases impact-detonated Hob-Lobbers and [[Hobgoblin Smoke Curtain]]s.{{cite|2|21}}
+
+==Trivia==
+*Pustule also says: “I once watched my mother bite the head off of a [[vorpal]] muskrat. She said she did it to teach the [[warlord]] a lesson, but I’m pretty sure there was another reason.” She was friends with Tiff the muskrat.{{cite|2|16}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Desperado Club Employees]]
+[[Category:Desperado Club]]
+{{Navbox Char}}

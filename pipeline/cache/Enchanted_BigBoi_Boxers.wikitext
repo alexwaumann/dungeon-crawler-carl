@@ -1,0 +1,57 @@
+{{Item
+|image=Boxers and kneepads.jpg
+|imagecaption=Official Kickstarter art by Luciano Fleitas
+|type=Equippable, Enchanted
+|effects=* +2 [[Constitution]]
+* Lvl 15 [[Protective Shell Spell]] (once every 30 hrs)
+'''UPGRADED'''
+* +5 [[Constitution]]
+* +5 [[Dexterity]]
+* +5 [[Intelligence]]
+* Lvl 15 [[Protective Shell Spell]]
+* [[Freeballing Benefit]]
+|source=Bronze [[Boss Box]] for killing the [[Krakaren Clone (Second Floor)]]
+}}{{Quote | quote = I opened the boss box. <br/>Don’t say anything. Don’t say anything out loud. <br/>I couldn’t help it. I looked up at the ceiling. “Really? Fucking really?”<ref>{{ref|1|35}} (pp. 306-307). Dandy House. Kindle Edition.</ref>}}
+The '''Enchanted BigBoi Boxers''' look like white boxers covered in little red hearts, and are a [[Dungeon]] item specifically designed for size-altering races, were-creatures, the BigBoi... and [[Carl]].{{cite|1|35}}
+
+== AI Description ==
+<blockquote>'''Have you ever read an ''Incredible Hulk'' comic and thought to yourself, ''everything rips off of his body except his pants? No way.'' Well, spoiler alert. You’re not wrong. Size-altering and were-creatures, such as the BigBoi are required to wear enchanted, self-sizing items lest they wish to turn the dungeon into a nudist colony when they transform. That means everything they wear requires an enchantment. Everything, including their naughty little undies.'''
+* '''+ 2 to [[Constitution]]''' 
+* '''Wearer may cast a level 15 ''[[Protective Shell Spell]]'' once every 30 hours.'''<ref>{{ref|1|35}} (p. 307). Dandy House. Kindle Edition.</ref></blockquote> 
+===Gallery===
+<gallery>
+File:Boxers and kneepads.jpg|Official Art by Luciano Fleitas
+File:Boxers Stained Glass copy.jpg|thumb|Art by u/Meldinar, Reddit
+Frenchieboops bigboi flag.jpg|alt=Slightly dirty, white boxers with large red hearts on them flutters in the wind. |thumb|Fan Art by creator FrenchieBoops
+</gallery>
+
+
+===Upgrade===
+<blockquote>'''Enchanted BigBoi Boxers.''' <br/>'''This item has been Upgraded once.'''
+<p>'''All right, you already know the description of this item. Something something Incredible Hulk, blah, blah, blah. Now you want to know how this item has been upgraded. Right? So here are the original benefits of these naughty little undies:'''
+* '''+ 2 to Constitution'''
+*'''Wearer may cast a level 15 ''Protective Shell'' once every 30 hours.'''</p>
+<p>'''That’s some good shit right there. But we can do better than that. Here’s a few additional benefits.'''
+*'''+ 5 to [[Dexterity]]'''
+*'''+ 5 to [[Intelligence]]'''
+*'''+ 3 more (for a total of + 5) to Constitution'''
+*'''+ The [[Freeballing Benefit]]'''<ref>{{ref|2|13}} (p. 160). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+[[Carl]] received the Enchanted BigBoi Boxers in a Bronze [[Boss Box]] after defeating the [[Krakaren Clone (Second Floor)]] on the [[Second Floor]].  When he puts these on, his unenchanted, scorched boxers fall apart in his hands.{{cite|1|35}}  
+
+===Book 2===
+On the [[Third Floor]], Carl gets a [[Scroll of Upgrade]] from his Platinum [[Quest Box]] for the [[Show Must Go On Quest]]. {{cite|2|13}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+{{DEFAULTSORT:BigBoi_Boxers}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Clothing]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Carl]]

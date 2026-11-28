@@ -1,0 +1,34 @@
+{{Race Infobox
+| image1 = Mordecai Floor 1.png
+| caption-image1 = Art by u/Mashermello, Reddit
+| type = Mobs
+| bonuses = * [[Poison Debuff]]
+| npcs = * [[Mordecai]] (First Floor)
+}}
+In the [[Dungeon]], '''Rat-kin''' are a [[First Floor]] [[mobs|mob]] and are ''most likely'' a race option that [[crawler]]s can choose on the [[Third Floor]].{{cite|1|2}} Rats attacked [[Frank Q]]'s group shortly after they entered the Dungeon from Seattle, WA.{{cite|3|19}}
+
+==Description==
+Rat-kin are bipedal, furry, rat-like creatures that stand around 5 ft (1.5 meters) tall. They appear to wear clothing.{{cite|1|2}} 
+
+==Subraces & Classes==
+===Rats===
+Level 2 '''Rats''' are hissing, screeching janitor mobs approximately half the size of [[Donut]], and they "seem to infest every corridor [of the first floor] regardless of neighborhood."{{cite|1|8}}{{cite|1|20}}  They seem to gain mass and levels by feasting on the remains of fallen crawlers.{{cite|1|23}} Their bite and scratch attacks may inflict the [[Poison Debuff]], and they explode like gory "water balloons" when struck.{{cite|1|8}} They drop rat pelts, poor rat skin, and rat steak when killed.{{cite|1|8}}{{cite|1|20}}
+
+===Rat Hooligan===
+[[Mordecai]]'s designated class on the [[First Floor|first floor]].  AI Description:
+<blockquote>'''Hooligans are the smartest, fastest, and ugliest of the Rat-Kin race. While not as roided-out as a Rat Brute, or as ''Imma fireball yo ass'' as a Rat Shaman, Rat Hooligans offer the best of both worlds. They are physically strong, and they have a decent grasp of magic.'''<ref>{{ref|1|3}} (p. 25). Kindle Edition.</ref></blockquote>
+
+===Rat Brute===
+Not yet encountered in the Dungeon.
+
+===Rat Shaman===
+Not yet encountered in the Dungeon.
+
+
+==References==
+<references />
+[[Category:Races]]
+[[Category:Crawler Races]]
+[[Category:Mob Types]]
+[[Category:Floor 1]]
+[[Category:Janitor Mob]]

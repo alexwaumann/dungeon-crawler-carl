@@ -1,0 +1,26 @@
+{{SpoilH | 7}}
+Patches can be sewn onto the [[Enchanted Anarchist's Battle Rattle]] to upgrade the item. 
+
+''Warning: Upgrade patches are fleeting items. You may remove them, but they will be destroyed in the process.'' 
+
+:<small>See Also: [[:Category:Patches]]</small>
+
+{{Item|title=Patch|type=Armor Upgrade}}
+
+== Equipped Patches ==
+* [[Earth Upgrade Patch]]
+* [[Skyfowl Upgrade Patch]]
+* [[Bomb Upgrade Patch]]
+* [[Midnight Epicure Upgrade Patch]]
+* [[Peace Upgrade Patch]]
+* [[Scavenger's Daughter Upgrade Patch]]
+* [[Book Burner Patch]]
+* [[Reaper Spider Minion Patch]]
+
+== Non-Equipped Patches ==
+* [[Four-Leaf Clover Patch]]
+
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Patches]][[Category:Eekz To-Do List]]
+{{Navbox Items}}

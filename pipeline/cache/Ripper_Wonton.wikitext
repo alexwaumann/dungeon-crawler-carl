@@ -1,0 +1,61 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = 
+| image1 = Ripper Wonton by erik Wilson.jpg
+|caption-image1=Official art by Erik Wilson
+| aliases = 
+| origin = 
+| occupation = 
+| first_appearance = 
+| species = [[Setonix]]
+| class = 
+| age = 
+| height = 4 foot
+| weight = 
+| hair = 
+| eyes = 
+| level = 
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| party = 
+| guild = 
+| organizations = 
+| patrons = 
+| gods = 
+| allies = 
+| enemies = 
+| status = 
+| conditions = 
+}}<!--{{Quote | quote = <small></small>}}-->
+
+'''{{PAGENAME}}'''  is the host of ''[[Danger Zone with Ripper Wonton]]''. 
+
+== Description ==
+Ripper is known as a "good-hearted gentleman" with strong opinions that treats guests fairly but will push back if he disagrees with them. {{cite|2|19}}
+== Appearance ==
+Carl describes the host as a “pudgy, fuzzy brown creature that looked like the result of a wombat/Ewok union”. {{cite|2|19}} He  has giant eyes and massive cheeks, and is "disgustingly cute". {{cite|2|19}} Ripper only wears an orange ascot around his neck, tied like Fred from Scooby Doo. {{cite|2|19}}
+
+===Gallery===
+<gallery>
+Ripper Wonton by erik Wilson.jpg| Official art by Erik Wilson
+Adjutants by OutFold.jpg|Art by u/OutFold, Reddit
+</gallery>
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] go on the show [[Danger Zone with Ripper Wonton]] midway through the [[Third Floor]]. As the host of the show, Ripper leads the panel but doesn't seem to ask most of the questions, letting [[Tucker]] take lead. He does laugh when [[Donut]] rips into Tucker during the panel. After [[Carl]] advocates for revolution in the [[Skull Empire]], Prince [[Stalwart]] fires on [[Manasa]]'s trailer in an attempt to kill the crawlers. Ripper goes off air for a bit to figure out what happened, and eventually comes back to share Stalwart's statement about the event. {{cite|2|19}} He ends the show with a video of [[Manasa]] singing. {{cite|2|20}}
+===Book 5===
+{{Spoiler | book = 5 | spoiler =<p>
+He was one of the options for [[Carl]] and [[Donut|Donut's]] [[Adjutant]].</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 2]]
+[[Category:Characters]]
+[[Category:Shows]]
+[[Category:Aliens]]

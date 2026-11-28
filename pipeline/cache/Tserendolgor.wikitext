@@ -1,0 +1,189 @@
+{{SpoilH | 5}}
+{{Character_info
+| class = [[Crisper Class]]
+| species = Human {{!}} [[Dog Soldier]]
+| image1 = Tserendelogor by 1Estel1.png
+|caption-image1=Art by u/1Estel1, Reddit
+| aliases = Ren
+| origin = Mongolia
+| occupation = Fashion Model (retired)
+| first_appearance = Book 3, Chapter 31
+| level = 27 (Book 3, Ch 31)
+| spells = * [[Ultraviolet]]
+| weapon = * [[Velma the Flamethrower]]
+| gear_hands = * Wrist Bracer
+| allies = * [[Garret]]
+* [[Khulan]]
+* [[Chuluuna]]
+* [[Carl]]
+| status = Deceased
+}}{{Quote | quote = EVERYONE IS HAVING A DIFFICULT LIFE RIGHT NOW, KATIA. SHE DOESN’T GET EXTRA CREDIT BECAUSE SHE HAS A STUPID NAME.<ref>{{ref|5|48}} (p. 446). Dandy House. Kindle Edition.</ref>}} 
+
+'''Tserendolgor''' ("Ren") is a [[crawler]] from Earth. Despite [[Donut|Donut's]] constant harassment due to her dog-themed race, Ren becomes a close ally of [[Meadow Lark]] and the [[Royal Court of Princess Donut]] after fighting beside them on the [[Fourth Floor]].{{cite|3|31}}
+
+==Description==
+Born and raised in a small village in Mongolia, Tserendolgor spent most of her teens and twenties working as a runway fashion model in Paris, France.{{cite|6|11}} A jealous ex-boyfriend stabbed her and killed her dog, which was trying to protect her. She spent a year recovering in a hospital before retiring to her home village. She entered the [[Dungeon]] with a group of people she'd grown up with, including [[Khulan]] and [[Chuluuna]]. Her team has seven or eight members when she arrives on the [[Eighth Floor]].{{cite|6|57}}
+
+After arriving on the [[Third Floor]] of the Dungeon, ''presumably'' with her trademark enchanted flamethrower "[[Velma the Flamethrower |Velma]]" in hand, Tserendolgor chose the [[Dog Soldier]] race and [[Crisper Class]]. She works closely with the Royal Court on the fourth, fifth, and sixth floors, and humors Donut's grudge against her because she recognizes [[Carl]]'s significance.
+
+==Appearance==
+After her [[Third Floor]] race change, Tserendolgor looks like a bipedal/humanoid German Shepherd Dog, complete with "furry dog breasts."{{cite|3|31}}{{cite|5|66}} She wears a small heart locket with a dog paw print on it, and a Vietnam-era helmet with holes cut out for her ears.{{cite|3|31}}{{cite|6|59}} Her enchanted flamethrower looks a little like a ''Ghostbusters-esque'' backpack, but is also part of her shirt; she has nothing on underneath it.{{cite|5|66}} 
+===Gallery===
+<gallery type="noline" navigation="true" widths="200" position="center">
+Ren and Garret.JPEG|Art by OutFold
+Tserendelogor by 1Estel1.png|thumb|Art by u/1Estel1, Reddit
+Tserendelgor Art by Mstang Thompson, Facebook.jpg|thumb|Art by Mstang Thompson, Facebook
+Tserendelgor Art by @mabus808.bsky.social.png|thumb|Art by @mabus808.bsky.social
+Tserendelgor Art by u-rcquintino, Reddit.webp|thumb|Art by u/rcquintino, Reddit
+Tserendelor Art by u-the doodlemancer, Reddit.jpg|thumb|Art by u/the_doodlemancer, Reddit
+</gallery>
+
+==Story==
+===Fourth Floor: The Iron Tangle===
+Tserendolgor and her team partner with [[Meadow Lark]] and the [[Royal Court of Princess Donut]] at the end of the [[Fourth Floor]] Iron Tangle, and Ren joins [[Donut]] in the front line flamethrower squads against juvenile [[Krakaren]]. Donut immediately accuses Ren of being an experience hog; [[Carl]] takes one look at Ren, sees the issue, and tells Donut to leave her alone.{{cite|3|31}}
+
+===Fifth Floor: The Bubbles===
+On the [[Fifth Floor]], Ren's mountainous Bubble includes (160) crawlers and is solved by recovering gems and placing them into slots. With less than 3 Days 20 Hours remaining on the countdown timer, all crawlers are still alive and Ren is climbing the inside of the bubble wall to place the final gem (and pop the bubble) when [[Emberus]] appears. Emberus lingers outside her bubble, pounding on the wall and screaming that she's [[Orthrus]]; meanwhile, the world grows hotter and the mountains glow from the heat. She sends a desperate plea for help to Carl's group chat before retreating to a [[Safe Rooms |safe rooms]].{{cite|4|28}} Later, she reports that the interior doorknobs of her safe rooms are melting.{{cite|4|29}}
+
+With 3 Days 7 Hours remaining, Carl successfully draws Emberus away (by worshipping him). Ren reports that everything in her world melted, but they're going to pop their bubble and immediately retreat down the stairs. She received a Platinum Box containing an upgrade for her flamethrower.{{cite|4|32}}
+
+===Sixth Floor: The Hunting Grounds===
+On the [[Sixth Floor]], Ren is one of four crawlers invited to attend [[CrawlCon]] even though she is only ranked #54 in popularity.{{cite|5|32}}{{cite|5|45}} As a gift for attending, she receives a [[Pets & Dungeon Familiars |pet]] [[Tummy Acher]] named [[Garret]]. She spends the rest of her time on the floor focused on gaining [[ratings]]; by the time of the [[Butcher's Masquerade]], she is ranked #38 and able to enter Garret into the event's pet show, where she awkwardly explains how he tanks attacks and attracts missile-fire.{{cite|5|64}}{{cite|5|70}}
+
+After the final boss showdown, and Carl and Donut are officially appointed co-Warlords of the new [[Princess Posse]] Faction, Ren and [[Prepotente]] stand on either side of him as he tells the universe about his plans for the [[Ninth Floor]] Faction Wars. "In an astonishing show of solidarity, Donut jumped to the dog soldier's shoulder." The [[Syndicate]] mutes Carl's announcement just seconds before the "Pet Show Winner" trophy appears above Ren's head and Donut recoils in disgust.{{cite|5|77}}
+
+===Eighth Floor: The Ghosts of Earth===
+{{Spoiler
+| book = 6
+| spoiler = <p>After Donut and Carl arrive on the [[Eighth Floor]] and encounter [[Anton]], [[Paz Lo]], and [[Sister Ines]], Ren reports that she has Paz in her [[chat]] and gives Carl a quick summary of the team.{{cite|6|5}} Over the course of the first and second phases, she and her team consider joining one of several guilds (including [[Safehome Yolanda]]), and she helps [[Britney]] come to terms with her new scars.{{cite|6|11}}{{cite|6|22}}</p>
+<p>Ren loses all but two of her [[party]] members during the floor's second phase, and doesn't secure a key.{{cite|6|48}} She, [[Khulan]], and [[Chuluuna]] travel to Cuba to steal Sister Ines's key, but because they did not formally join Safehome Yolanda, they're caught in Carl's [[Teleport Trap]]s. [[Khulan]] is teleported so far away that she isn't able to rejoin the team before [[Quan Ch]] arrives.{{cite|6|57}}  In the ensuing card battle between Quan, Ren's team, and Carl, Chuluuna is killed by one of Ren's totems and Donut (who is not in the area) receives both of Quan's keys.  A system message announces that the stairwell will be rendered unusable in five minutes.{{cite|5|58}}</p>
+<p>Khulan returns in time to sob over her husband's body.  Ren expects Khulan to commit suicide when she collects herself, and decides that it's time to tap out of the game using her self-destructing wrist brace; in fact, ending her crawl now is just one more way to say "fuck you" to the galaxy. Carl urges her to fight him for a key, and Ren tells him:
+<blockquote>''“I say this with love. You are an idiot. You can’t fight us. You can’t give your key to [[Imani]]. You have to save it for yourself. Do you remember when you flew that airplane to save our bubble on the fifth floor? And then when you killed all the hunters? That’s when I realized who you are. Don’t you understand? You’re more than just a person. If we lose you, we lose everything. You’re a symbol. You’re the embodiment of our hope. You and that fucking, annoying cat that everyone seems to like for some reason. You two bought a goddamned slot on Faction Wars. Everyone who remains can’t wait for the chance to fight someone real, someone actually responsible for all this. If you two don’t get down to the next floor, we all lose that. You can’t sacrifice yourself. And you know what? I know Imani thinks that, too. If you give her your key, she’s just going to try to give it back to you.”''<ref>{{ref|6|59}} (pp. 563-564). Dandy House. Kindle Edition.</ref></blockquote></p>
+<p>In an emotional scene, she and Khulan unload their [[inventory|inventories]], including [[Velma the Flamethrower]], rings, clothing, [[Eye in the Sky Scroll|Eye in the Sky scrolls]], and the [[Knife of Frozen Tears]].  She explains Garret's weaknesses before giving Garret to Carl as well.  She tells Donut that she cheated at the pet show, and tells Carl: ''“You know, many of my people are afraid of cats. Some think if you look into their eyes, they can steal your soul. I hope that’s true. I hope she lives up to her hype.”''<ref>{{ref|6|59}} (p. 567). Kindle Edition.</ref></p>
+<p>Her last words are "Carl. Make them suffer."  He promises, "I will kill every last one of them. Every one... I goddamned swear it."''<ref>{{ref|6|59}} (p. 568). Dandy House. Kindle Edition.</ref></p>
+}} 
+
+==Progression, Gear & Skills==
+===Fourth Floor===
+{| class="dccProgTable mw-collapsible"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|~ 20 Hours{{cite|3|31}}
+|~ 19 Hours{{cite|3|31}}
+|-
+|Level
+|27
+|
+|-
+|Identifying Tags
+|
+|
+|-
+|Leaderboard Rank
+|none
+|none
+|-
+|Skills, Spells, Benefits
+|
+|
+|-
+|Gear
+|Vietnam Helmet <br/> [[Velma the Flamethrower]]
+|Vietnam Helmet <br/> Velma the Flamethrower
+|}
+
+===Fifth Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|~ 3 Days 20 Hours{{cite|4|28}}
+|3 Days 7 Hours{{cite|4|32}}
+|-
+|Level
+|27
+|
+|-
+|Identifying Tags
+|
+|
+|-
+|Leaderboard Rank
+|none
+|none
+|-
+|Skills, Spells, Benefits
+|
+|
+|-
+|Gear
+|Vietnam Helmet <br/> [[Velma the Flamethrower]]
+|Vietnam Helmet <br/> '''Upgraded''' Velma the Flamethrower
+|}
+
+===Sixth Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" 
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|
+|
+|-
+|Identifying Tags
+|
+|Trophy: Pet show winner{{cite|5|77}}
+|-
+|Leaderboard Rank
+|54
+|38
+|-
+|Skills, Spells, Benefits
+|[[Ultraviolet]] (casts on her flamethrower){{cite|5|46}}
+|
+|-
+|Gear
+|Vietnam Helmet <br/> '''Upgraded''' [[Velma the Flamethrower]]
+|Vietnam Helmet <br/> '''Upgraded''' Velma the Flamethrower <br/>[[Garret]]
+|}
+
+===Eighth Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" 
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|
+|4 Days
+|-
+|Identifying Tags
+|Trophy - Pet show winner
+|Trophy - Pet show winner
+|-
+|Leaderboard Rank
+|n/a
+|n/a
+|-
+|Skills, Spells, Benefits
+|[[Ultraviolet]]{{cite|5|46}}
+|
+|-
+|Gear
+|Vietnam Helmet <br/> '''Upgraded''' [[Velma the Flamethrower]] <br/>[[Garret]] 
+|Vietnam Helmet <br/> '''Upgraded''' Velma the Flamethrower <br/>Garret <br/>Self-Destructing Wrist Bracer <br/>[[Knife of Frozen Tears]]
+|}
+
+==References==
+<references />
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 4]]

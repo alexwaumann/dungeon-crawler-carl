@@ -1,0 +1,38 @@
+{{Race Infobox
+| image1 = Ink Maurader by outFold.jpg
+| caption-image1 = Art by u/OutFold, Reddit
+| type = 
+| class = 
+| floors = [[Third Floor]]
+| height =
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =[[Tsarina Signet]]
+| crawlers =
+| syndicate =
+| npcs = 
+}}{{Quote | quote = My attention was focused on the “army” that towered behind her.}}
+
+'''{{PAGENAME}}''' are a type of summoned minion. [[Tsarina Signet]] summons Blood and Ink Elementals with her [[Ink Marauder Spell]].
+== AI Description ==
+<blockquote><p>
+'''Blood and Ink Elemental – Summoned Minion of [[Tsarina Signet]] – Level 50'''</p><p>
+Created by a combination of sacrificial blood magic and an artist’s imagination, these short-lived elementals vary wildly in their strength and abilities. Their potential relies heavily on too many factors to list here. Kind of like humans. If you have to guess, odds are good the one you’re looking at right now is probably hot garbage. {{cite|2|9}}
+</p></blockquote>
+<!--==Description==-->
+==Appearance==
+When the [[Ink Marauder Spell]] spell is cast, the tattoos of the caster become huge, fearsome monsters, but remain in the form of drawings. They barely have 3D shape, like a cutout paper monster. 
+
+Each monster has a deep red outline and a white, translucent substance like wax paper. The monsters can move, but are confined to the plane on which they are drawn. {{cite|2|9}}
+==Story==
+===Book 2===
+[[Tsarina Signet]] casts the [[Ink Marauder Spell]] on the [[Third Floor]] to attack [[Grimaldi's Traveling Circus]] with [[Carl]]. 
+
+==References==
+<references />
+[[Category: Floor 3]]
+[[Category:Races]]
+[[Category:Mob Types]]

@@ -1,0 +1,79 @@
+{{DISPLAYTITLE:The Fools Who Broke the Glass}}
+{{Quest
+|title=The Fools Who Broke the Glass
+|type= Group [[Quest]]
+|floor= [[Third Floor]]
+|hosts= [[Royal Court of Princess Donut]]
+
+<!--
+
+|title=
+
+|image=
+
+|duration=
+
+|participants=
+
+|rewards=
+
+|previous=
+
+|next=
+
+-->
+
+}}
+
+The [[System AI]] assigns the '''{{PAGENAME}}''' [[quests|quest]] to [[Royal Court of Princess Donut]] on the [[Third Floor]], along with all [[Crawler]]s in a 45 square km radius.
+
+== AI Description ==
+<blockquote>'''New Quest. The Fools Who Broke the Glass.'''
+
+THIS IS A GROUP QUEST. All Crawlers currently within the 45 square kilometer blast radius will receive this quest.
+
+''Your party has been designated Host of this Group Quest. As hosts, you will not be allowed to opt-out from this quest.''
+
+What the hell is going on? Am I glad you asked!
+
+A while back a certain NPC started casting a very powerful spell, a spell so potent, that it had to be completed by a future generation.
+
+Here's the thing with old spells. They're like trees. They grow. They get big. Sometimes huge. Bad shit happens when they get screwed up. The bigger the spell, the badder the shit. And boy was this spell big. Not gonna lie. Your favorite AI was looking forward to it going off.
+
+Oh well. This will be almost as good.
+
+Shit is about to go down. For example, you may have noticed every Skyfowl and Chickadee NPC in the area has fallen ill. Most of them have already plunged into a coma, or death. It's not their fault, but they were tied to the spell, and that's just the way it is.
+
+Just like it's not your fault that you happen to be within 45 kilometers of the fallout from this failed spell. Again, not your fault. (Well, unless you're Crawlers [[Carl]], [[Donut|Princess Donut]], or [[Katia Grim]]. Then it is your fault.) That's just the way it is. Sucks to be you.
+
+There's going to be an explosion. The epicenter of the blast is marked on your map. Every crawler within the designated blast area is fucked.
+
+The object of the quest is simple. Unfuck yourself. Don't die.
+
+Warning: This is an event quest. If you do not want to participate in this quest, you will have sixty seconds from the end of this message to get yourselves into a saferoom. After that, all access to saferooms within the quest zone will be shut off until the event quest is concluded. All NPCs who remain indoors, saferoom or not, will remain safe. All mobs and neighborhood-level boss monsters within the blast radius subject to both physical and magical explosions will be killed.
+
+'''''Reward''':'' All participants who survive will receive a [[Quest Box|Platinum Quest Box]].
+
+Oh, by the way. The explosion is coming in seven minutes.
+
+'''''Run'''''.
+</blockquote>
+
+==Quest Updates==
+<blockquote>
+You've probably noticed you're not dead. Everybody say, "Thank you Crawler Carl." I'll give you a second to luxuriate in your victory.
+
+That's the good news, You might want to sit down for this next part.
+
+The bad news is there's still an explosion coming. A bigger bang, actually, but the area of effect will be similar. I won't bore you guys with the technical details, but what you just felt is called a precursor burst. It's a foreshock. The first of four before the big show. The one you just felt temporarily removed the magical properties of all your equipped gear. The next one will do something different.
+
+All of this will culminate with a burst of pure, wild magic much more potent than the magically-infused chemical explosion from which you guys were just spared. Less physical damage to the environment. More face melting. I prefer this, if we're being honest. Have you ever put a marshmallow in a microwave? Imagine your head as the marshmallow. It'll be kinds like that. Prepare your defenses accordingly.
+
+You now have twenty minutes to save yourselves.
+</blockquote>
+
+==Quest Status==
+Complete.
+
+[[Category:Quests]]
+[[Category:Floor 3]]

@@ -1,0 +1,249 @@
+{{SpoilH|6}}
+{{Dungeon Floor
+|title1=
+|image1=
+|caption-image1=
+|preceded_by=[[Seventh Floor]]{{cite|5|Epilogue}}
+|followed_by=[[Ninth Floor]]{{cite|7|1}}
+|theme=Ghosts of Earth: an Earth memory simulation{{cite|6|1}} with forced [[T'Ghee (game)|T'Ghee]] card combat{{cite|6|8}}
+|start_date=December 10th (simulated){{cite|6|1}}
+|end_date=December 31st (simulated){{cite|6|1}}
+|duration=21 Days{{cite|6|1}}
+|exits=586{{cite|1|1}} (two per region across 293 regions){{cite|6|1}}
+|crawlers=38,532 at the start{{cite|6|1}}
+|crawler_levels=[[Carl]]: 73; [[Donut]]: 63 (end of floor){{cite|6|72}}
+|mob_levels=20{{cite|6|7}} to 140+{{cite|6|26}}
+|locations=
+* Havana, Cuba{{cite|6|1}}
+* Iceland{{cite|6|1}}
+* Beijing, China{{cite|6|1}}
+* Ecuador{{cite|6|1}}
+* The Bahamas{{cite|6|1}}
+* Monroe County, Florida{{cite|6|38}}
+* Da Nang, Vietnam{{cite|6|38}}
+|quests=
+* [[Chowder War Quest|The Chowder War]]{{cite|6|6}}
+* [[Pueblo de los Olvidados Quest|Pueblo de los Olvidados]]{{cite|6|10}}
+* [[Spiders Quest|Spiders]]{{cite|6|17}}
+* [[Bedlam Bride Quest|The Bedlam Bride]]{{cite|6|26}}
+* [[Hell Comes to Crawler Town Quest|Hell Comes to Crawler Town]]{{cite|6|54}}
+* [[Where the Sidewalk Ends Quest|Where the Sidewalk Ends]]{{cite|6|62}}
+* [[Missing Piece Quest|The Missing Piece]]{{cite|6|66}}
+|npcs=
+* [[Asojano]]{{cite|6|11}}
+* [[Ogun]]{{cite|6|15}}
+* [[Oshun]]{{cite|6|15}}
+* [[Inle]]{{cite|6|15}}
+* [[Legba]]{{cite|6|15}}
+* [[Shango]]{{cite|6|15}}
+* [[Yemaya]]{{cite|6|15}}
+* [[Eileithyia]]{{cite|6|15}}
+* [[Emberus]]{{cite|6|18}}
+|mobs=
+* [[Duende|Duendes]]{{cite|6|7}}
+* [[Ghommid|Ghommids]]{{cite|6|10}}
+* [[Monk Seal|Monk Seal Picket Sentries]]{{cite|6|6}}
+* [[Nightgaunt|Nightgaunts]]{{cite|6|41}}
+* [[Quench Moth|Quench Moths]]{{cite|6|41}}
+|bosses=
+* [[Amayon]]{{cite|6|58}}
+* [[Ysalte]]{{cite|6|65}}
+* [[Shi Maria|The Bedlam Bride]]{{cite|6|26}}
+* [[Reminiscence Hydra of Malicious Compliance]]{{cite|6|46}}
+* [[Madre de Aguas]]{{cite|6|55}}
+}}
+{{Quote|Welcome to the eighth floor. The Ghosts of Earth.|System AI{{cite|6|1}}}}
+The '''Eighth Floor''', themed the '''Ghosts of Earth''', places [[Crawler|crawlers]] in a replica of Earth as it existed in the weeks before the collapse.{{cite|6|1}} Combat on the floor is conducted through a deck-building card game called [[T'Ghee (game)|T'Ghee]].{{cite|6|8}}
+
+== Description ==
+The floor is divided into 293 isolated regions, each a copy of a real place on Earth shortly before the apocalypse.{{cite|6|1}} People and animals appear only as intangible ghosts that cannot perceive [[Crawler|crawlers]] and replay the day on which they were recorded, while non-biological objects remain physical and keep their mass and momentum.{{cite|6|1}} Items looted from the memory turn to dust when the level collapses{{cite|6|1}} and are stripped from crawlers' inventories.{{cite|7|1}}
+
+Each region is seeded with [[mobs]], bosses, and legendary creatures drawn from local folklore, with difficulty increasing with distance from the starting structure.{{cite|6|1}} Crawlers are placed in squads of no more than five{{cite|5|Epilogue}} that cannot be broken up.{{cite|6|1}} Each squad also carries six additional slots{{cite|5|Epilogue}} that must be filled with monsters captured as [[T'Ghee (game)|T'Ghee]] totems before the squad may advance.{{cite|6|1}} The floor proceeds in three phases.
+
+== Layout ==
+=== Starting Areas ===
+Before entering the floor, each squad leader has ninety seconds to choose a starting location on a holographic globe of Earth, or one is assigned at random. Selectable locations follow national borders, with larger countries such as Russia, Canada, China, and the United States split into regions; open water, Antarctica, and other unpopulated areas are excluded.{{cite|5|Epilogue}}
+
+[[Crawler|Crawlers]] begin inside a large structure in their chosen region, captured as it appeared on December 10th, and may explore roughly 99 kilometers in any direction. The radius shrinks where regions would overlap, and crawlers on islands cannot travel more than six kilometers offshore.{{cite|6|1}} Crawler groups occupy 205 of the 293 regions and are not distributed evenly among them.{{cite|6|1}} Some regions contain dungeon-specific settlements, such as a [[Ghommid]] settlement in a Havana cemetery.{{cite|6|10}}
+
+=== Secondary Areas ===
+For Phase Two, squad leaders choose a new region in which to search for a stairwell key. Each leader is meant to receive three options (one chosen by production, one by the [[System AI|AI]], and one at random), but the selection malfunctions: some leaders receive more or fewer options or none at all, and one is given the entire globe.{{cite|6|38}} Rather than relocate the affected squads, the [[dungeon]] moves the key locations to wherever the squads land. [[Donut]]'s squad, assigned Iowa but delivered to Monroe County, Florida, finds a section of Iowa deposited on the Florida Keys.{{cite|6|38}}
+
+Some destinations are personal to the crawlers sent there, including Da Nang, the hometown of [[Tran]], for [[Katia Grim|Katia]]'s squad{{cite|6|38}} and the trailer where [[Carl]]'s father died.{{cite|6|47}} The trailer yard exists in a separate time instance from the rest of the floor.{{cite|6|44}}
+
+=== Stairwells ===
+Each region holds two stairwells, 586 in total.{{cite|6|1}} This matches the rule announced at the start of the crawl that the number of entrances to each successive floor is halved and rounded up.{{cite|1|1}} Each stairwell is sealed inside an enchanted vestibule{{cite|6|52}} that opens only with a key obtained during Phase Two.{{cite|6|27}} Only the key holder's squad may pass through, and the key vanishes on use.{{cite|6|52}} If the surrounding area is badly damaged, such as by the collapse of the building housing it, the stairwell becomes unusable and its key disappears.{{cite|6|58}} The stairwells themselves are indestructible,{{cite|6|61}} but the gated encasements around them can break.{{cite|6|62}}
+
+== Theme and Mechanics ==
+=== Card Combat ===
+Combat on the floor runs through [[T'Ghee (game)|T'Ghee]]. When an opponent's aggro triggers and both sides hold decks, deck combat begins automatically; the squad leader loses access to magic and inventory and may use only their deck, melee attacks, and items already in hand.{{cite|6|8}} A deck requires at least six totems plus any number of supporting cards, and combat ends when a squad dies, is rendered neutral, or flees.{{cite|6|8}} Most totems cannot target an enemy squad leader while other totems remain on the field, but leaders remain vulnerable to squad members and minions.{{cite|6|8}} [[Safe Rooms|Safe rooms]] on this floor include rentable practice arenas for card combat.{{cite|6|8}}
+
+Cards come in five types: totems (summonable monsters), utility cards (buffs played on a squad's own totems), snare cards (debuffs played on an opponent's totems), mystic cards (affecting a squad, its leader, or an opposing deck), and special cards (major, usually consumable effects).{{cite|6|8}} Individual cards and totems are catalogued at [[T'Ghee Card]].
+
+Card combat does not carry past this floor, but each surviving squad keeps a single card when the level collapses.{{cite|6|1}}
+
+{{Spoiler|book=7|spoiler=On later floors, the retained card can be summoned once per day. It lasts twice its usual countdown and returns the following day if it dies.{{cite|7|12}}}}
+
+=== Phase One ===
+Phase One lasts 14 Earth days.{{cite|6|1}} Squads fill their empty slots by flagging opponents: once a target falls below 5% health, a squad member plants one of the squad's twenty flags in it, converting the creature into a totem in the leader's inventory.{{cite|6|1}} The planter must be physically touching the flag as it enters the target.{{cite|6|6}} Lost flags are not replaced, unwanted totems are released by tearing the card in two, and totems may be traded or stolen between crawlers.{{cite|6|1}} Slots left unfilled when the timer expires are filled at random.{{cite|6|1}} No [[mobs]] carry decks during this phase,{{cite|6|27}} so deck combat occurs only between [[crawler]] squads.{{cite|6|8}} Guild jobs become available partway through the phase.{{cite|6|19}}
+
+=== Phase Two ===
+Phase Two begins at 12:01 am on December 24th of the floor's timeline. The squad leader is brought to the selection room and has sixty seconds to choose a destination.{{cite|6|27}} The leader then fights a single solo battle while the rest of the squad is held in stasis.{{cite|6|37}} Totems not in an active deck are discarded and empty slots are filled from the starting region's seeded mobs; from this point a squad must hold exactly six totems.{{cite|6|27}} A backup-slot pack later allows a squad to carry two reserve totems, though the active deck remains limited to six.{{cite|6|47}}
+
+The key is marked ten to fifteen kilometers away, with 48 hours to reach it.{{cite|6|27}} Mobs in the new region carry decks{{cite|6|27}} and remain inert until the squad leader approaches.{{cite|6|40}} Each region contains a numbered series of deckmasters,{{cite|6|38}} ten in all.{{cite|6|41}} The first nine carry numbered tokens,{{cite|6|38}} starting at level 40 and rising five levels apiece to level 80.{{cite|6|39}} Feeding all nine tokens to a vending machine unlocks the keymaster fight, which yields the key.{{cite|6|43}} A key opens only the stairwell adjacent to the squad's original starting area.{{cite|6|27}}
+
+=== Phase Three ===
+Phase Three begins at midnight on December 26th.{{cite|6|27}} Squads holding a key are returned to a random point in their starting region and must make their way back to the stairwell. Squads without a key are given at least two destinations, each at the stairwell of a key-holding squad, where they are placed to block it. Several keyless squads may be sent to the same stairwell, and killing the key holder takes the key.{{cite|6|27}} Keys cannot be dropped or handed over voluntarily, and all combat from this point is card combat.{{cite|6|53}} A key-holding leader who plays the ''Flee'' card forfeits a key to the winner of the fight, the only way to transfer a key without a kill.{{cite|6|53}}
+
+== Mobs and Bosses ==
+[[Mobs]] are drawn from regional mythology; for example, Romania receives vampires and werewolves, and Ireland leprechauns and banshees.{{cite|6|1}} Their depictions often depart from the source folklore.{{cite|6|4}} [[Crawler|Crawlers]] are warned that a monster powerful enough to be worth a deck slot may also be powerful enough to ignore orders.{{cite|6|1}}
+
+The [[Thorn Room Boss Battle|Thorn Room]] is a unique encounter offering seven mutually exclusive outcomes, each carrying a major reward and a significant consequence.{{cite|6|15}} A later announced boss battle places crawler squads and card-less mobs into a prisoner's dilemma. Teams choosing "enemy" fight normally, teams choosing "ally" may decline combat, and an "ally" team matched against an "enemy" team gives its opponent a ten-second head start.{{cite|6|55}} Eight groups of combatants take part.{{cite|6|56}}
+
+== Story ==
+[[Crawler|Crawlers]] arrive on the floor abruptly when [[Prepotente]] shatters the [[Seventh Floor|seventh floor]] moments after it opens, pulling every crawler down the stairwells at once.{{cite|5|Epilogue}} [[Carl]] and [[Donut]] begin in Havana's El Capitolio Nacional building.{{cite|6|1}} In a temple at the center of a Havana graveyard,{{cite|6|14}} they discover a [[Celestial]] [[Thorn Room Boss Battle|Thorn Room]]. At [[Katia Grim|Katia]]'s urging, Carl repairs the shrine of [[Yemaya]], the first step in Katia's plan to escape the Crown of the Sepsis Whore.{{cite|6|15}} [[Eileithyia]] then grants each of them a boon.{{cite|6|17}}
+
+During Phase Three, the Demon Eviction event triggers early, allowing [[demons]] from [[Fifteenth Floor|Sheol]] to possess the recently fallen and weakened.{{cite|6|54}}
+
+Carl and Prepotente identify an exploit{{cite|6|62}} based on notes in the [[Dungeon Anarchist's Cookbook (Book)|Dungeon Anarchist's Cookbook]].{{cite|6|61}} Because the stairwell chambers cannot be destroyed but their containing walls teleport away on contact with [[Amayon]]'s hell portal, a squad waiting in a tunnel beneath a sealed chamber can reach the exposed stairwell as the portal opens.{{cite|6|72}} Carl broadcasts a message urging crawlers to stop fighting one another and dig, and stocks the market with satchel bombs to aid the excavation.{{cite|6|62}}
+
+The floor's climax unfolds through the quest ''[[Missing Piece Quest|The Missing Piece]]''. The Demon Prince Amayon, banished into the physical world, is captured by his former partner [[Ysalte]],{{cite|6|69}} who intends to take him to the [[Celestial Ascendency|Ascendency]].{{cite|6|66}} Freeing him requires refilling the world with souls{{cite|6|67}} so that he can cast a portal home large enough to cover the entire world.{{cite|6|66}} Carl helps refill the world,{{cite|6|69}} in part by persuading the crab totem [[Raul the Crab|Raul]] to restock the ocean with crab spawn,{{cite|6|68}} which the [[System AI|AI]] counts as souls.{{cite|6|67}} Ysalte is killed by her own summoned totem,{{cite|6|69}} [[Paz Lo]], a crawler whom [[Sister Ines]] had turned into a [[T'Ghee (game)|T'Ghee]] card;{{cite|6|16}} the kill earns him the title God Predator.{{cite|6|72}}
+
+When the portal opens, every object on the floor is torn into the sky. The chamber walls teleport away as they meet the portal, and crawlers waiting in the tunnels below reach the exposed stairwells rather than being drawn into Sheol. Carl, Donut, and [[Imani]] escape this way from beneath the Capitol stairwell.{{cite|6|72}} As the floor collapses, 33,804 of the 38,532 crawlers who entered remain alive.{{cite|6|72}}
+
+== Achievements ==
+{| class="mw-collapsible mw-collapsed fandom-table" style="width:100%"
+|+Eighth Floor Achievements
+!Achievement
+!For
+!Reward
+|-
+|[[Fashion of the Gods! Achievement|Fashion of the Gods!]]
+|Receiving a [[Celestial]] item
+|A new anxiety{{cite|6|3}}
+|-
+|[[Interloper Achievement|Interloper]]
+|Allowing a boss into a [[Safe Rooms|safe room]]
+|Bronze [[Stranger Danger Box]]{{cite|6|11}}
+|-
+|[[Crybaby Achievement|Crybaby]]
+|Being rendered Terrified
+|None{{cite|6|14}}
+|-
+|[[You have discovered a Celestial Thorn Room! Achievement|You have discovered a Celestial Thorn Room!]]
+|Discovering a Celestial Thorn Room
+|None{{cite|6|15}}
+|-
+|[[Secondary Gig Achievement|Secondary Gig]]
+|Taking a job from the [[Guild of Suffering]]
+|New [[Heads-Up Display (HUD)|Interface]] tab{{cite|6|19}}
+|-
+|[[We Want Meat! We Want Meat! Achievement|We Want Meat! We Want Meat!]]
+|Entering the [[Penis Parade]]
+|10 [[Gold]]{{cite|6|23}}
+|-
+|[[Molly Maguires Achievement|Molly Maguires]]
+|Entering the Guild of Suffering
+|Enlightenment{{cite|6|23}}
+|-
+|[[Smeat Achievement|Smeat]]
+|Serving as a minion in a card battle
+|Silver [[Spam Box]]{{cite|6|40}}
+|-
+|[[Cascadia's Turquoise Taco Achievement|Cascadia's Turquoise Taco]]
+|Ending a card fight before any cards were played
+|Gold [[Prepotente Box]]{{cite|6|40}}
+|-
+|[[Cliffhanger Achievement|Cliffhanger]]
+|Climbing
+|Not pointing out how dirty [[Carl]]'s toes are{{cite|6|41}}
+|-
+|[[Prepare for Trouble! Achievement|Prepare for Trouble!]]
+|Fighting two card bosses
+|Turkey deep fryer{{cite|6|41}}
+|-
+|[[LBC Achievement|LBC]]
+|Taunting an opponent with a garment
+|Gold [[Talk of the Town Box]]{{cite|6|48}}
+|-
+|[[Pincushioned Achievement|Pincushioned]]
+|Getting both eyes stabbed
+|Platinum [[That was Disgusting Box]]{{cite|6|48}}
+|-
+|[[Watch where you're waving that thing, big boy. Achievement|Watch where you're waving that thing, big boy.]]
+|Using a Wand in combat
+|Gold [[Wand Box]]{{cite|6|48}}
+|-
+|[[Mass Layoffs Achievement|Mass Layoffs]]
+|[[System AI]] gaining sentience
+|Nothing{{cite|6|48}}
+|-
+|[[Columbia House Achievement|Columbia House]]
+|Taking on a debt
+|Gloria Estefan cassette{{cite|6|56}}
+|-
+|[[Fumble Achievement|The Fumble]]
+|Fumbling
+|This might be how you will be remembered{{cite|6|56}}
+|-
+|[[Holy Hell Achievement|Holy Hell]]
+|Being in the presence of [[Sheol]] royalty
+|Platinum [[Hell In A Handbasket Box|To Hell in a Handbasket Box]]{{cite|6|58}}
+|-
+! colspan="3" |Earned on the Eighth Floor, opened in ''[[This Inevitable Ruin (Book)|This Inevitable Ruin]]''
+|-
+|[[Demons Hate This One Trick Achievement|Demons Hate This One Trick]]
+|Teleporting the demon-possessed
+|Unlimited pea soup from food boxes{{cite|7|2}}
+|-
+|[[Lord of the Flies Achievement|Lord of the Flies]]
+|Setting a trap that a fellow [[crawler]] triggers
+|Gold [[I Have the Conch Box]]{{cite|7|2}}
+|-
+|[[Celestial Loot Achievement|Celestial Loot]]
+|Picking up Celestial loot
+|[[Loot Punch Card]]{{cite|7|2}}
+|-
+|[[Chickenshit Exploit Achievement|Chickenshit Exploit]]
+|Exploiting the card game to help kill a fellow crawler
+|Platinum [[Tserendolgor Box]]{{cite|7|2}}
+|-
+|[[Used Pet Achievement|Used Pet]]
+|Adopting another crawler's pet
+|Gold [[Pet Box]]{{cite|7|2}}
+|-
+|[[Uh oh. It talks. Achievement|Uh oh. It talks.]]
+|Discovering a [[Sapient]] weapon
+|Pair of earplugs{{cite|7|2}}
+|-
+|[[Touched by a Demon Achievement|Touched by a Demon]]
+|Being touched by a Demon Lord of Sheol
+|''Holy Diver'' cassette and a Celestial [[Heavy Metal Box]]{{cite|7|2}}
+|-
+|[[Crab Chowder Achievement|Crab Chowder]]
+|Uhh...
+|All food can be served "chowder style"{{cite|7|2}}
+|-
+|[[Unbirthing Achievement|Unbirthing]]
+|Teleporting into [[Samantha]]'s neck
+|Legendary [[Spicy Box]]{{cite|7|2}}
+|-
+|Male Pattern Baldness
+|Getting your hair singed off
+|Head buffing kit{{cite|7|2}}
+|}
+
+== Trivia ==
+* [[T'Ghee (game)|T'Ghee]] is based on a game from the home planet of [[Allister]], author of the 13th edition of the [[Dungeon Anarchist's Cookbook (Book)|Cookbook]],{{cite|3|13}} where it forms part of a meditation-based religion.{{cite|4|3}}
+* The Cookbook's monster section warns that mimics are common on the eighth floor, though more a nuisance than a serious threat.{{cite|3|28}}
+* The floor was originally designed as the seventh. When the Great Race ([[Seventh Floor|seventh floor]]) was added ahead of it, it became the eighth and its difficulty was increased accordingly.{{cite|5|56}}
+* The Demon Eviction normally occurs late on the [[Ninth Floor|ninth floor]]. The [[System AI|AI]] triggered it early here due to the high crawler death rate and a contagious zombie plague,{{cite|6|54}} along with crab sperm registering as [[mobs]].{{cite|6|55}}
+
+{{Spoiler|book=7|spoiler=<ul><li>The floor's theme varies between crawls. In the season of [[Everly]], the mantis author of the Cookbook's fifth edition, the eighth floor was a grassy lowland riddled with holes leading down toward the stairwells, with a fifty-story tower maze at its center. Everly died on that floor.{{cite|7|Everly}}</li></ul>}}
+
+== References ==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 08}}
+[[Category:Dungeon Floors]]
+[[Category:Floor 8| Eighth Floor]]

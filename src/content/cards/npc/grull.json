@@ -1,0 +1,30 @@
+{
+  "id": "grull",
+  "name": "Grull",
+  "say": "GRULL",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 25 },
+  "tagline": "War god named on Carl's gauntlet. Meeting him is not recommended.",
+  "aliases": [{ "text": "the Exalted Grull" }, { "text": "War God Grull" }],
+  "images": [],
+  "art": "A shrine of crude war trophies and blue face paint, with worshippers who shout about glorious death. The god himself is not seen yet.",
+  "chips": [
+    { "kind": "species", "value": "God" },
+    { "kind": "role", "value": "War god" },
+    { "kind": "level", "value": 250, "since": { "book": 3, "chapter": 33 } },
+    { "kind": "danger", "value": 5, "since": { "book": 3, "chapter": 33 } }
+  ],
+  "facts": [
+    { "id": "gauntlet", "text": "Punching his worshippers with Carl's new gauntlet has a tiny chance of summoning him." },
+    { "id": "fans", "text": "His followers include horses and centaurs, wear blue paint, and crave glorious death." },
+    { "id": "paid-gods", "text": "Mordecai says the dungeon has no real gods, only those who pay for it." },
+    { "id": "warning", "text": "Odette warns his worshippers start turning up on the next floor.", "since": { "book": 2 } },
+    { "id": "mantaurs", "text": "Mantaurs, Manowar-loving bull-men, are his loudest fans.", "since": { "book": 3, "chapter": 11 } },
+    { "id": "summoned", "text": "Summoned, he's a four-story bull-centaur with an axe the size of a jet.", "since": { "book": 3, "chapter": 33 } }
+  ],
+  "links": [
+    { "to": "skull-empire", "relation": "see-also", "since": { "book": 2 } },
+    { "to": "carl", "relation": "enemy", "since": { "book": 3, "chapter": 33 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Grull"]
+}

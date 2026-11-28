@@ -1,0 +1,29 @@
+{
+  "id": "odette",
+  "name": "Odette",
+  "say": "oh-DET",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 27 },
+  "tagline": "Talk-show host who interviews crawlers between floors.",
+  "aliases": [{ "text": "Odet" }, { "text": "Odetta" }],
+  "images": [{ "src": "odette-1.webp", "since": { "book": 1, "chapter": 28 } }],
+  "art": "A larger-than-life talk-show host on a holographic stage: a big crab-like body topped by a black, triangular praying-mantis helmet with mirrored compound eyes and two long antennae. She leans toward her guests with long fingernails and the warmth of a predator who likes you.",
+  "chips": [{ "kind": "role", "value": "Talk-show host" }, { "kind": "species", "value": "Human", "since": { "book": 1, "chapter": 29 } }],
+  "facts": [
+    { "id": "costume", "text": "On air: mantis helmet, mirrored eyes, and a king crab where legs should be.", "since": { "book": 1, "chapter": 28 } },
+    { "id": "catchphrase", "text": "Coaxes 'Goddamnit, Donut' out of Carl on air. It sticks.", "since": { "book": 1, "chapter": 28 } },
+    { "id": "ex-crawler", "text": "Off camera: a human former crawler who lost her legs in the dungeon.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "deep-run", "text": "Reached the stairs to the Thirteenth Floor, then took a deal instead.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "motive", "text": "Helps them because the longer they live, the more money she makes.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "mordecai", "text": "Once trained Mordecai, who wants nothing to do with her.", "since": { "book": 1, "chapter": 35 } }
+  ],
+  "links": [
+    { "to": "after-hours-with-odette", "relation": "runs", "since": { "book": 1, "chapter": 28 } },
+    { "to": "dungeon-crawler-world-show", "relation": "see-also", "since": { "book": 1, "chapter": 28 } },
+    { "to": "races-and-classes", "relation": "see-also", "since": { "book": 1, "chapter": 29 } },
+    { "to": "valtay", "relation": "see-also", "since": { "book": 1 } },
+    { "to": "grull", "relation": "see-also", "since": { "book": 2 } },
+    { "to": "hekla", "relation": "see-also", "since": { "book": 2 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Odette", "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_After_Hours_with_Odette"]
+}

@@ -1,0 +1,35 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title={{PAGENAME}}
+|image=
+|type=
+|keywords=
+|effects=
+|source=
+|buy=
+|sell=
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}'''  is a case that can contain extreme things and stop them in time, such as a crystal nuke that is a millisecond away from exploding.
+
+== AI Description ==
+<blockquote><p>
+'''Sheol Glass Reaper Case.'''</p><p>
+Forged in the fires of [[Fifteenth Floor|Sheol]], the mysterious 15th level of the [[Dungeon|World Dungeon]], these protective, expensive artifacts are built and sold by traveling [[Reaper Spider Minion|Spider Reaper Minions]]. They also sell lollipops, which are said to be out of this world.</p><p>
+When you absolutely, positively want to keep something safe, put it in this box. It will protect against most—but not all—forms of abuse.</p><p>
+'''Warning:''' Every time you open this case, there is a 1.5% chance you will be blasted with the Sheol Fire spell. That’s not a good thing. The item within the case will remain protected. {{cite|2|24}}
+</p></blockquote>
+
+<!--==Description==-->
+
+==Story==
+===Book 2===
+[[Miss Quill]] stores her most precious [[Stuffed Figure]]s in these cases. She kept the [[Stuffed Kimaris Figure]] in the case until Carl later removed it from the case. {{cite|2|22}}
+
+===Book 3===
+[[Bautista]] mentions he has 5 more legendary rareness [[Stuffed Figure]]s but is scared to open the cases they are in. {{cite|3|29}}
+
+==References==
+<references />
+
+[[Category:Floor 3]]

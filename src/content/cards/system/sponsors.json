@@ -1,0 +1,25 @@
+{
+  "id": "sponsors",
+  "name": "Sponsors and Patrons",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Rich alien backers who buy crawlers loot boxes, as advertising.",
+  "aliases": [{ "text": "sponsor" }, { "text": "patron" }, { "text": "benefactor" }, { "text": "patronage" }, { "text": "benefactor box" }],
+  "images": [{ "src": "sponsors-1.webp" }],
+  "art": "A wealthy alien corporation's logo hovering over a crawler like a halo, a benefactor box descending on a parachute. The crawler looks grateful and uneasy.",
+  "chips": [{ "kind": "theme", "value": "Paid backing" }],
+  "facts": [
+    { "id": "orgs", "text": "Usually organizations, not people. Backing a popular crawler is advertising." },
+    { "id": "commission", "text": "Borant takes a commission on every credit a patron spends." },
+    { "id": "benefactor", "text": "Only patrons can send Benefactor Boxes, which can hold off-world technology." },
+    { "id": "wait", "text": "Sponsors usually wait out Floor 3, since class picks can sink a crawler.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "limit", "text": "Three patrons per crawler at most, auctioned as Floors 4, 5 and 6 open.", "since": { "book": 1, "chapter": 31 } },
+    { "id": "deity", "text": "A government can also sponsor a god to reach crawlers early.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [
+    { "to": "loot-boxes", "relation": "see-also" },
+    { "to": "gods", "relation": "see-also", "since": { "book": 1, "chapter": 44 } },
+    { "to": "fourth-floor", "relation": "see-also", "since": { "book": 1, "chapter": 31 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Sponsors", "https://dungeon-crawler-carl.fandom.com/wiki/Ratings"]
+}

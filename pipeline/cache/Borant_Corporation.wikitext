@@ -1,0 +1,121 @@
+{{Group
+|name=
+|image1=Borant.png
+|caption-image1=Fanart by u/mashermello
+|aliases=Borant
+|part_of=[[Syndicate]]
+|type=Corporation
+|industry=
+* Mining
+* Production
+|base_location=[[Borant System]]
+|first=Book 1, Chapter 1
+|status=Active
+|head=The Politburo
+|members=
+* [[Alexandro]]
+* [[Cascadia]]
+* [[Zev]]
+|former_members=
+* [[Loita]]
+* [[Mukta]]
+|sponsored_crawlers=
+}}
+{{Quote|Nobody likes the kua-tin, at least not their system of government. Borant is a different story. Some of those folks are okay. All they want is to put on a good show. I'm sure they were incensed when they were forced into this early release.|[[Odette]]{{cite|1|29}}}}
+The '''Borant Corporation''' (or simply '''Borant''') is a [[Kua-Tin|kua-tin]] megacorporation operating within the [[Syndicate]]. It is the assigned planetary regent of Earth{{cite|1|1}} and the producer of ''[[Dungeon Crawler World: Earth]]''.{{cite|1|28}}
+
+:<small>See Also: [[Bloom]] • [[Borant Headquarters]] • [[Borant System]]</small>
+
+== Description ==
+Borant is based in the [[Borant System]] and is principally owned by the [[Kua-Tin|kua-tin]], the system's dominant species,{{cite|1|2}} though its workforce also includes [[Human#Syndicate Humans|Syndicate Humans]] and other species.{{cite|1|36}} The company is closely tied to the Borant System's governing party, the [[Bloom]].{{cite|1|36}}
+
+Although Borant is technically a mining company dealing in rare elements, most of its income comes from the crawl.{{cite|1|4}} Its revenue includes advertising, a stipend from the [[Syndicate]] government, and a commission on every credit patrons spend,{{cite|1|4}} as well as tourism funds and elite monster sponsorships, none of which are paid until the season ends.{{cite|1|36}}
+
+=== Dungeon Crawler World ===
+A different corporation hosts each season of ''[[Dungeon Crawler World]]'', which begins roughly every two and a quarter Earth years; Borant is selected about one time in fifteen.{{cite|1|4}} The Syndicate grants Borant the rights to broadcast, exploit, and otherwise control the World Dungeon, provided it follows Syndicate regulations on world resource reclamation.{{cite|1|1}}
+
+Borant has a reputation for "making the most elaborate, most entertaining [[Dungeon|dungeons]]" and keeps about five forward teams working at any given time.{{cite|1|4}} Each dungeon is built for the world it occupies, and Borant works to ensure the local population can understand the game and its notifications.{{cite|1|3}} Earth's advance team arrived in the 1930s.{{cite|1|4}}{{Spoiler|book=5|spoiler=<p>[[Mordecai]] later dates the first active prep teams on Earth to 1936.{{cite|5|21}}</p>}}
+
+:<small>See Also: [[Dungeon Crawler World#Revenue|Revenues from Dungeon Crawler World]] • [[Dungeon Crawler World#The Borant Corporation|Previous Borant Dungeons]]</small>
+
+== Operations ==
+As showrunner, Borant controls the [[Dungeon]]'s mobs and the distribution of experience and loot, though the [[System AI]] remains the final arbiter.{{cite|2|21}} Most of the dungeon's [[NPCs]] are living creatures engineered, and therefore owned, by Borant; their memories are altered each time they are regenerated to fit each world's storyline.{{cite|2|3}} Elite NPCs are designed, printed, and imprinted with the memories their roles require.{{cite|2|7}}
+
+Where other corporations use holograms for their [[Tutorial|training guilds]] and admins, Borant takes a "fins-on" approach, sending live staff directly into the dungeon.{{cite|1|36}} [[Location Manager]]s such as [[Damien]] oversee each city area of a floor.{{cite|1|35}}
+
+=== Communications Department ===
+The '''Communications Department''', which includes [[Zev]], serves as Borant's public relations agency and as the liaison between Borant and privately owned programs that want to feature crawlers. Certain production companies may pull crawlers away between stairwells, but any other request, such as an interview after a boss battle, must be arranged through Communications. Crawlers who receive too many requests are entered into the '''Crawler Assisted Outreach Program''' and assigned a PR agent,{{cite|1|36}} who has the power to sign on their behalf.{{cite|2|11}} Borant may not discriminate against [[Syndicate]]-member production companies, and the AI monitors this closely.{{cite|1|44}}
+
+=== Engineering ===
+Borant's engineers design the dungeon's floors and occasionally appear on talk shows to discuss new levels.{{cite|2|Epilogue}}
+{{Spoiler|book=6|spoiler=<p>When a planet is chosen for a season, its showrunners must submit a proposal for all 18 levels of the World Dungeon, and artists, engineers, and writers put millions of work hours into designing each floor.{{cite|6|40}} [[Cascadia]], the lead engineer of ''[[Dungeon Crawler World: Earth]]'', is also its executive producer.{{cite|6|40}} She hosts the preproduction meetings for [[Faction Wars (game)|Faction Wars]].{{cite|6|21}}</p>}}
+
+== History ==
+{{Spoiler|book=3|spoiler=<p>Borant once held a stake in the communications relays that carried the crawl across the galaxy, until the [[Plenty]] invented the modern tunneling system and made the relays obsolete.{{cite|3|30}}</p>
+<p>The [[Bloom]] regards the tunneling system as a plot, and Borant has long claimed publicly that the Plenty sell the technology to make everyone dependent on it, so that it can one day be withdrawn and their supposed overlord, the [[Apothecary]], can absorb the universe. The dungeon calls the Apothecary the "Krakaren," deliberately bending the translation of its name into a negative.{{cite|3|30}}</p>}}
+{{Spoiler|book=7|spoiler=<p>There is also an older Borant gate system, though the "old Borant gates" cannot reach a system whose tunnel node has gone dark.{{cite|7|41}}</p>}}
+{{Spoiler|book=8|spoiler=<p>The old Borant gates are still used to reach the tunnel transfer nodes from remote systems.{{cite|8|Quasar}}</p>}}
+
+== Story ==
+=== Book 1 ===
+Borant is forced into an early release of Earth's dungeon{{cite|1|29}} to stave off a bankruptcy seizure action.{{cite|1|36}} The [[Valtay Corporation]] had a fleet parked outside the [[Borant System]], hours away from a full-scale collection action on the debt, when the [[Kua-Tin|kua-tin]] started the season early.{{cite|1|Epilogue}}
+{{Spoiler|book=6|spoiler=<p>The order to start the season early is later revealed to have come from the Borant System Government itself.{{cite|6|Epilogue}}</p>}}
+
+The [[Bloom]]-controlled kua-tin government also forces Borant to end the game as quickly as possible. Because Borant receives none of its game income until the crawl ends, it needs the season to raise enough money to cover its debts and then finish much faster than usual.{{cite|1|36}} A series of lethal "bugs" follows, including toilets that explode{{cite|1|14}} or suction their users.{{cite|1|20}} During the [[Second Floor]], the committee overseeing the games puts Borant on notice for these violations, and employees within Borant begin pushing back against the government's efforts to end the game early.{{cite|1|36}}
+{{Spoiler|book=5|spoiler=<p>This oversight body is later identified as the Syndicate Crawl subcommittee.{{cite|5|1}}</p>}}
+
+=== Book 2 ===
+Borant still wants the season to end early but needs money, so it warns the dungeon's shopkeepers and pub owners not to anger high-performing crawlers.{{cite|2|21}} Meanwhile, the Valtay's position in the bankruptcy action weakens after its alliance with the [[Skull Empire]] breaks down.{{cite|2|19}}
+
+On the [[Third Floor]], the rewards from the [[Fools Who Broke the Glass Quest]] nearly bankrupt Borant. Every crawler surviving in the blast zone was promised a Platinum Quest Box, but a rare double upgrade from the Bandit Achievement turns them into 83 Celestial [[Loot Boxes]]. The host company pays Syndicate taxes on every non-sponsored box beyond a handful of free Celestials each season, and each additional box costs more than the last. After a Syndicate court overrules Borant's appeal of the [[System AI]]'s ruling on the quest, Borant spends its once-per-season veto, normally saved for the tenth floor or deeper, to negate every prize from the quest except the one box already opened. That night, Borant patches out the Hadji and Bandit upgrade achievements.{{cite|2|Epilogue}}
+{{Spoiler|book=3|spoiler=<p>The AI responds by awarding the [[Cuck Aquaman Achievement]] and a Platinum box to Carl and Donut, and [[Mordecai]] guesses to every other crawler affected by the veto.{{cite|3|2}}</p>}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>Rather than giving each floor its own core and boundary zone, Borant runs the planet on a dual-layer planetary zone system.{{cite|3|20}} This was supposed to be replaced at the end of the Third Floor by a "pocket system" that would put [[Protections]] in place for Borant staff entering the dungeon, but according to [[Zev]], the switch never happened because Hinter, the company that normally rents out the necessary cores, backed out at the last minute. Around the same time, Borant announces that crawler chats will be made public to viewers who pay extra.{{cite|3|25}}</p>
+<p>[[Loita]], a Bloom member, stakes a claim to the [[Royal Court of Princess Donut|Royal Court]]'s account{{cite|3|25}} and by the end of the [[Fourth Floor]] has replaced Zev as the party's PR agent.{{cite|3|Epilogue}}</p>
+<p>When [[Carl]] survives the [[Death Challenge]] despite the AI setting his odds at 50 to 1, Borant loses a significant amount of money and appeals the AI's odds-setting. Borant also opens paid voting on the [[Fifth Floor]]'s theme.{{cite|3|Epilogue}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>Loita dies when a malfunctioning robot toy explodes beside her; Borant cannot teleport her out for healing without lowering a shield that would kill Carl and [[Donut]].{{cite|4|18}} The Syndicate's neutral investigator, [[Orren]], finds no legal cause to blame Carl and reveals that 15 admins have already been killed this season. As a punitive measure against Borant, third parties may not teleport crawlers away for the rest of the floor.{{cite|4|19}} Zev soon returns as the Royal Court's PR agent.{{cite|4|24}}</p>
+<p>Borant's new politburo, which has recently replaced the board of directors as its principal controller, approves Carl and Donut's game-breaking plan for the end of the floor, but warns that "game-breaking antics that directly affect sponsors will not be tolerated in the future."{{cite|4|34}} Flooding [[Larracos]] kills its NPCs, cutting the sponsors off from the [[Desperado Club]] and the markets where they spend money that Borant depends on.{{cite|4|34}}</p>
+<p>Borant parks its executive [[Borant Headquarters|headquarters]] on Earth near the tropical zone. Rumors suggest that the kua-tin underground is on the verge of civil war.{{cite|4|Epilogue}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>At the start of the [[Sixth Floor]], Orren holds a hearing over Carl's [[Gate of the Feral Gods]], attended by a Borant representative. He relays that Borant wants Carl to remain in the game, but asks Carl to give up the artifact voluntarily.{{cite|5|1}} Borant later discontinues the subscription that let paying viewers listen in on crawlers' private messages.{{cite|5|8}}</p>
+<p>Midway through the season, a Syndicate court declares the Borant Corporation an independent, non-governmental entity, automatically executing a previously filed ruling that grants the Valtay Corporation 51% ownership. The Borant System government loses any stake in the planet, its resources, or the production, and regency passes solely to Borant and its new principal owners.{{cite|5|19}} Borant's next daily update states that the corporation has been fully severed from its home system's politics and that the civil war that has just erupted there will have no bearing on the production.{{cite|5|21}} The announcer, later identified as [[Cascadia]],{{cite|5|Epilogue}} adds that she is "going nowhere."{{cite|5|21}}</p>
+<p>Under the new ownership, crawler interviews move to a closely surveilled Valtay landing vessel near Borant's headquarters.{{cite|5|30}} The Valtay do not run the crawl, however; according to the panelist [[Drick]], the production remains kua-tin infrastructure with mercenary support.{{cite|5|33}}</p>
+<p>Borant announces a complete redesign of the [[Seventh Floor]].{{cite|5|37}} The floor originally planned as the seventh becomes the [[Eighth Floor]], and is replaced by the Great Race, which Borant says was finished in time only thanks to capital and help from the Valtay.{{cite|5|56}} When the Great Race is broken from within, Borant tries to intervene, but the AI forces it to follow its own rules.{{cite|5|Epilogue}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>The Valtay changeover costs Borant dozens of staff, leaving Zev doing the work of five while Borant scrambles to run an Eighth Floor it was not prepared for.{{cite|6|13}} According to Zev, the Borant Corporation will be liquidated after the crawl no matter what.{{cite|6|21}}</p>
+<p>On the Eighth Floor, the System AI takes control of operations from Borant. Under a settlement announced by Orren, the AI agrees to follow the rules of the crawl and returns most of the seized controls to Borant in exchange for concessions, and the Earth system is placed under Syndicate quarantine.{{cite|6|48}}</p>
+<p>At an emergency session of the Syndicate Council, Princess [[Formidable]] of the Skull Empire accuses the [[Mantis|mantids]] of selling the kua-tin a damaged AI. Because the AI controls the local gates and will not lift the quarantine until the crawl ends, Borant's staff remain trapped in their ocean headquarters.{{cite|6|Epilogue}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>The Syndicate council tries to cancel the warlord council, but the AI insists that it go ahead and be broadcast live.{{cite|7|40}} Cascadia, who had also tried to cancel the meeting, attends it visibly drunk. By this point, rebels in the kua-tin home system have hired the Valtay to help fight the Bloom.{{cite|7|43}}</p>
+<p>After the AI awards seven Celestial boxes during the attack on [[Club Vanquisher]], the Valtay and Borant go to court, arguing that the AI's takeover should release them from their financial obligations for awarded loot and unauthorized betting events.{{cite|7|56}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], with Cascadia "not feeling well," the AI forces Zev to read a scripted announcement in her place.{{cite|8|23}} The [[Open Intellect Pacifist Action Network|Open Intellect Action Network]] has seized nearly every major ship in orbit and restricts access to Borant's headquarters, and the remaining staff no longer have the manpower to watch the feeds, but the AI insists the show continue as normal.{{cite|8|27}}</p>
+<p>Cascadia announces to the crawlers that she no longer cares whether they live or die.{{cite|8|68}} After she takes too much of her medicine, the AI intervenes, Zev is put on lockdown, and a satellite headquarters on the surface temporarily takes control of operations, with announcements falling to [[Damien]].{{cite|8|78}}</p>}}
+
+== Trivia ==
+* Borant has a reputation for being cheap and "nickel and diming everything."{{cite|1|42}}
+* No one in the [[Borant System]] is allowed to produce serials while Borant runs the game; scripted dramas such as ''Vengeance of the Daughter'' are made by private groups.{{cite|2|12}}
+* Crawlers may not disparage Borant or the [[Syndicate]], especially on camera; violations can result in an AI-"accelerated" death.{{cite|1|4}} According to [[Zev]], the protection also extends to the Party.{{cite|1|44}}
+* The fourth floor of the previous Borant-hosted season was set inside a giant living creature, which developed an unintended bacterial infection that spread across the dungeon.{{cite|2|14}}
+
+== Gallery ==
+<gallery>
+Borant.png|Fanart by u/mashermello
+Borant Logo Art by Tess Stone, DCC V1 Kickstarter by Upside Go.webp|Art by Tess Stone, DCC V1 Kickstarter by Upside Go
+Borant-BookandBoxCO.jpg|Art by Scott Rebecky of Book and Box CO
+</gallery>
+
+== References ==
+<references />
+
+[[Category:Groups]]
+[[Category:Corporations]]
+[[Category:Syndicate Organizations]]
+[[Category:Dungeon Organizations]]

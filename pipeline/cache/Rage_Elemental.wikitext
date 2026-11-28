@@ -1,0 +1,77 @@
+{{Race Infobox
+|title1=
+|image1=Rage Elemental by JohnRubio.jpg
+|caption-image1=Art by @JohnRubio, Instagram
+|type=[[Mobs]]
+|class=Elemental
+|floors=[[Second Floor]]<br>[[Thirteenth Floor]]
+|height=Variable
+|weight=
+|bonuses=
+*[[Bitch, What? Spell|Fire Berserker]]
+*[[Reverse Gravity Spell]]
+*Self-healing
+|penalties=
+|deities=
+|natural_enemies=
+|organizations=
+|crawlers=
+|syndicate=
+|npcs=
+}}
+
+{{Quote|This elemental will kill them and everyone in their party before they can get their pants back up.|[[Borant Corporation]]{{cite|1|31}}}}
+
+'''Rage Elementals''' are [[mobs]] drawn from the [[Thirteenth Floor]] of the [[Dungeon]]. On the [[Second Floor]], the [[Borant Corporation]] used them as a penalty, summoning one on the spot for any [[human]]-born crawler who urinated or defecated outside a designated bathroom area.{{cite|1|31}} The rule applied to every human in the Dungeon, not only to crawlers.{{cite|1|36}}
+
+==AI Description==
+<blockquote>'''Rage Elemental - Level 93'''
+
+'''The first recorded summoning of a Rage Elemental, blah, blah, blah. If you are reading this, you likely don't give a shit about the monster's (rather interesting and tragic) history. You're probably running. It's not going to matter. The almost-indestructible Rage Elemental is said to only dissipate after it has claimed 666 souls.'''
+
+'''In other words, you are fucked. Absolutely, bite-the-pillow, fucked.'''{{cite|1|38}}</blockquote>
+
+==Description==
+Rage Elementals are almost entirely non-corporeal: their bodies are intangible smoke, and only their claws are physical. Arrows shatter against the smoke without generating a [[health]] bar, a [[Magic Missile]] produces only a brief flicker of one before the creature heals, and [[Confusing Fog Spell|Confusing Fog]] does not slow it. A [[Protective Shell Spell]] deflects the claws but lets the skull pass through.{{cite|1|38}} Explosives are more effective; a [[Carl's Jug O'Boom]] removed nearly 25% of a level 93 elemental's health, and its napalm-like burning slowed the creature's recovery.{{cite|1|39}} Sustained bombardment can drive one into the red.{{cite|1|40}}
+
+The elemental attacks with its claws and casts [[Reverse Gravity Spell|Reverse Gravity]],{{cite|1|38}} though only at limited range, and it is fast enough to overtake a crawler on a chopper within seconds.{{cite|1|40}} It does not tire. The elemental summoned on the [[Second Floor]] pounded on a [[Safe Rooms|safe room]] door for hours and killed thousands of [[Brindle Grub]]s in under a minute; those kills did not dissipate it.{{cite|1|39}} It ignores grubs already in the pupa stage. Like any [[mobs|mob]], it is ejected to the main hallway when a safe room door is opened and takes 75 to 120 seconds to return. It remembers where its prey went, but across repeated attempts it did not learn to avoid the tactic.{{cite|1|40}}
+
+{{Spoiler|book=4|spoiler=<p>A [[Torn Book Page]] from a cleric's journal, found on the [[Fifth Floor]] among entries on types of ghost, contains a fragment about a woman who formed into a rage elemental.{{cite|4|26}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Rage Elementals exist permanently in the state produced by the [[Bitch, What? Spell|Bitch, What?]] spell, which grants partial invulnerability and immunity to blunt damage, sets its target on fire, and drives it to kill everything in the room. [[Mordecai]] identifies the elemental's version of the effect as Fire Berserker.{{cite|6|2}}</p>}}
+
+==Appearance==
+A summoned Rage Elemental is a mass of fulminating black and purple smoke, roughly fifteen feet tall and just as wide. A flickering, incorporeal skull sits within the smoke, resembling a colossal badger's skull with curved, goat-like horns; its eyes are glowing red fire that pours smoke. Six legs end in obsidian claws the size of rakes, the only corporeal part of the body, and the two forward claws are longer and jointed, almost finger-like. It gallops on its rear four legs while reaching ahead with the forward pair, shaking the ground as it runs.{{cite|1|38}} Its shrieks and roars carry through the [[Dungeon]].{{cite|1|40}}
+
+===Gallery===
+<gallery>
+DCC-AIT-S01E07-V3.jpg|Soundbooth Theatre Immersion Tunnel: 1x07
+Rage Elemental by JohnRubio.jpg|Art by @JohnRubio, Instagram
+Rage elemental by OutFold.jpg|Art by u/OutFold, Reddit
+Rage Elemental by Erik Wilson.jpg|Official art by Erik Wilson{{cite|1|40}}
+Copper Chooper by Content office.jpg|Art by u/Content_Office_2479, Reddit
+Rage Elemental by oakfield.art.jpg|Art by @oakfield.art, Instagram
+</gallery>
+
+==Story==
+[[Jack]], a resident of [[Meadow Lark]], habitually urinated in the hallways.{{cite|1|31}} During the train evacuation of the surviving residents, he urinated on the dungeon wall from the last car of the convoy.{{cite|1|37}} [[Yolanda Martinez]] shot him, but the elemental still coalesced from the smoking stain above his body. It shredded his corpse, killed Yolanda and [[Randall]], and caught [[Carl]], [[Donut]], and [[Elle McGibbons]] with [[Reverse Gravity Spell|Reverse Gravity]] as the survivors fled into a Big Shot Chicken [[Safe Rooms|safe room]].{{cite|1|38}} Carl and Donut each earned the [[What Goes Up Achievement|What Goes Up...]] and [[Like a Moth to the Flame Achievement|Like a Moth to the Flame]] achievements during the encounter.{{cite|1|39}}
+
+Carl destroyed the elemental by exploiting the dungeon's rules. Opening the safe room door teleported it away, and Carl and Donut fled on the [[Goblin Copper Chopper]], towing a homemade bomb launcher called the [[Mother of All Bombs (MOAB)|Mother of All Bombs]]. They bombed the halls behind them, dropped [[Imani]]'s chain to snare the elemental's legs, and stayed beyond the range of its gravity spell. In the [[Stairwells|stairwell]] chamber, they laid an oil slick, sent the chopper into the hole, set a heavy bomb at the lip, and teleported clear with [[Puddle Jumper Spell|Puddle Jumper]].{{cite|1|40}} The elemental slid into the stairwell and dissolved,{{cite|1|44}} as the dungeon destroys any mob that attempts to descend.{{cite|1|15}} Because the dungeon made the kill, no [[Experience (Mob)|experience]] was awarded.{{cite|1|40}} Carl earned [[Grease Monkey Achievement|Grease Monkey!]], and both he and Donut earned [[You Call That a Trap? Achievement|You Call That a Trap?]].{{cite|1|41}}
+
+[[Borant Corporation|Borant]] announced that the bathroom penalties would be lifted when the [[Second Floor]] collapsed,{{cite|1|39}} and a later announcement closed the stairwell exploit by declaring that non-sapient mobs reaching a stairwell would no longer be disintegrated.{{cite|1|44}} The opening announcement for the [[Third Floor]] confirmed the removal of the bathroom penalties.{{cite|2|7}}
+
+==Speculation==
+[[Carl]] found the elemental easier to damage than its level suggested and suspected the game was inviting crawlers to summon another and kill it directly, possibly because it splits in two or explodes when it dies.{{cite|1|44}}
+
+{{Spoiler|book=3|spoiler=<p>An item description uses an exploding rage elemental as a benchmark for a quick death, though it does not state whether the explosion follows death or is an ability of the mob.{{cite|3|19}}</p>}}
+
+==Portrayals==
+In the ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation by Soundbooth, the Rage Elemental is voiced by Ryan Reid.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Mob Types]]
+[[Category:Floor 2]]
+[[Category:Floor 13]]

@@ -1,0 +1,32 @@
+{
+  "id": "rory-and-lorelai",
+  "name": "Rory and Lorelai",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 15 },
+  "tagline": "Two goblin shamankas who trade Carl a ride for meth.",
+  "aliases": [{ "text": "Rory" }, { "text": "Lorelai" }, { "text": "Lorelei" }, { "text": "Laurel Eye" }, { "text": "Shamanka" }],
+  "images": [{ "src": "rory-and-lorelai-1.webp" }],
+  "art": "Two goblin women, both magic-using shamankas around five feet tall, lounging in a smoky goblin workshop full of steam machinery. One has a face full of piercings and a pineapple-topped staff; the other wears a bone necklace. They are sly, amused and very aware they are monsters in someone else's game.",
+  "chips": [
+    { "kind": "species", "value": "Goblin" },
+    { "kind": "class", "value": "Goblin Shamanka" },
+    { "kind": "level", "value": 7 },
+    { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 15 } }
+  ],
+  "facts": [
+    { "id": "named", "text": "Donut names them herself, after a TV mother-daughter pair." },
+    { "id": "rank", "text": "Second only to the goblin chieftain; they cast damage-boosting Anguish Magic." },
+    { "id": "aware", "text": "Know they're mobs in a construct and hope killing crawlers moves them deeper." },
+    { "id": "charmed", "text": "Carl's Goblin Pass gets him in; Donut has them sobbing within minutes." },
+    { "id": "chopper", "text": "Build Carl a motorcycle and sidecar; Rory adds a bag of dynamite.", "since": { "book": 1, "chapter": 16 } },
+    { "id": "meth-war", "text": "Ride out to start a meth war against the Bad Llamas.", "since": { "book": 1, "chapter": 16 } }
+  ],
+  "links": [
+    { "to": "goblins", "relation": "member-of" },
+    { "to": "goblin-dynamite", "relation": "see-also", "since": { "book": 1, "chapter": 16 } },
+    { "to": "bad-llama", "relation": "enemy", "since": { "book": 1, "chapter": 16 } },
+    { "to": "first-floor", "relation": "located-in" },
+    { "to": "goblin-copper-chopper", "relation": "see-also", "since": { "book": 1, "chapter": 16 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Rory", "https://dungeon-crawler-carl.fandom.com/wiki/Lorelai"]
+}

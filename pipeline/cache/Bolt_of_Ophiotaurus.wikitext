@@ -1,0 +1,28 @@
+{{SpoilH | 3}}
+{{Item
+|title=Bolt of Ophiotaurus
+|image=Bolt45.jpg
+|type=Weapon Ammunition
+|keywords=1 of 100
+|effects=If fired into a deity's eye, the deity loses invulnerability for 15 seconds
+|source=[[Benefactor Box]]
+}}{{Quote | quote = “Well, shit,” I said. “I’m starting to think the sister isn’t a huge fan of her big brother.” <small>[[Carl]]</small>{{cite|3|29}}}}
+
+The '''Bolt of Ophiotaurus''' is a crossbow bolt that, if shot into a deity's eye, can strip the deity of its invulnerability for fifteen seconds.  There are only (100) Bolts of Ophiotaurus available. 
+
+== AI Description ==
+<blockquote><p>
+'''The Bolt of Ophiotaurus''' </p><p>
+This is 1 of 100.</p><p>
+This item acts as a regular crossbow bolt unless it is shot directly into the eye of a deity.</p><p>
+Upon a successful strike to the god’s eye, the deity’s invulnerability pauses for fifteen seconds.{{cite|3|29}}<ref>Dinniman, Matt. The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl Book 3 (p. 433). Dandy House. Kindle Edition.</ref>
+</p></blockquote>
+== Story ==
+===Book 3===
+[[Katia Grim]] receives the Bolt of Ophiotaurus in a [[Benefactor Box]] from [[Formidable|Princess Formidable]] of the [[The Skull Empire|Skull Empire]]. {{cite|3|29}}
+== References ==
+<references />
+
+[[Category:Consumable Items]]
+[[Category:Weapon Ammunition]]
+{{Navbox Items}}

@@ -1,0 +1,25 @@
+{{Status_Effects
+|title1=Buzzed
+| image1 =Dirty Shirly by Terranova.jpg
+| caption-image1 =Art by Jen Kahn Terranova
+|type=[[Debuff]]
+|causes=Consuming items
+|effect=*+ 3 [[Player Stats#Charisma (CHA)|Charisma]]
+*- 1 [[Player Stats#Dexterity (DEX)|Dexterity]]
+*[[Shaky Cam (Debuff)]]
+*[[Truth Serum (Debuff]]
+}}{{Quote | quote = “Death measles,” I heard myself say as I ran. “Now that’s funny.” It wasn’t funny. I laughed again. What the hell is wrong with…<ref>{{ref|1|34}} (p. 294). Dandy House. Kindle Edition.</ref>}}
+
+'''Buzzed''' is a [[debuff]] caused by consuming items such as the [[Rev-Up Immunity Smoothie]]. It seems to be a step below the [[Shit-Faced Debuff]].{{cite|1|34}}
+
+[[Crawler]]s with this debuff feel woozy and unbalanced, and may need to focus on not toppling over. Their speech may be slurred.{{cite|1|34}}
+
+==Story==
+===Book 1===
+[[Carl]] gets the Buzzed Debuff when he takes the [[Rev-Up Immunity Smoothie]] during his fight with the [[Krakaren Clone (Second Floor)]].{{cite|1|34}}
+
+==References==
+<references />
+
+[[Category:Status Effects]]
+[[Category:Floor 2]]

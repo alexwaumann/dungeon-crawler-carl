@@ -1,0 +1,53 @@
+[[Category:Needs photo]]
+{{SpoilH |3}}
+{{Group
+|image1=Jaxbrin Amusements Limited.jpg
+|aliases= 
+|part_of=[[Syndicate]]
+|type=Corporation
+|industry= Toys
+|first=Book 3, Chapter 29
+|status=Active
+|sponsored_crawlers= [[Bautista]]
+}}<!--{{Quote | quote = <small></small>}}-->
+Jaxbrin Amusements makes [[Stuffed Figures]] that summon the creatures they represent. They currently sponsor [[Daniel Bautista]].
+
+==Description==
+Jaxbrin Amusements makes the beanie babies that [[Miss Quill]] collected on the [[Third Floor]]. Their paper tag has a symbol of a smiley faced star on it. {{cite|3|28}}
+
+==Known Products==
+See also: [[Stuffed Figure]]
+{| class="fandom-table"
+|+Known products
+!Name 
+!Description
+|-
+|Slizzer
+|Reasonably common standard attack type.{{cite|3|29}}
+|-
+|Green Variant Slizzer
+|Uncommon variant, attacked Bautista when he tried to use it.{{cite|3|29}}
+|-
+|[[Stuffed Grulke Infantry Figure|Grulke Infantry]]
+|Very common standard attack type.{{cite|3|29}}
+|-
+|Crane Crasher
+|A flying bird that sceams. Attacked one of Bautista's party members when used in a safe room.{{cite|3|29}}
+|-
+|Sage Sprite
+|Legendary rareness, only 5 produced. Lasted for 2 hours and taught Bautista how to use the other figures.{{cite|3|29}}
+|-
+|[[Stuffed Kimaris Figure|Kimaris]]
+|Unique rareness. A Demon. Described by Carl as "a dude riding a horse".{{cite|3|29}}
+|}
+
+==Story==
+===Book 3===
+Jaxbrin Amusements Limited sponsors [[Bautista]] and sent him a [[Benefactor Box]]. {{cite|3|29}}
+
+==References==
+<references />
+[[Category:Groups]]
+[[Category:Corporations]]
+[[Category:Crawler Sponsors]]
+[[Category:Syndicate Organizations]]

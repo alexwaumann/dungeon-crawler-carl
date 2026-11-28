@@ -1,0 +1,45 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = 
+| image1 = 
+|caption-image1=
+| origin = 
+| occupation= Stand-up comedian
+| first_appearance=Book 2 Chapter 19
+| species = [[Human]]
+| class = 
+|age=middle-aged
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| organizations = 
+| allies = 
+| enemies = 
+| status = 
+| conditions = 
+}}{{Quote | quote = I disliked him already, based solely on the stupid grin on his holographic, punchable face. {{cite|2|19}}}}
+
+'''{{PAGENAME}}'''  is one of the guests on [[Danger Zone with Ripper Wonton]].
+
+<!--== Description ==-->
+== Appearance ==
+A stuffy looking middle-aged human with a stupid grin.{{cite|2|19}}
+
+== Story ==
+===Book 2===
+One of the guests on [[Danger Zone with Ripper Wonton]], he started the show by making a comment about lowering standards to allow a pet on the show. The rest of the show Donut verbally spars with him. He pushes the crawlers to comment on the [[Valtay Corporation]] vs. [[Borant Corporation]] ownership of the crawl, despite knowing that the crawlers won't want to comment on it. Donut turns it into a joke at Tucker's expense, getting the rest of the group to crack up with laughter. He sides mostly with the [[Kua-Tin]] in the dispute. {{cite|2|19}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:Shows]]

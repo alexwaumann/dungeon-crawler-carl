@@ -1,0 +1,24 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:}}
+{{Item
+|title=
+|image=Shipship.jpg
+|imagecaption=Art by u/DrSpiderman, Reddit
+|type= Syndicate Ship
+|keywords= Syndicate History, [[Primal]]
+}}<!--{{Quote | quote = <small></small>}}-->
+
+The '''Escape Velocity''' was the name of the ship that discovered the worm-hole to the first system where a scientific crew investigating a primal ship graveyard came across the Vog generation ship. This eventually led to the creation of the [[Syndicate Council|Syndicate]].
+
+==Mordecai Description==
+<blockquote><p>
+“Escape Velocity is the name of the ship that discovered the worm hole to the first system where a [[Gleener]] scientific crew investigating a [[Primal]] ship graveyard came across the Vog Generation Ship. A few hundred cycles later, the [[Syndicate]] was formed.”{{cite|3|30}}
+</p></blockquote>
+
+==Story==
+===Book 3===
+The backwards train on the [[Iron Tangle]] that leads to the Stairwells on the higher platforms is titled the "Escape Velocity".{{cite|3|18}} Mordecai later explains the meaning of the name of the train.{{cite|3|30}}
+
+==References==
+<references />
+[[Category:Syndicate History]]

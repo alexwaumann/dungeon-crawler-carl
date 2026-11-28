@@ -1,0 +1,56 @@
+{{SpoilH | 4}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = Bea_and_brad.jpg
+| caption-image1=Art by eggyolkplanet, Tumblr
+| aliases = 
+| origin = 
+| occupation = Construction/Modelling
+| first_appearance = 
+| species = [[Human]]
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| party = 
+| guild = 
+| organizations = 
+| patrons = 
+| gods = 
+| allies = 
+| enemies = 
+| status = Deceased
+| conditions = 
+}}{{Quote | quote = He always did the male version of a duck face in his photos, and since I’d never met the dude in real life, every picture I’d ever seen of him made him look like he was taking a shit. {{cite|2|17}}}}
+
+'''{{PAGENAME}}'''  is [[Beatrice|Beatrice's]] ex-boyfriend and presumed lover. He persuaded her to post a picture of the two of them on instagram that resulted in [[Carl]] breaking up with her.
+
+== Description ==
+Prior to the creation of the dungeon he worked construction part time and modelled part time. His instgram handle is Bradthechad69. {{cite|2|17}}
+
+==Story==
+===Book 2===
+[[Donut]] gets a framed picture of [[Beatrice]] and [[Brad]] in a [[Fan Box]]. {{cite|2|17}}
+===Book 4===
+{{Spoiler
+| book = 4
+| spoiler = <p>
+Was killed during a fight between [[Sadir]], [[Gennrik]] and [[Lexis]]. After Gennrik was killed he tried reaching his gun and was shot by Lexis and slowly bled out. [[Odette]] ordered Lexis not to save him. He is assumed dead. 
+</p>
+}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Earth Characters]]

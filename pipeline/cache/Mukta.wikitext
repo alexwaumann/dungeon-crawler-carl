@@ -1,0 +1,38 @@
+{{Character info
+| title1 = 
+| image1 = 
+| caption-image1 = 
+| origin = [[Borant System]]
+| occupation = Communications
+| first_appearance = Book 1, Chapter 41
+| species = [[Kua-Tin]]
+| titles = Mukta (Admin)
+| organizations = * The [[Bloom]]
+* [[Borant Corporation]]
+| enemies = 
+| status = Dead
+| conditions = 
+}}{{Quote | quote = You seem to be under the impression that you have a say in this, crawler.{{cite|1|41}}}}
+'''Mukta''' is a [[Kua-Tin]] member of the [[Bloom]], and an employee in [[Borant Corporation]]'s Communications Department.{{cite|1|41}}{{cite|3|25}}
+
+==Story==
+===Book 1===
+On the [[Second Floor]], Mukta briefly takes over PR for the [[Royal Court of Princess Donut]] after the [[System AI]] suspends [[Zev]] for warning [[Carl]] about the [[Rage Elemental]].  Unlike Zev, he never enters the Dungeon to talk in person, and he closes his [[chat]]s to prevent crawlers from messaging him.{{cite|1|41}}
+
+Although Zev had already scheduled Carl and [[Donut]] to appear on ''[[Dungeon Crawl Tactics]]'', Mukta cancels the booking and rents them to ''[[Death Watch Extreme Dungeon Mayhem]]'' because it is paying a higher fee.  When Carl is frustrated by the [[Maestro]] and attempts to walk off-set, Mukta threatens to "accelerate" Carl; however, when Carl relents and instead asks what he can and cannot get away with, Mukta essentially gives him free reign to misbehave by saying, "They have paid for your appearance.  Nothing else."<ref>{{ref|1|42}}</ref>
+
+===Book 7===
+{{Spoiler | book = 7 | spoiler =
+[[Zev]] tells [[Carl]] that one of [[Lucia Mar]]'s dogs ate Mukta. {{cite|7|28}}
+}}
+
+==Trivia==
+*Mukta's gender is specified for the first time in Book 3, Chapter 25, when Carl refers to them as "that Mukta guy."{{cite|3|25}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Dungeon Admins]]
+[[Category:Characters]]
+[[Category:Aliens]]

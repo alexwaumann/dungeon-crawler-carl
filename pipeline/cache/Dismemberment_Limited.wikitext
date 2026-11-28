@@ -1,0 +1,30 @@
+{{SpoilH | 3}}
+{{Item
+|title=Dismemberment Limited
+|image= Dismemberment Limited.jpg
+|type= Train Line - Named Line
+|keywords=
+|effects= Contains [[War Mage]]
+|source=[[Fourth Floor]]
+}}{{Quote | quote = “Do you really think I won’t have your skin? Your friends were already on this train. Six other times. One group was much larger than your group now. They tried blocking the door too. Such beautiful leather. Come now. Open it up. Join us. It will only hurt for but a moment.” <small>—[[Dismember]]<ref>{{ref|3|12}} (p. 184). Dandy House. Kindle Edition.</ref></small>}}
+
+The '''''Dismemberment Limited''''' is a named train on the [[Fourth Floor]] Iron Tangle.{{cite|3|12}}
+
+==Description==
+The ''Dismemberment Limited'' is a sleek, white [https://en.wikipedia.org/wiki/Maglev maglev] train that moves almost silently on a monorail line. The first car is aerodynamic and sleek with a fully glass nose (similar to a B-17 chin turret), and pulls only two cars behind it. The train can only be entered and exited from the first car.{{cite|3|12}}
+
+The train runs a rapid 48-minute loop, including Station 149 on the Ochre Line and Station 281 on the Mauve Line.{{cite|3|12}}{{cite|3|13}} From the station, the train appears to be empty except for its engineer, [[Levi the 7th]], who sits at a control dashboard in the glass cockpit inside of the first car. When [[crawler]]s enter the car, they will find it empty of seats and absolutely crusted in blood.{{cite|3|12}}
+
+As the train begins to move, the [[Levi is on the Menu Quest]] triggers, and hundreds of [[Flesher]]s controlled by [[Dismember]] appear on the crawlers' [[minimap]]s.{{cite|3|12}}
+
+==Story==
+===Book 3===
+The [[Royal Court of Princess Donut]] takes the ''Dismemberment Limited'' from station 149 to try to meet up with the [[Nightmare Express]] and get to station [[Abyss|436]]. The train pulls into the station, and [[Levi the 7th]] begs them not to get onto the train. 
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Vehicles]]
+[[Category:Floor 4]]

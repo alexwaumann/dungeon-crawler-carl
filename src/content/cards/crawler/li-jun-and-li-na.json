@@ -1,0 +1,38 @@
+{
+  "id": "li-jun-and-li-na",
+  "name": "Li Jun and Li Na",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 42 },
+  "tagline": "Chinese crawler siblings Carl helps escape the Maestro's cruel game show.",
+  "aliases": [
+    { "text": "Li Jun" },
+    { "text": "Li Na" },
+    { "text": "Zhang" },
+    { "text": "Lee Jun" },
+    { "text": "Lina" },
+    { "text": "Team Li Na", "since": { "book": 3, "chapter": 3 } }
+  ],
+  "images": [{ "src": "li-jun-and-li-na-1.webp" }],
+  "art": "A small group of young Chinese warehouse workers in work clothes, backs to a wall as giant wasps close in: a loyal young man, his sharp-eyed sister with black hair, and his best friend. They look terrified but are refusing to abandon each other.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "level", "value": 7 },
+    { "kind": "floor", "value": 2 },
+    { "kind": "floor", "value": 3, "since": { "book": 2 } }
+  ],
+  "facts": [
+    { "id": "four", "text": "Party of four: Li Jun, sister Li Na, best friend Zhang, and their warehouse boss." },
+    { "id": "trapped", "text": "Cornered between troglodytes and freshly hatched Brindled Vespas." },
+    { "id": "no-choice", "text": "Offered two rescues for four people, Li Jun refuses to choose." },
+    { "id": "escape", "text": "Carl whispers them a plan, and all four make it to a safe room." },
+    { "id": "zhang", "text": "Zhang is bald, about Carl's age, and calls Li Na his own sister." },
+    { "id": "leaderboard", "text": "Li Jun becomes a Street Monk and makes Odette's top-ten leaderboard.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "carl", "relation": "ally" }, { "to": "maestro", "relation": "enemy" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Li_Jun",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Li_Na",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Zhang",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  ]
+}

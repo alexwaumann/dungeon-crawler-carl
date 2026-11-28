@@ -1,0 +1,48 @@
+{{DISPLAYTITLE:The Gate of the Feral Gods}}
+{{Book
+ | title         = The Gate of the Feral Gods
+ | author        = Matt Dinniman
+ | datePublished = 
+*June 14, 2021 (Book)
+*September 16, 2021 (Audiobook)
+ | publisher     = 
+ | previous      = [[Dungeon Anarchist's Cookbook (Book) | The Dungeon Anarchist's Cookbook]] 
+ | next          = [[The Butcher's Masquerade (Book) | The Butcher's Masquerade]] 
+|image=<gallery>
+DCCBook04.jpg|1st
+DCC_Book_Cover_04_vAce_2025.webp|Ace
+</gallery>
+|illustrator='''FIRST EDITION'''
+* ''Cover:'' [https://www.artstation.com/lucianofleitas Luciano Fleitas]
+'''ACE EDITION'''
+*''Cover:'' [https://unusualco.work/about Will Staehle]
+|pages=584 (Paperback Edition)
+|isbn=979-8520410171}}'''''The Gate of the Feral Gods''''' is a fictional LitRPG fantasy adventure novel by Matt Dinniman, and the fourth installment in the ''Dungeon Crawler Carl'' [[:Category:DCC Books|book series]].  It is available in paperback, digital, and audiobook formats.
+
+== Official Summary ==
+'''New Achievement! Total, Utter Failure.'''
+
+'''You failed a quest less than five minutes after you received it. Now that’s talent.'''
+
+A floating fortress occupied by warrior gnomes. A castle made of sand. A derelict submarine guarded by malfunctioning machines. A haunted crypt surrounded by lethal traps.
+
+It was supposed to be easy. One bubble. Four castles. Fifteen days. Capture each one, and the stairwell is unlocked.
+
+Here's the thing. It's never easy. Carl and his team can't go it alone. Not this time. They must rely on the help of the low-level, I-can't-believe-these-idiots-are-still-alive crawlers trapped in the bubble with them. But can they be trusted?
+
+Welcome, Crawler. Welcome to the fifth floor of the dungeon.
+==Cover Gallery==
+<gallery type="noline" widths="200" position="center">
+File:DCCBook04.jpg|First Edition, art by Luciano Fleitas
+File:DCC_Book_Cover_04_vAce_2025.webp|Ace Edition, art by Will Staehle
+File:Book_4_cover_without_lettering.jpg|First Edition (without lettering), art by Luciano Fleitas
+B4 Czech Edition Ondřej Hrdina.jpg|thumb|Czech Edition, Art by Ondřej Hrdina
+</gallery>
+==Content==
+For Chapter Summaries, See [[Book 4 Chapter Summaries]]
+
+For List of Pop Culture References, See [[Book 4 Pop Culture References]]
+==References==
+<references />
+[[Category:DCC Books]]
+{{DEFAULTSORT:04 The_Gate_of_the_Feral_Gods_(Book)}}

@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import SettingsPage from '../components/SettingsPage';
+---
+<Base title="Settings" active="settings">
+  <SettingsPage client:only="preact">
+    <div slot="fallback" class="loading">Loading…</div>
+  </SettingsPage>
+</Base>

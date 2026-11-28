@@ -1,0 +1,95 @@
+{{Quote|Once I got used to the weirdness of it being in my head, the system was quite intuitive.|[[Carl]]{{cite|1|4}}}}
+
+The '''Heads-Up Display''' ('''HUD'''), also called the '''UI''', '''Crawler Interface''', or '''Menus''', is a core [[Dungeon]] mechanic that displays a [[Crawler]]'s status and provides access to the Crawler Menus, maps, and communication tools.
+
+== Description ==
+Interacting with the HUD produces a slight haptic tingling in the brain. A [[Crawler]] opens an info-box by focusing on an object and closes it by mentally clicking the "X" in its corner. All on-screen information vanishes when the Crawler closes their eyes.{{cite|1|2}} Elements can be resized or repositioned by focusing on them and mentally pinching or dragging them. Other Crawlers and mobs cannot see a Crawler's menus, though [[Mordecai]] can see a Crawler's screen while they are inside his guild.{{cite|1|4}}
+
+Because the interface is wired directly into the user's neurology, its layout varies by species. As a quadruped, [[Donut]] has a distinct interface that lets her trigger actions directly from her menu, compensating for her inability to equip gear by hand.{{cite|1|7}} The messaging system also adapts to the user. [[Carl]] initially types on a floating virtual keyboard but soon learns to compose messages by thought while focusing on the chat window; incoming messages arrive as a haptic buzz.{{cite|1|15}}
+
+{{Spoiler|book=3|spoiler=<p>The HUD runs on the Crawler's underlying [[wetware]], identified in the interface as Syndicate Crawl Version 47.002.Human.{{cite|3|13}}</p>}}
+
+=== Before the Tutorial ===
+<blockquote>'''Error. You may not access this until you have completed the tutorial.'''{{cite|1|3}}</blockquote>
+Crawlers gain access to a basic HUD after descending the [[Dungeon Entrance|surface stairwells]], before fully entering the [[First Floor]].{{cite|1|2}} It remains limited until the Crawler reaches a [[Tutorial Guild Hall]], which are seeded on floors one through three,{{cite|1|1}} and completes the [[Tutorial]], which unlocks the full HUD and the Crawler Menus.{{cite|1|4}}
+
+The basic HUD includes a countdown timer to level collapse; tooltips describing Crawlers, [[mobs]], [[NPCs]], and points of interest; health bars that appear above mobs once they take damage; queued achievement and status notifications; and undismissable [[System AI]] announcements displayed like subtitles.{{cite|1|2}} It also automatically translates languages into [[Syndicate Standard]].{{cite|1|3}}
+
+== Layout ==
+After the tutorial, the default HUD consists of the following elements, clockwise from the upper left:<div class="half-space-list">
+* '''Notifications''' collect in a folder at the top left that blinks when something is unopened.{{cite|1|3}} There are three kinds: ''Crawler Notifications'', seen only by the Crawler; ''System Messages'', seen by everyone on every floor; and ''Floor-Specific Notifications'', seen only by those on the current floor.{{cite|1|4}}
+* A '''[[Health#Health Bar|Health Bar]]''' in the top right representing the Crawler's [[Health|HP]], which pushes the '''countdown timer''' to level collapse down a notch, with a '''Mana Bar''' directly beneath it.
+* A '''[[Map|Minimap]]''' in the bottom right.{{cite|1|4}}
+* The '''Hotlist''', ten slots along the bottom center that hold potions, special items, or spells.{{cite|1|4}} Items stack up to 999 per slot, and a potion used from the Hotlist takes effect without the Crawler physically drinking it.{{cite|1|5}}</div>
+
+Crawlers can add or remove components to customize the HUD, and floors, items, and upgrades can add further displays.
+
+{{Spoiler|book=3|spoiler=<p>Third parties such as the [[Valtay Corporation]] sell [[Neural Enhancers]], permanent upgrades that appear under a Third-Party Upgrades tab. [[Carl]]'s first Valtay upgrade lets him identify and analyze subspace portals.{{cite|3|13}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Later upgrades add speed and elevation displays.{{cite|4|8}} Crawlers can also add a view counter; Carl's is a needle that ticks up when more viewers than average are watching his stream.{{cite|4|14}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Temporary bars and counters appear as needed, such as a shield health bar when a Crawler's shield takes a hit{{cite|5|5}} or a world quest counter beneath the level timer.{{cite|5|48}} Midway through the [[Sixth Floor]], every Crawler and hunter gains a "blood bar" beneath their health and mana that fills by killing and drains inside [[Safe Rooms|saferooms]] and similar areas; anyone still inside when it empties is teleported to a random spot outside.{{cite|5|52}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Items can add bars as well. The [[Scavenger's Daughter Upgrade Patch|Scavenger's Daughter]] back patch adds an essence bar below the mana bar that charges with melee kills.{{cite|6|3}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On arrival at the [[Tenth Floor]], the level timer is temporarily suspended and a separate event countdown appears in the upper left.{{cite|8|1}} By then, Carl's Hotlist has grown to twenty slots; a Platinum Hotlist Expansion skill potion raises it to twenty-five and unlocks the Contingency skill, which can program up to ten automations, each able to use multiple Hotlist items at once.{{cite|8|25}}</p>}}
+
+== Crawler Menus ==
+<blockquote>'''You have been granted access to the Crawler Menu.'''{{cite|1|4}}</blockquote>
+Completing the [[Tutorial]] unlocks a core set of menus:{{cite|1|4}}
+* [[Player Stats#Player Stats Menu|Player Stats Menu]]
+* [[Ratings#Ratings Menu|Ratings Menu]]
+* [[Health#Health Menu|Health Menu]]
+* [[Skills#Skills Menu|Skills Menu]]
+* [[Magic & Spells#Mana and the Magic Menu|Magic Menu]]
+* [[Party#Party Menu|Party Menu]]
+* [[Inventory#Operation|Inventory Menu]]{{cite|1|5}}
+* [[Pets & Dungeon Familiars#Bonding and the Pet Menu|Pet Menu]]
+* [[Chat#Messaging Menu|Messaging Menu]]{{cite|1|15}}
+
+Other tabs unlock as a [[Crawler]] progresses, including a [[Demolition Workshop Tab|Demolitions Workshop]] tab for explosives,{{cite|1|19}} an [[Accounts Tab|Accounts tab]] tracking creator royalties,{{cite|1|44}} an inventory History tab,{{cite|1|47}} and a [[Quest]] tab.{{cite|2|4}}
+
+{{Spoiler|book=3|spoiler=<p>Later floors reveal a scratchpad for notes and pasted text,{{cite|3|2}} kept in the Messaging Menu,{{cite|3|8}} and add a [[Sponsors|Sponsorship]] tab{{cite|3|11}} for sending one-way messages to benefactors,{{cite|3|13}} a [[Neural Enhancers#Third Party Upgrades Tab|Third-Party Upgrades]] tab,{{cite|3|13}} and a Personal Spaces tab for managing the party's [[Personal Space|personal space]].{{cite|3|3}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Gaining the option to worship a [[Gods|god]] adds a tab{{cite|4|2}} listing every deity the Crawler can currently worship.{{cite|4|31}} During a group quest, a temporary Quest Chat lists every participating Crawler along with status tags such as "Possessed" or "Enslaved."{{cite|4|29}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>A [[CrawlCon]] schedule tab appears ahead of the convention,{{cite|5|30}} and a Faction Wars Warlord tab is added once a warlord fields their first troops for [[Faction Wars (game)|Faction Wars]].{{cite|5|77}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The [[Eighth Floor]] adds a Guild Jobs sub-tab under Quests, unlocked by taking a contract from a [[Guild of Suffering]],{{cite|6|19}} and a squad details tab{{cite|6|6}} for managing collectible totem cards.{{cite|6|1}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], warlords manage their armies through warlord menus and a Warlord Chat message board.{{cite|7|1}} Bonding with a pet adds a Bonded Pets tab.{{cite|7|5}}</p>}}
+
+== Access ==
+Inside the [[Dungeon]], the HUD is always active unless the Crawler is in the presence of a Dungeon Administrator.{{cite|1|36}} It switches off when a [[Crawler]] is brought to the surface for a show, whether aboard a production boat{{cite|1|27}} or inside a [[Production Trailer|production trailer]],{{cite|2|19}} where Crawlers also lose the stat bonuses from their equipped gear.{{cite|2|25}}
+
+{{Spoiler|book=3|spoiler=<p>In a typical crawl, each floor has its own system zone. This season, the [[Borant Corporation]] instead uses a dual-layer planetary zone: Crawlers keep full access to their HUD from the planet's core to sea level, while in a secondary zone extending five kilometers above the surface the primary interface is blocked and only limited personal upgrades work. Trailers below sea level would traditionally receive an administrator bubble to limit access, but Borant omitted it to reduce costs, so Crawlers inside them keep full access.{{cite|3|20}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Some production vessels impose their own containment zone even below sea level. Aboard a Valtay landing vessel on the ocean floor, [[Carl]] could not open a newly added CrawlCon schedule tab{{cite|5|30}} or his menus, and his notifications were suppressed.{{cite|5|32}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The production facility at the bottom of the ocean shuts the HUD off entirely,{{cite|6|21}} and notifications received during a show register only as a brief flash.{{cite|6|36}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The game interface also fails inside a parlay shield, the bubble that allows rival warlords to meet during [[Faction Wars (game)|Faction Wars]], though Carl's non-game implants continued to work.{{cite|7|34}} In zero zones, areas beyond the AI's influence, menus shut off entirely and stat enhancements disappear.{{cite|7|Porthus}} [[Syndicate]] liaisons such as [[Orren]] can create them.{{cite|7|36}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Some show settings disable the interface without being zero zones. In a studio on the [[Tenth Floor]], Carl's interface stopped working, though he kept his buffs.{{cite|8|28}} The HUD can also fail partially: after being transported to the [[Fifteenth Floor]], [[Louis]] still received messages and notifications but had no map or spell menus.{{cite|8|Epilogue Interlude: Louis Santiago 2}}</p>}}
+
+== Story ==
+[[Carl]] and [[Donut]] rely on the HUD to navigate the [[Dungeon|World Dungeon]], track mobs on the minimap,{{cite|1|4}} communicate with allies,{{cite|1|15}} and manage their [[Magic & Spells|spells]]{{cite|1|4}} and explosives.{{cite|1|19}}
+
+{{Spoiler|book=7|spoiler=<p>During [[Faction Wars (game)|Faction Wars]] on the [[Ninth Floor]], Carl's HUD is temporarily expanded inside the FUPA flag room into a multi-window command interface similar to those used by [[Game Guide]]s. Overwhelmed by pop-ups, he accidentally presses a "Clear Screen" button that briefly wipes his entire HUD.{{cite|7|14}}</p>
+<p>[[Paulie]], a [[Residual]] Carl met on the [[Eighth Floor]],{{cite|6|51}} had him drink an illegal neural enhancement that works only with a "natural interface" and grants access to the AI containment and its [[failsafe]] "fuse," which would send the system's star nova.{{cite|7|Prologue}} Once installed, it adds a Containment Interface tab that controls the device used to install the [[System AI|AI]], not the AI itself. Carl selects "Disconnect Containment," rendering the Containment Unit inert and disabling the failsafe.{{cite|7|Christmas Morning}}</p>}}
+
+== Trivia ==
+* The [[Map|minimap]] uses a "fog of war" mechanic,{{cite|1|5}} filling in halls and rooms only once a [[Crawler]] has visited them.{{cite|1|4}} The Crawler appears as a green dot, other Crawlers as blue, [[NPCs]] as white, and hostile [[mobs]] as red.{{cite|1|4}}
+* Focusing on another Crawler shows their Crawler ID, level, race, class,{{cite|1|2}} and current title.{{cite|1|22}} Kills appear as skulls beside the name,{{cite|1|20}} and boss kills as stars.{{cite|1|12}}
+* In a "muted" area, spells cast from the menu and scrolls will not fire, though already-cast spells, potions, and magical items still work.{{cite|2|22}}
+
+{{Spoiler|book=3|spoiler=<ul><li>The interface freezes while a daily announcement plays.{{cite|3|3}}</li><li>The system only forms a chatroom when every member is connected to every other member.{{cite|3|14}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Psionic attacks can flood the HUD with debuff notifications, as happened to [[Carl]] when enemies overwhelmed his [[Mind Balance Skill|Mind Balance]] skill during Faction Wars.{{cite|7|65}}</li></ul>}}
+
+== References ==
+<references />
+
+[[Category:Crawler Interface]]
+[[Category:Crawler Mechanics]]
+[[Category:Dungeon Mechanics]]

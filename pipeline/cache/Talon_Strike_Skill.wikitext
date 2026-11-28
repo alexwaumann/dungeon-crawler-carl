@@ -1,0 +1,41 @@
+{{SpoilH | 3}}
+{{Spells
+|title1= {{PAGENAME}}
+| image1= Talon Strike Skill by Content Office.jpg
+|caption-image1=Art by u/Content_Office_2479, Reddit
+|effect=
+Turns bare foot attacks into slashing attacks, increasing damage
+|users=
+[[Carl]]
+|associated equipment=
+[[Enchanted Necklace of Haute Bourgeoisie]]
+|target= Self Feet
+|cooldown= 5 minutes
+|cost=
+|casting=
+|duration=
+}}{{Quote | quote = “That’s really disgusting, Carl,” Donut said. “Every time your foot gets stronger, the amount of blood that comes out is more and more.” {{cite|3|4}}}}
+
+
+'''{{PAGENAME}}'''  is a [[Skills| skill]] that turns bare foot attacks into slashing attacks.
+
+== AI Description ==
+<blockquote>
+
+'''Birds have ugly feet. Disgusting feet, really. Still, there’s something sensual about the sight of a hawk swooping down upon its prey, talons out, and slashing. It’s so sudden, so unexpected, so explosively violent.'''
+
+'''Such violence. Sweet, sweet violence.'''
+
+'''Turns the side of your bare foot into a fast-moving slashing weapon, increasing the damage against opponents by up to (Level of skill) times your regular kicking damage for (Level of skill) seconds. Each kick using this skill has a 2% chance to cast the instakill spell Eviscerate. This melee skill has a cooldown of five minutes. Higher levels of this skill increase damage, duration, and chance of casting Eviscerate. A level 15 of this skill will result in Talon Strike being permanently active.'''
+</blockquote>
+
+==Story==
+===Book 3===
+*[[Carl]] gains this skill when he receives the [[Enchanted Necklace of Haute Bourgeoisie]] from the Platinum [[Tyrant Box]] for killing [[Magistrate Featherfall]] on the [[Third Floor]]. {{cite|3|2}}
+*Carl finishes off two [[Cave Mudge Bonker]]s that Donut knocked down with [[Magic Missile]] on the yellow line. {{cite|3|4}}
+*Carl uses his [[Talon Strike Skill]] to help kill the wave of mobs pouring into the train while approaching station 101 during the [[Vermillion Line Rescue]]. {{cite|3|22}}
+
+==References==
+
+<references />
+[[Category:Skills]]

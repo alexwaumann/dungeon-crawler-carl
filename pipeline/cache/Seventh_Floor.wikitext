@@ -1,0 +1,91 @@
+{{SpoilH|5}}
+{{Dungeon Floor
+|title1=The Great Race
+|image1=
+|caption-image1=
+|preceded_by=[[Sixth Floor|The Hunting Grounds]]
+|followed_by=[[Eighth Floor|Ghosts of Earth]]
+|theme=Maze race based on the fairytale of the Great Race
+|start_date=
+|end_date=
+|duration=20 Days (scheduled)
+|exits=1,172
+|crawlers=38,532
+|crawler_levels=
+|mob_levels=
+|locations=*Pole Position Chamber
+*Maze
+|quests=
+|npcs=
+|mobs=
+|bosses=
+}}
+{{Quote|Godsdamnit, Prepotente. Don't do it. Please. I worked so hard to make this floor happen.|[[Cascadia]]{{cite|5|Epilogue}}}}
+
+'''The Great Race''' is the Seventh Floor of the [[Dungeon|World Dungeon]], a maze of tunnels through which [[Crawler|crawlers]] were to race toward a column of exit portals. It was built as a late replacement for the originally planned level, with capital from the [[Valtay Corporation]].{{cite|5|56}} [[Prepotente]] destroyed the floor minutes after it opened, before any crawler entered the maze.{{cite|5|Epilogue}}
+
+==Description==
+Midway through the [[Sixth Floor]], the showrunners announced that the seventh floor had been redesigned. Crawlers who descended early would be placed at the back of the pack, while those who arrived in the final six hours would receive good placement but no head start.{{cite|5|37}} A later announcement stated that the originally planned level had been moved to the [[Eighth Floor]] with increased difficulty, and that its replacement had been completed with capital and assistance from the [[Valtay Corporation]].{{cite|5|56}} Time to level collapse was set at twenty days.{{cite|5|Epilogue}}
+
+The floor was modeled on the Great Race, a fairytale known across the universe that draws on several Earth folktales, including those of Achilles, Sisyphus, and Wu Gang. In the story, a Kiznet boy is trapped in a maze whose tunnels seal behind him. Faced with thousands of paths, he keeps choosing the wrong one and is killed, resurrected by a god, and forced to start over, until after years of effort he finally cracks the resurrection chamber at the maze's entrance.{{cite|5|Epilogue}}
+
+==Layout==
+===Pole Position Chamber===
+[[Crawler|Crawlers]] arrived in individual starting pods: clear glass rooms roughly the size of a small living room, with three solid walls and a fourth made of thick vertical glass bars facing a downward-curving tunnel. A gentle pull drew everything toward the bars, and chat and spellcasting were disabled until the race began. The pods were stacked in a corkscrew around a central shaft and were to slide into a starting chute and open in order.{{cite|5|Epilogue}}
+
+===Exits===
+The central shaft held the exits, a column of glowing portals stacked directly behind the rear wall of each pod. Unlike the stairwells of earlier floors, they had no stairs or doors and could be entered from any direction. According to the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], exits of this kind are common.{{cite|5|Epilogue}}
+
+===Maze===
+No crawler ever saw the maze, which is known only from the rules announcement delivered by [[Cascadia]]. It consisted of several hundred kilometers of tubes with no dead ends, and the exit portals exerted a physical pull on crawlers throughout. Paths led to nodes that branched again, sometimes into hundreds of options, and pitstop [[Safe Rooms|safe rooms]] sat at the nodes. Backtracking was impossible. Each branch carried a danger rating, often with a description of its hazards and the distance to the next node, and some required solving math equations or puzzles to pass. Most major nodes offered a zero tube, a danger-free path that could be used only once. A path closed for a time, based on its difficulty, after ten crawlers or a single party had passed through it.{{cite|5|Epilogue}}
+
+==Story==
+===Preparation===
+Before the [[Butcher's Masquerade Ball]], [[Apothecary|the Apothecary]] sent sponsor boxes to five crawlers, each with a note saying its contents were meant for [[Donut]]. Two held the tools later used to destroy the floor. The [[Enchanted Hammer of Fast Forward]], delivered by [[Imani]], was labeled enchanted despite having no magical effect, and [[Borant Corporation|Borant]] had unsuccessfully appealed to block its delivery. The [[Enchanted Stick of Cascadia Screams|Enchanted Stick of Cascadia's Screams]], delivered by [[Dmitri Popov]], was a plain metal rod marked with what appeared to be the number seven.{{cite|5|63}} At the ball's prize counter, [[Prepotente]] spent thirty of his thirty-three hunter hands on [[Seventh Floor Pole Position]], a Future Floor Boon limited to one purchase.{{cite|5|69}} As the [[Sixth Floor]] came to a close, he insisted that his party, which by then included [[Carl]] and Donut, descend immediately rather than wait for the final six hours, claiming the boon made their arrival time irrelevant.{{cite|5|77}}
+
+===The Race===
+Carl, Donut, and Prepotente arrived together in the lowest pod. On arrival they were struck by a series of debuffs, including peace bonding, a freeze, a paralysis, a slow, a teleport, and an Administrative Hold, each negated in turn by AI resolution. Four armed [[Gnoll|gnolls]] also appeared in the pod, then vanished just as quickly.{{cite|5|Epilogue}}
+
+Prepotente had deduced the floor's design from the Boots of Kiznet's Final Flight, an item whose unusually long description recounted the fairytale in full; his mother, [[Miriam Dom]], had received the boots from a minor boss. He concluded that the floor behaved like a [https://en.wikipedia.org/wiki/Prince_Rupert%27s_drop Prince Rupert's drop], a structure held in tension that would disintegrate entirely if struck at the right point. During the countdown he examined the rear wall with a device resembling a thermometer, left the party (making Donut its leader), and splashed a clear potion onto the glass.{{cite|5|Epilogue}}
+
+[[Cascadia]] began the rules announcement early and delivered it unusually fast, but trailed off during the final rule as Prepotente pushed the metal stick through the wet glass, then pleaded with him to stop. Prepotente struck the stick once with the hammer, and the entire level shattered into fine dust. Every crawler was pulled into the exit portals at once. Carl and Donut were set down in a round marble chamber holding a holographic globe of Earth, where squad leaders had ninety seconds to choose a starting location on the [[Eighth Floor]].{{cite|5|Epilogue}}
+
+===Aftermath===
+{{Spoiler|book=6|spoiler=<p>The floor was open for roughly ten minutes. [[Mordecai]] attributed its failure to engineers who had reproduced the fairytale so faithfully that anyone who knew the story could use the same method, and noted that while other levels had been doomed from the start in previous seasons, he believed none had failed so quickly. The sponsors who supplied the means, the Apothecary and [[Plenty|the Plenty]], profited at the expense of the [[Valtay Corporation|Valtay]] and the [[Syndicate]], since advance fees paid for livestream tunnel access are not refunded when a floor is skipped. Because the floor was skipped, Donut never received her [[Dungeon Book of the Floor Club]] spellbook for it.{{cite|6|2}}</p>
+<p>Cascadia delivered the eighth floor's opening announcement with evident reluctance.{{cite|6|1}} As the season's lead engineer and executive producer, she was publicly humiliated by the floor's destruction.{{cite|6|40}} [[Zev]] identified the level as Cascadia's own project, one the Valtay had pushed to see built, and stated that its loss, together with the end of the sixth floor, led the Valtay to step back from the production's daily operation.{{cite|6|21}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The war mage [[Akuma]] later stated that crawler numbers were already higher than the dungeon had planned for, and that breaking the seventh floor forced the eighth to be populated in a hurry, further depleting the reserves of stored mobs and NPCs.{{cite|8|38}}</p>}}
+
+==Achievements==
+Both achievements were awarded on the Seventh Floor and opened on the [[Eighth Floor]].
+
+{| class="mw-collapsible mw-collapsed fandom-table" style="width:100%"
+|+'''Achievements for Dungeon Crawling''' (Book 6 spoilers)
+!Achievement
+!For
+!Reward
+|-
+|[[Fuck This Floor Achievement]]
+|Went down the stairs less than an hour after arriving on the level
+|Platinum [[Here's Some Good Shit Because You're Gonna Need It Box]]{{cite|6|2}}
+|-
+|[[Pacifist Achievement]]
+|Survived the whole floor without hurting a single mob
+|Gold [[Pacifist's Box]]{{cite|6|2}}
+|}
+
+==Trivia==
+*The Seventh Floor was first mentioned in the patronage rules announced at the start of the [[Second Floor]], which allowed benefactors to transfer their patronage to other parties beginning on the seventh floor.{{cite|1|31}}
+*Seventh floors in earlier seasons were unlike the Great Race. One was built around the [[Guild of Suffering]]'s attempt to raise their demigod, the [[Hamed|Night Wyrm]],{{cite|5|8}} and the crawler [[Allister]] wrote his cookbook entry on vampires about the ones he met on his own seventh floor.{{cite|5|45}} [[Denise]], the Feral Goose Mother, was taken from a seventh floor when her grandfather, [[Anser|Emperor Anser]], brought his people into a fifth floor bubble through a magical gate.{{cite|4|16}}
+*Some AI descriptions refer to seventh floor inhabitants that never appeared this season. The description of [[Ralph]], a [[Frenzied Gerbil]] boss on the Second Floor, identifies Frenzied Gerbils as regular mobs of the fifth or seventh floors,{{cite|1|45}} and the description of the [[Ursine]] mentions the Gingers of the seventh floor.{{cite|5|10}}
+
+{{Spoiler|book=7|spoiler=<p>[[Volteeg]], a pet turned crawler and the author of the cookbook's seventh edition, lost his owner, Mistress Henspar, on his own season's seventh floor.{{cite|7|Volteeg}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>At least two storylines written for a seventh floor were later repurposed on the [[Tenth Floor]]. [[Penelope]], a pig under the Snowdrop Curse, came from a planned succubus storyline involving [[Emberus]], [[Hellik]], [[Taranis]], and a crowd of angry spouses.{{cite|8|19}} The AI also took the gingers from the unused seventh floor and made them cannibals to suit the jungle theme of one of the races.{{cite|8|43}} It is not stated whether these storylines belonged to the Great Race or to the original design that became the Eighth Floor.</p>}}
+
+==References==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 07}}
+[[Category:Dungeon Floors]]
+[[Category:Floor 7| Seventh Floor]]

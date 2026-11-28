@@ -1,0 +1,37 @@
+{
+  "id": "third-floor",
+  "name": "The Third Floor",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 3 },
+  "tagline": "Floor Three. On Mordecai's own crawl, it's where he became a Changeling.",
+  "aliases": [
+    { "text": "Third Floor" },
+    { "text": "Floor 3" },
+    { "text": "floor three" },
+    { "text": "Over City", "since": { "book": 2, "chapter": 2 } },
+    { "text": "Over City Ruins", "since": { "book": 2, "chapter": 2 } },
+    { "text": "Overcity", "since": { "book": 2, "chapter": 2 } }
+  ],
+  "images": [],
+  "art": "Image 1: a stairwell descending to a carved door marked with a large 3, nothing beyond shown. Later image (from Book 2 ch2): an open-air ruined city under a fake starry sky and red sun, walled villages among the ruins, a circus tent in the distance.",
+  "chips": [
+    { "kind": "floor", "value": 3 },
+    { "kind": "theme", "value": "Class selection", "since": { "book": 1, "chapter": 4 } },
+    { "kind": "theme", "value": "Over City ruins", "since": { "book": 2, "chapter": 2 } },
+    { "kind": "danger", "value": 3, "since": { "book": 2, "chapter": 2 } }
+  ],
+  "facts": [
+    { "id": "guilds", "text": "Last floor with tutorial guilds.", "since": { "book": 1, "chapter": 8 } },
+    {
+      "id": "stat-points",
+      "text": "Every crawler picks a race and class here, and finally spends banked stat points.",
+      "since": { "book": 1, "chapter": 4 }
+    },
+    { "id": "sky", "text": "A fake open sky, a red sun, and air that smells of sulfur.", "since": { "book": 2, "chapter": 2 } },
+    { "id": "villages", "text": "Walled villages in monster-filled ruins; guards execute lawbreakers.", "since": { "book": 2, "chapter": 3 } },
+    { "id": "connected", "text": "Fully connected at last: crawlers from every country now mix.", "since": { "book": 2, "chapter": 3 } },
+    { "id": "quests", "text": "Quests appear for the first time.", "since": { "book": 2, "chapter": 4 } }
+  ],
+  "links": [{ "to": "the-dungeon", "relation": "located-in" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Third_Floor", "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon"]
+}

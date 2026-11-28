@@ -1,0 +1,49 @@
+[[Category:Needs photo]]
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = 
+|caption-image1=
+| aliases = 
+| origin = 
+| occupation = 
+| first_appearance = 
+| species= [[Orc]]
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = Queen Consort
+| party = 
+| guild = 
+| organizations = 
+| patrons = 
+| gods = 
+| allies = 
+| enemies = 
+| status = Deceased
+| conditions = 
+}}<!--{{Quote | quote = <small></small>}}-->
+
+'''{{PAGENAME}}''' is the wife of King Rust and mother to [[Prince Stalwart]], [[Maestro|Prince Maestro]] , and [[Formidable|Princess Formidable]]. Sister to [[Victory]].
+<!--== Description ==-->
+<!--== Appearance ==-->
+==Story==
+===Book 2===
+The [[Valtay Corporation]] destroys Prince [[Stalwart]]'s space yacht in retaliation for his accidental killing of their pop singer [[Manasa]]. Queen Consort Ugloo and former Prince [[Maestro]] were presumed to be on board and killed in the explosion. {{cite|2|19}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Aliens]]
+
+{{DEFAULTSORT:Ugloo}}

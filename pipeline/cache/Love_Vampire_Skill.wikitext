@@ -1,0 +1,41 @@
+{{SpoilH | 3}}
+{{Spells
+|title1= {{PAGENAME}}
+|effect=
+Causes an affected enemy to take damage instead of the individual using the ability
+|cost=
+Free
+|casting=
+* Level 6 casts automatically
+|cooldown=
+"a couple of hours"
+|target=
+Enemy of lower level
+|duration=
+Until the enemy dies
+|users=
+[[Donut]]
+| image1= Love Vampire V2.jpg
+|associated equipment= [[Charisma]] level 100
+}}{{Quote | quote = "IT’S CALLED LOVE VAMPIRE. IT'S AWESOME!" <small>—[[Donut]]{{Cite|3|15}}</small>}}
+
+'''{{PAGENAME}}''' is a [[Skills|skill]] that is a damage transfer ability that [[Donut]] earned for getting her unmodified Charisma to level 100.{{Cite|3|15}}
+
+After upgrading it to level 6 it started being cast automatically.
+
+==Description==
+When cast, an enemy at the caster's level or lower "gives their heart" to the user. In practice, this means that enemy takes damage instead of the caster and lasts until that enemy is dead.{{Cite|3|15}}
+<!--
+One enemy Donut's level or lower give her their heart. So if Donut gets stabbed, they take the damage instead of her. It lasts until they are dead. Her Love Vampire skill, which she'd received for reaching 100 in charisma, had never worked really well until she'd used the temporary tiara on the previous floor that had effectively doubled her charisma. It normally allowed her to charm one intelligent opponent, and all damage upon her would be reflected to that opponent. The problem was, the opponent could easily break away. However, when she'd increased her charisma to an epic level, it not only worked much better, it ended up working without her even having to think about it. It just happened automatically, plus it charmed up to five mobs at a time.
+
+We probably weren’t going to get it to that level again any time soon, but the skill potion added three levels to the skill, bringing it up from three to six, which would make it more powerful than it had been. But most importantly, it made it so it would be cast automatically in certain situations.-->
+
+==Story==
+===Book 3===
+[[Donut]] chooses this with [[Mordecai]]'s recommendation upon increasing her base [[Charisma]] stat to above 100.{{Cite|3|15}}
+
+==References==
+<references />
+
+[[Category:Donut]]
+[[Category:Skills]]

@@ -1,0 +1,35 @@
+{
+  "id": "decoder-seeded-worlds",
+  "name": "Seeded Worlds and Previous Seasons",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 3 },
+  "tagline": "Earth isn't the only planet with humans. It isn't the first, either.",
+  "aliases": [{ "text": "seeded world" }, { "text": "human-seeded world" }, { "text": "previous seasons" }, { "text": "season" }, { "text": "starter species" }],
+  "images": [],
+  "art": "A galactic map with several blue planets marked by the same human silhouette, one labeled 'Earth: Season'. A broadcast camera orbits each one.",
+  "chips": [{ "kind": "theme", "value": "Galactic backstory" }],
+  "facts": [
+    { "id": "seventh", "text": "Mordecai says Earth is the seventh or eighth human-seeded world." },
+    {
+      "id": "seeding",
+      "text": "The Syndicate plants one of six starter species, humans included, on suitable planets.",
+      "since": { "book": 1, "chapter": 4 }
+    },
+    {
+      "id": "contact",
+      "text": "First contact with Earth came millennia ago, around when the pyramids went up.",
+      "since": { "book": 1, "chapter": 4 }
+    },
+    { "id": "thirteenth", "text": "Only one crawler ever reached Floor 13: a human from another seeded world.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "aryl", "text": "Last season ran on Aryl, a world seeded with a gorilla-like species.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "next", "text": "The Valtay are slated to produce the next season, a sci-fi version.", "since": { "book": 1 } }
+  ],
+  "links": [{ "to": "transformation", "relation": "see-also", "since": { "book": 1, "chapter": 4 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Syndicate",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Mordecai",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Transformation",
+    "https://chapter-summaries.com/books/dungeon-crawler-carl/chapters/"
+  ]
+}

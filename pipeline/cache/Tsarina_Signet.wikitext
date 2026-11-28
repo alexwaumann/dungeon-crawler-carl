@@ -1,0 +1,146 @@
+{{Character info
+|name=Tsarina Signet
+|image1=Signet gif.gif
+|caption-image1=Art by u/Shattered-Earth, Reddit
+|aliases=Signet the Bastard{{cite|2|7}}
+|origin=Liana Sector{{cite|2|6}} of the [[Sixth Floor|Hunting Grounds]]{{cite|2|8}}
+|occupation=Elite{{cite|2|6}}; star of ''[[Vengeance of the Daughter]]''{{cite|2|9}}; former circus performer{{cite|2|6}}
+|first_appearance=Book 2, Chapter 6
+|crawler_id=
+|crawler_#=
+|species=Half-[[Naiad]], half-[[Elf|High Elf]]{{cite|2|6}}
+|class=Summoner; [[Fairy]]-class [[NPCs|NPC]]{{cite|2|6}}
+|age=Hundreds of years; already an adult{{cite|2|8}} when the cataclysm struck centuries earlier{{cite|2|4}}
+|height=Approximately 5'6" / 168 cm{{cite|2|6}}
+|weight=
+|hair=
+|eyes=Glow when casting{{cite|2|7}}
+|level=60 (Book 2, Ch 6)
+|highest_stat=
+|skills=* Blood magic{{cite|2|7}}
+|spells=* [[Ink Marauder Spell]], level 15+{{cite|2|9}}
+* [[Water Lily Spell]]{{cite|2|8}}
+|weapon=[[Blood and Ink Elemental]]s{{cite|2|9}}
+|gear_head=
+|gear_torso=Thong{{cite|2|6}}
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=* Tsarina{{cite|2|8}}
+|party=
+|guild=
+|organizations=* [[Grimaldi's Traveling Circus]]{{cite|2|6}}
+* ''[[Vengeance of the Daughter]]''{{cite|2|9}}
+|patrons=
+|gods=
+|allies=* [[Carl]]{{cite|2|11}}
+* [[Donut]]{{cite|5|14}}
+* [[Ringmaster Grimaldi|Redstone Grimaldi]]{{cite|2|8}}
+* [[Areson the Wise]]{{cite|5|13}}
+* [[Clint Smashgrab]]{{cite|5|13}}
+* [[Nadine|Miss Nadine]]{{cite|5|14}}
+* [[Edgar]]{{cite|5|15}}
+* [[Holger]]{{cite|5|16}}
+|enemies=* [[Elf|High Elves]]{{cite|2|6}}
+* [[Naiad Confederacy]]{{cite|2|8}}
+* [[Imogen|Queen Imogen]]{{cite|5|14}}
+|status=Deceased{{cite|5|75}}
+|injuries=
+|conditions=Anti-water curse{{cite|5|14}}
+}}
+
+{{Quote|This is what you do for family.|Tsarina Signet{{cite|2|9}}}}
+
+'''Tsarina Signet''' is a level 60 [[Elite]] [[NPCs|NPC]]{{cite|2|6}} and the star of the [[Syndicate]] program ''[[Vengeance of the Daughter]]''.{{cite|2|9}} [[Carl]] and [[Donut]] first encounter her on the [[Third Floor]] near [[Grimaldi's Traveling Circus]], the troupe she once called family.{{cite|2|6}}
+
+== AI Description ==
+<blockquote>'''Tsarina Signet - Half Naiad, Half High-Elf Summoner. Level 60'''
+
+'''This is an Elite.'''
+
+'''The High-Elf King Finian, leader of the Liana Sector of the Hunting Grounds, was such a horny bastard, it was said he'd bedded women from over 5,000 different races during his rule. Most scholars agree this has to be an exaggeration considering King Finian's harelip and obsession with knitting, but nonetheless, at least one of these trysts did take place, resulting in the unique combination of half Naiad, half High Elf. Considering the Naiad Confederacy's tendency to drown outsiders and the High Elves' inclination to hunt down and murder any mongrel child of the late king, Signet here has probably had a tough life. Maybe that's why she ran away and joined the circus.'''
+
+'''WARNING: This is a fairy-class NPC. Creatures of this class inflict 20% more damage against you due to your goblin pass.'''{{cite|2|6}}</blockquote>
+
+== Description ==
+Tsarina Signet is the protagonist of ''[[Vengeance of the Daughter]]'', a scripted [[Syndicate]] drama.{{cite|2|9}} Within the show, she is the daughter of the [[Elf|High Elf]] [[King Finian]], hunted by the High Elves as one of the late king's mongrel children,{{cite|2|6}} and of a [[Naiad]] princess; a circus took her in when no one else would have her.{{cite|2|8}}
+[[File:TS.png|thumb]]
+Signet is devoted to her chosen family, [[Grimaldi|Redstone Grimaldi]] and [[Grimaldi's Traveling Circus]], and is willing to sacrifice outsiders on their behalf.{{cite|2|8}} She attempts to use [[Carl]] as an unwitting blood sacrifice,{{cite|2|7}} then holds [[Donut]] hostage under the [[Water Lily Spell]] to force Carl's help.{{cite|2|8}}
+
+Like all [[Elite]]s, Signet was designed and printed by the showrunners and imprinted with the memories her role requires; she believes her world is real. Her writers can hot patch new instructions into her mind, and the dungeon's fairness rules are looser around elites.{{cite|2|7}}
+
+{{Spoiler|book=5|spoiler=<p>Signet is protected from rain by a curse{{cite|5|14}} that keeps water from ever touching her skin. According to [[Samantha]], she is also the last trueblood heir of the Naiad royal line.{{cite|5|25}} She seeks to reclaim [[Fort Freedom]], the former Naiad river palace.{{cite|5|15}}</p>}}
+
+== Appearance ==
+Tsarina Signet stands about 5'6" tall and is extremely thin, with long pointed elf ears, short horns on her forehead, sharpened fangs, and faintly luminescent skin. She wears only a thong. From her toes to her face, she is covered in thick-lined, old-school tattoos of Asian- and nautical-themed monsters that move and swirl across her body.{{cite|2|6}} The tattoos can turn to stare at whoever she faces.{{cite|2|8}} When the tattoos leave her body, her skin shows as white with a faint blue shimmer, as if covered in very fine scales.{{cite|2|9}} Her eyes glow when she casts,{{cite|2|7}} and her hands glow yellow before she attacks.{{cite|2|11}}
+
+Known tattoos include a three-headed ogre wielding a curved sword, dragons (among them a black sea dragon), Japanese oni, octopuses, and sharks.{{cite|2|6}} A hammerhead shark, a pair of moray-like eels with a lightning attack, a giant sea serpent, a floating head, and a small fish on her shoulder blade also appear.{{cite|2|9}}
+
+{{Spoiler|book=5|spoiler=<p>Each tattoo is a living memory of a fallen companion, or of a fallen enemy deemed worthy. The three-headed ogre is Di-we, a [[Nodling]] who died protecting her from her sister's agents; he was her second tattoo.{{cite|5|29}} Her first was the small fish, a memory of her mother given to her by [[Edgar]].{{cite|5|73}} Later additions include a jellyfish{{cite|5|14}} and the [[Chee]] [[Nadine|Miss Nadine]] and [[Clint Smashgrab|Clint]].{{cite|5|29}} When summoned, the hammerhead shark takes a buff, human-like body.{{cite|5|26}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], the hammerhead shark, now in permanent form, is named [[Jamal]].{{cite|7|15}}</p>}}
+
+== History ==
+Tsarina Signet is the daughter of [[King Finian]], the [[Elf|High Elf]] ruler of the Liana Sector of the [[Sixth Floor|Hunting Grounds]],{{cite|2|6}} and a [[Naiad]] princess who lost her title when the [[Naiad Confederacy]] usurped the crown. Her mother taught her heirloom magic, including the [[Water Lily Spell]].{{cite|2|8}}
+
+As a child, Signet was taken from the Hunting Grounds by [[Ringmaster Grimaldi|Redstone Grimaldi]], who protected her from the High Elves and raised her in [[Grimaldi's Traveling Circus]]. As an adult, she fell in love with him, and the two planned to share their lives. He renamed her Tsarina Signet after she told him she would have been a tsarina had she been full-blooded Naiad.{{cite|2|8}}
+
+When [[Scolopendra]]'s poison cloud struck the [[Third Floor|Over City]] during the cataclysm, Grimaldi was transformed into a vine, and the rest of the troupe were infected with parasites that placed them under his control and regrew them from the vine after death. Signet alone was left unaltered.{{cite|2|8}} Banished from the big top, she has attacked it every night for some two centuries.{{cite|2|9}}
+
+{{Spoiler|book=5|spoiler=<p>By the time of the Sixth Floor, King Finian is dead and Signet's half-sister, [[Imogen|Queen Imogen]], rules the High Elves.{{cite|5|14}} Signet's mother, later revealed to be Princess [[Lunette]],{{cite|5|75}} was murdered by the Naiad Confederacy shortly before she was to become tsarina.{{cite|5|25}} The dissenters succeeded with High Elf help, and a High Elf cursed Signet the same night.{{cite|5|26}} That night, [[Edgar]] the tortoise met Signet; unable to bring her mother back, he gave her a tattoo holding what he could of her mother's memory.{{cite|5|73}}</p><p>Exiled from the river and the Hunting Grounds as a child,{{cite|5|14}} Signet lived among the [[Chee]] until a village elder introduced her to Grimaldi. Soon after she left with him, Imogen attacked the village and killed almost everyone in it.{{cite|5|16}} Imogen, then Finian's Sorcerer General, transfigured the Chee into new forms, including [[Nadine|Miss Nadine]] and the Were-castors.{{cite|5|14}}</p>}}
+
+== Story ==
+=== Book 2 ===
+On the [[Third Floor]], [[Carl]] and [[Donut]] first see Signet on a circus poster marked "Wanted. Traitor." She meets them in the street, where her [[Puppy Dog Benefit|Puppy Dog]] effect takes hold of Carl until he breaks his own finger, and the circus releases its [[Mold Lion]]s around them.{{cite|2|6}} Signet asks Carl to hold off the lions, having already cast her spell with him as the intended sacrifice. When Carl and Donut kill all six lions without Carl taking a scratch, the spell fails, and Signet admits the plan and asks them to return the next night to help her assault the circus.{{cite|2|7}}
+
+The next morning, Signet ambushes the pair and places Donut under the [[Water Lily Spell]], warning that Donut will die if moved or if Signet dies. She forces Carl to kill [[Heather the Bear]] as her sacrifice.{{cite|2|8}} The blood of Heather, a level 19 Neighborhood [[Boss]], lets Signet summon her full retinue of [[Blood and Ink Elemental]]s, which break the circus's defenses. Still banished from the big top, Signet sends Carl inside with a [[Big Top Ticket]] to break the tent's three poles.{{cite|2|9}}
+
+Inside, Carl finds [[Grimaldi|Ringmaster Grimaldi]] transformed into a level 85 [[Pestiferous Vine]], an Elite and City Boss, and poisons the vine with his own blood.{{cite|2|10}} After promising the producers of ''[[Vengeance of the Daughter]]'' an exclusive Sixth Floor deal, Carl cures the vine and lets Grimaldi speak through him. Grimaldi lifts Signet's banishment, and she thanks Carl, promises that Donut will wake at sunrise, and enters the tent.{{cite|2|11}} She does not return, but Donut wakes at dawn, and the vanishing tents reveal a hidden stairwell.{{cite|2|12}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>After the Third Floor, Grimaldi freed his troupe, who crumbled away at peace, and Signet took him with her.{{cite|5|14}} On the [[Sixth Floor]], she planted him beside an [[All-Tree|All-tree]] node, where he became one with the tree.{{cite|5|63}}</p><p>Signet reappears near [[Point Mongo]] with [[Areson the Wise]] and the Were-castors, including [[Clint Smashgrab]].{{cite|5|13}} Her force of about seventy, including [[Nadine|Miss Nadine]] and [[Edgar]], recruits Carl and Donut for a quest to take [[Fort Freedom]] and assassinate the leaders of the [[Naiad Confederacy]].{{cite|5|15}} Many of Signet's companions die in the assault, among them Miss Nadine.{{cite|5|27}} The castle falls, Clint is among the dead, and with the confederacy defeated, Signet refuses to rule because of her curse; the quest turns to killing [[Imogen|Queen Imogen]] at the High Elves' yearly party.{{cite|5|28}}</p><p>At Carl's urging,{{cite|5|63}} Signet hides in the castle dungeon to await his signal,{{cite|5|66}} but the goddess [[Apito]] personally invites her to the [[Butcher's Masquerade Ball]].{{cite|5|67}} There, [[D'nadia|Empress D'Nadia]] tells her that her mother and fallen friends were never real and that the universe is watching. Barred by the divine peace seal from attacking her sister directly, Signet eats an acorn from the ballroom's inverted tree to gain [[Magical Fervor]] and prepares a final [[Ink Marauder Spell]] in which she serves as caster, sacrifice, and killer, with Donut casting Torch to strengthen it.{{cite|5|73}} Seated beside Imogen, she slits her own throat with a knife taken from Carl. She is pulled into the [[Nothing]], breaking the seal, and the [[Butcher's Masquerade Spell]] fails to cast.{{cite|5|74}}</p><p>Her tattoos survive her as permanent memory golems and flesh golems. Through Miss Nadine, Signet asks Carl to use the incomplete flesh golem of Princess [[Lunette]] to help [[Samantha]].{{cite|5|75}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>Signet's former tattoos fight in Carl and Donut's [[Faction Wars (game)|Faction Wars]] army.{{cite|7|15}}</p>}}
+
+== Progression ==
+Tsarina Signet is a level 60 [[Elite]] when she first appears. [[Mordecai]] believes her Charisma is likely over 100, granting inherent buffs such as [[Puppy Dog Benefit|Puppy Dog]], an effect that drives men mad with desire the longer they stay near her; self-inflicted pain cancels most such charm effects.{{cite|2|6}}
+
+Signet's spells use blood magic. To raise her battle squad, she pits two creatures against each other and casts her spell on the one she expects to lose, before it is injured. She may not bleed the sacrifice herself, and only a killing blow releases its blood, which flows into her and gives her tattoos form. The quality of the blood, not her level, determines her squad's strength, and she can summon only once per night.{{cite|2|7}} Any interference in the fight causes the spell to fail.{{cite|2|8}}
+
+Her primary summoning spell, the [[Ink Marauder Spell]], turns her tattoos into [[Blood and Ink Elemental]]s that resemble enormous flat paper cutouts; she can trade their longevity for added strength. Mordecai estimates her skill in the spell at over level 15, and the three-headed ogre alone is a level 50 elemental. She can also fire arcing yellow bolts of magic from her palms.{{cite|2|9}} Her other known spell, the [[Water Lily Spell]], places its target into an enchanted sleep that lasts until she cancels it.{{cite|2|8}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Signet remains level 60, as elites do not appear to progress.{{cite|5|13}} She has also cast something on [[Carl]] and [[Donut]] that lets her find them wherever they are.{{cite|5|63}} At the [[Butcher's Masquerade Ball]], she reveals that her blood magic can be cast by one person acting as caster, sacrifice, and killer.{{cite|5|73}}</p>}}
+
+== Gallery ==
+See also: [[Fan Art for Tsarina Signet]]
+<gallery>
+Ink Maurader by outFold.jpg|[[Ink Marauder Spell]], art by u/OutFold, Reddit
+Signet by jjjodihighroller.webp|Original art by u/jjjodihighroller, Reddit
+Signet gif.gif|Art by u/Shattered-Earth, Reddit
+Signet doodlemancer.jpg|Art by u/the_doodlemancer, Reddit
+Signet sabboth.jpg|Art by @sabboth.bsky.social, Bluesky
+Signet Art by @eirawan.art, Instagram copy.jpg|Art by @eirawan.art, Instagram
+Signet Art by @exaggeratedrealit, Instagram.jpg|Art by @exaggeratedrealit, Instagram
+Signet Art by @artistalleymogul, Instagram.jpg|Art by @artistalleymogul, Instagram
+</gallery>
+
+== Trivia ==
+* According to Matt and Jeff, Jeff's voice for Tsarina Signet is an [https://www.youtube.com/watch?v=GiGJ-ySE1DY E-tier voice].
+* When [[Carl]] first examines Signet, her build reminds him of [[Lexis]], [[Odette]]'s production assistant.{{cite|2|6}}
+
+{{Spoiler|book=5|spoiler=<ul><li>Because of her anti-water curse, Signet floats like an apple when submerged.{{cite|5|26}}</li><li>[[Samantha]] claims that Signet is her third cousin thrice removed, technically by marriage.{{cite|5|17}}</li></ul>}}
+
+== Portrayals ==
+In Soundbooth Theater's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Tsarina Signet is portrayed by Annie Ellicott ([https://soundbooth.app/dungeon-crawler-carl?tab=cast cast list]).
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Floor 3]]
+[[Category:Floor 6]]

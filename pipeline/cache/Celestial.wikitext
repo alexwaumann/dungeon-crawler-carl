@@ -1,0 +1,40 @@
+'''Celestial''' is the highest, rarest tier of [[Dungeon]]-made items and [[Loot Boxes]]. Celestial objects are often tied to [[Gods]], either bestowing god-like powers or given by gods as [[quests]] rewards. 
+
+:<small>See Also: [[:Category:Celestial]] • [[Loot Boxes]]</small>
+
+==Game Rules==
+The host company pays taxes to the [[Syndicate]] on the tier of every non-sponsored box distributed in game. As a result, only 2,145 Celestial Boxes of any kind have been awarded in the history of ''[[Dungeon Crawler World]].'' No single crawler has ever received more than four Celestial Boxes, and no more than (18) have been distributed during a single season.{{cite|2|epi}} The record number of Celestial-tier boxes left the [[Naga]] [[Blood Sultanate]] bankrupt.{{cite|3|8}}
+
+[[Kevin]] points out that it is almost unheard of for two [[crawlers]] in the same crawl to have [[divine]] items, let alone two crawlers in the same [[Party]].{{cite|7|56}}
+
+==Story==
+===Book 2===
+{{Spoiler
+| book = 2
+| spoiler = The [[Borant Corporation]] successfully vetoed the award of 82 celestial boxes. Quan Ch opened his box before it could be vetoed.
+}}
+
+===Book 6===
+{{Spoiler
+| book = 6
+| spoiler = <p>[[Carl]] receives his first celestial object when he gets the [[Scavenger's Daughter Upgrade Patch]] in his box for the [[Apex Predator Achievement]].</p>
+<p>[[Louis]] also receives a celestial box for outliving the deity [[Ysalte]], who had a marked him for death.</p>
+}}
+
+===Book7===
+{{Spoiler
+| book = 7
+| spoiler = <p>[[Donut]] receives a celestial [[Benefactor Box]] which contains the [[Tiara of a Thousand Lights]].{{cite|7|3}}</p>
+[[Carl]] receives a celestial Heavy Metal Box, for surviving direct contact with Amayon on the 8th floor. It contains the potion: the [[Hell-Kissed Celestial Skill Potion of the Prince of Woe]].
+<p>[[Li Jun]], [[Zhang]], [[Carl]], [[Prepotente]], and [[Katia Grim]] are given a celestial tier loot box for the [[Charge of the Light Brigade Achievement]].{{cite|7|56}}</p>
+}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Celestial | {{PAGENAME}}]]
+[[Category:Dungeon Mechanics]]
+[[Category:Keywords]]

@@ -1,0 +1,39 @@
+[[Category:Needs photo]]
+{{spoilH|3}}
+{{Item
+|title=
+|image= Fragmenting Potion Ball.jpg
+|type=
+|keywords=
+|effects= Ball to put [[Potion]]s inside
+|source= [[Mordecai]]'s [[Alchemy Table]]
+|buy=
+|sell=
+}}{{Quote | quote = “You take a potion and pour it into the ball. Then you can throw the ball at an enemy. ” [[Mordecai]] {{cite|3|7}}}}
+
+[[Mordecai]] creates '''{{PAGENAME}}''' on the [[Fourth Floor]] using the level 3 [[Alchemy Table]]. The balls allow for a potion to be stored inside and break on impact. 
+
+Mordecai needed an alchemy table level 3 to make the ball, at level 5 he can make them twice as fast, at level 6 he will have a full autoclave and be able to make 100 at a time. 
+
+== AI Description ==
+<blockquote>
+'''Fragmenting Potion Ball.'''
+
+'''A full potion vial may be transferred to this ball.'''
+</blockquote> 
+
+==Appearance==
+Green-hued balls that look like avocados. They have two halves that are stitched together. {{cite|3|7}}
+
+==Story==
+===Book 3===
+Mordecai brews this potion on his level 3 [[Alchemy Table]]. [[Donut]] drinks two of them, increasing her base constitution by 1 and 3, for a total increase of 4. {{cite|3|7}}
+
+== References ==
+
+<References/>
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Potions]]

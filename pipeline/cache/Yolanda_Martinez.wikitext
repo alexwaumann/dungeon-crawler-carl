@@ -1,0 +1,106 @@
+{{Character_info
+| title1 = Yolanda Martinez
+| image1 = Yolanda Art by @frayedfables, Instagram.webp
+|caption-image1=Art by @frayedfables, Instagram
+| age = ~50
+| height = 4'11" (149.86 cm)
+| species = Human
+| origin = Earth: Wenatchee, WA
+| occupation = Certified Nursing Assistant (CNA)
+| first_appearance = Book 1, Chapter 22
+| crawler_id = Yolanda Martinez 13
+| status = Deceased
+| party = [[Meadow Lark]]
+| level = 9
+| weapon = * Bow & Arrow
+}}{{Quote | quote = When the apocalypse came for Yolanda, she didn’t once waver in her dedication to her patients. She was quick to laugh, quick to smile. And even though Yolanda Martinez was just as terrified as the rest of us, she stood her ground against a force she couldn’t possibly hold back. <br/>She lived her entire life as a hero. She died as one, too.<ref>{{ref|1|38}} (p. 328). Dandy House. Kindle Edition.</ref>}}
+'''Yolanda Martinez''' was a [[crawler]] from Wenatchee, WA, and a member of the [[Meadow Lark]] party on the [[First Floor|first]] and [[Second Floor|second]] floors.  Her death had a profound impact on both [[Carl]] and [[Imani]].
+
+==Description==
+Yolanda Martinez was a quiet, warm woman who had been a Certified Nursing Assistant (CNA) for her entire adult life, and was working night shift at [[Meadow Lark Elder Care Facility]] before the [[transformation]].{{cite|1|38}}{{cite|1|22}} Her husband had owned a landscaping company, and she had worked 60 hour weeks for years to pay for her adult son's college tuition.{{cite|1|38}} She and [[Imani]] were close friends who took care of the [[Meadow Lark]] residents together.{{cite|1|31}}{{cite|5|21}} 
+
+==Appearance==
+A "round Hispanic woman," Yolanda stood at a diminutive 4'11" tall and appeared to be around 50 years old.  She wore medical scrubs with a plastic ID on her breast reading "Meadow Lark. Yolanda. CNA." She was equipped with a bow, and the quiver hanging on her shoulder was so big that it almost dragged on the floor.{{cite|1|22}}
+===Gallery===
+<gallery >
+Yolanda by Erik Wilson.jpg|thumb|Official art by Erik Wilson {{cite|1|38}}
+Yolanda Art by @frayedfables, Instagram.webp| Art by @frayedfables, Instagram
+</gallery>
+
+==Story==
+===Book 1===
+====First Floor====
+Yolanda Martinez was level 5 when [[Carl]] and [[Donut]] encountered her and the rest of the Meadow Lark team.{{cite|1|22}} They fight the [[Ball of Swine]] together, during which Yolanda is almost killed and is protected by Imani.{{cite|1|26}} Although injured and caked in blood, the first thing she does after Imani administers a [[Health Potion]] is take out a cloth and clean [[Agatha]]'s face.{{cite|1|27}} She reaches level 6 after this fight and receives a new type of quiver in her [[Boss Box]].{{cite|1|27}}{{cite|1|31}} 
+
+====Second Floor ====
+On the [[Second Floor|second floor]] Yolanda, Brandon and [[Chris Andrews|Chris]] hunt [[Mind Horror]]s and kill a "Giant Blimp" neighbourhood [[boss]] thanks largely to Yolanda and her bow. She reaches level 9 after this action.{{cite|1|37}}
+
+When [[Borant Corporation]] changes the bathroom rules on the [[Second Floor]], Yolanda and [[Brandon Andrews]] immediately worry about [[Jack]] and his habit of peeing in the hallways.{{cite|1|31}}  Later, Team [[Meadow Lark]] are on their way to the [[stairwells|stairwell]] with the elders on a makeshift cart when Jack again pees in the hallway.{{cite|1|37}} Although [[Donut]] reacts first, moving as though to kill Jack, Donut ultimately changes course and jumps away.  In contrast, Yolanda does not hesitate: she kills Jack but is too late to prevent the summoning of a [[Rage Elemental]]. [[Randall]] is thrown from the cart and Yolanda stands over him trying to protect him. She fires two arrows at the Rage Elemental, but they shatter and do no damage. Yolanda and Randall are then attacked and killed instantly by the Rage Elemental. Her body "disintegrated in a red cloud of ribbon-like flesh."{{cite|1|38}}
+
+<blockquote>"Poor Yolanda. She was such a good kid." —<small>[[Elle McGibbons]]</small>{{cite|1|38}}</blockquote>
+
+Carl's experience of the dungeon is significantly affected by Yolanda's death. When thinking about those he has lost, Yolanda's name is always featured. He describes feeling a great warmth from her like something he had always missed as a child. He sees in Yolanda the strong, caring and protective mother that he never had.{{cite|1|37}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+Imani chooses a healer class, the [[Fire Spiritualist Class]], just like she and Yolanda were before. {{cite|3|8}}
+</p>}}
+
+===Book 5===
+{{Spoiler | book = 5 | spoiler =<p>
+In Yolanda's memory, Imani and the Meadow Lark party name their new [[Guilds|Guild]] "[[Safehome Yolanda]]."{{cite|5|21}}
+</p>}}
+==Progression & Gear==
+===First Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" style="width:100%"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|~40 Hours{{cite|1|22}}
+|6 Hours{{cite|1|26}}
+|-
+|Level
+|5{{cite|1|22}}
+|6{{cite|1|27}}
+|-
+|Identifying Tags
+|Bronze Star x 1
+|Bronze Star x 1 <br /> Silver Star x 1
+|-
+|Equipped Gear
+|Bow & Quiver{{cite|1|22}}
+|Bow & Quiver
+|}
+
+===Second Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" style="width:100%"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|6 Days{{cite|1|31}}
+|
+|-
+|Level
+|6{{cite|1|27}}
+|9{{cite|1|37}}
+|-
+|Identifying Tags
+|Bronze Star x 1
+|Bronze Star x 2{{cite|1|37}} <br /> Silver Star x 1
+|-
+|Equipped Gear
+|Bow {{cite|1|22}} <br />New Quiver{{cite|1|31}}
+|Bow {{cite|1|22}} <br />New Quiver{{cite|1|31}}
+|}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]][[Category:Floor 1]]

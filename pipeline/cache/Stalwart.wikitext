@@ -1,0 +1,129 @@
+{{Character info
+|name=Stalwart
+|image1=Prince Stalwart.png
+|caption-image1=Prince Stalwart on a battlefield
+|aliases=Captain Enormous (proposed by [[Donut]])
+|origin=[[Skull Empire]]
+|occupation=Crown Prince of the [[Skull Empire]]<br>Warlord of the Bone Clan
+|first_appearance=Book 1, Chapter 44
+|crawler_id=
+|crawler_#=
+|species=[[Orc]]
+|class=
+|age=
+|height=Tall
+|weight=
+|hair=Coarse
+|eyes=Pig-like
+|level=
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=
+*Golden crown
+|gear_torso=
+|gear_hands=
+*Multiple rings
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+*Crown Prince of the Skull Empire
+*King of the Skull Empire
+*War Chief
+|party=
+|guild=
+|organizations=
+*[[Skull Empire]]
+*Bone Clan
+*[[The Bloc|Bloc]]
+|patrons=
+|gods=
+|allies=
+*[[King Rust]] (father)
+*[[Queen Consort Ugloo]] (mother)
+*[[Maestro|Prince Maestro]] (brother)
+*Operatic Collective
+*[[Maggie My]]
+|enemies=
+*[[Carl]]
+*[[Donut]]
+*[[Formidable|Princess Formidable]] (sister)
+*[[Valtay Corporation]]
+*[[Juice Box]]
+*[[War Mage Rebellion]]
+|status=Deceased
+|injuries=
+|conditions=
+}}
+
+{{Quote|Citizens of the Syndicate. By the time this message hits the tunnel, the earth creatures Carl and Donut will have been executed by a pulse fired from my personal yacht.|Stalwart{{cite|2|19}}}}
+
+'''Stalwart''' is an [[orc]] and the crown prince of the [[Skull Empire]], one of the largest and oldest governments in the [[Syndicate]].{{cite|1|44}} He orders the execution of [[Carl]] and [[Donut]] after Carl insults his father, [[King Rust]], on live television.{{cite|2|19}}
+
+==Description==
+Stalwart is the son of [[King Rust]]{{cite|2|20}} and heir to the [[Skull Empire]]. He owns ''[[Death Watch Extreme Dungeon Mayhem]]'', which is hosted by his younger brother, the [[Maestro]].{{cite|1|44}}
+
+{{Spoiler|book=6|spoiler=<p>According to his aunt, [[Victory|Baroness Victory]], only Stalwart, his brother, and his father hold [[Carl]] responsible for the death of his mother, [[Queen Consort Ugloo]].{{cite|6|36}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>He is the eldest of Rust's three children; his sister, [[Formidable|Princess Formidable]], is the youngest. He built the Bone Clan's army, including the largest collection of [[War Mage|war mages]] ever assembled.{{cite|7|34}} He has six children.{{cite|7|37}}</p>}}
+
+==Appearance==
+Stalwart is a coarse-haired [[orc]] resembling a wild boar, with pig-like eyes. He resembles his younger brother, the [[Maestro]], but is leaner.{{cite|2|19}}
+
+{{Spoiler|book=7|spoiler=<p>He is tall and wears rings on his fists; as king, he also wears a golden crown.{{cite|7|42}}</p>}}
+
+==Story==
+===Book 1===
+During [[Carl]] and [[Donut]]'s interview on ''[[Death Watch Extreme Dungeon Mayhem]]'', an unseen male voice orders Carl back to his seat when he tries to leave.{{cite|1|42}} [[Zev]] later explains that the show belongs to Stalwart, a prince of a faction allied with an opponent of the [[Borant System|Borant system]]. Carl wonders whether the voice was his.{{cite|1|44}}
+
+===Book 2===
+On ''[[Danger Zone with Ripper Wonton]]'', Carl responds to reports of unrest in the [[Skull Empire]] by urging its citizens to overthrow their government and calling [[King Rust]] a coward. Minutes later, a pulse fired from Stalwart's personal yacht destroys the production trailer that Carl and Donut had traded to the singer [[Manasa]], killing her. Stalwart then releases a video statement, filmed at a desk before a window overlooking hundreds of soldiers marching in formation:
+<blockquote><p>''"Citizens of the Syndicate. By the time this message hits the tunnel, the earth creatures Carl and Donut will have been executed by a pulse fired from my personal yacht. The Skull Empire will pay for any damages to any private property destroyed in the attack. We are claiming, under the Syndicate rules regarding independent system sovereignty, that this summary execution is both justified and appropriate given Carl's statements advocating sedition. That is all."''{{cite|2|19}}</p></blockquote>
+
+Carl believes Stalwart is on the [[Ninth Floor]] preparing the [[Faction Wars (game)|Faction Wars]] segment of the game. In retaliation for the attack, the [[Valtay Corporation|Valtay]], allies of the Skull Empire, destroy Stalwart's yacht in Earth orbit. Stalwart is not aboard, but his mother, [[Queen Consort Ugloo]], and his brother, the [[Maestro]], are rumored to have been.{{cite|2|19}}
+
+Carl concludes that the statement was prepared in advance and that the killing was planned from the start. Zev reports that public opinion has turned against Stalwart and predicts that Rust will disown him, which would leave his sister as heir.{{cite|2|20}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>Carl deduces that [[Formidable|Princess Formidable]], a new sponsor of [[Katia Grim|Katia]], is Stalwart's sister.{{cite|3|12}} Stalwart is presumed to be inside the [[Dungeon]] wearing the skin of the war god [[Grull]].{{cite|3|29}}</p><p>When Carl summons Grull in [[Fourth Floor|the Iron Tangle]], the god's sponsor is revealed to be the Maestro, who says Stalwart brought him into the Dungeon before the Valtay destroyed the yacht.{{cite|3|33}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Stalwart and the Maestro both sponsor the [[Infiltrator]] [[Maggie My]] and [[Chris Andrews]]. Maggie attempts to summon her god, [[Algos]], against Carl with a [[Celestial Grenade|celestial grenade]],{{cite|4|14}} a sponsor prize from the Skull Empire.{{cite|4|31}}</p><p>Stalwart is the first plaintiff{{cite|4|28}} in a suit by seven factions to keep the pieces of the [[Gate of the Feral Gods]] out of Carl's hands; the court dismisses it for lack of standing.{{cite|4|26}}</p><p>Recalling the castle in Stalwart's video statement, Carl realizes that the Skull Empire's army must be at the only pre-built castle on the Faction Wars playing field and plans to summon a feral god there. A last-minute challenge filed by the Skull Empire nearly wins an injunction, but fails after the Valtay assist [[Borant Corporation|Borant]] in court.{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>The Skull Empire and the [[Princess Posse]] are the only Faction Wars teams voting to remove the safety protections for faction sponsors, leaving the vote at two to seven against.{{cite|5|77}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Stalwart attends the fifth Faction Wars preproduction meeting remotely as the Skull Empire's [[warlord]]. When Donut taunts him about his mother's death, he threatens to skin her; she proposes an action item renaming him "Captain Enormous," which the system rejects. [[Juice Box]] then reveals that she has infiltrated the meeting.{{cite|6|21}}</p><p>Juice Box taunts Stalwart by taking his form with an arrow in one eye and reveals that the orcs and the Operatic Collective are working together. Later in the meeting, an arrow from an unseen shooter strikes Stalwart in the eye, cutting off his feed.{{cite|6|22}}</p><p>An audience vote later strips faction sponsors of their safety protections, leaving Stalwart killable on the Ninth Floor.{{cite|6|72}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>At the start of Faction Wars, the Bone Clan's truce with the Operatic Collective grows into the [[The Bloc|Bloc]], an eight-team alliance at war with both the Princess Posse and [[Team Retribution]].{{cite|7|1}}</p><p>[[Florin]] believes Stalwart is leading the Bone Clan's northern assault,{{cite|7|31}} but its leader is King Rust, who has joined the game as a war chief; Stalwart remains the team's listed warlord.{{cite|7|32}} After [[Rosetta Thagra|Rosetta]] beheads Rust,{{cite|7|34}} the Operatic warlord, Hortense, declares himself the Bloc's new leader, which Stalwart disputes. Hortense is killed shortly afterward,{{cite|7|Volteeg}} and the Operatic Collective's assets are awarded to the Bone Clan.{{cite|7|35}}</p><p>Rust's death makes Stalwart king of the Skull Empire.{{cite|7|37}} In the warlord chat, he demands that Donut return his father's signet ring, body, and the credits he says were stolen; the Bone Clan then leaves the Bloc.{{cite|7|39}} He arrives at the next [[Warlord Council|warlord council]] wearing a golden crown and punches [[Chaco]] for proposing an audience vote on whether it looks stupid.{{cite|7|42}} [[Epitome Tagg]] later mocks Stalwart's depleted personal reserves and ruined reputation and predicts civil war in the Empire.{{cite|7|43}}</p><p>During the final battle, a massive, scorpion-like tank that Florin believes Stalwart is piloting attacks the 101st's southern flank.{{cite|7|60}} After missile strikes disable it, Stalwart teleports away and reappears with several [[War Mage|war mages]] at the portal [[Elle McGibbons|Elle]] had activated. Three members of the newly formed [[War Mage Rebellion]] turn on him and cause him to explode. His last words to Carl are that his sister was right.{{cite|7|61}} The War Mage Rebellion receives credit for the kill, and the Bone Clan's assets pass to Team Retribution.{{cite|7|62}}</p><p>One of Stalwart's children succeeds him as king,{{cite|7|Rosetta}} but the new king and several of his siblings are killed when the [[Homecoming Queen]] shoots down their yacht.{{cite|7|Epilogue}} The Maestro then claims the throne.{{cite|7|86}}</p>}}
+
+==Trivia==
+{{Spoiler|book=6|spoiler=<ul><li>[[Donut]]'s proposed nickname, "Captain Enormous," refers to Stalwart's unprompted boast about the size of his genitals.{{cite|6|21}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>Donut may have hit Stalwart with a shot as he teleported away{{cite|7|61}} and later claims partial credit for his death.{{cite|7|62}}</li></ul>}}
+
+==Speculation==
+*[[Carl]] suspects that a third party, possibly [[Borant Corporation|Borant]], knew of the assassination and arranged or exploited the trailer switch so that Stalwart would kill [[Manasa]] instead, damaging the [[Skull Empire]]'s alliance with the [[Valtay Corporation|Valtay]].{{cite|2|20}}
+{{Spoiler|book=6|spoiler=<ul><li>[[Juice Box]]'s promise to get Stalwart's other eye "next time" suggests he had been shot in the eye at an earlier meeting. Carl doubts that Juice Box fired the arrow that later strikes him.{{cite|6|22}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>His last words, that his sister was right,{{cite|7|61}} may indicate agreement with [[Formidable|Princess Formidable]], who had urged the [[Syndicate Council]] to pull the failsafe{{cite|6|Epilogue}} and later tried to trigger it herself.{{cite|7|34}}</li><li>[[Victory|Baroness Victory]] speculates that Stalwart may have ejected the [[War Mage|war mages]] from his army to stop them from hurting him.{{cite|7|62}}</li></ul>}}
+
+==Portrayals==
+In the ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation by Soundbooth, Stalwart is voiced by Ryan Reid.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:Crawler Sponsors]]
+[[Category:Sponsors]]
+[[Category:Faction Wars]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 9]]
+[[Category:Needs photo]]

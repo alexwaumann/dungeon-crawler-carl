@@ -1,0 +1,41 @@
+{{Spells
+|title1=Manager
+|image1=
+|target=Crawler
+|duration=Until Death or Deal
+|effect=  Manager  with no [[System AI]]-enforced restrictions
+}}{{Quote | quote = “What’s the point of having me as a manager if you two suicidal idiots don’t listen to my advice?” <small>-- [[Mordecai]]<ref>Dinniman, Matt. Carl's Doomsday Scenario: Dungeon Crawler Carl Book 2 (p. 81). Dandy House. Kindle Edition.</ref></small>}} 
+
+'''Manager''' is a [[Dungeon]] [[Benefit]] assigned to some Charisma-based classes.<ref>{{ref|1|epilogue}}</ref> When a [[Crawler]] selects a class with the Manager Benefit, the crawler's [[Game Guide]] becomes their permanent manager.<ref name=":0" /> 
+
+==Description==
+Managers loses access to the [[Dungeon Codex]] and tunnel systems (e.g. television), but gains access to the [[Chat]] and are no longer restricted from sharing everything they know about the crawl with their "client's" party.<ref name=":0">{{ref|2|1}}</ref>
+
+Managers are not allowed to fight and are not officially members of the [[Party]]; however, Managers may make use of the resources (like crafting tables) in safe areas and personal spaces, as well as interact with other [[NPCs]]. Managers are least restricted on the [[Scolopendra]] Lair levels (every third floor), where they can generally make use of the resources of whatever settlement is outside the client's current safe room.
+
+Although viewers of ''[[Dungeon Crawler World]]'' know which crawlers have managers, the managers cannot be seen by viewers unless they have a press pass.<ref>{{ref|2|4}}</ref>
+
+===Safe Rooms & Personal Spaces===
+Until the crawler purchases a [[Personal Space]], the manager instantly teleports to the crawler's location every time the crawler enters a [[Safe Rooms |Safe Room]]. The Manager may not leave the Safe Room until the crawler leaves.<ref name=":0" /> Regardless of where they teleported from, they exit the safe room to their crawler's location.<ref>{{ref|2|13}}</ref> 
+
+After the crawler purchases a Personal Space, the manager loses access to their own personal space and essentially lives in the crawler's common area unless the space is upgraded to a level 5 space that allows a manager to attach their personal space to the common area. 
+
+Managers only get one warning about violence against others in [[Safe Rooms]].{{cite|3|8}} When they violate that, they get teleported away for 7 days.{{cite|3|7}}
+
+===Protections===
+Beginning on the [[Fourth Floor]], Managers receive the same [[Protections]] as the [[Ninth Floor]] tourists. If a manager is killed in the Dungeon, they are transferred out of the game. Managers are paid more than regular guild masters and their earnings increase every time their crawler descends to the next floor, which is meant to incentivize them to stay in the game as long as possible.<ref name=":1">{{ref|2|15}}</ref> 
+
+===Other Mechanics===
+* Managers receive a warning when their client's [[health]] reaches 20%.{{cite|2|9}}
+
+==History==
+Hundreds of [[cycles]] ago, Game Guides could offer to become a crawler's manager and could fight alongside the crawler. For only a few seasons, if the manager died, they would be "resurrected" on the next floor.<ref name=":1" />   
+
+==Story==
+===Book 2===
+[[Odette]] strongly encourages [[Carl]] and [[Donut]] to choose a class with the Manager Benefit, explaining that "Mordecai has been in the dungeon for a very long time, and that brain of his is the single greatest resource any crawler can have."<ref>Dinniman, Matt. Carl's Doomsday Scenario: Dungeon Crawler Carl Book 2 (p. 13). Dandy House. Kindle Edition.</ref> Donut chooses the [[Former Child Actor Class]] on the [[Third Floor]] for this benefit.<ref name=":0" />
+
+==References==
+<references />
+
+[[Category:Benefits]]

@@ -1,0 +1,87 @@
+{{SpoilH|3}}
+{{Group
+|name=
+|image1=Plenty by john rubio.jpg
+|caption-image1=Art by @JohnRubio, Instagram
+|aliases=The Herd
+|part_of=[[Syndicate]]
+|type=Government / Crawler Sponsor
+|industry=Travel & Communication
+|base_location=Plenty system
+|first=Book 3, Chapter 30
+|status=Active
+|head=[[Gamori]] (Matriarch)
+|members=
+*[[Gamori]]
+*[[Bathin]]
+*[[Botis]]
+|former_members=
+*[[Harbinger]]
+|sponsored_crawlers=
+*[[Carl]]
+*[[Miriam Dom]]
+*[[Prepotente]]
+}}
+
+{{Quote|The Plenty are responsible for so much prosperity, but some, like the Bloom of the kua-tin, think of it as some insidious plot.|[[Mordecai]]{{cite|3|30}}}}
+
+'''The Plenty''' are a people of goat-like [[caprid]]s who invented the modern tunneling system, the proprietary technology behind near-universal, real-time communication and travel.{{cite|3|30}}
+
+==Description==
+[[File:Plenty logo by Art by SocialOctopus .jpg|thumb|180x180px|Plenty Logo, Art by u/SocialOctopus_, Reddit]]
+"Tunnel" is the ordinary [[Syndicate]] term for broadcasting: episodes of the crawl tunnel on a schedule,{{cite|1|4}} talk shows are tunneled live,{{cite|1|42}} and gossip trends across the social media tunnels.{{cite|1|44}}
+
+{{Spoiler|book=5|spoiler=<p>Plenty children are small, jet-black, long-haired goats with red eyes, and their names resemble scientific equations.{{cite|5|31}} Adults are much larger; the one that appeared at [[Carl]]'s sponsorship announcement stood about eight feet tall, with hair trailing to the floor.{{cite|5|41}} The Plenty's symbol is an eyeball with squiggling lines coming off it.{{cite|5|43}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The Plenty are not a collective mind but a herd,{{cite|8|27}} headed by a Matriarch.{{cite|8|29}} Caprids come in several kinds, mostly mirroring Earth's goat breeds, and outsiders are formally judged before being permitted to walk among the herd.{{cite|8|28}} A member judged unworthy can be expelled. When one caprid is startled, the alarm spreads until the whole herd bolts, a reaction known as a stampede; for this reason, the Plenty's leadership treats the release of information as a safety concern.{{cite|8|29}}</p>}}
+
+==History==
+The Plenty developed the modern tunneling system a few hundred seasons ago. Before it, communication was filtered through wormholes, and the crawl reached most of the universe on a delay of anywhere from an hour to a year; only the center system watched live. The technology is proprietary, nobody knows how it works, and it made the old wormhole communication relays obsolete.{{cite|3|30}}
+
+The system has detractors. A conspiracy theory holds that it runs on [[Krakaren]] technology and is a ploy to draw everyone into the Krakaren collective, and the [[Bloom]] of the [[Kua-Tin|kua-tin]] regard it as an insidious plot. The [[Borant Corporation]], which held a stake in the obsolete relays, has argued that the Plenty intend to make the universe dependent on the system before withdrawing it.{{cite|3|30}}
+
+{{Spoiler|book=5|spoiler=<p>The tunneling system is run by a company the Plenty own and operate. The [[Apothecary]] is rumored to be involved, and [[Carl]] took her to be the Plenty's silent partner.{{cite|5|16}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The Syndicate pays large fees in advance to livestream ''[[Dungeon Crawler World]]'' over the tunnel system, and these are not refunded if a floor is skipped.{{cite|6|2}} Ships entering a system without a reservation must pay to use a tunnel transfer gate.{{cite|6|21}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The tunnel nodes were visible long before the Plenty learned to open them for communication and travel; they form a map of the stars pointing to the seeded worlds. No node had ever switched off, even when a system went nova, until the node at Aryl went dark when the [[Skull Empire]]'s orcs set off the failsafe.{{cite|7|41}} The Plenty also charge fees for changes to the feed directory.{{cite|7|43}}</p>}}
+
+==Story==
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], [[Maggie My]] told [[Carl]] that a caprid liaison had approached her party in a rest area and promised to help if they killed him.{{cite|4|34}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>When Carl later asked about the liaison, [[Orren]] said the matter had been dealt with but that Carl was not allowed to know the details.{{cite|5|1}}</p>
+<p>After the [[Valtay]] acquired 51 percent of the [[Borant Corporation]], Carl was forced to give up his first sponsor, and the Plenty won the resulting auction.{{cite|5|41}} The Plenty sponsor only three crawlers: Carl, [[Miriam Dom]], and [[Prepotente]]. Their first [[Benefactor Box]] for Carl held an [[Upgrade Patch]] bearing the symbol of the Midnight Epicure; the [[Apothecary]] sent [[Donut]] a bracelet with identical effects the same day, leading [[Mordecai]] to conclude that the two sponsors coordinate their prizes.{{cite|5|43}}</p>
+<p>After Miriam Dom's death, Prepotente opened an emergency legendary benefactor box containing a spray applicator and a herbicide recipe effective against [[Odious Creepers]]; Carl said he believed the Plenty had wanted Miriam to die.{{cite|5|49}} Donut later attributed the box to the Plenty.{{cite|5|52}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Mordecai described Prepotente's breaking of the [[Seventh Floor]] as a political maneuver that profited the Plenty and the Apothecary at the expense of the Valtay and the [[Syndicate]], since the two sponsors had supplied the means and prepaid tunnel fees are not refunded.{{cite|6|2}}</p>
+<p>[[Harbinger]], a caprid of the Plenty, attended Carl and Donut's appearance on ''[[Shadow Boxer]]'' as a required sponsor liaison. Carl recognized him as the caprid who had helped Maggie My, and [[Quasar]] objected to the assignment because Harbinger had already been sanctioned for trying to murder Carl.{{cite|6|12}} Harbinger cut the interview short and told Carl he was working to have him and Prepotente removed from the crawl.{{cite|6|13}}</p>
+<p>The Plenty hold a seat on the [[Syndicate Council]] but did not attend its emergency session over the dungeon's AI, although Princess [[Formidable]] believed they were the only ones who could help.{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The [[Open Intellect Pacifist Action Network]] planned to pay the Plenty for passage to the "forbidden" gate of the Impetus Point, the tunnel node that reaches the furthest point in the known galaxy.{{cite|7|Rosetta}} On the [[Ninth Floor]], Orren told Carl that Harbinger had ordered his death and that the AI had intervened.{{cite|7|36}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Carl and Donut appeared on ''[[Plenty of Plenty]]'' before a panel that Orren identified as the Plenty's leadership, including the magistrate [[Botis]] and [[Bathin]], a chief engineer of the Plenty Tunnel Project. Prime Minister [[Victory]] told Carl that the Plenty had not answered any Syndicate attempt to reach them about the emergency, though they controlled the tunneling system and might be able to shut it down. According to Orren, the escaped gods could manifest only near the tunnel nodes. On air, Carl asked whether the public knew that the gods had escaped the [[Dungeon]] and that the AI's enhancement zones had jumped into the tunneling system.{{cite|8|28}}</p>
+<p>The panel stampeded out of the studio live, leaving two fainted caprids and the Matriarch, [[Gamori]], lead engineer of the Plenty Tunnel Project, who had withheld the news for fear of her people's reaction. She judged Carl too dangerous to walk among the herd and said the sponsorship had been taken up at the behest of the Plenty's partner. Harbinger then teleported into the studio and addressed her as mother; she told him he had been expelled and could not speak to her. He said the herd had ignored his warnings about the AI's instability and its favor toward Carl, then raised a pulse rifle at Carl and was destroyed by the AI.{{cite|8|29}}</p>
+<p>The Plenty later announced that they had lost control of the tunnel network outside the center system.{{cite|8|Epilogue Interlude: Sydnee Iglacia}} Escaped gods were observed manifesting within about two light-seconds of tunnel-node exits, only at the physical nodes the Plenty had built and never at the communication pinholes.{{cite|8|Interlude: Quasar}}</p>}}
+
+==Pop Culture==
+The [[Dungeon]] routinely caricatures interstellar species through Earth stereotypes.{{cite|1|35}} On the [[Fourth Floor|Iron Tangle]], [[Mordecai]] suspected that the [[Pooka]], goblin-like creatures that turn into giant goats and distribute an addictive "vitamin shot" made by the [[Krakaren]], were a caricature of the Plenty, and that the floor as a whole satirized both peoples.{{cite|3|30}}
+
+{{Spoiler|book=5|spoiler=<p>[[Miriam Dom]] and [[Prepotente]] were regular guests on ''[[Plenty of Plenty]]'',{{cite|5|6}} a program on which, Hurk said, the Plenty sit in a circle around Prepotente while he screams and they scream back.{{cite|5|31}}</p>
+<p>The Midnight Epicure, the Caprid Who Devours the Sky, is a fable told across the universe to scare children into eating their dinner. Its symbol, a caricature of an adult caprid, became a ward against night evils, and Prepotente bears it as a tattoo on the back of his hand.{{cite|5|43}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The Plenty's leadership refers to Prepotente as their champion.{{cite|8|29}} According to Prepotente, the Midnight Epicure fable began as a xenophobic tale meant to frighten non-caprid children when caprids first integrated into Syndicate culture, and later became a symbol of hope and comfort for caprids.{{cite|8|70}}</p>}}
+
+==Speculation==
+{{Spoiler|book=8|spoiler=<p>[[Bathin]] describes the dungeon's Krakaren Prime as a parody of the Plenty's partner.{{cite|8|28}} Together with [[Gamori]]'s statement that the sponsorship was taken up at the partner's behest{{cite|8|29}} and the coordinated prizes given to [[Carl]] and [[Donut]],{{cite|5|43}} these point to the [[Apothecary]], whom Carl had already taken to be the Plenty's silent partner.{{cite|5|16}}</p>
+<p>As the stampede began, panel members cried out about manifesting the Epicure and "the beautiful place."{{cite|8|29}} The Viceroys use "the Beautiful Place" as a name for the [[Unwashed]],{{cite|7|44}} an entity said to personify the Nothing.{{cite|8|92}}</p>}}
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Crawler Sponsors]]
+[[Category:Syndicate Organizations]]
+[[Category:Governments]]
+[[Category:Floor 4]]
+[[Category:Floor 6]]
+[[Category:Floor 10]]

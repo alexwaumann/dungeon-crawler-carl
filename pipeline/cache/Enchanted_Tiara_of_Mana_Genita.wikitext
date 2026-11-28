@@ -1,0 +1,43 @@
+{{SpoilH|3}}
+{{Item
+ | title         = Enchanted Tiara of Mana Genita
+|image=Donut by Kojin Harth.png
+|imagecaption=Art by u/Kojin_Harth, Reddit
+ | type          = Tiara
+ | keywords      = Enchanted
+ | effects       = 
+* +3 [[Intelligence]]
+* Increased ability to detect [[mobs]] on the [[map]].
+* Removes automatic hostility by worshippers of [[Mana Genita]].
+ | source        = Some [[Boss Box]] or [[Quest Box]] from the [[Third Floor]]
+}}
+
+The '''Enchanted Tiara of the Inebriated Dragonfly''' was given to [[Donut]] in one of her [[Boss Box]] or [[Quest Box]]es from the [[Third Floor]]. {{cite|3|2}}
+
+==Appearance==
+A similar style to the [[Enchanted Crown of the Sepsis Whore]], but with white jewels instead of purple. 
+===Gallery===
+<gallery>
+Donut by Kojin Harth.png|Art by u/Kojin_Harth, Reddit
+</gallery> 
+== AI Description ==
+<blockquote>
+'''Enchanted Tiara of Mana Genita'''
+
+A crystal tiara fit for royalty. Made in honor of all the lost children of the world. Because nothing helps sooth the tears of grieving parents like watching someone else dress up all fancy.
+
+* +3 [[Intelligence]]
+* Increased ability to detect [[mobs]] on the [[map]].
+* Removes automatic hostility by worshippers of [[Mana Genita]].{{cite|3|2}}
+</blockquote>
+
+
+==References==
+<references />
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Clothing]]
+[[Category:Jewelry]]
+[[Category:Accessories]]
+{{DEFAULTSORT:Tiara_of_Mana_Genita}}

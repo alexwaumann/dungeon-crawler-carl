@@ -1,0 +1,15 @@
+{{Item|type=[[Potion]]|effects=+ 1 Level|source=[[Quests]]}}
+
+'''Level-Up Potions''' are [[potion]]s that may be awarded by [[quests]].  They presumably cause the target to gain one [[Crawler#Levels & Experience|crawler level]].{{cite|4|30}}
+
+== Trivia ==
+
+* A single potion of Level-Up is available for 10 hunter hands at the prize counter of the [[Butcher's Masquerade Ball]]
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Potions]]

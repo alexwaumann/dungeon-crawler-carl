@@ -1,0 +1,252 @@
+{{Dungeon Floor
+|title1=
+|image1=Second Floor.webp
+|caption-image1=Art by @MeaLusus, Instagram
+|preceded_by=[[First Floor]]
+|followed_by=[[Third Floor]]
+|theme=[[Tutorial]]
+|start_date=* '''Opens:''' Sat Jan 07, approx. 8:30 PM PST
+* '''Countdown Starts:''' Sun Jan 08, approx. 2:30 AM PST
+|end_date=Sat Jan 14, approx. 2:30 AM PST
+|duration=6 Days
+|exits=37,500
+|crawlers=1,292,526 (at start){{cite|1|31}}<br>Just over 700,000 (reaching the [[Third Floor]]){{cite|2|2}}
+|crawler_levels=1-13
+|mob_levels=2-8 (standard); 10-11 (neighborhood bosses); 93 ([[Rage Elemental]] penalty)
+|locations=* [[Tutorial Guild Hall]]s
+* [[Safe Rooms]]
+* [[Reward Room|Reward Rooms]]{{cite|1|46}}
+|quests=
+|npcs='''ADMINS'''
+* [[Zev]]{{cite|1|36}}
+* [[Mukta]]{{cite|1|41}}
+'''LOCATION MANAGERS'''
+* [[Damien]]{{cite|1|35}}
+'''GAME GUIDES'''
+* [[Mordecai]]
+* [[Mistress Tiatha]]{{cite|1|22}}
+'''BOPCA PROTECTORS'''
+* [[Qwist]]{{cite|1|39}}
+'''NAMED MOBS'''
+* Caroline (a [[Laminak]]){{cite|1|33}}
+* Max (a [[Laminak]]){{cite|1|33}}
+|mobs=* [[Brindle Grub]]s (Janitor Mob)
+* [[Brindled Vespa]]s{{cite|1|42}}
+* [[Bugaboo]]s{{cite|1|35}}
+* [[Clurichaun]]
+* [[Danger Dingo]]es
+* [[Kobold|Kobold Riders]]
+* [[Laminak]] (Fairies)
+* [[Mind Horror]]s
+* [[Rage Elemental]]
+* [[Rot Stickers]]{{cite|7|21}}
+* [[Satan's Lil' Hedgehog]]s
+* [[Shambling Acid Impaler]]s
+* [[Troglodyte]] Bashers{{cite|1|42}}
+|bosses=* [[Krakaren Clone (Second Floor)]]s (x3+){{cite|1|39}}
+* Blimp Boss ([[Meadow Lark]]){{cite|1|37}}
+* [[Ralph]]{{cite|1|45}}
+}}
+{{Quote|Welcome to the second floor, bitches.|''[[Wait, Bosses Can Leave Their Rooms? Achievement]]''{{cite|1|33}}}}
+The '''Second Floor''' is the final [[Tutorial]] level of the [[Dungeon]]. Like the [[First Floor]], it is a grid-like maze of cinderblock passages divided into unconnected regional sections, so [[Crawler|crawlers]] from different regions cannot reach one another.{{cite|1|4}} Its collapse timer was set to six days, the legal minimum, by the [[Borant Corporation]].{{cite|1|31}}
+
+==Introductory Announcement==
+The floor's introductory announcement was delivered roughly seven hours after the floor opened, following the fourth episode of ''[[Dungeon Crawler World: Earth]]''. It outlined changes to patronage and introduced a penalty for urinating in the halls.{{cite|1|31}}
+<blockquote><p>''Hello crawlers.''</p>
+<p>''Welcome to the second floor. Congratulations to all of you. We have just under 1.3 million crawlers still in the game. That number is slightly lower than our projections, so we are speeding up the second floor timer to the minimum legally allowed by the rules. You have six days to find a [[Stairwells|staircase]] down. Once again, we urge you all to wait until the last possible moment to descend.''</p>
+<p>''As soon as this announcement ends, you will find that [[Ratings|follows and favorites]] will be turned on for our viewers. The numbers will populate slowly on your [[Heads-Up Display (HUD)|interface]], so don't be too disappointed if you don't see anything just yet.''</p>
+<p>''We have improved how patronage works this season. This is a major change, so please pay attention.''</p>
+<p>''All crawlers are now limited to three patrons, and all three spots will be up for auction for one day immediately upon the induction of the fourth floor, then fifth, then sixth floors respectively. Your benefactors may so choose to transfer their patronage to other parties at their own discretion starting on the seventh floor.''</p>
+<p>''All patronage spots will become available at a bid of one [[credits|credit]], meaning this season virtually all living crawlers will have patrons.''</p>
+<p>''But, be warned. Any bids the patron pays above the standard patronage fee will be reflected in loot box discounts for that patron. Any funds below the fee will be reflected in additional costs to that patron for loot boxes. In other words, the more your patron pays for you, the more and higher-quality [[Benefactor Box|Benefactor Boxes]] you may receive. The higher your social numbers, the better your chances at receiving the best loot. Your [[Game Guide|tutorial guide]] should have more details and will help you if you have any additional questions.''</p>
+<p>''Finally, we must say we are disappointed in the disrespect we are being shown regarding the bathrooms. As of this moment, if any human-born crawler intentionally urinates or defecates anywhere outside a designated bathroom area, they will be immediately and swiftly penalized in the form of a [[Rage Elemental]] plucked from the [[Thirteenth Floor|13th floor]]. This elemental will kill them and everyone in their party before they can get their pants back up.''</p>
+<p>''That's it for tonight. Have fun out there, and remember to kill, kill, kill!''{{cite|1|31}}</p></blockquote>
+
+==Description==
+The Second Floor closely mirrors the [[First Floor]],{{cite|1|30}} though its main arteries are narrower and its ground less even; inside the quadrants, the concrete is cracked and littered with sharp rocks.{{cite|1|32}} The floors are white, and the walls are built from magical cinderblock that cracks on impact but never fully breaks, coated in places with orange-tinted lichen.{{cite|1|30}} Most halls have ambient lighting.{{cite|2|5}}
+
+Because fewer [[Crawler]]s survived the First Floor than projected, the [[Borant Corporation]] cut the collapse timer to the [[Syndicate]] legal minimum of six days.{{cite|1|31}} [[Game Guide]]s had expected ten days,{{cite|1|31}} and [[Mordecai]] said he had never seen the timer set below the maximum.{{cite|1|35}}
+
+==Layout==
+[[File:First and Second Floor.webp|thumb|''Map by u/Burnt_Out_Hippo, Reddit''|400x400px]]
+Like the [[First Floor]], the Second Floor is a network of wide thoroughfares and curving tunnels organized in a grid of quadrants. [[Carl]] and [[Donut]] arrived in the middle of a quadrant rather than at the end of a main hallway, as on the floor above.{{cite|1|30}}
+
+===Safe Rooms===
+[[Safe Rooms]] appear on the [[minimap]] before the surrounding area has been explored{{cite|1|5}} and, as on the floor above, appear lifted whole from Earth. Some are restaurants staffed by a [[Bopca]] Protector, which offer twenty rental rooms that are still free on this floor;{{cite|1|39}} others are unstaffed and offer no food, such as a French storm shelter furnished with dusty cots.{{cite|1|30}}
+
+Beginning on this floor, safe rooms include a mailbox. A crawler not subscribed to the [[Dungeon Book of the Floor Club]] or a similar organization who tries to open it receives the error '''Why would someone send you mail?'''{{cite|1|30}}
+
+As of the four-day, 17-hour mark, any crawler still inside a safe room one hour before level collapse is teleported just outside it, and a '''Time to Safe Room Closure''' countdown appears inside. The change was prompted by crawlers who stayed in safe rooms through the First Floor's collapse.{{cite|1|39}}
+
+:<small>Read More: [[Safe Rooms]]</small>
+
+===Stairwells===
+A [[stairwells|stairwell]] to the [[Third Floor]] was visible on Carl's map as soon as he arrived;{{cite|1|30}} on the First Floor, stairwells were populated partway through the timer.{{cite|1|14}} According to [[Mistress Tiatha]], every borough and city boss chamber on the first four or five floors holds a stairwell, with the rest placed randomly.{{cite|1|22}}
+
+A crawler who descends with more than six hours left on the timer is held in stasis until collapse; descending with six hours or less grants a head start on the Third Floor and its race and class selection.{{cite|1|14}} Mobs dissolve if they attempt the descent,{{cite|1|15}} a rule later amended for non-sapient mobs.{{cite|1|44}}
+
+==Mechanics==
+===Ratings and Patronage===
+Viewer [[Ratings|follows and favorites]] activate once the opening announcement ends, and crawlers' rating numbers begin to populate.{{cite|1|31}} The same announcement introduced a revised patronage system that caps each crawler at three patrons, with the spots auctioned on the fourth, fifth, and sixth floors.{{cite|1|31}}
+
+===Bathroom Penalty===
+Any human-born crawler who intentionally relieves themselves outside a designated bathroom is penalized with a [[Rage Elemental]] from the [[Thirteenth Floor|thirteenth floor]], intended to kill the offender and their entire party.{{cite|1|31}} The elemental is Level 93, self-healing, and said to dissipate only after claiming 666 souls.{{cite|1|38}} The penalty does not apply to non-human pets such as [[Mongo]].{{cite|1|47}} The rule was lifted upon the floor's collapse.{{cite|1|39}}
+
+==Mobs and Bosses==
+[[File:Floor 2 mobs by Outfold.jpg|thumb|Floor 2 mobs, art by u/OutFold, Reddit|396x396px]]
+Several Second Floor [[mobs]] and [[boss]]es belong to overarching storylines. The most prominent is the [[Rev-Up]] storyline, a multi-level-marketing-style moonshine operation run by the floor's [[Krakaren Clone (Second Floor)|Krakaren clones]]{{cite|1|32}} that recurs in multiple locations across the level.{{cite|1|39}} Because the Quests tab does not appear until the [[Third Floor]],{{cite|2|4}} these storylines are not formal [[quests]].
+
+{{Spoiler|book=3|spoiler=<p>[[Carl]] later concludes that the Krakaren clone he killed had been using her own body, along with the janitor grubs, to produce the Rev-Up moonshine.{{cite|3|10}}</p><p>The storyline continues on the [[Fourth Floor]], where Krakaren bosses manufacture Rev-Up Vitamin Shots for the floor's mobs.{{cite|3|12}}</p>}}
+
+===Janitor Mobs===
+[[Brindle Grub]]s are the floor's janitor mob and grow by consuming corpses.{{cite|1|30}} When no corpses are nearby, they swarm crawlers, though they never attack.{{cite|1|37}} Whenever a corpse is created with no grubs nearby, the system spawns one to fifteen of them to consume it, up to 5,000 per quadrant; destroying a corpse stops the grubs from leveling but not from spawning.{{cite|1|37}} The dungeon declared this proliferation intentional.{{cite|1|39}}
+
+Well-fed grubs grow into Level 3 Cow-Tailed Brindle Grubs{{cite|1|40}} before cocooning into pupae{{cite|1|30}} that hatch after several hours{{cite|1|39}} into [[Brindled Vespa]]s, human-sized, hornet-like monsters with clawed hands{{cite|1|40}} that spit acid.{{cite|1|42}} Vespas are Level 8 and can be grounded with a single hit to the wing.{{cite|1|47}}
+
+===Other Mobs===
+Other mobs include floating, brain-like [[Mind Horror]]s that attack with psionic headaches,{{cite|1|30}} Level 5 [[Danger Dingo]]es and the [[Kobold|Kobold Riders]] who keep them as mounts,{{cite|1|30}} toxic [[Clurichaun]] and winged [[Laminak]] Rev-Up consultants,{{cite|1|32}} and [[Shambling Acid Impaler]]s.{{cite|1|4}} [[Bugaboo]]s, which also appear on the [[First Floor]], are the form [[Mordecai]] takes on this floor,{{cite|1|35}} and recap footage showed [[Troglodyte]] Bashers elsewhere on the level.{{cite|1|42}} The [[Satan's Lil' Hedgehog]]s mob was relocated to a deeper floor partway through, its armor-piercing quills deemed too strong.{{cite|1|39}}
+
+===Bosses===
+On the Second Floor, bosses gain the ability to leave their chambers. The first time a crawler experiences this, they earn the [[Wait, Bosses Can Leave Their Rooms? Achievement]].{{cite|1|33}} The floor's Krakaren clones are Level 10 neighborhood bosses, and each one killed is replaced by two more birthed by Krakaren Prime.{{cite|1|34}} Their lairs include a recipe and bicycle-powered blender for a Rev-Up Immunity Smoothie,{{cite|1|33}} which protects against the clurichauns' Taint and the Krakaren's Vigorous Measles.{{cite|1|34}}
+
+The [[Meadow Lark]] party's Mind Horror boss, a giant blimp lairing in an abandoned warehouse, never left its room.{{cite|1|37}} [[Ralph]], a Level 11 Frenzied Gerbil neighborhood boss, fought from a kobold pit-fighting arena whose caged dingoes could be turned against their masters with one biscuit each.{{cite|1|45}} Beyond the arena lay a pet reward room holding ten caged creatures.{{cite|1|46}} Recap footage also showed a house-sized, gelatinous city boss wiping out all but one member of the [[Le Mouvement]] party.{{cite|1|44}}
+
+==Loot==
+The dungeon's early floors supply low-tier loot and beginner skills so that crawlers have a sense of their preferred build by the time they choose a [[Class]] and [[Race]] on the [[Third Floor]].{{cite|1|12}} On the Second Floor, [[Loot Boxes]] continue to deliver potions, [[Torch (Item)|torches]], and biscuits,{{cite|1|35}} and mobs drop [[crafting]] materials such as pelts and alchemy ingredients.{{cite|1|30}} Beginning on this floor, mobs also drop [[gold|gold coins]].{{cite|1|4}} The floor also introduces [[Reward Room|Reward Rooms]], which offer prizes generally unavailable in loot boxes.{{cite|1|46}}
+
+:<small>See Also: [[Inventory#Loot|Looting Mechanics]] • [[Loot Boxes]]</small>
+
+==Story==
+[[Carl]] and [[Donut]] arrive on the Second Floor two hours before the [[First Floor]] collapses, shortly ahead of the [[Meadow Lark]] party: the elderly residents and caretakers ([[Brandon Andrews|Brandon]], [[Chris Andrews|Chris]], [[Imani]], and [[Yolanda Martinez|Yolanda]]) they had helped on the floor above.{{cite|1|30}} While the residents shelter in a safe room, Carl and Donut clear the [[Rev-Up]] quadrant around the stairwell{{cite|1|32}} and kill its [[Krakaren Clone (Second Floor)|Krakaren clone]],{{cite|1|35}} triggering a janitor-grub infestation across the neighborhood.{{cite|1|37}}
+
+While the group escorts the residents to the stairs, a resident named Jack urinates on a hallway wall,{{cite|1|37}} summoning a [[Rage Elemental]] that kills Yolanda and another resident before the survivors reach a safe room.{{cite|1|38}} Carl and Donut lure the elemental into the stairwell, where the dungeon's descent rules dissolve it; the [[Goblin Copper Chopper]] is lost down the hole in the process.{{cite|1|40}} The 36 surviving residents and their caretakers descend safely to the [[Third Floor]].{{cite|1|41}}
+
+Carl and Donut later appear on ''[[Death Watch Extreme Dungeon Mayhem]]'', a round-table program{{cite|1|41}} hosted by the orc [[Maestro]],{{cite|1|42}} where they again encounter the player killers [[Frank Q]] and [[Maggie My]].{{cite|1|43}} They spend much of the remaining floor taming [[Mongo]], a Mongoliensis from the pet reward room beyond [[Ralph]]'s arena,{{cite|1|46}} who bonds to Donut hours before the floor collapses.{{cite|1|47}} Shortly before they descend, [[Agatha]] reappears alive at the stairwell.{{cite|1|47}}
+
+==Achievements==
+{| class="mw-collapsible fandom-table" style="width:100%"
+|+'''Achievements awarded on the Second Floor'''
+!Achievement
+!For
+!Reward
+|-
+|[[Wait, Bosses Can Leave Their Rooms? Achievement]]
+|Encountering a boss that left its chamber before crawlers entered
+|None
+|-
+|[[Dungeonpreneur Achievement]]
+|Inventing a stackable weapon, device, or potion
+|One gold coin per kill made with the device by other crawlers, for the inventor's natural life (adjusted for exchange rates)
+|-
+|[[What Goes Up Achievement|What Goes Up... Achievement]]
+|Being struck with and surviving ''[[Reverse Gravity Spell|Reverse Gravity]]''
+|None
+|-
+|[[Like a Moth to the Flame Achievement]]
+|Damaging a mob more than 75 levels higher than yourself
+|Platinum [[Lucky Bastard Box]]
+|-
+|[[Grease Monkey Achievement]]
+|Building and deploying a wheeled device
+|Silver [[Mechanic's Box]]
+|-
+|[[You Call That a Trap? Achievement]]
+|Injuring a mob with something purposely left lying around
+|Gold [[Sapper's Box]]
+|-
+|[[I'll Take the Ceramic Dalmatian, Pat! Achievement]]
+|Discovering a reward room
+|The reward room itself
+|-
+|[[Menagerie Achievement]]
+|Discovering a pet reward room
+|A key to open one cage
+|-
+|[[PETA Enthusiast Achievement]]
+|Removing the hostility of an aggravated, non-sapient enemy
+|None
+|}
+
+==Floor Timeline & Patch Notes==
+Approximate times are given in Pacific Standard Time (PST), or UTC-8. See [[First Floor#Speculation|here]] for the starting-time calculation.<div class="half-space-list">
+{| class="dccTable mw-collapsible"
+!COUNTDOWN
+!EVENTS
+|-
+|6 d 06 h <br /><small>Sat 01/07 8:30PM</small>
+|Crawlers can begin exploring the Second Floor.{{cite|1|14}}
+|-
+|6 d 02 h <br /><small>Sun 01/08 12:30AM</small>
+|[[Carl]] and [[Donut]] arrive on the Second Floor.{{cite|1|30}}
+|-
+|6 d 00 h <br /><small>Sun 01/08 2:30AM</small>
+|'''Remaining Crawlers: 1,292,526.'''{{cite|1|31}} <br />'''Second Floor countdown timer starts.'''
+<p>''[[Dungeon Crawler World: Earth]]'' (episode 4) showcases the last 30 hours on the First Floor.</p>
+|-
+|5 d 23 h <br /><small>Sun 01/08 3:30AM</small>
+|'''Introductory announcement.''' <br />[[Ratings]] are active; crawlers can now receive Views, Favorites, and Follows.{{cite|1|31}}
+|-
+|5 d 10 h <br /><small>Sun 01/08 4:30PM</small>
+|Carl and Donut begin clearing the [[Rev-Up]] quadrant,{{cite|1|32}} ending in a battle with a [[Krakaren Clone (Second Floor)|Krakaren clone]].{{cite|1|34}}
+|-
+|4 d 20 h <br /><small>Mon 01/09 6:30AM</small>
+|A resident's urination in the hallway{{cite|1|37}} summons a [[Rage Elemental]] that traps the [[Meadow Lark]] party in a safe room. '''Remaining Crawlers: 1,033,992.'''{{cite|1|38}}
+|-
+|4 d 18 h <br /><small>Mon 01/09 8:30AM</small>
+|''Dungeon Crawler World: Earth'' (episode 5) opens on the Rage Elemental's summoning before a compilation of bosses leaving their rooms. [[Carl's Jug O'Boom]] is added to the [[Dungeon Codex]].{{cite|1|39}}
+|-
+|4 d 17 h <br /><small>Mon 01/09 9:30AM</small>
+|A follow-up announcement includes three patch notes:
+* The [[Satan's Lil' Hedgehog]]s mob is relocated to a deeper floor.
+* The proliferation of janitor grubs is declared intentional.
+* Safe rooms will close one hour before the floor collapses.{{cite|1|39}}
+|-
+|4 d 06 h <br /><small>Mon 01/09 8:30PM</small>
+|Carl and Donut lure the Rage Elemental into the stairwell{{cite|1|40}}; the Meadow Lark party descends to the [[Third Floor]].{{cite|1|41}}
+|-
+|3 d 20 h <br /><small>Tue 01/10 6:30AM</small>
+|Carl and Donut appear on ''[[Death Watch Extreme Dungeon Mayhem]]''.{{cite|1|41}}
+|-
+|3 d 12 h <br /><small>Tue 01/10 2:30PM</small>
+|''Dungeon Crawler World: Earth'' (episode 6) shows the destruction of [[Le Mouvement]] and closes on Carl and Donut's escape from the Rage Elemental.{{cite|1|44}}
+|-
+|3 d 11 h <br /><small>Tue 01/10 3:30PM</small>
+|'''Remaining Crawlers: 990,303.'''{{cite|1|44}}
+Daily announcement:
+* [[Game Guide]]s can now begin explaining Third Floor race/class selection.
+* Non-sapient mobs that enter a stairwell will no longer disintegrate.
+* The [[Brindled Vespa]] population is reduced by 50%, and their acid-spit damage is lowered slightly.
+* [[Brindle Grub]]s continue to generate on every corpse, but now have only a 50% chance of advancing to the pupa stage.{{cite|1|44}}
+|-
+|2 d 06 h <br /><small>Wed 01/11 8:30PM</small>
+|''Dungeon Crawler World: Earth'' (episode 7) briefly features Carl, Donut, and [[Mongo]]; the host's remark that Mongo's species hunts in packs gives Carl the idea for taming him.{{cite|1|47}}
+|-
+|1 d 00 h <br /><small>Fri 01/13 2:30AM</small>
+|''Dungeon Crawler World: Earth'' (episode 8).
+|-
+|0 d 10 h <br /><small>Fri 01/13 4:30PM</small>
+|Carl and Donut begin fighting their way back to the stairwell; Mongo bonds with Donut shortly before they reach it.{{cite|1|47}}
+|-
+|0 d 06 h <br /><small>Fri 01/13 8:30PM</small>
+|Crawlers can begin descending to the Third Floor without losing time.{{cite|1|14}} [[Agatha]] descends minutes earlier, during a brief outage in the viewer feed.{{cite|1|47}}
+|-
+|0 d 00 h <br /><small>Sat 01/14 2:30AM</small>
+|Level collapse. Just over 700,000 crawlers begin the Third Floor.{{cite|2|2}}
+|}</div>
+
+==Behind the Scenes==
+According to [[Mordecai]], the [[Bloom]], the political party controlling the kua-tin government, is pressuring the [[Borant Corporation]] to end the crawl as quickly as possible. A governing committee has put Borant on notice over "bugs" such as the bathroom issue and overpowered mobs.{{cite|1|36}}
+
+Each "City" area of the floor has a [[Location Manager]], three in all. One of them, [[Damien]], is Mordecai's manager's manager; crawlers are not supposed to know about these managers, and guides may discuss them only if asked directly.{{cite|1|35}} [[Carl]] learned Damien's name when a dying [[Laminak]] screamed for his help.{{cite|1|33}}
+
+==Trivia==
+* Following the dungeon's rule of halving entrances at each level, exactly 37,500 [[stairwells]] led down to the [[Third Floor]].{{cite|1|1}}
+* According to the [[Maestro]], [[Carl]] and [[Donut]]'s escape from the [[Rage Elemental]] was the most-watched second-floor battle in the history of ''[[Dungeon Crawler World]]''.{{cite|1|42}}
+* [[Rev-Up]] moonshine is made only on the Second Floor and is prized by the drinking establishments of the third, sixth, ninth, twelfth, fifteenth, and eighteenth floors.{{cite|1|32}} By the Third Floor, production had been shut down for the season; [[Mordecai]] credited Carl and Donut, who held most of the remaining supply.{{cite|2|15}}
+
+==References==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 02}}
+[[Category:Dungeon Floors]]
+[[Category:Floor 2|{{PAGENAME}}]]

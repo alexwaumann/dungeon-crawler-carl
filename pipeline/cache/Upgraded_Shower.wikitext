@@ -1,0 +1,23 @@
+{{SpoilH | 3}}
+
+{{Item|title={{PAGENAME}}
+|type=[[Personal Space]] Upgrade
+|effects=
+* +10% to all base stats
+*lowers "Detectability" for 30 hours
+|source=[[Dungeon]] [[Market]]
+|buy=}}
+
+== Description ==
+Automatic shower in the Royal Palace that adds +10% to all base stats and lowers "Detectability" for 30 hours. It is one of the party's daily buffs.{{cite|3|2}}
+
+
+==Story==
+===Book 3===
+[[Mordecai]] has the team buy this shower on the [[Fourth Floor]] as part of the upgrade coupons for the [[Royal Palace of Princess Donut]]. {{cite|3|2}}
+
+== References ==
+<references />
+
+[[Category:Personal Spaces]]
+[[Category:Status Effects]]

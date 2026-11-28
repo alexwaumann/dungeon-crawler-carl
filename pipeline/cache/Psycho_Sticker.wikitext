@@ -1,0 +1,34 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| floors = [[Fourth Floor]]
+| image1 =Psycho Sticker by OutFold.jpeg
+| caption-image1 = Art by u/OutFold, Reddit
+| height = 
+| type = 
+| class = 
+| weight =
+| bonuses =
+| penalties =
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' are [[mobs]] that appear on the [[Fourth Floor]]. They attack the [[Royal Court of Princess Donut]] at the start of the Fourth Floor. {{cite|3|1}}
+
+== Description ==
+Hedgehog Ogres. Can be found on Mora Station #82 on the red line of [[Fourth Floor|The Iron Tangle]].{{cite|3|1}}
+
+==Appearance==
+Hedgehog-like ogre creature.
+===Gallery===
+<gallery type="noline" navigation="true" widths="200" position="center">
+File:Psycho Sticker by OutFold.jpeg|Art by u/OutFold, Reddit
+</gallery> 
+
+==Story==
+===Book 3===
+The [[Royal Court of Princess Donut]] fight these creatures on the Red Line at the start of the [[Fourth Floor]]. {{cite|3|1}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

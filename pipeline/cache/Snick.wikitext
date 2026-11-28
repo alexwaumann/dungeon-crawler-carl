@@ -1,0 +1,8 @@
+{{Glossary Entry
+|Title = Snick
+|Definition = A '''snick''' is a fan-made video that may feature popular crawlers, individuals, or fictional characters.  The video can be viewed like normal, or can be "experienced" from any character's point of view.<ref>{{ref|1|44}}</ref> (Art by @CursedCreatureArt, Instagram)
+|Image = Snick by CursedCreatureArt.webp}}
+
+<noinclude>
+[[Category:Shows]]
+</noinclude>

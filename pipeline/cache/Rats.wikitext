@@ -1,0 +1,35 @@
+{{Race Infobox
+| image1 =Rats Art by @frayedfables, Instagram.webp
+| caption-image1 = Art by @frayedfables, Instagram
+| type = 
+| class = 
+| floors =
+| height =
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| crawlers =
+| syndicate =
+| npcs =
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' are rats.
+
+<!--== AI Description ==
+<blockquote><p>
+</p></blockquote>
+<!--==Description==-->
+<!--==Appearance==-->
+<!--==Subraces==-->
+<!--==Dungeon Lore==-->
+<!--==Story==-->
+<!--==Trivia==-->
+
+==References==
+<references />
+[[Category:Mob Types]]
+[[Category:Floor 1]]
+[[Category:SOS]]

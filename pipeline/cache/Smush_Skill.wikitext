@@ -1,0 +1,38 @@
+{{Spells
+|effect=increases stomping force
+|users=
+[[Carl]]
+| image1=CarlSmush.JPEG
+|caption-image1=Art by OutFold
+|cost=
+|casting=
+|cooldown=
+|target=
+|duration=
+|associated equipment= Carl's Toes
+}}{{Quote | quote = “Being eaten by a bugbear makes me uncomfortable, Carl. So if your boyfriend ogling your tootises keeps these easy-peasy bugs coming at us instead of more of those lava-spitting llamas, then you better buck up, get over your human male privilege, and take one for your princess.”<small>-- [[Donut]]<ref>{{ref|1|8}} (p. 79). Dandy House. Kindle Edition.</ref></small>}}
+
+'''Smush''' is a melee/monk [[Skills|skill]] that increases the amount of pressure a barefooted [[crawler]] can exert when stepping on a target.{{cite|1|8}}
+
+==AI Description ==
+<blockquote><p>'''Smush: Skill Level 3'''</p>
+<p>Killing with your feet. Your bare, beautiful feet.</p>
+<p>Taking your bare foot, placing it on top of a living, conscious life, and then pressing lovingly down until that life ceases to be. Is there a more noble way to kill?</p>
+<p>The amount of pressure you can bring to bear upon an enemy with your unshod foot is increased by 10% with each level of this skill.<ref>{{ref|1|8}} (p. 78). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+[[Carl]] gains the [[Foot Soldier Skill]] and three levels of the [[Smush Skill]] after reaching Level 3 on the [[First Floor]].  He has spent most of his time in the [[Dungeon]] punting [[Rat-kin|rats]] and jumping on [[Scatterer]]s.{{cite|1|8}}
+
+===Book 2===
+One of the [[AI]] recommended races for Carl is the [[Sasquatch]] race, which is only availible to [[crawlers]] with a level 5 [[Smush Skill]]. {{cite|2|2}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+[[Mordecai]] has Carl start training the Smush skill in the [[Training Room]] when they get a [[Personal Space]]. After reading the message from [[Brandon Andrews]], Carl changes to his [[Pugilism Skill|Bare Knuckles Skill]]. {{cite|3|3}}
+</p>}}
+
+==References==
+<references />
+[[Category:Skills]]
+[[Category:Carl]]

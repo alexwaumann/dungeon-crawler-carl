@@ -1,0 +1,50 @@
+{{SpoilH | 3}}
+{{Item
+|title=
+|image= Mongo and Donut by Willowroxas.jpg
+|imagecaption=Art by @Willowandroxas, Instagram
+|type= Pet Item
+|keywords= Pet, [[Mongo]]
+|effects= Allows [[Donut]] to ride [[Mongo]]
+|source= Platinum [[Fan Box]]
+|buy=
+|sell=
+}}{{Quote | quote = <p>“How are you going to control him?” I asked. “There aren’t any reins.”</p><p>
+“Mongo and I have a psychic bond, Carl. You’ve never been a mother, so you wouldn’t understand.”</p><p>
+Mongo suddenly squealed and bucked, tossing Donut halfway across the room.”{{cite|3|10}}</p>}}
+
+'''{{PAGENAME}}''' is an pet item that [[Donut]] receives in a Platinum [[Fan Box]] on the [[Fourth Floor]]. 
+
+== AI Description ==
+<blockquote>
+'''Enchanted Mongoliensis Saddle. Adjusted to fit [[Cat]] species.'''
+
+Magically affixes itself to the dreaded [[Mongoliensis]], turning everyone’s favorite murder chicken into a mount. Riders in the saddle are afforded the following bonuses:
+
+* +15% to all offensive spell damage.
+* Anti-Piercing Resistance.
+* In addition, the saddle gives the following bonus to the attached Mongoliensis:
+* +20% [[Constitution]].
+* +20% melee damage while saddle is occupied.
+</blockquote>
+
+==Appearance==
+The saddle is an obscenely garish blue and red tassel-covered saddle. There are no straps or reins on the saddle, just a seat and a pommel.{{cite|3|7}} As soon as Donut hops onto the saddle, a translucent strap appears, wrapping around her waist and tying her to the saddle.{{cite|3|10}}
+===Gallery===
+<gallery>
+Mongo Saddle V2.jpg
+Mongo and Donut by Willowroxas.jpg|Art by @Willowandroxas, Instagram
+</gallery> 
+
+
+==Story==
+===Book 3===
+[[Donut]] receives the saddle in a Platinum [[Fan Box]]. [[Mongo]] initially freaks out when the saddle is attached.{{cite|3|7}} She attempts to ride Mongo several times, getting thrown off the dinosaur several times.{{cite|3|10}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Pet Items]]
+[[Category:Floor 4]]
+{{DEFAULTSORT:Mongoliensis_Saddle}}

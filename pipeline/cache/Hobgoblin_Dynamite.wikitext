@@ -1,0 +1,33 @@
+{{Item
+|type=Explosive
+|effects=BOOM!
+|source=[[Hobgoblin]]s, [[Silk Road|Hobgobs and Boom Sticks]] 
+|title=Hobgoblin Dynamite
+|image=Carl exaggeratedrealit.jpg
+|imagecaption=Art by @exaggeratedrealit, Instagram
+|keywords=
+|buy=20 for 20,000 [[Gold]]
+|sell=
+}}{{Quote | quote = The sticks were practically mini nukes. {{cite|2|20}}}}
+
+'''{{PAGENAME}}'''  is an explosive [[Item]] that Carl occasionally recieves in loot boxes. It is very similar to [[Goblin Dynamite]], but has a larger yield and is more stable. {{cite|2|13}}
+
+==Description==
+Hobgoblin Dynamite is like [[Goblin Dynamite]], but the sticks are white instead of red. They have a much larger yield and are more stable. {{cite|2|13}}
+
+==Story==
+===Book 2===
+Carl first gets Hobgoblin Dynamite in a [[Boss Box]] for defeating [[Heather the Bear]]. {{cite|2|13}} He later throws some at a mob of [[Shambling Berseker]]s and destroys the front half of a building. {{cite|2|20}} Donut comments that the tool tip says if she touches the sticks there is a 75% chance it will go off. For Carl the sticks are 80% stable, presumably since he has a level 9 in both [[Explosives Handling Skill]] and [[Dangerous Explosives Handling Skill]]. {{cite|2|20}}
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+*Carl uses 3 sticks of Hobgoblin Dynamite to blow up the [[Dwarven Industrial Light-Duty Automaton Contraption]]. {{cite|3|6}}
+</p>}}
+
+==References==
+<references />
+
+[[Category:Explosives]]
+
+
+
+__INDEX__

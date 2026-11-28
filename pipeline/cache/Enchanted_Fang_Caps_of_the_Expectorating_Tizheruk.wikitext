@@ -1,0 +1,43 @@
+[[Category:Do Not Port]]
+{{SpoilH | 2}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title={{PAGENAME}}
+|image=Fang Caps.png
+|imagecaption=
+|type=Wearable Item
+|keywords=Fleeting Item
+|effects=
+* Increases melee bite damage by 50%
+* Each bite attack has a 25% change to inflict level-five [[Poison Debuff|Poisoned]] status
+* Each bite attack has a 10% chance to inflict a level-five [[Paralysis Debuff|Paralyzed]] status {{cite|2|13}}
+|source= Platinum [[Quest Box]] from the [[Show Must Go On Quest]]
+|buy=
+|sell=
+}}{{Quote | quote = I’m totally giving this to Mongo when he wakes up. <small>[[Donut]]</small>{{cite|2|13}}}}
+
+'''{{PAGENAME}}''' is a fleeting item that can be placed on the teeth of either a crawler or pet to increase their biting damage. They are gold in color and little tendrils of electricity spark when the teeth are snapped. {{cite|2|14}} They are currently worn by [[Mongo]]. {{cite|2|13}} 
+
+== AI Description ==
+<blockquote><p>
+'''Enchanted Fang Caps of the Expectorating Tizheruk'''</p><p>
+This is a Fleeting Item</p><p>
+
+Fun Fact. There is not a single dentist from your world left in the dungeon. A few made it to the first floor, but every single one of those fuckers is now tits up. There's a few hygienists left, but I wouldn't want to rely on those chuckleheads. So what I'm getting at is that you need to install these yourself. Make sure they're facing the right direction. You can always take them off but this is a fleeting Item. That means they disappear once they're off. So don't fuck it up.</p><p>
+
+Turns two of your incisors into ripping, tearing, deadly choppers that would impress even the most self-hating goth.
+* Increases melee bite damage by 50%
+* Each bite attack has a 25% change to inflict level-five [[Poison Debuff|Poisoned]] status
+* Each bite attack has a 10% chance to inflict a level-five [[Paralysis Debuff|Paralyzed]] status {{cite|2|13}}
+</p></blockquote>
+==Story==
+===Book 2===
+[[Donut]] receives these teethcaps in a Platinum [[Quest Box]] from the [[Show Must Go On Quest]] (and [[Hadji Achievement]] upgrade) on the Second Floor. Carl installs them on [[Mongo]] despite some reservations about Mongo potentially chomping on one of them and paralyzing them. {{cite|2|13}} The enchanted nature of the tooth caps allows Mongo to chomp the incorporial ghost-mob [[Shadow Leaks]]. {{cite|2|21}}
+
+==References==
+<references />
+{{Navbox Items}}
+[[Category:Floor 2]]-
+[[Category:Equipped Items]]
+[[Category:Pet Items]]
+[[Category:Weapons]]

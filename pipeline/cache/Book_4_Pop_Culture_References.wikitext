@@ -1,0 +1,434 @@
+{{Dungeon Floor
+|title1=Book 4 Pop Culture References
+|image1=
+|preceded_by= [[Book 3 Pop Culture References]]
+|followed_by= [[Book 5 Pop Culture References]]
+}}{{SpoilH | 4}}
+The following is a list of pop culture references in [[The Gate of the Feral Gods (Book)]].
+==Book 4==
+{| class="fandom-table"
+|+
+!Mentioned In
+!Reference
+!Type
+!Chapter Citation
+!Who Makes the Reference
+|-
+|[[Fifth Floor|Subterranean Quadrant]]
+|[https://en.wikipedia.org/wiki/Indiana_Jones Indiana Jones]
+|Movie
+|1 {{cite|4|1}}
+|Katia
+|-
+|[[Dromedarian]]
+|[https://en.wikipedia.org/wiki/Joe_Camel Joe Camel]
+|Mascot
+|1 {{cite|4|1}}
+|Carl
+|-
+|[[Sticky Feet Benefit]]
+|[https://en.wikipedia.org/wiki/Spider-Man Spider-Man]
+|Cartoon/Comic/Movie/TV
+|2 {{cite|4|2}}
+|Carl
+|-
+|The [[Wasteland]]
+|[https://en.wikipedia.org/wiki/Mad_Max Mad Max]
+|Movie
+|2 {{cite|4|2}}
+|Carl
+|-
+|[[Juice Box]] as Jessica Rabbit
+|[https://en.wikipedia.org/wiki/Who_Framed_Roger_Rabbit Who Framed Roger Rabbit]
+|Movie
+|3 {{cite|4|3}}
+|Carl
+|-
+|[[Juice Box]] as Slave Leia
+|[https://en.wikipedia.org/wiki/Star_Wars Star Wars]
+|Movie
+|3 {{cite|4|3}}
+|Louis
+|-
+|Wondering if the aliens can teach themselves using [[Skill Potion]]s
+|[https://en.wikipedia.org/wiki/The_Matrix The Matrix]
+|Movie
+|4 {{cite|4|4}}
+|Katia
+|-
+|[[Juice Box]] as Gadget
+|[https://en.wikipedia.org/wiki/Chip_%27n%27_Dale Chip 'n Dale]
+|Cartoon
+|5 {{cite|4|5}}
+|Carl
+|-
+|[[Juice Box]]'s Gadget attempt
+|[https://en.wikipedia.org/wiki/Chuck_E._Cheese Chuck E. Cheese]
+|Mascot
+|5 {{cite|4|5}}
+|Carl
+|-
+|[[Juice Box]] as Nurse Joy
+|[https://en.wikipedia.org/wiki/Pok%C3%A9mon Pokémon]
+|Cartoon/Game/Video Game
+|5 {{cite|4|5}}
+|Juice Box
+|-
+|[[Louis]] and [[Firas]] drunken conversation
+|[https://en.wikipedia.org/wiki/G.I._Joe GI Joe]
+|Cartoon/Movie
+|5 {{cite|4|5}}
+|Louis
+|-
+|[[Louis]] and [[Firas]] drunken conversation
+|[https://en.wikipedia.org/wiki/The_Muppet_Show The Muppet Show]
+|TV
+|5 {{cite|4|5}}
+|Firas
+|-
+|[[Louis]] and [[Firas]] drunken conversation
+|[https://en.wikipedia.org/wiki/Sesame_Street Sesame Street]
+|TV
+|5 {{cite|4|5}}
+|Firas
+|-
+|Nickname for [[Katia Grim]]
+|[https://en.wikipedia.org/wiki/Punky_Brewster Punky Brewster]
+|TV
+|5 {{cite|4|5}}
+|Louis
+|-
+|Nickname for [[Katia Grim]]
+|[https://en.wikipedia.org/wiki/LazyTown Lazy Town]
+|TV
+|6 {{cite|4|6}}
+|Louis
+|-
+|[[Donut]]'s tv shows
+|[https://en.wikipedia.org/wiki/Knight_Rider Knight Rider]
+|TV
+|6 {{cite|4|6}}
+|Carl
+|-
+|Considering how the [[Changeling]]s have infiltrated the [[Dromedarian]]s
+|[https://en.wikipedia.org/wiki/Invasion_of_the_Body_Snatchers_(1978_film) Invasion of the Bodysnatchers]
+|Movie
+|6 {{cite|4|6}}
+|Carl
+|-
+|Discussing the [[Fifth Floor|Sea Quadrant]] with Carl 
+|[https://en.wikipedia.org/wiki/Twenty_Thousand_Leagues_Under_the_Seas 20,000 Leagues Under the Sea]
+|Book
+|7 {{cite|4|7}}
+|Gwen
+|-
+|[[Morris]] the spider creature
+|[https://en.wikipedia.org/wiki/Boris_the_Spider Boris the Spider by The Who]
+|Music
+|7 {{cite|4|7}}
+|Carl
+|-
+|Asking [[Mordecai]] what movies he has
+|[https://en.wikipedia.org/wiki/There%27s_Something_About_Mary There's Something About Mary]
+|Movie
+|10 {{cite|4|10}}
+|Donut
+|-
+|Asking [[Mordecai]] what movies he has
+|[https://en.wikipedia.org/wiki/Sex_and_the_City Sex and the City]
+|Movie/TV
+|10 {{cite|4|10}}
+|Donut
+|-
+|Movie the kids are watching
+|[https://en.wikipedia.org/wiki/Toy_Story Toy Story]
+|Movie
+|10 {{cite|4|10}}
+|Carl
+|-
+|[[Enchanted Roll of Never-ending Duct Tape]]
+|[https://en.wikipedia.org/wiki/Ted_Bundy Ted Bundy]
+|True Crime
+|10 {{cite|4|10}}
+|AI
+|-
+|[[Enchanted Roll of Never-ending Duct Tape]]
+|[https://en.wikipedia.org/wiki/Vesta_Stoudt Vesta Stoudt]
+|Historical Figure
+|10 {{cite|4|10}}
+|AI
+|-
+|The [[Wasteland]] after it has been blown up
+|[https://en.wikipedia.org/wiki/Up_(2009_film) Up]
+|Movie
+|12 {{cite|4|12}}
+|Carl
+|-
+|Beat the game when fighting with [[Beatrice]]
+|[https://en.wikipedia.org/wiki/Fallout_(franchise) Fallout]
+|Video Game
+|13 {{cite|4|13}}
+|Carl
+|-
+|Suggesting [[Carl]] squish small creatures to keep the [[System AI]] happy
+|[https://en.wikipedia.org/wiki/Gossip_Girl Gossip Girl]
+|TV
+|13 {{cite|4|13}}
+|Donut
+|- 
+|Movie the kids are watching
+|[https://en.wikipedia.org/wiki/Toy_Story_3 Toy Story 3]
+|Movie
+|13 {{cite|4|13}}
+|Carl
+|-
+|[[Coffee Shop Author Kit]]
+|[https://en.wikipedia.org/wiki/Naruto Naruto]
+|Cartoon
+|13 {{cite|4|13}}
+|AI
+|-
+|[[Robot Donut]]
+|[https://en.wikipedia.org/wiki/Garfield Garfield]
+|Cartoon/Comic/Movie
+|13 {{cite|4|13}}
+|Katia
+|-
+|[[Robot Donut]]
+|[https://en.wikipedia.org/wiki/The_Kardashians The Kardashians]
+|Entertainer
+|15 {{cite|4|15}}
+|Donut
+|-
+|The original owners of The [[Wasteland]] house were fans
+|[https://en.wikipedia.org/wiki/Dallas_Cowboys Dallas Cowboys]
+|Sports
+|15 {{cite|4|15}}
+|Carl
+|-
+|Toys in [[Bonnie]]'s room
+|[https://en.wikipedia.org/wiki/Barbie Barbie]
+|Toy/Movie
+|17 {{cite|4|17}}
+|Carl
+|-
+|Aftereffects of the [[Hobgoblin Disco Ball]]
+|[https://en.wikipedia.org/wiki/Rainbow_Brite Rainbow Brite]
+|Toy/TV
+|18 {{cite|4|18}}
+|Donut
+|-
+|Talking to [[Loita]] in the trailer
+|[https://en.wikipedia.org/wiki/Star_Trek Star Trek]
+|Book/Comic/Movie/TV
+|18 {{cite|4|18}}
+|Carl
+|-
+|[[Veriluxx New Toys Showcase|Liddi]]'s costume
+|[https://en.wikipedia.org/wiki/Superman Superman]
+|Cartoon/Comic/Movie/TV
+|18 {{cite|4|18}}
+|Carl
+|-
+|Pin worn by [[Forsoothed|Soother]] fan
+|[https://en.wikipedia.org/wiki/Hellraiser Hellraiser]
+|Movie
+|18 {{cite|4|18}}
+|Carl
+|-
+|[[Orren]]
+|[https://en.wikipedia.org/wiki/Grim_Reaper Grim Reaper]
+|Mythical Figure
+|19 {{cite|4|19}}
+|Carl
+|-
+|Defending [[Carl]] from [[Orren]]
+|[https://en.wikipedia.org/wiki/Johnny_Rivers Johnny Rivers]
+|Music
+|19 {{cite|4|19}}
+|Donut
+|-
+|Defending [[Carl]] from [[Orren]]
+|[https://en.wikipedia.org/wiki/Perry_Mason Perry Mason]
+|TV
+|19 {{cite|4|19}}
+|Donut
+|-
+|Telling [[Mordecai]] about the event in [[Orren]]'s office
+|[https://en.wikipedia.org/wiki/Breaking_Bad Breaking Bad]
+|TV
+|19 {{cite|4|19}}
+|Donut
+|-
+|[[Katia Grim]] explaining the plans to defeat the [[Fifth Floor|Land Quadrant]]
+|[https://en.wikipedia.org/wiki/Back_to_the_Future Back to the Future]
+|Movie
+|20 {{cite|4|20}}
+|Donut
+|-
+|Letter from the council at the College of Magecraft in [[Larracos]]
+|[https://en.wikipedia.org/wiki/Psamathe_(daughter_of_Crotopus) Psamathe]
+|Mythical Figure
+|21 {{cite|4|21}}
+|The Council
+|-
+|[[Ghazi]] wanting to finish the show
+|[https://en.wikipedia.org/wiki/Inuyasha Inuyasha]
+|Cartoon
+|21 {{cite|4|21}}
+|Ghazi
+|-
+|[[Alarm Module]] - [https://en.wikipedia.org/wiki/Jump_Around Jump Around] 
+|[https://en.wikipedia.org/wiki/House_of_Pain House of Pain]
+|Music
+|22 {{cite|4|22}}
+|Trap
+|-
+|[[Donut]] complaining about [[Carl]]'s music choice
+|[https://en.wikipedia.org/wiki/Lil_Pump Lil Pump]
+|Music
+|22 {{cite|4|22}}
+|Donut
+|-
+|Pre-sapience [[Donut]] making a mess in the kitchen
+|[https://en.wikipedia.org/wiki/Scooby-Doo Scooby Doo]
+|Cartoon/Movie
+|23 {{cite|4|23}}
+|Carl
+|-
+|Description of the [[Pazuzu]]
+|[https://en.wikipedia.org/wiki/Mad_Max Mad Max]
+|Movie
+|23 {{cite|4|23}}
+|Carl
+|-
+|[[Samantha]]
+|[https://en.wikipedia.org/wiki/RealDoll Real Dolls]
+|Toy
+|24 {{cite|4|24}}
+|Carl
+|-
+|[[Samantha]]
+|[https://en.wikipedia.org/wiki/Child%27s_Play_(franchise) Child's Play]
+|Movie
+|24 {{cite|4|24}}
+|Donut
+|-
+|[[Samantha]]
+|[https://en.wikipedia.org/wiki/Harry_Potter Harry Potter]
+|Book/Movie
+|24 {{cite|4|24}}
+|Katia
+|-
+|[[Zev]]
+|[https://en.wikipedia.org/wiki/The_Stepford_Wives_(1975_film) Stepford Wives]
+|Movie
+|24 {{cite|4|24}}
+|Carl
+|-
+|Description of the [[Akula]] and Reacting to [[Carl]]'s plan
+|[https://en.wikipedia.org/wiki/Star_Trek Star Trek]
+|Book/Comic/Movie/TV
+|25 {{cite|4|25}}
+|Carl and Tran
+|-
+|[[Lusca]]
+|[https://en.wikipedia.org/wiki/Nadya_Suleman Nadya Sulemon]
+|Entertainer
+|26 {{cite|4|26}}
+|AI
+|-
+|Cartoon of [[Lusca]]'s babies eating the [[Akula]]
+|[https://en.wikipedia.org/wiki/Looney_Tunes Looney Tunes]
+|Cartoon
+|26 {{cite|4|26}}
+|Carl
+|-
+|[[Vadim]] in the escape pod
+|[https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(franchise) Charlie and the Chocolate Factory]
+|Book/Movie
+|27 {{cite|4|27}}
+|Carl
+|-
+|Movie the kids are watching
+|[https://en.wikipedia.org/wiki/Space_Jam Space Jam]
+|Movie
+|28 {{cite|4|28}}
+|Carl
+|-
+|[[Janet Jackson’s Nipple Achievement]]
+|[https://en.wikipedia.org/wiki/Super_Bowl_XXXVIII_halftime_show_controversy Janet Jackson's wardrobe malfunction]
+|TV
+|28 {{cite|4|28}}
+|AI
+|-
+|[[Queen Consort Ugloo]]'s portrait
+|[https://en.wikipedia.org/wiki/William_Shakespeare Shakespeare]
+|Author
+|28 {{cite|4|28}}
+|Carl
+|-
+|[[Epitome Noflex]]'s portrait
+|[https://en.wikipedia.org/wiki/The_Dark_Crystal The Dark Crystal]
+|Movie
+|28 {{cite|4|28}}
+|Louis
+|-
+|[[Epitome Noflex]]'s portrait
+|[https://en.wikipedia.org/wiki/Star_Trek Star Trek]
+|Book/Comic/Movie/TV
+|28 {{cite|4|28}}
+|Louis
+|-
+|[[Orthrus]]
+|[https://en.wikipedia.org/wiki/Cerberus Cerberus]
+|Mythical Figure
+|28 {{cite|4|28}}
+|AI
+|-
+|[[Where the Red God Glows Quest]]
+|[https://en.wikipedia.org/wiki/Where_the_Red_Fern_Grows Where the Red Fern Grows]
+|Book
+|29 {{cite|4|29}}
+|AI
+|-
+|Movie the kids are watching
+|[https://en.wikipedia.org/wiki/The_Last_Unicorn The Last Unicorn]
+|Book/Movie
+|32 {{cite|4|32}}
+|Carl
+|-
+|Movie the kids are watching
+|[https://en.wikipedia.org/wiki/The_Goonies The Goonies]
+|Movie
+|33 {{cite|4|33}}
+|Carl
+|-
+|[[Carl]] showing his skills with [[Frogger]]
+|[https://en.wikipedia.org/wiki/Frogger Frogger]
+|Video Game
+|33 {{cite|4|33}}
+|Carl
+|-
+|[[Gods]] fighting outside the [[Fifth Floor|bubbles]]
+|[https://en.wikipedia.org/wiki/Cheers Cheers]
+|TV
+|34 {{cite|4|34}}
+|Gideon
+|-
+|[[Gods]] fighting outside the [[Fifth Floor|bubbles]]
+|[https://en.wikipedia.org/wiki/Woody_Harrelson Woody Harrelson]
+|Actor
+|34 {{cite|4|34}}
+|Gideon
+|-
+|[[Gods]] fighting outside the [[Fifth Floor|bubbles]]
+|[https://en.wikipedia.org/wiki/Zombieland Zombieland]
+|Movie
+|34 {{cite|4|34}}
+|Donut
+|}
+==References==
+<references />
+[[Category:DCC Books| {{PAGENAME}}]]
+[[Category:Floor 5 | {{PAGENAME}}]]

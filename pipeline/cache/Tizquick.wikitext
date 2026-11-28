@@ -1,0 +1,31 @@
+[[Category:Needs photo]]
+{{SpoilH|3}}
+{{Character_info
+| title1 = Tizquick
+| origin = [[NPC]]
+| occupation = Train Conductor for the Mango line
+| first_appearance = Book 3, Chapter 21
+| species = [[Dwarf]]
+| organizations = [[Fourth Floor|The Iron Tangle]]
+| status = Presumably recycled on floor collapse
+| image1 = Tizquick.jpg
+}}{{Quote| quote = "The dwarf looked at me, and it struck me, as it always did, at the life there in his eyes."<small>-- [[Carl]]{{cite|3|21}}</small>}}
+
+'''Tizquick''' is a [[Dwarf]] train conductor of the ''Mango Line'' on the [[Fourth Floor]] Iron Tangle. He was given false memories of a daughter that never existed.{{cite|3|21}}
+
+==Description==
+A dwarf huddled on the ground, his head hanging low, a puddle of tears formed underneath him.{{cite|3|21}}
+
+==Story==
+===Book 3===
+[[Carl]] encounters Tizquick at station 60 on his way to help [[Hekla]] with the [[Vermillion Line Rescue]]. By this time the Iron Tangle is falling apart and the surviving NPC staff have made their way back to station 60 where they falsely belived that their families lived. Carl knows there's nothing he can do but takes a moment to try and comfort the distraught NPC who has broken down after realizing that his daughter never existed. The scene, while very short, clearly shows Carl's increasing view that NPCs are fellow victims of the crawl.{{cite|3|21}}
+<blockquote><p>
+'''“One day, this pain you’re feeling right now will matter,” I said. The conductor looked up at me, eyes sparkling with confusion.''' {{cite|3|21}}</p></blockquote>
+When a group of crawlers at [[Train yard]] F blow up the [[Blister Ghoul]] [[Soul Crystals|generator]], the station becomes open to crawlers to use the [[Stairwells]]. [[Carl]] suggests to [[Imani]] to ask Tizquick what lines connect to that station. {{cite|3|27}}
+
+==References==
+<references />  
+[[Category:Floor 4]]
+[[Category:Characters]]
+[[Category:NPCs]]
+{{Navbox Char}}

@@ -1,0 +1,31 @@
+{
+  "id": "rage-elemental",
+  "name": "The Rage Elemental",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 31 },
+  "tagline": "Bathroom-rule enforcer from the 13th floor. Kills your whole party.",
+  "aliases": [{ "text": "Rage Elemental" }, { "text": "the elemental" }, { "text": "Rage Elementals" }],
+  "images": [{ "src": "rage-elemental-1.webp", "since": { "book": 1, "chapter": 38 } }],
+  "art": "A towering cloud of churning black and purple smoke with a skull-like face and real, glassy obsidian claws reaching out of the haze. Arrows pass straight through it. (Its look is first described in Book 1 ch38; date the image from there.)",
+  "chips": [
+    { "kind": "species", "value": "Elemental" },
+    { "kind": "floor", "value": 2 },
+    { "kind": "danger", "value": 5 },
+    { "kind": "level", "value": 93, "since": { "book": 1, "chapter": 38 } },
+    { "kind": "status", "value": "Destroyed", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "facts": [
+    { "id": "rule", "text": "Relieve yourself outside a bathroom and one is summoned on the spot." },
+    { "id": "jack", "text": "Summoned when Jack pees on a wall during Meadow Lark's escape.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "deaths", "text": "It kills Yolanda and Randall before the group reaches safety.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "souls", "text": "Said to vanish only after claiming 666 souls.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "smoke", "text": "Its body is smoke; only the claws are solid. Explosives work best.", "since": { "book": 1, "chapter": 39 } },
+    { "id": "stairwell", "text": "Carl lures it into a stairwell, where mobs dissolve.", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "meadow-lark", "relation": "enemy", "since": { "book": 1, "chapter": 38 } },
+    { "to": "bomb-chicken", "relation": "see-also", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Rage_Elemental", "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"]
+}

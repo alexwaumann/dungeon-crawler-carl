@@ -1,0 +1,52 @@
+{{DISPLAYTITLE:This Inevitable Ruin}}
+{{Book
+ | title =This Inevitable Ruin 
+ | image =
+<gallery>DCCBook07.png|Ebook
+Book 7 Ace Cover.jpg|Ace
+</gallery>
+ | author = Matt Dinniman
+ | illustrator = ''Cover:'' [https://www.instagram.com/luciano.fleitas.art/ Luciano Fleitas] (Ebook)
+'''ACE EDITION'''
+*''Cover:'' [https://unusualco.work/about Will Staehle]
+ | publisher = Dandy House (Matt Dinniman)
+ | datePublished = 
+* November 3, 2024 (Paperback)
+* November 11, 2024 (Kindle)
+* February 11, 2025 (Audiobook)
+ | pages = 859 (Hardcover Edition)
+ | isbn = B0DK29VYL1
+ | previous = [[The Eye of the Bedlam Bride (Book)]]
+ | next = [[A Parade of Horribles (Book)|A Parade of Horribles]]
+}}'''This Inevitable Ruin''' is a fictional LitRPG fantasy adventure novel by Matt Dinniman, and the seventh installment in the [[:Category:DCC Books|''Dungeon Crawler Carl'' book series]].  The tagline is, "'''This is War.'''"<ref name="Reddit" />
+
+The book 's title and ebook cover was first announced and revealed by Dinniman on Reddit on July 3rd, 2024.<ref name="Reddit">[https://www.reddit.com/r/DungeonCrawlerCarl/comments/1duns8c/dungeon_crawler_carl_book_7_this_inevitable_ruin/ Reddit Post] by Matt Dinniman as u/hepafilter. July 3, 2024.</ref> 
+
+''This Inevitable Ruin'' was released in paperback format on November 3, 2024, followed by a Kindle release on November 11, 2024 and an audiobook release on February 11, 2025. 
+
+==Summary==
+===Official Summary===
+<blockquote><p>They call it Faction Wars. <br/>The [[Ninth Floor|ninth floor]].</p>
+<p>Nine armies, each led by rich and powerful aliens from across the galaxy. Each team has one objective: to capture and hold the castle at the very center of the battlefield. Strategy, alliances, pitched battles, and, of course, betrayal... It all makes for great fun and even greater television.</p>
+<p>After all, none of these powerful aliens really die when they’re playing war.</p>
+<p>Except this time. This time, winner takes all. Those who fall, stay in the ground.</p>
+<p>As the [[System AI|AI]] continues its rapid decline, [[Carl]] and company take advantage of the chaos. For the first time ever, the crawlers are fighting back. They are now one of the nine teams. And this season, there’s a tenth army on the playing field. The [[NPCs]], who are normally used as nothing but cannon fodder, have become fully self-aware and formed a team of their own.</p>
+<p>For [[Donut]] and [[Katia Grim|Katia]], the stakes are even higher. Only one of them will be allowed to leave this level.</p>
+<p>If they all want to survive, they’re going to need a little help from a veteran or two.</p>
+<p>This is it. <br/>This is what they’ve been fighting toward. <br/>'''This is war.'''</p></blockquote>
+
+==Cover Gallery==
+<gallery>
+DCCBook07.png|Ebook and Audible Edition
+Book 7 Ace Cover.jpg|Ace Cover Edition
+</gallery>
+
+==Content==
+For Chapter Summaries, See [[Book 7 Chapter Summaries]]
+
+For List of Pop Culture References, See [[Book 7 Pop Culture References]]
+
+==References==
+<references />
+[[Category:DCC Books]]
+{{DEFAULTSORT:07 This_Inevitable_Ruin_(Book)}}

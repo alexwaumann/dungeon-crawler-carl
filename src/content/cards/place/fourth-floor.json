@@ -1,0 +1,35 @@
+{
+  "id": "fourth-floor",
+  "name": "The Fourth Floor",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Floor Four, where stairwells stop being free and start being guarded.",
+  "aliases": [
+    { "text": "Fourth Floor" },
+    { "text": "Floor 4" },
+    { "text": "floor four" },
+    { "text": "The Iron Tangle", "since": { "book": 3, "chapter": 1 } },
+    { "text": "Iron Tangle", "since": { "book": 3, "chapter": 1 } }
+  ],
+  "images": [],
+  "art": "Image 1: a stairwell door marked with a large 4, a warning sign beside it, nothing beyond shown. Later image (from Book 3 ch1): a vast underground subway network of coloured lines, platforms and transfer stations, a monstrous train thundering out of a tunnel, smelling of rust and ozone.",
+  "chips": [
+    { "kind": "floor", "value": 4 },
+    { "kind": "theme", "value": "Unannounced" },
+    { "kind": "theme", "value": "Subway maze", "since": { "book": 3, "chapter": 1 } }
+  ],
+  "facts": [
+    { "id": "random-theme", "text": "From here down, every floor gets its own random theme." },
+    { "id": "guides-end", "text": "Game guides are normally lost once you arrive here.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "personal-spaces", "text": "Personal spaces go on sale starting here.", "since": { "book": 1, "chapter": 9 } },
+    { "id": "mind-the-gap", "text": "The door down from Floor Three warns crawlers to mind the gap.", "since": { "book": 2, "chapter": 25 } },
+    { "id": "trains", "text": "A huge tangle of subway and rail lines; the puzzle is finding stairs.", "since": { "book": 3, "chapter": 1 } },
+    { "id": "no-early", "text": "No going down early: stairwells open six hours before collapse.", "since": { "book": 3, "chapter": 3 } }
+  ],
+  "links": [{ "to": "the-dungeon", "relation": "located-in" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Fourth_Floor",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Untangling_the_Iron_Tangle",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Tutorial_Guild_Hall"
+  ]
+}

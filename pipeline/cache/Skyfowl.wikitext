@@ -1,0 +1,108 @@
+{{Race Infobox
+|title1=
+|image1=Skyfowl by Outfold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|type=Dungeon NPC, Syndicate Race
+|class=
+*[[List of Classes|Storm Commander]]
+*Dark Cleric
+|floors=[[Third Floor|Floor 3]]<br>[[Fifth Floor|Floor 5]]<br>[[Ninth Floor|Floor 9]]<br>[[Tenth Floor|Floor 10]]
+|height=5'6" (168 cm) (average male)
+|weight=
+|bonuses=
+|penalties=
+|deities=Mostly non-religious (Third Floor NPCs)
+|natural_enemies=
+|organizations=[[201st Security Group Militia]] (self-appointed protectors)
+|crawlers=
+*[[Mordecai]] (birth race)
+*[[Remex]] (former crawler)
+*[[Justice Light]]
+*[[Chaco]] (birth race)
+*[[Uzzi]]
+*[[Hold Steady]]
+|syndicate=
+|npcs=
+*[[Mordecai]]
+*[[Magistrate Featherfall]]
+*[[Miss Quill]]
+*[[Remex]]
+*Edge Dancer
+*Talon Strong
+}}
+
+{{Quote|Skyfowl merchants will always try to cheat those without wings. My people can be a bit xenophobic. And they'll act indignant when you call them out on it.|[[Mordecai]]{{cite|2|14}}}}
+
+'''Skyfowl''' are a race of flying, eagle-headed humanoids{{cite|2|12}} and the birth race of [[Mordecai]].{{cite|1|3}} Before the [[Cataclysm]], they ruled the [[Third Floor]]'s Over City,{{cite|2|18}} and they still govern several of its settlements.{{cite|2|17}}
+
+== Description ==
+[[Mordecai]] describes skyfowl as a diverse people, comparable to [[Human|humans]], and says: "People want to kill skyfowl because skyfowl are assholes. They don't need a spell to make people hate them."{{cite|2|17}}
+
+{{Spoiler|book=6|spoiler=<p>[[Odette]] describes skyfowl as "proud to a fault." According to her, 91% of skyfowl [[Crawler|crawlers]] keep their birth race, and skyfowl seasons typically end in a slaughter on the [[Ninth Floor]] because the crawlers want to join the fighting in the [[Faction Wars (game)|Faction Wars]].{{cite|6|Prologue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>[[Justice Light]] regards skyfowl as a proud people who do not weep.{{cite|7|Justice Light}} According to Mordecai, funeral rites in his culture include making a weapon with the ashes of the dead; he carries a crossbow bolt with some of his mother's ashes built into its tip.{{cite|7|86}}</p>}}
+
+=== Over City ===
+The skyfowl of the [[Third Floor|Over City]] are largely secular and regard flightless creatures as a servant class.{{cite|2|17}} In the [[Medium Skyfowl Settlement]], skyfowl make up a little over half of the NPCs,{{cite|2|12}} and skyfowl shoppers verbally abuse the human and [[Elf|elven]] clerks who staff the shops.{{cite|2|18}}
+
+Skyfowl settlements are built for fliers. Many buildings have large, open upper-story windows, and some leave the ground floor empty.{{cite|2|14}} In the Medium Skyfowl Settlement, the administrative buildings have no first or second floor, skyfowl sit on perches rather than chairs, and a skyfowl-only mall sells magical silk robes that let skyfowl stay aloft almost indefinitely.{{cite|2|18}}
+
+Under the pre-Cataclysm government, a town magistrate answered to a regional governor, the governor to the royal chancellor, and the chancellor to a ruler in a capital city on the Ninth Floor. The surviving settlements keep a similar structure without the old oversight.{{cite|2|18}}
+
+== Appearance ==
+The average male skyfowl stands about 5'6" (168 cm), slightly shorter than the average [[human]]. Skyfowl have no separate arms; small finger bones protrude from the center joint of each wing, and they mostly use their large talons as hands.{{cite|2|12}} A photo of [[Mordecai]]'s brother shows a golden, eagle-like creature with angel-like wings folded on his back.{{cite|1|3}} The elderly [[Miss Quill]] has gray-tinged feathers and handles objects with both talon and wing. [[Chickadee|Chickadees]], small bird-like creatures that [[Carl]] first mistakes for juvenile skyfowl, resemble dwarven skyfowl.{{cite|2|18}}
+
+{{Spoiler|book=7|spoiler=<p>Individual skyfowl vary in appearance. [[Justice Light]] is shorter and stockier than most, with gray-tinged black feathers and a twin tuft of feathers on his head that makes him look horned.{{cite|7|20}}</p>}}
+
+=== Gallery ===
+<gallery>
+Skyfowl by Outfold.jpg|Art by u/OutFold, Reddit
+Skyfowl Art by Mstang Thompson, Facebook.jpg|Art by Mstang Thompson, Facebook
+</gallery>
+
+== Subraces ==
+=== Centurion Skyfowl ===
+{{Spoiler|book=4|spoiler=<p>Centurion skyfowl, [[Mordecai]]'s birth subrace, have darker feathers, a larger wingspan, and larger talons than rock edge skyfowl.{{cite|4|1}}</p>}}
+
+=== Rock Edge Skyfowl ===
+{{Spoiler|book=4|spoiler=<p>Rock edge skyfowl are light brown and beige. On the [[Fifth Floor]], Mordecai's guide form is a rock edge skyfowl with clipped wings capable of only short flights.{{cite|4|1}}</p>}}
+
+=== Skyfowl of the White Cliffs ===
+{{Spoiler|book=4|spoiler=<p>[[Justice Light]] describes the skyfowl of the White Cliffs, his own people, as a strong people who do not take insults without retribution.{{cite|4|32}}</p>}}
+
+== Story ==
+=== Book 1 ===
+[[Mordecai]] tells [[Carl]] and [[Donut]] that he was born a skyfowl and became a [[Changeling]] on the third floor of his own crawl.{{cite|1|3}} He nearly chose the skyfowl class [[List of Classes|Storm Commander]], but [[Odette]] talked him out of it; his brother took it instead.{{cite|1|47}}
+
+=== Book 2 ===
+On the [[Third Floor]], Carl and Donut visit the [[Medium Skyfowl Settlement]]. During the quest [[Sex Workers Who Fell from the Heavens Quest|The Sex Workers Who Fell from the Heavens]], they kill [[Miss Quill]], who had secretly been running the settlement in place of the long-dead [[Magistrate Featherfall]].{{cite|2|22}} Her undead husband, [[Remex]], explains that she had been preparing a spell to kill everyone in the Over City except skyfowl, [[Chickadee|chickadees]], and their families. The failed spell triggers the quest [[Fools Who Broke the Glass Quest|The Fools Who Broke the Glass]] and leaves every skyfowl and chickadee NPC in the area ill, comatose, or dead.{{cite|2|24}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>At the end of the [[Tenth Floor]] of Mordecai's season, his party consists entirely of skyfowl-born crawlers: Mordecai, his brother [[Uzzi]], [[Hold Steady]], and [[Chaco]]. Uzzi dies when Chaco uses him to force an involuntary summoning of the goddess [[Dodola]].{{cite|6|Prologue}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>[[Justice Light]] lost a wing when he refused an order to kill a castle full of innocent ice elves. He obeyed the second order out of fear, and he no longer considers himself worthy of the title skyfowl.{{cite|7|Justice Light}} The sponsor of the goddess [[Theia]], a former crawler working for the [[Open Intellect Pacifist Action Network]], is a skyfowl{{cite|7|55}} named Rectrix.{{cite|7|57}}</p>}}
+
+== Dungeon Lore ==
+The [[201st Security Group Militia]], a group of banished [[Elf|city elves]], protects skyfowl from flightless creatures in the belief that skyfowl are angels. The militia believes that one tier of [[Scolopendra]]'s [[Nine-Tier Attack|nine-tier attack]] was a spell making "earthbound" creatures want to kill skyfowl, a belief drawn partly from stories about the goddess [[Apito]], who in one story called skyfowl "blessed." The skyfowl treat the elves as an amusement.{{cite|2|17}} [[Miss Quill]] controlled the militia by casting an illusion of a resplendent skyfowl from legend, posing as an angel.{{cite|2|24}}
+
+{{Spoiler|book=5|spoiler=<p>According to the description of a [[Skyfowl Upgrade Patch|skyfowl upgrade patch]], skyfowl legend tells of the hero Radiant Star, who ended the frozen time plaguing their world by shooting twelve flaming arrows into his grandfather.{{cite|5|36}}</p>}}
+
+== Trivia ==
+{{Spoiler|book=7|spoiler=<ul><li>"Rectrix," the name of Theia's skyfowl sponsor, is the ornithological term for one of a bird's tail flight feathers.</li></ul>}}
+
+== Speculation ==
+{{Spoiler|book=6|spoiler=<p>The [[Syndicate]] seeds worlds with six basic starter species.{{cite|1|4}} Odette's reference to "skyfowl seasons" and the all-skyfowl-born makeup of Mordecai's party suggest that skyfowl may be one of them.{{cite|6|Prologue}}</p>}}
+
+== References ==
+<references />
+
+[[Category:Races]]
+[[Category:Syndicate Races]]
+[[Category:Crawler Races]]
+[[Category:Mob Types]]
+[[Category:Dungeon Lore]]
+[[Category:Floor 3]]
+[[Category:Floor 5]]
+[[Category:Floor 9]]
+[[Category:Floor 10]]

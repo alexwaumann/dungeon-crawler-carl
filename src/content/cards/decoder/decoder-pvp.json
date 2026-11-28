@@ -1,0 +1,26 @@
+{
+  "id": "decoder-pvp",
+  "name": "PvP and Player Killers",
+  "type": "decoder",
+  "tagline": "Players fighting each other instead of the game's monsters.",
+  "aliases": [{ "text": "PvP" }, { "text": "player versus player" }, { "text": "PK" }, { "text": "player killer" }, { "text": "ganking" }],
+  "images": [],
+  "art": "A skull icon glowing above an otherwise ordinary-looking person. Other players give them a wide berth.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "pvp", "text": "PvP means player versus player; PvE is players versus the game's environment." },
+    { "id": "pk", "text": "A player killer (PK) hunts other players, often for their loot." },
+    { "id": "gank", "text": "Ganking is ambushing someone who can't fight back, usually by outnumbering them." },
+    { "id": "skulls", "text": "Here, killing a crawler leaves a skull by your name. Frank Q has three.", "since": { "book": 1, "chapter": 20 } },
+    {
+      "id": "safe-rooms",
+      "text": "Safe-room rules freeze attackers, so crawlers can't murder each other there.",
+      "since": { "book": 1, "chapter": 20 }
+    }
+  ],
+  "links": [
+    { "to": "frank-q", "relation": "see-also", "since": { "book": 1, "chapter": 20 } },
+    { "to": "maggie-my", "relation": "see-also", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Player_versus_player", "https://dungeon-crawler-carl.fandom.com/wiki/Player_Killer_Skull"]
+}

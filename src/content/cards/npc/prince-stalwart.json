@@ -1,0 +1,35 @@
+{
+  "id": "prince-stalwart",
+  "name": "Prince Stalwart",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 44 },
+  "tagline": "Skull Empire crown prince who owns the Maestro's show.",
+  "aliases": [{ "text": "Stalwart" }, { "text": "Captain Enormous", "since": { "book": 6, "chapter": 35 } }],
+  "images": [],
+  "art": "A massive orc crown prince with dark, bristly boar-like features and a yacht's worth of arrogance. He is the owner, not the host.",
+  "chips": [
+    { "kind": "species", "value": "Orc" },
+    { "kind": "role", "value": "Crown prince" },
+    { "kind": "allegiance", "value": "Skull Empire" },
+    { "kind": "role", "value": "King", "since": { "book": 7, "chapter": 37 } },
+    { "kind": "status", "value": "Dead", "since": { "book": 7, "chapter": 62 } }
+  ],
+  "facts": [
+    { "id": "owner", "text": "Owns Death Watch Extreme Dungeon Mayhem, which his younger brother hosts." },
+    { "id": "voice", "text": "Carl wonders if the unseen voice that ordered him back to his seat was Stalwart's." },
+    { "id": "look", "text": "Boar-like orc, like his brother but leaner.", "since": { "book": 2, "chapter": 19 } },
+    {
+      "id": "execution",
+      "text": "Fires on Carl and Donut's trailer from his yacht, but they had swapped trailers.",
+      "since": { "book": 2, "chapter": 19 }
+    },
+    { "id": "yacht", "text": "The Valtay blow up his yacht in revenge. He isn't aboard.", "since": { "book": 2, "chapter": 19 } },
+    { "id": "planned", "text": "Carl concludes the execution speech was written before the shot.", "since": { "book": 2, "chapter": 20 } }
+  ],
+  "links": [
+    { "to": "skull-empire", "relation": "member-of" },
+    { "to": "carl", "relation": "enemy", "since": { "book": 2, "chapter": 19 } },
+    { "to": "valtay", "relation": "enemy", "since": { "book": 2, "chapter": 19 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Stalwart"]
+}

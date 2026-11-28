@@ -1,0 +1,42 @@
+{{Spells
+|image1=Clockwork triplicate @artistalleymogul.jpg
+|caption-image1=Art by @artistalleymogul, Instagram
+|cost=26 mp|target=Caster's Pet or Minion
+|duration=
+* Level 1-4: 1 min/Lvl
+* Level 5+: 2 min/lvl 
+|effect=* Creates 2 physical copies of target
+}}{{Quote | quote = “It’s called Clockwork Triplicate. Isn’t it great? I can only cast it on pets and minions, though. So no clockwork Carl.” <small>-- [[Donut]]<ref>{{ref|2|5}} (p. 50). Dandy House. Kindle Edition.</ref></small>}}
+'''Clockwork Triplicate''' is a utility spell that creates two clockwork copies of a [[crawler]]'s [[Pets & Dungeon Familiars|pet]] or minion.{{cite|2|5}} 
+
+==Description==
+When ''Clockwork Triplicate'' is cast, the target appears to split into three.  The two duplicates look and behave like the target, but act independently. The [[System AI]] does not identify which copy is real.{{cite|2|5}} 
+
+When the spell ends, the replicas break into gears and servos and electric parts, that disintegrate into a little pile of ash with a puff of smoke a moment later.{{cite|2|5}} If something else cancels the spell prematurely, the replicas explode in a shower of parts that can cause minor damage.
+
+'''Level 5 Upgrade''': Duration increases to 2 minutes per spell level.
+===Gallery===
+<gallery>
+Clockwork triplicate @artistalleymogul.jpg|thumb|Art by @artistalleymogul, Instagram
+Clockwork triplicate by ryanallen3232.webp|Art by @ryanallen3232, Instagram
+</gallery> 
+==Story==
+===Book 2===
+[[Donut]] receives ''Clockwork Triplicate'' from the [[Dungeon Book of the Floor Club]] after arriving on the [[Third Floor]], and immediately casts the spell on [[Mongo]].{{cite|2|5}} She practices with the spell, getting it up to level 3 midway through the floor. {{cite|2|12}}
+
+===Book 3===
+Carl and Donut use the [[Mysterious Letter]] to trick the caster into thinking they are jumping onto the roof of the administrative building in the [[Medium Skyfowl Settlement]], but instead send the clockwork triplicates with [[Hobgoblin Smoke Curtain]]s and blow the building up. {{cite|2|21}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+*Donut trains this spell when fighting [[Cornets]] on the [[Iron Tangle]]. {{cite|3|6}} The team uses clockworks for testing and retrieving stuff off the electrified third rail such as [[Gore-Gore]]'s body. {{cite|3|12}}
+*While the team waits for the [[Nightmare Express]], Donut practices casking her [[Hole Spell]], then [[Clockwork Triplicate]] and the triplicates will appear on the other side of the hole. {{cite|3|14}}
+*Donut casts her [[Second Chance Spell]] during the [[Vermillion Line Rescue]] on [[Hekla]]'s corpse, followed by [[Clockwork Triplicate]] to create three Hekla minions. {{cite|3|24}}
+</p>}}
+
+==References==
+<references />
+
+[[Category:Spells]]
+[[Category:Donut]]
+[[Category:Floor 3]]

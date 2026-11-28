@@ -1,0 +1,40 @@
+{{Race Infobox
+| image1 =Street Urchin by Erik Wilson.jpg
+| caption-image1 = Official art by Erik Wilson, Book 2
+| type = 
+| class = 
+| floors =
+| height =
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| crawlers =
+| syndicate =
+| npcs =
+}}{{Quote | quote = Holy shit. These little assholes were here because of me. They were attacking Mongo and Donut not because they were aggressive mobs, but because of the defenses I’d erected around the cat. {{cite|2|12}}}}
+
+'''{{PAGENAME}}''' are the janitor [[mobs]] of the [[Third Floor]]. They appear to consume trash. {{cite|2|12}}
+== AI Description ==
+<blockquote><p>
+'''Street Urchin – Level 8'''</p><p>
+These pokey little puppies only come out at night. Long, long ago, some of the richest citizens of the Over City kept these things as pets. Their name—Street Urchin—was a source of great amusement of the privileged. They would often joke about keeping a street urchin chained up in their homes, only letting the nocturnal creatures out to feed. The small, mindless creatures could clean an entire living space in a matter of minutes. When the cataclysm came, the Street Urchins were transformed into what you see today. Larger, deadlier, and a lot spikier. And after they cleaned the corpses of their former owners, they moved into the ruins and resumed their duties as the janitor mobs of the Over City.</p><p>
+The ruin’s version of a Roomba, these things only have one purpose: to remove dead bodies and any other refuse left behind by inconsiderate crawlers. They won’t bother you if you don’t bother them. But you best not get in their way.</p><p>
+They can be very tenacious when it comes to taking out the trash. {{cite|2|12}}
+</p></blockquote>
+
+==Appearance==
+Street Urchins look like knee high tumbleweeds, covered in black spikes about 15 inches long. {{cite|2|12}}
+
+==Story==
+===Book 2===
+Street Urchins are the Janitor Mob of the [[Third Floor]]. They attack [[Donut]] when she is under [[Tsarina Signet]]'s [[Water Lily Spell]] because [[Carl]] covered her in debris to protect her. [[Mongo]] fights the normally pacifist mob, resulting in grave injuries to himself and collateral damage injuries to Donut. Once Carl clears the debris the Street Urchins wander away. Carl makes a potion of [[Heal Pet Potion]] and uses it on Mongo. {{cite|2|12}}
+
+==References==
+<references />
+
+[[Category:Janitor Mobs]]
+[[Category:Mob Types]]
+[[Category:Floor 3]]

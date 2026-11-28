@@ -1,0 +1,237 @@
+{{Character info
+|name=
+|image1=Imani Official B07.png
+|caption-image1=Official Book 7 art by Luciano Fleitas
+|aliases=
+|origin=Earth: Wenatchee, WA
+|occupation=Nurse
+|first_appearance=Book 1, Chapter 22
+|crawler_id=Imani C
+|crawler_#=12,329,440
+|species=[[Human]] {{!}} [[Obsidian Butterfly]]
+|class=[[Fire Spiritualist Class]]
+|age=approx. 20
+|height=5'2"
+|weight=90 lbs.
+|hair=
+|eyes=
+|level=24 (Book 3, Ch 8)
+|highest_stat=
+|skills=
+|spells=
+*Smart Juice{{cite|5|55}}
+*Dread{{cite|5|60}}
+*Total Ear Protection{{cite|7|23}}
+*Confuzzled{{cite|8|76}}
+*[[Tripper]] (via tattoo){{cite|7|47}}
+|weapon=Longsword{{cite|1|22}}
+|gear_head=
+|gear_torso=Medical scrubs, enchanted cloak (initially){{cite|1|22}}
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Guildmaster{{cite|5|21}}<br>General, [[Princess Posse]]{{cite|7|5}}
+|party=[[Meadow Lark]]
+|guild=[[Safehome Yolanda]]
+|organizations=[[Princess Posse]]{{cite|7|5}}<br>The Good Guys Alliance{{cite|7|1}}
+|patrons=[[Apothecary]]
+|gods=
+|allies=
+*[[Elle McGibbons]]
+*[[Chris Andrews]]
+*[[Carl]]
+*[[Donut]]
+|enemies=
+*[[Quan Ch]]{{cite|6|52}}
+*[[Viceroys|The Madness]]{{cite|7|65}}
+|status=Alive
+|injuries=
+|conditions=16 [[Player Killer Skull|Player-Killer Skulls]] (12{{cite|1|22}} + 4{{cite|6|52}})
+}}
+{{Quote|Shut up. Everybody shut up. Listen for the monster.|Imani{{cite|1|26}}}}
+'''Imani''' is a [[Crawler]] from Earth who worked as a night-shift caregiver at [[Meadow Lark Elder Care Facility]] before the [[Transformation]].{{cite|1|22}} She is a member of the [[Meadow Lark]] party{{cite|1|26}} and an ally of [[Carl]] and [[Donut]].
+
+==Description==
+Imani is quiet and reserved,{{cite|1|22}} and [[Carl]] refers to her as "the stoic nurse."{{cite|1|32}} On the [[First Floor]], she killed twelve of the facility's residents with her longsword rather than let them burn to death, which earned her twelve [[Player Killer Skull]]s.{{cite|1|22}}
+
+{{Spoiler|book=3|spoiler=<p>Following her third-floor selection, Imani is primarily a support caster who keeps her group healed, and she continues to look after Meadow Lark's surviving residents.{{cite|3|8}} She is cautious and methodical,{{cite|3|12}} generally favoring gathering information before acting.{{cite|3|9}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Although reluctant to take the role,{{cite|5|11}} Imani becomes [[Guilds#Guild Leaders / Guildmaster|guildmaster]] of [[Safehome Yolanda]], a guild that includes Carl and [[Donut]]'s party.{{cite|5|21}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Imani is deeply religious.{{cite|6|11}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Imani is in love with [[Chris Andrews]], something Carl had never suspected.{{cite|7|Several Days Earlier}}</p>}}
+
+==Appearance==
+As a human, Imani is around 20 years old and slightly built, weighing roughly 90 pounds. When first encountered, she wears medical scrubs and an enchanted cloak and carries a longsword.{{cite|1|22}}
+
+{{Spoiler|book=3|spoiler=<p>As an [[Obsidian Butterfly]], Imani is gaunt and skull-faced, about half her former weight, with a white skull painted on her face resembling those of the [[Danger Dingo|Danger Dingos]].{{cite|3|8}}</p>
+<p>She has four translucent butterfly wings with a span of about twelve feet, colored like a monarch butterfly's in a more saturated orange, yellow, red, white, and black. The wings pass through physical objects, and anyone they touch glows faintly for a moment afterward.{{cite|3|8}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>By the [[Sixth Floor]], her wings appear more solid and wisps of fire radiate from her. Her face is gaunter still, almost mummified, and the white skull paint glows.{{cite|5|21}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], she gets a small barbed-wire tattoo around her ankle.{{cite|7|47}}</p>}}
+
+===Gallery===
+[[Fan Art for Imani]]
+<gallery>
+Imani by Art by autumnalfrost.jpg|Art by @autumnalfrost, Tumblr
+Imani by OutFold OC.jpg|Art by u/OutFold, Reddit
+Imani Cat.webp|Art by u/mastahpotato, Reddit
+Imani by LolaVale.jpg|Art by u/Victorius_Sun, Reddit
+Imani by Andrew Mar.webp|Art by @andrewmar.bsky.social, Bluesky
+Imani and Chris Art by @becca.bird artwork, Instagram.png|Art by @becca.bird_artwork, Instagram
+</gallery>
+
+==History==
+Before the [[Transformation]], Imani worked the night shift at [[Meadow Lark Elder Care Facility]] in Wenatchee, Washington.{{cite|1|22}}
+
+{{Spoiler|book=5|spoiler=<p>Her coworker [[Yolanda Martinez]], a CNA,{{cite|1|22}} was one of her best friends.{{cite|5|21}} Imani comes from a large family.{{cite|5|52}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Imani grew up in Detroit, Michigan,{{cite|6|38}} where her family home is located.{{cite|6|52}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Imani left her family in Detroit, and her older siblings blame her for leaving. After earning her nursing certificate, she found work in a small town she saw as removed from drugs and violence.{{cite|7|Several Days Earlier}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Imani had two full siblings; she was the youngest and the only girl.{{cite|8|25}}</p>}}
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] met Imani at the [[Meadow Lark]] encampment outside a borough boss's maze, where she, [[Yolanda Martinez]], and the brothers [[Brandon Andrews]] and [[Chris Andrews]] were the facility's last surviving non-resident crawlers. At level 10, Imani was the highest-level crawler Carl and Donut had yet met.{{cite|1|22}} She helped build the group's fortress and fought in the battle against the [[Ball of Swine]],{{cite|1|26}} which brought her to level 11.{{cite|1|27}}
+
+On the [[Second Floor]], Imani used a scroll of [[Yog's Special Chain]] to link wheelchair-built carts into a train, which she and Chris pulled to move 39 residents toward the stairwell.{{cite|1|37}} After a [[Rage Elemental]] killed Yolanda, Imani and Chris got the surviving residents into the Big Shot Chicken safe room.{{cite|1|38}} Her chain served as a bola during Carl and Donut's attack on the elemental.{{cite|1|40}} Afterward, she, Brandon, and Chris moved the 36 surviving residents down the stairwell.{{cite|1|41}}
+
+===Book 2===
+Meadow Lark arrived on the [[Third Floor]] far from Carl and Donut. Brandon later reported that Imani had chosen not to remain human.{{cite|2|8}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>Brandon died holding off a horde of [[Gremlins|Shade Gremlin]]s so that the rest of the group could reach the stairwell.{{cite|3|3}} Imani, now level 24, met Carl and Donut at the [[Desperado Club]] with [[Elle McGibbons]] and explained that Chris had split from the group after choosing the [[Igneous]] race.{{cite|3|8}}</p>
+<p>On the [[Fourth Floor]], Meadow Lark investigated the subway stations, and Imani warned Carl against stopping any more trains.{{cite|3|12}} She and [[Li Jun]] fortified station 36 as a stronghold.{{cite|3|27}} She took command of its defense during the [[Stairwell Fight on the Fourth Floor]]{{cite|3|31}} and held the station until Carl returned to the stairwell.{{cite|3|34}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Meadow Lark was sealed in a separate bubble from Carl's party.{{cite|4|1}} After it emerged that Chris was being controlled by the [[Infiltrator]] [[Maggie My]], Imani proposed paralyzing him and having [[Mordecai]] brew a potion to kill the parasite.{{cite|4|14}} Carl removed Maggie at the end of the floor.{{cite|4|34}}</p>
+<p>Imani also helped run Carl's operation to free crawlers trapped in sealed bubbles, which freed just over 500 crawlers.{{cite|4|32}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Imani coordinated the alliance's information-gathering network.{{cite|5|9}} She reluctantly became guildmaster{{cite|5|11}} of [[Safehome Yolanda]], named after Yolanda, with Meadow Lark as its controlling party.{{cite|5|21}} Like Carl and Donut, she was sponsored by the [[Apothecary]].{{cite|5|16}} She objected to Carl's plan to leave the floor early and was one of those who alerted Donut to it.{{cite|5|52}}</p>
+<p>At the [[Butcher's Masquerade Ball]], Imani and Elle served as designated peacekeepers.{{cite|5|67}} When Carl resolved to sacrifice himself to break the event's anti-violence seal, Imani volunteered to do it in his place.{{cite|5|73}} During the battle, she healed the crawlers around her and cleared their debuffs.{{cite|5|76}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>The [[Eighth Floor]] split every party into squads of no more than five.{{cite|6|1}} Imani took charge of [[Katia Grim]]'s care after a drug binge{{cite|6|28}} and, working with Mordecai, treated her addictions.{{cite|6|30}}</p>
+<p>In the key phase, Imani's squad of former Meadow Lark residents was sent to Detroit.{{cite|6|38}} All of them died when a squadmate froze the group to stop a possession and Imani's totem, a disease-dealing Amhuluk, released a poison cloud. The system gave Imani four more player-killer skulls.{{cite|6|52}}</p>
+<p>Imani then traveled alone to Cuba{{cite|6|52}} and guarded a church saferoom by one of the floor's exits.{{cite|6|54}} When Carl and Donut reached the church, the rest of the alliance came through to join them, and Imani refused the key Carl offered her, insisting it was all or nothing.{{cite|6|63}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Imani was named a general in the [[Princess Posse]]'s [[Faction Wars (game)|Faction Wars]] army{{cite|7|5}} and later ran the castle's field hospital.{{cite|7|30}} With Elle, she led a strike group against the [[Blood Sultanate]],{{cite|7|46}} using the [[Tripper]] spell from her new tattoo to set off the castle's traps.{{cite|7|47}} During the raid on the [[Viceroys|Madness]] castle, she revived Carl after a psionic attack.{{cite|7|65}} She also delivered [[Kiwi]]'s twin daughters.{{cite|7|82}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Imani and Elle raced together in a Mowag Piranha V, an amphibious troop carrier.{{cite|8|15}} Imani opposed Carl's plan for the [[Eleventh Floor]] and threatened to take a deal,{{cite|8|69}} but when Carl urged her to do so, she refused and led the effort to strip upgrades from departing crawlers' vehicles.{{cite|8|78}}</p>
+<p>At the Desperado Club casino, Chris told Imani he loved her before dropping through a portal into the "[[Nothing]]."{{cite|8|85}} She then held the croupier's wheel in place to open the portal for the others.{{cite|8|87}} On the Eleventh Floor, she coordinated check-ins during the boss battle.{{cite|8|96}}</p>}}
+
+==Progression==
+===First Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" style="width:100%"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Level
+|10{{cite|1|22}}
+|11{{cite|1|27}}
+|-
+|Identifying Tags
+|Bronze Star x 1 <br/>Player-Killer Skulls x 12{{cite|1|22}}
+|
+|-
+|Equipped Gear
+|Longsword <br/>Enchanted cloak{{cite|1|22}}
+|Longsword <br/>Enchanted cloak <br/>Unspecified Strength-boosting gear{{cite|1|26}}
+|}
+
+===Second Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" style="width:100%"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Level
+|11{{cite|1|37}}
+|
+|-
+|Identifying Tags
+|Bronze Star x 1 <br/>Silver Star x 1{{cite|1|31}} <br/>Player-Killer Skulls x 12
+|Bronze Star x 1 <br/>Silver Star x 1 <br/>Player-Killer Skulls x 12{{cite|1|37}}
+|-
+|Equipped Gear
+|Longsword <br/>Enchanted cloak <br/>Unspecified Strength-boosting gear{{cite|1|26}}
+|Longsword <br/>Enchanted cloak <br/>Unspecified Strength-boosting gear <br/>Pig Harness{{cite|1|37}}
+|}
+
+===Third Floor===
+During third-floor selection, Imani chose not to remain human.{{cite|2|8}}
+
+{{Spoiler|book=3|spoiler=<p>She chose the [[Obsidian Butterfly]] race and [[Fire Spiritualist Class]], primarily a support build.{{cite|3|8}} Her wings impart buffs to those they embrace:{{cite|3|9}}</p>
+<ul>
+<li>[[Juiced Buff]]: 10% temporary strength</li>
+<li>[[Shrouded Buff]]: 10% temporary damage reduction</li>
+<li>[[Trolled Buff]]: 25% temporary accelerated healing</li>
+</ul>}}
+
+===Fourth Floor===
+{{Spoiler|book=3|spoiler=<ul>
+<li>Level 24{{cite|3|8}}</li>
+<li>Wing buff: each brush of her wings grants a ten-minute constitution buff that does not stack, though the timer resets with each touch{{cite|3|31}}</li>
+<li>An unnamed spell that negates acid damage{{cite|3|31}}</li>
+<li>Several more [[Yog's Special Chain|chain-making scrolls]]{{cite|3|31}}</li>
+<li>Cannot yet fly; on the sixth floor she must choose between a path that allows flight and one that keeps her wings as they are{{cite|3|8}}</li>
+</ul>}}
+
+===Sixth Floor===
+{{Spoiler|book=5|spoiler=<p>She is now able to fly.{{cite|5|21}}</p>
+<ul>
+<li>Counterspell: breaks charm effects such as glamors{{cite|5|21}}</li>
+<li>Smart Juice: an aura that adds a level to a spell but also adds an extra cooldown, so she rarely uses it in combat{{cite|5|55}}</li>
+<li>Dread{{cite|5|60}}</li>
+</ul>}}
+
+===Eighth Floor===
+{{Spoiler|book=6|spoiler=<ul>
+<li>Card deck: traded her alien card for a unique mothman and a reverse tooth fairy card{{cite|6|30}}; carried 15 cards in the Havana boss battle{{cite|6|67}}</li>
+<li>Can cure diseases, including the sluggalo infection{{cite|6|61}}</li>
+<li>Player-killer skulls: 16, after gaining four for her squad's deaths{{cite|6|52}}</li>
+</ul>}}
+
+===Ninth Floor===
+{{Spoiler|book=7|spoiler=<ul>
+<li>Total Ear Protection: places a soundproof bubble around the target's head{{cite|7|23}}</li>
+<li>[[Tripper]]: borrowed from [[Carl]] via an ankle tattoo; the spell fades over about four days, though the tattoo can be re-energized{{cite|7|47}}</li>
+<li>Auras: some of her wing auras are persistent and cannot be switched off, while her specialized healing and protection auras, called Blessings, can be toggled at will and drain mana while active{{cite|7|50}}</li>
+</ul>}}
+
+===Tenth Floor===
+{{Spoiler|book=8|spoiler=<ul>
+<li>Vehicle: Mowag Piranha V, shared with [[Elle McGibbons|Elle]]{{cite|8|15}}</li>
+<li>Jacobus the Reverse Tooth Fairy (level 90): her eighth-floor card, permanently summoned to her side when the goddess Eris triggered Carl's [[Scavenger's Daughter Upgrade Patch|Scavenger's Daughter]] patch{{cite|8|36}}</li>
+<li>Anti-magic shield{{cite|8|37}}</li>
+<li>Confuzzled{{cite|8|76}}</li>
+<li>A wide-area stun{{cite|8|83}}</li>
+</ul>}}
+
+==Trivia==
+*Author Matt Dinniman and narrator Jeff Hays have [https://www.youtube.com/watch?v=GiGJ-ySE1DY rated] Hays's voice for Imani as "B tier."
+*Imani keeps the contents of her loot boxes to herself.{{cite|1|31}}
+
+{{Spoiler|book=6|spoiler=<p>One of Carl's sluggalos greets Imani as "313," the telephone area code for Detroit.{{cite|6|65}}</p>
+<p>One of the squadmates killed by Imani's Amhuluk is named Randall, a former Meadow Lark resident,{{cite|6|52}} although a resident named Randall was killed by the Rage Elemental on the second floor.{{cite|1|38}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Imani and Carl both left their Christmas presents from the eighth floor unopened.{{cite|7|65}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Crawlers]]
+[[Category:Floor 1]]

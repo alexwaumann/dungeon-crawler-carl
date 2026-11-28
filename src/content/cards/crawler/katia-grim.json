@@ -1,0 +1,37 @@
+{
+  "id": "katia-grim",
+  "name": "Katia Grim",
+  "type": "crawler",
+  "firstSeen": { "book": 2, "chapter": 21 },
+  "tagline": "Timid art teacher from Hekla's party, struggling with a shape-shifting body.",
+  "aliases": [{ "text": "Katia" }, { "text": "Katya" }, { "text": "Catia" }, { "text": "Doppelganger" }],
+  "images": [{ "src": "katia-grim-1.webp" }],
+  "art": "A timid, soft-spoken young woman with black hair and light, wide-set eyes, hunched as if trying not to be noticed. Her body looks not quite settled, as though it could become someone else.",
+  "chips": [
+    { "kind": "species", "value": "Doppelganger" },
+    { "kind": "class", "value": "Monster Truck Driver" },
+    { "kind": "level", "value": 9 },
+    { "kind": "level", "value": 21, "since": { "book": 2 } },
+    { "kind": "floor", "value": 3 },
+    { "kind": "floor", "value": 4, "since": { "book": 2 } }
+  ],
+  "facts": [
+    { "id": "sculpting", "text": "Has to sculpt her own face and body, painfully; reverts while asleep." },
+    { "id": "mass", "text": "Can become any shape of the same mass, but gains none of its powers." },
+    { "id": "coaching", "text": "Mordecai coaches her toward a more convincing human face." },
+    { "id": "joins", "text": "Joins Carl and Donut at Hekla's request, to level up safely." },
+    { "id": "stays", "text": "Cut off from safe rooms, she stays to help the townsfolk. So do they.", "since": { "book": 2, "chapter": 24 } },
+    { "id": "detonator", "text": "Sets off Carl's dynamite at the depot as they flee the floor.", "since": { "book": 2, "chapter": 25 } }
+  ],
+  "links": [
+    { "to": "carl", "relation": "party" },
+    { "to": "donut", "relation": "party" },
+    { "to": "royal-court", "relation": "member-of" },
+    { "to": "hekla", "relation": "ally" }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Katia_Grim",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Doppelg%C3%A4nger",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  ]
+}

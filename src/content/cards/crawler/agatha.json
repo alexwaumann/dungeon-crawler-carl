@@ -1,0 +1,32 @@
+{
+  "id": "agatha",
+  "name": "Agatha",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 22 },
+  "tagline": "Cackling homeless woman pushing a shopping cart through the dungeon.",
+  "aliases": [{ "text": "Aggie" }, { "text": "the cart lady" }],
+  "images": [{ "src": "agatha-1.webp" }],
+  "art": "An old woman pushing a squeaky shopping cart loaded with junk through a stone tunnel, cackling to herself. She carries a can of metallic silver spray paint and has just tagged the wall with a smiley face.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "level", "value": 2 },
+    { "kind": "level", "value": 4, "since": { "book": 1, "chapter": 27 } },
+    { "kind": "floor", "value": 1 },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 27 } },
+    { "kind": "floor", "value": 3, "since": { "book": 1, "chapter": 47 } }
+  ],
+  "facts": [
+    { "id": "smileys", "text": "Tags walls with silver spray-paint smiley faces and mutters to herself." },
+    { "id": "barrel-fire", "text": "Brandon blames her barrel fire for driving Meadow Lark into the street." },
+    { "id": "crawler-number", "text": "Crawler number 7,450. Everyone around her is numbered in the millions." },
+    { "id": "cart", "text": "Screams \"Thief!\" when Carl stows her cart in his inventory for a boss fight.", "since": { "book": 1, "chapter": 26 } },
+    { "id": "edited-out", "text": "Somehow edited out of the recap footage of that boss fight.", "since": { "book": 1, "chapter": 31 } },
+    { "id": "cart-contents", "text": "Her cart turns out to hold illegal Valtay tech.", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "see-also" }, { "to": "valtay", "relation": "see-also", "since": { "book": 1, "chapter": 47 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Agatha",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  ]
+}

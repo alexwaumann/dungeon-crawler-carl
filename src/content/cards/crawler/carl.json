@@ -1,0 +1,62 @@
+{
+  "id": "carl",
+  "name": "Carl",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "Coast Guard vet from Seattle who chased a cat into the apocalypse.",
+  "aliases": [
+    { "text": "Karl" },
+    { "text": "Crawler Carl" },
+    { "text": "Royal Bodyguard", "since": { "book": 1, "chapter": 7 } },
+    { "text": "Primal", "since": { "book": 2, "chapter": 2 } },
+    { "text": "Compensated Anarchist", "since": { "book": 2, "chapter": 2 } }
+  ],
+  "images": [{ "src": "carl-1.webp" }],
+  "art": "A tall, broad-shouldered man in his late twenties with short, practical brown hair, standing in a freezing night street in boxer shorts, an old leather jacket and a pair of borrowed pink foam clogs. He looks exhausted and stubborn rather than heroic, with a long-haired show cat clinging to his arms.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "species", "value": "Primal", "since": { "book": 2, "chapter": 2 } },
+    { "kind": "role", "value": "Royal Bodyguard", "since": { "book": 1, "chapter": 7 } },
+    { "kind": "class", "value": "Compensated Anarchist", "since": { "book": 2, "chapter": 2 } },
+    { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 2 } },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 28 } },
+    { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 1 } },
+    { "kind": "floor", "value": 4, "since": { "book": 2 } },
+    { "kind": "floor", "value": 5, "since": { "book": 4, "chapter": 1 } }
+  ],
+  "facts": [
+    { "id": "outfit", "text": "Ran outside after Donut in boxers, a leather jacket and Bea's pink Crocs." },
+    { "id": "coast-guard", "text": "Coast Guard veteran turned marine technician, fixing electrical systems on boats." },
+    { "id": "toe-ring", "text": "His loot box gives him a toe ring instead of shoes. He fights barefoot.", "since": { "book": 1, "chapter": 6 } },
+    { "id": "explosives", "text": "Fights with his fists and, increasingly, with homemade explosives.", "since": { "book": 1, "chapter": 17 } },
+    { "id": "viral-clip", "text": "Calls the Maestro \"pork boy\" on live TV. The clip goes viral.", "since": { "book": 1, "chapter": 44 } },
+    {
+      "id": "third-floor-pick",
+      "text": "His Third Floor class makes him a trap-setting, bomb-making social-media menace.",
+      "since": { "book": 2, "chapter": 2 }
+    }
+  ],
+  "links": [
+    { "to": "donut", "relation": "party", "since": { "book": 1, "chapter": 7 } },
+    { "to": "royal-court", "relation": "member-of", "since": { "book": 1, "chapter": 7 } },
+    { "to": "maestro", "relation": "enemy", "since": { "book": 1, "chapter": 42 } },
+    { "to": "trollskin-shirt", "relation": "owns", "since": { "book": 1, "chapter": 6 } },
+    { "to": "toe-ring", "relation": "owns", "since": { "book": 1, "chapter": 6 } },
+    { "to": "goblin-pass-tattoo", "relation": "owns", "since": { "book": 1, "chapter": 6 } },
+    { "to": "goblin-dynamite", "relation": "owns", "since": { "book": 1, "chapter": 10 } },
+    { "to": "goblin-copper-chopper", "relation": "owns", "since": { "book": 1, "chapter": 16 } },
+    { "to": "jug-o-boom", "relation": "owns", "since": { "book": 1, "chapter": 32 } },
+    { "to": "bigboi-boxers", "relation": "owns", "since": { "book": 1, "chapter": 35 } },
+    { "to": "fireball-or-custard", "relation": "owns", "since": { "book": 1, "chapter": 39 } },
+    { "to": "bomb-chicken", "relation": "owns", "since": { "book": 1, "chapter": 40 } },
+    { "to": "compensated-anarchist", "relation": "see-also", "since": { "book": 2, "chapter": 2 } },
+    { "to": "xistera", "relation": "owns", "since": { "book": 2, "chapter": 17 } },
+    { "to": "doomsday-scenario", "relation": "owns", "since": { "book": 2, "chapter": 25 } },
+    { "to": "anarchists-cookbook", "relation": "owns", "since": { "book": 3, "chapter": 8 } }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Carl",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  ]
+}

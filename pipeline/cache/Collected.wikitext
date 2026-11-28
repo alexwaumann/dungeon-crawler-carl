@@ -1,0 +1,4 @@
+{{Glossary Entry
+|Title = Collected
+|Definition = The '''Collected''' are all citizens and sustainable fauna that are "mined" during a planetwide collection (i.e. a [[Transformation]]).  In most cases, but especially on Earth, this is the largest percentage of the planet's population.{{cite|4|epilogue}}
+:<small>See Also: [[Crawler]] • [[Natives]]</small>}}

@@ -1,0 +1,19 @@
+{{Quote | quote = "We had an issue last season with crawlers starving to death. Watching thousands of lethargic, unmoving players as they waited the timer to run out… Yeah. It was no good." <small>-- [[Mordecai]]<ref>{{ref|1|5}} (pp. 48-49). Dandy House. Kindle Edition.</ref>}} 
+{{Item|type=Consumable, Food|source=[[Adventurer Box]]|image=Crawler biscuits ration.webp|imagecaption=Art by u/DrSpiderman, Reddit}}'''Crawler Biscuits''' are food items that may be received in Bronze and Silver [[Adventurer Box]]es.{{cite|1|5}}
+
+==Story==
+Shortly after entering the [[First Floor]], [[Carl]] receives (100) Crawler Biscuits in the Silver Adventurer Box awarded for the [[Early Adopter Achievement]].{{cite|1|2}}{{cite|1|5}}  He receives more biscuits over the course of the First and [[Second Floor]]s. 
+
+==Speculation==
+*Although never described in the text, Crawler Biscuits may have similar features to [[Pet Biscuit]]s.  Also similar to pet biscuits, they may feed a crawler for one day (or perhaps one meal?). 
+*[[Borant Corporation]] most likely introduced Crawler Biscuits after thousands of [[crawler]]s starved to death in their previous [[Dungeon]].{{cite|1|5}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Food]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]

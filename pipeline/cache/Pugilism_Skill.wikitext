@@ -1,0 +1,38 @@
+{{Spells
+|title1= {{PAGENAME}}
+|effect=
+Combat Skill from fighting without weapons
+|users=
+[[Carl]]
+| image1=Bare Knuckles by Content Office.jpg
+|caption-image1=Art by u/Content_Office_2479, Reddit
+|associated equipment= Bare fists
+}}{{Quote | quote = '''The art of beating the shit out of your opponents with closed fists.''' {{cite|1|5}} }}
+
+'''Pugilism''', sometimes referred to as the '''Bare Knuckle Skill''', is a combat [[skill]] earned and trained by fighting with closed fists in the [[Dungeon]].
+
+== AI Description ==
+<blockquote><p>'''The art of beating the shit out of your opponents with closed fists.'''</p>
+<p>'''Each level of this skill increases your bare-knuckle damage by 25%.'''<ref>{{ref|1|5}} (p. 51). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+[[Carl]] receives a level up notification (Pugilism Level 4) after fighting the [[Goblins]] on the [[First Floor]].  This is the first skill Carl levels up in the [[Dungeon]].<ref>{{ref|1|5}}</ref>  After just over three days of training and gaining the [[Powerful Strike Skill]] from the [[Enchanted Toe Ring of the Splatter Skunk]], his "bare knuckle" attacks deal as much damage as any attack with an unenchanted weapon.{{cite|1|25}}
+
+At the beginning of the [[Second Floor]], Carl opens his [[Boss Box]] from the fight with the [[Ball of Swine]] and gets a [[Cheat Code Potion]]. This potion bumps his Pugilism Skill from a 7 to a 10. {{cite|1|30}}
+
+===Book 2===
+Carl is offered the [[Prizefighter Class]] which gives a +3 to the Pugilism Skill. {{cite|2|2}}
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+When Carl goes to use the [[Training Room]] for the first time, [[Mordecai]] suggests training his [[Smush Skill]]. However before Carl can do his training, he reads the goodbye message from [[Brandon Andrews]]. He switches to his Bare Knuckles Skill to train instead. {{cite|3|3}} Carl decides to train his Bare Knuckles skill two days in a row to see if it would level up and it does. {{cite|3|10}}
+</p>}}
+
+===Book 7===
+{{Spoiler | book = 7 | spoiler =<p>
+[[Carl]] receives a [[Have You Goddamned Figured Out How To Use This In Conjunction With the Fucking Voodoo Book Yet? Jesus Christ I Can Only Help You So Much box]] from the [[Hey Larry, can I borrow your chainsaw? Achievement]] and receives a [[Skill Potion]] that brings his [[Pugilism Skill]] up to 15 {{cite|7|57}}
+</p>}}
+
+== References ==
+<references />
+[[Category:Skills]]

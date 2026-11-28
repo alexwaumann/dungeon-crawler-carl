@@ -1,0 +1,423 @@
+{{Dungeon Floor
+|title1=Book 3 Pop Culture References
+|image1=
+|preceded_by= [[Book 2 Pop Culture References]]
+|followed_by= [[Book 4 Pop Culture References]]
+}}{{SpoilH | 3}}
+
+The following is a list of pop culture references in [[Dungeon Anarchist's Cookbook (Book)]].
+==Book 3==
+{| class="fandom-table"
+|+
+!Mentioned In
+!Reference
+!Type
+!Chapter Citation
+!Who Makes the Reference
+|-
+|[[Alarm Module]] - [https://en.wikipedia.org/wiki/Fergalicious Fergalicious]
+|[https://en.wikipedia.org/wiki/Fergie_(singer) Fergie]
+|Music
+|1 {{cite|3|1}}
+|Trap
+|-
+|[[Alarm Module]] - [https://en.wikipedia.org/wiki/Fergalicious Fergalicious]
+|[https://en.wikipedia.org/wiki/Will.i.am will.i.am]
+|Music
+|1 {{cite|3|1}}
+|Trap
+|-
+|[[Cuck Aquaman Achievement]]
+|[https://en.wikipedia.org/wiki/Aquaman Aquaman]
+|Cartoon/Comic/Movie/TV
+|2 {{cite|3|2}}
+|AI
+|-
+|[[Katia Grim]] learning she can use metal in her form
+|[https://en.wikipedia.org/wiki/Terminator_(franchise) Terminator]
+|Movie
+|2 {{cite|3|2}}
+|Donut
+|-
+|[[Dungeon Crawler World: Earth]] episode
+|[https://en.wikipedia.org/wiki/The_Polar_Express_(film) The Polar Express]
+|Movie
+|3 {{cite|3|3}}
+|Carl
+|-
+|[[Dungeon Crawler World: Earth]] episode
+|[https://en.wikipedia.org/wiki/John_Travolta John Travolta]
+|Actor
+|3 {{cite|3|3}}
+|Carl
+|-
+|[[Dungeon Crawler World: Earth]] episode
+|[https://en.wikipedia.org/wiki/Saturday_Night_Fever Saturday Night Fever]
+|Movie
+|3 {{cite|3|3}}
+|Carl
+|-
+|[[Dungeon Crawler World: Earth]] episode
+|[https://en.wikipedia.org/wiki/Bee_Gees Bee Gees]
+|Music
+|3 {{cite|3|3}}
+|Carl
+|-
+|[[Martha Stewart Achievement]]
+|[https://en.wikipedia.org/wiki/Martha_Stewart Martha Stewart]
+|Entertainer
+|4 {{cite|3|4}}
+|AI
+|-
+|Book [[Limp Richard]] is reading
+|[https://en.wikipedia.org/wiki/Andre_Norton Andre Norton]
+|Author
+|4 {{cite|3|4}}
+|Carl
+|-
+|[[Earth Box]], offers them as a swap to [[Limp Richard]]
+|[https://en.wikipedia.org/wiki/Sackett_family Sackett Family Saga]
+|Book
+|4 {{cite|3|4}}
+|Carl
+|-
+|Book [[Limp Richard]] offers in swap. [[Carl]] has already read it.
+|[https://en.wikipedia.org/wiki/Swan_Song_(McCammon_novel) Swan Song]
+|Book
+|4 {{cite|3|4}}
+|Carl
+|-
+|Book [[Limp Richard]] is reading
+|[https://www.goodreads.com/en/book/show/462481.Breed_to_Come Breed to Come]
+|Book
+|4 {{cite|3|4}}
+|Carl
+|-
+|Book [[Limp Richard]] offers in swap. Chosen by [[Carl]]
+|[https://en.wikipedia.org/wiki/The_Lathe_of_Heaven The Lathe of Heaven]
+|Book
+|4 {{cite|3|4}}
+|Carl
+|-
+|Book [[Limp Richard]] offers in swap. Chosen by [[Carl]]
+|[https://en.wikipedia.org/wiki/The_Forever_War The Forever War]
+|Book
+|4 {{cite|3|4}}
+|Carl
+|-
+|[[Katia Grim]] when changing form
+|[https://en.wikipedia.org/wiki/Popeye Popeye]
+|Cartoon
+|4 {{cite|3|4}}
+|Carl
+|-
+|Station 88
+|[https://en.wikipedia.org/wiki/Mothman Mothman]
+|Mythical Figure
+|5 {{cite|3|5}}
+|Vernon
+|-
+|[[Pierre]]
+|[https://en.wikipedia.org/wiki/The_Addams_Family The Addams Family]
+|Cartoon/Movie/TV
+|5 {{cite|3|5}}
+|Carl
+|-
+|Discussing making [[Katia Grim]] more entertaining
+|[https://en.wikipedia.org/wiki/Gilmore_Girls Gilmore Girls]
+|TV
+|6 {{cite|3|6}}
+|Zev
+|-
+|[[Control Sigil]]
+|[https://en.wikipedia.org/wiki/The_Lord_of_the_Rings Lord of the Rings]
+|Book/Movie
+|6 {{cite|3|6}}
+|Carl
+|-
+|[[Dwarven Industrial Light-Duty Automaton Contraption]]
+|[https://en.wikipedia.org/wiki/Transformers Transformers]
+|Cartoon/Movie
+|6 {{cite|3|6}}
+|Carl
+|-
+|[[Prize Carousel]]
+|[https://en.wikipedia.org/wiki/Phil_McGraw Dr. Phil]
+|Entertainer
+|7 {{cite|3|7}}
+|AI
+|-
+|[[Prize Carousel]] option
+|[https://en.wikipedia.org/wiki/Fifty_Shades_of_Grey Fifty Shades of Grey]
+|Book/Movie
+|7 {{cite|3|7}}
+|Carl
+|-
+|The [[Cretin]]s' names are plays on the band members
+|[https://en.wikipedia.org/wiki/U2 U2]
+|Music
+|8 {{cite|3|8}}
+|Carl
+|-
+|[[Gore-Gore]]
+|[https://en.wikipedia.org/wiki/Mel_Gibson Mel Gibson]
+|Actor
+|11 {{cite|3|11}}
+|Carl
+|-
+|[[Gore-Gore]]
+|[https://en.wikipedia.org/wiki/Braveheart Braveheart]
+|Movie
+|11 {{cite|3|11}}
+|Carl
+|-
+|[[Gore-Gore]]
+|[https://en.wikipedia.org/wiki/Wolverine_(character) Wolverine]
+|Cartoon/Comic/Movie/TV
+|11 {{cite|3|11}}
+|Carl
+|-
+|[[Locomotive Breath Achievement]]
+|[https://en.wikipedia.org/wiki/Locomotive_Breath Jethro Tull]
+|Music
+|11 {{cite|3|11}}
+|AI
+|-
+|[[Donut]]'s tv shows
+|[https://en.wikipedia.org/wiki/Matlock_(1986_TV_series) Matlock]
+|TV
+|12 {{cite|3|12}}
+|Donut
+|-
+|Discussing [[Katia Grim]] with [[Donut]]
+|[https://en.wikipedia.org/wiki/Phil_McGraw Dr. Phil]
+|Entertainer
+|14 {{cite|3|14}}
+|Carl
+|-
+|[[Sheol Bricks]]
+|[https://en.wikipedia.org/wiki/Santa_Claus Santa]
+|Mythical Figure
+|14 {{cite|3|14}}
+|AI
+|-
+|[[Sheol Bricks]]
+|[https://en.wikipedia.org/wiki/Die_Hard Die Hard]
+|Movie
+|14 {{cite|3|14}}
+|AI
+|-
+|[[Katia Grim]]
+|[https://en.wikipedia.org/wiki/She-Hulk She-Hulk]
+|Cartoon/Comic/Movie/TV
+|15 {{cite|3|15}}
+|Carl
+|-
+|Shirt worn by [[Babababoon]]
+|[https://en.wikipedia.org/wiki/Nicolas_Cage Nicolas Cage]
+|Actor
+|16 {{cite|3|16}}
+|Carl
+|-
+|[[Babababoon]]
+|[https://en.wikipedia.org/wiki/Fernando_Botero Fernando Botero]
+|Artist
+|16 {{cite|3|16}}
+|Katia
+|-
+|[[Train yard]]
+|[https://en.wikipedia.org/wiki/Jurassic_Park_(franchise) Jurassic Park]
+|Book/Movie
+|17 {{cite|3|17}}
+|Carl
+|-
+|[[Madison]]
+|[https://en.wikipedia.org/wiki/Catwoman Catwoman]
+|Cartoon/Comic/Movie/TV
+|17 {{cite|3|17}}
+|Carl
+|-
+|Beanie worn by [[Frank Q]]
+|[https://en.wikipedia.org/wiki/Seattle_Seahawks Seattle Seahawks]
+|Sports
+|19 {{cite|3|19}}
+|Carl
+|-
+|[[Frank Q]] describing himself
+|[https://en.wikipedia.org/wiki/William_Shakespeare William Shakespeare]
+|Author
+|19 {{cite|3|19}}
+|Frank Q
+|-
+|[[Marked For Death Skill]]
+|[https://en.wikipedia.org/wiki/Marked_for_Death Marked For Death]
+|Movie
+|19 {{cite|3|19}}
+|AI
+|-
+|[[Marked For Death Skill]]
+|[https://en.wikipedia.org/wiki/Steven_Seagal Steven Seagal]
+|Actor
+|19 {{cite|3|19}}
+|AI
+|-
+|[[Mexx]]-6000
+|[https://en.wikipedia.org/wiki/Frisbee Frisbee]
+|Toy
+|20 {{cite|3|20}}
+|Carl
+|-
+|[[Carl]] and [[Donut]] chatting before [[Planet Beautiful]] filming
+|[https://en.wikipedia.org/wiki/Unsinkable_Sam Unsinkable Sam]
+|Historical Figure
+|20 {{cite|3|20}}
+|Carl
+|-
+|Script for [[Planet Beautiful]]
+|[https://en.wikipedia.org/wiki/Fraggle_Rock Fraggle Rock]
+|TV
+|20 {{cite|3|20}}
+|Carl
+|-
+|Script for [[Planet Beautiful]]
+|[https://en.wikipedia.org/wiki/WKRP_in_Cincinnati WKRP in Cincinnati]
+|TV
+|20 {{cite|3|20}}
+|Carl
+|-
+|Script for [[Planet Beautiful]]
+|[https://en.wikipedia.org/wiki/Lorenzo_Lamas Lorenzo Lamas]
+|Actor
+|20 {{cite|3|20}}
+|Carl
+|-
+|Script for [[Planet Beautiful]]
+|[https://en.wikipedia.org/wiki/Fabio_Lanzoni Fabio]
+|Actor
+|20 {{cite|3|20}}
+|Carl
+|-
+|Script for [[Planet Beautiful]]
+|[https://en.wikipedia.org/wiki/Judge_Judy Judge Judy]
+|Entertainer
+|20 {{cite|3|20}}
+|Carl
+|-
+|[[Carl]] is the only man amongst [[Brynhild's Daughters]]
+|[https://en.wikipedia.org/wiki/Sister_Wives Sister Wives]
+|TV
+|21 {{cite|3|21}}
+|Donut
+|-
+|[[Festering Ghoul]] transformation 
+|[https://en.wikipedia.org/wiki/Frankenstein Frankenstein]
+|Book/Movie
+|22 {{cite|3|22}}
+|Imani
+|-
+|[[Nekhebit]]
+|[https://en.wikipedia.org/wiki/Nekhbet Nekhbet]
+|Mythical Figure
+|24 {{cite|3|24}}
+|AI
+|-
+|[[Mongo]] enjoying gore
+|[https://en.wikipedia.org/wiki/Charlie_and_the_Chocolate_Factory_(franchise) Charlie and the Chocolate Factory]
+|Book/Movie
+|24 {{cite|3|24}}
+|Carl
+|-
+|[[Carl]] and [[Donut]] after the fight
+|[https://en.wikipedia.org/wiki/Hellraiser Hellraiser]
+|Movie
+|25 {{cite|3|25}}
+|Carl
+|-
+|[[Enchanted Wrestling Belt of the Great Gorgo]]
+|[https://en.wikipedia.org/wiki/King_Kong_Bundy King Kong Bundy]
+|Sports
+|25 {{cite|3|25}}
+|Carl
+|-
+|[[Donut]] and [[Mordecai]] going shopping
+|[https://en.wikipedia.org/wiki/Pretty_Woman Pretty Woman]
+|Movie
+|25 {{cite|3|25}}
+|Donut
+|-
+|[[Donut]] guessing the [[Alarm Module]] song
+|[https://en.wikipedia.org/wiki/Oasis_(band) Oasis]
+|Music
+|27 {{cite|3|27}}
+|Donut and Katia
+|-
+|[[Alarm Module]] - [https://en.wikipedia.org/wiki/Physical_(Olivia_Newton-John_song) Physical]
+|[https://en.wikipedia.org/wiki/Olivia_Newton-John Olivia Newton-John]
+|Music
+|27 {{cite|3|27}}
+|Trap
+|-
+|[[Bautista]] guessing the [[Alarm Module]] song
+|[https://en.wikipedia.org/wiki/Survivor_(band) Survivor]
+|Music
+|27 {{cite|3|27}}
+|Bautista
+|-
+|[[Bautista]]
+|[https://en.wikipedia.org/wiki/Lisa_Frank Lisa Frank]
+|Artist
+|27 {{cite|3|27}}
+|Carl
+|-
+|[[Krakaren Crotch Dumplings]]
+|[https://en.wikipedia.org/wiki/Jurassic_Park_(franchise) Jurassic Park]
+|Book/Movie
+|27 {{cite|3|27}}
+|AI
+|-
+|[[Alarm Module]] - [https://en.wikipedia.org/wiki/Mack_the_Knife Mack the Knife]
+|[https://en.wikipedia.org/wiki/Bobby_Darin Bobby Darin]
+|Music
+|28 {{cite|3|28}}
+|Trap
+|-
+|[[Alarm Module]] - [https://en.wikipedia.org/wiki/Rock_of_Ages_(Def_Leppard_song) Rock of Ages]
+|[https://en.wikipedia.org/wiki/Def_Leppard Def Leppard]
+|Music
+|28 {{cite|3|28}}
+|Trap
+|-
+|Description of the [[Fourth Floor]]
+|[https://en.wikipedia.org/wiki/Spirograph Spirograph]
+|Toy
+|30 {{cite|3|30}}
+|Katia
+|-
+|[[Miriam Dom]]
+|[https://en.wikipedia.org/wiki/Little_Bo-Peep Little Bo-Peep]
+|Fairy Tale
+|32 {{cite|3|32}}
+|Carl
+|-
+|[[ManTauR|ManTaur]] dialogue
+|[https://genius.com/Manowar-kill-with-power-lyrics Kill with Power - Manowar]
+|Music
+|32 {{cite|3|32}}
+|ManTaur
+|-
+|Book [[Carl]] is reading
+|[https://www.robertmccammon.com/novels/stinger.html Stinger]
+|Book
+|Epilogue {{cite|3|Epilogue}}
+|Carl
+|-
+|[[Cichociemni]]
+|[https://en.wikipedia.org/wiki/Silent_Unseen Silent Unseen]
+|Historical Figure
+|Epilogue {{cite|3|Epilogue}}
+|Odette
+|}
+==References==
+<references />
+[[Category:DCC Books| {{PAGENAME}}]]
+[[Category:Floor 4 | {{PAGENAME}}]]

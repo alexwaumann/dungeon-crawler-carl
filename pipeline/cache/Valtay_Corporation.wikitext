@@ -1,0 +1,110 @@
+{{Group
+|name=
+|image1=Valtay logo by Mashermello.png
+|caption-image1=Fanart by u/mashermello
+|aliases=The Valtay <br> The Brain Worms
+|part_of=[[Syndicate|The Syndicate]]
+|type=Corporate System Government / Mega-Corporation
+|industry=Technology <br> Wetware and Cybernetics <br> Entertainment <br> Publishing <br> Debt Collection
+|base_location=Valtay System <br> Aquatic homeworld
+|first=Book 1, Chapter 47
+|status=Active
+|head=Valtay Board of Directors <br> Vice President of Operations <br> Emperator of the Valtay Fleet
+|members=
+*[[Drick]]
+*[[Manasa]] (deceased)
+*[[Orren]]
+*Assistant to the Vice President of Operations
+|former_members=
+|sponsored_crawlers=
+*[[Carl]] (Books 3 to 5)
+}}
+
+{{Quote|People think their technological sector brings in the most, but that's not true. Not even close. It's their entertainment assets.|[[Ripper Wonton]]{{cite|2|19}}}}
+
+The '''Valtay Corporation''' is a corporate system government in the [[Syndicate]], functioning as both a business and a nation. It is run by a parasitic species of the same name and is a creditor of the [[Borant System]].{{cite|1|Epilogue}}
+
+==Description==
+The Valtay are a parasitic lifeform from an aquatic homeworld. They can inhabit human bodies but prefer water-based hosts such as the [[Kua-Tin|Kua-tin]] and [[Gleener|Gleeners]]. The corporation is publicly best known for its technology, and the seasons of [[Dungeon Crawler World]] it runs favor androids and pulse rifles over goblins and trolls.{{cite|1|Epilogue}} Valtay hardware has appeared in the [[Dungeon]], including the Mag 3040 Valtay Corp Pulse Pistol and the Valtay Perso-Shield Platinum Edition.{{cite|1|47}}
+
+Despite this reputation, the corporation earns considerably more from entertainment. Its holdings include performers who continue working after death with a worm inhabiting their body, such as the singer [[Manasa]].{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>The corporation manufactures neural enhancers, pills that permanently alter the user's brain. They can install on wetware the Valtay did not build, including a [[Crawler]]'s interface, and their descriptions direct users to Valtay Corporate Outreach Centers to discuss upgrading to a Valtay Corporation Neural Interface. The corporate motto is "Keeping the Best of You Alive."{{cite|3|13}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>The Valtay are a type of creature called a [[gondii]]. A gondii can reactivate a dead body if it enters within hours of death, can read the host's memories, and can keep the body running for centuries. [[Intellect Hunter|Intellect Hunters]] also take over bodies, but those bodies begin to rot almost immediately.{{cite|4|5}} The Valtay avoid this by secreting a liquid that keeps the body alive. Their distant relatives, the [[Infiltrator|Scree]], instead take over living hosts.{{cite|4|14}}</p>
+<p>Outside a host, a Valtay worm is very small. Beneath his hood, the consultant [[Orren]] appears as a face-shaped bowl of dark liquid, with the worm visible only as a glint of light.{{cite|4|19}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>The corporation offers contracts that allow a worm to take over a signer's body after death, provided it reaches the body in time.{{cite|5|33}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Valtay rules require a Syndicate liaison to be present whenever a crawler might otherwise be alone with one of their sponsors.{{cite|6|12}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>A gondii can take over a dead host within seconds and animate it long enough to repair the damage that caused the death. It gains the host's memories gradually, leaving large gaps for some time after arrival.{{cite|7|30}} Worms can inhabit only biological brains, not biomechanical organs.{{cite|7|81}}</p>
+<p>The Valtay charter permits a worm to take over a brain only if the host was willing. Gondii operating outside the law are rumored to work as mercenaries who hop between hosts and push bodies past their normal limits.{{cite|7|30}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Valtay commercial interests extend beyond the crawl through subsidiary companies. One subsidiary publishes the author [[Sydnee Iglacia]]; its contract withholds her royalties for her lifetime, pays them to her heirs only after they prove she was of "good moral character," and offers accelerated payment if she signs a Valtay life contract.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>}}
+
+==History==
+At the time of Earth's collection, a Valtay fleet was positioned outside the [[Borant System]], hours from a full-scale collection action on the system's debt. The [[Kua-Tin|Kua-tin]] prevented the action by starting the season early. The Valtay are scheduled to run the season following Earth's.{{cite|1|Epilogue}} Before the crawl, the corporation was a strong ally of the [[Skull Empire]].{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>According to a story from the early days of the [[Syndicate]], the [[H'lene]] system set up six waystations near the galactic center as traps for travelers. The H'lene were later wiped out by the Valtay and the orcs.{{cite|3|30}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>A previous Valtay-run season of [[Dungeon Crawler World]] is known for the crawler [[Hoon]], who reached the elevator to the twelfth floor and found his five children repurposed as sentinel hunter-killers guarding the exit. Hoon took his own life, and the backlash led to a ban on the use of collected children and pregnant women.{{cite|4|Epilogue}}</p>}}
+
+==Story==
+===Book 1===
+On the [[Second Floor]], [[Carl]] finds three Valtay-manufactured items in the History tab of his inventory: the Trans Tunnel 7C Orator Relay, the Valtay Perso-Shield Platinum Edition, and the Mag 3040 Valtay Corp Pulse Pistol. The items had passed through his inventory when he briefly took [[Agatha]]'s shopping cart during the [[Ball of Swine]] fight on the [[First Floor]].{{cite|1|47}} When Carl asks [[Odette]] about the corporation, she warns him to be cautious if they try to contact him.{{cite|1|Epilogue}}
+
+===Book 2===
+The Valtay alliance with the [[Skull Empire]] collapses during a taping of [[Danger Zone with Ripper Wonton|Danger Zone]]. Prince [[Stalwart]] fires a pulse from his personal yacht to kill Carl and [[Donut]], but it kills [[Manasa]] instead, who had swapped production trailers with them. A Valtay dreadnaught in Earth orbit retaliates by destroying the yacht. Stalwart is not aboard, but [[Queen Consort Ugloo]] and [[Maestro]] are rumored to be.{{cite|2|19}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>After Carl kills [[Gore-Gore]] on the [[Fourth Floor]], the Valtay become his first sponsor.{{cite|3|11}} Carl warns Donut not to mention them aloud, since [[Borant Corporation|Borant]] resents their attempt to take over the Borant System.{{cite|3|12}}</p>
+<p>Their first Bronze Benefactor Box contains Neural Enhancer #544, which permanently grants the ability to identify and analyze subspace portals.{{cite|3|13}} Carl later uses it to identify one-way portals in a holding room after the floor.{{cite|3|Epilogue}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Carl remains the only crawler the Valtay sponsor.{{cite|4|7}} Their second Bronze Benefactor Box contains Neural Enhancer #275, Variant 35.j, which adds elevation and airspeed displays to his interface.{{cite|4|8}}</p>
+<p>After the death of Administrator [[Loita]], Carl is questioned by [[Orren]], an independent consultant retained by the Syndicate, who is revealed at the end of the interview to be a Valtay worm.{{cite|4|19}}</p>
+<p>At the end of the floor, a Valtay attorney helps Borant defeat a last-minute legal challenge from the Skull Empire by arguing that the suit was filed in the wrong venue. [[Zev]] explains that although Borant and the Valtay are at odds, neither favors the orcs.{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>A Syndicate court declares the Borant Corporation an independent, non-governmental entity, which automatically executes an earlier ruling granting the Valtay 51% ownership of the company. Regency passes to its new principal owners, and the resulting conflict of interest ends Carl's Valtay sponsorship.{{cite|5|19}}</p>
+<p>[[Lexis]] notes that the collection action on the Borant System remains unresolved and that Borant still runs the game.{{cite|5|20}}</p>
+<p>Under the new ownership, rental trailers are removed from the system after an escape attempt, and interviews move to a Valtay landing vessel on the ocean floor near the headquarters.{{cite|5|30}} At Carl's [[CrawlCon]] panel, [[Drick]], a former crawler whose body was taken over by a worm under a Valtay contract after his death, points out that Borant is still running the crawl.{{cite|5|33}} The Valtay afterward block all live tunnels of the panel.{{cite|5|34}}</p>
+<p>Orren keeps his position as a liaison despite the takeover, owing to his seniority and his vocal disagreements with his own people.{{cite|5|59}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Zev tells Carl that Borant lost dozens of staff in the changeover and that the Valtay disallow certain micro AI systems.{{cite|6|13}}</p>
+<p>The Valtay had pushed for the [[Seventh Floor]]. After it was ruined, and following how the sixth floor ended, they step back from the production's day-to-day operations to protect investor confidence in the next crawl, which they are also running. According to Zev, Borant will be liquidated after the crawl regardless, allowing the Valtay to claim the profits while blaming Borant for how the season was run.{{cite|6|21}}</p>
+<p>After Carl collects a bin of Valtay neural enhancement pills and a communication device during a quest with [[Paulie]], Orren summons him to the [[Desperado Club]] and confiscates the items as unfair enrichment.{{cite|6|51}}</p>
+<p>When the system AI goes primal and a quarantine traps the galaxy's elite in orbit, the Valtay advocate for an extinction event, killing the crawlers as quickly as possible so that the quarantine can be lifted. Their representative at the emergency session of the Syndicate Council is the assistant to the Vice President of Operations, who inhabits a [[Gleener]] body that once belonged to the mother of Prime Minister [[Glory]]. The AI agrees to admit tens of thousands of armed mercenaries into [[Faction Wars (game)|Faction Wars]], divided equally among the eight sponsored teams.{{cite|6|Epilogue}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>The [[Residual]] Paulie gives Carl an implant described as Valtay-built but modified by Paulie's people, granting access to the AI containment and its failsafe.{{cite|7|Prologue}} Carl uses it to disconnect the containment entirely.{{cite|7|Christmas Morning}} Orren later calls it an "illegal non-Valtay implant."{{cite|7|36}}</p>
+<p>When the Syndicate Council orders the Borant headquarters to self-destruct, the Valtay showrunners instruct Borant not to comply.{{cite|7|81}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>During the [[Tenth Floor]], the Emperator of the Valtay fleet brings a system-destroying bomb through the tunnel gate, and the system AI publicly calls out the Emperator in a floor-wide announcement.{{cite|8|23}} Prime Minister [[Victory]] later tells Carl that the AI has destroyed a group of Valtay-leased manufacturing facilities.{{cite|8|28}}</p>}}
+
+==Pop Culture==
+The Valtay effort to collect on the [[Borant System]] debt is a hot topic on [[Syndicate]] talk shows. On [[Danger Zone with Ripper Wonton|Danger Zone]], panelists disagree over whether the Valtay have overstepped long-standing bankruptcy protections. A person driven by a Valtay worm is called a "worm head."{{cite|2|19}}
+
+{{Spoiler|book=7|spoiler=<p>''The Maggot Squad'' is a popular tunnel drama about a crew of outlaw [[gondii]] mercenaries portrayed as heroes. The Valtay government dislikes the show.{{cite|7|30}}</p>}}
+
+==Trivia==
+{{Spoiler|book=3|spoiler=<ul><li>The Valtay logo is a circle with a squiggle through it. Neural enhancers are catalogued by number and variant, such as Neural Enhancer #544, Variant 32.c.{{cite|3|13}}</li><li>A note by Crawler Tin in the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] compares the aliens who drive the bodies of dungeon gods to [[Intellect Hunter|Intellect Hunters]], the [[Infiltrator|Scree]], and the Valtay, and suggests that spells which remove biological armor could dislodge them.{{cite|3|32}}</li></ul>}}
+
+==Gallery==
+<gallery>
+Valtay logo by Mashermello.png|Fanart by u/mashermello
+Valtay Art by Tess Stone, DCC V1 Kickstarter by Upside Go.webp|Art by Tess Stone, DCC V1 Kickstarter by Upside Go
+Valtay-BookandBoxCO.jpg|Art by Scott Rebecky of Book and Box CO
+</gallery>
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Syndicate Organizations]]
+[[Category:Corporations]]
+[[Category:Governments]]
+[[Category:Crawler Sponsors]]

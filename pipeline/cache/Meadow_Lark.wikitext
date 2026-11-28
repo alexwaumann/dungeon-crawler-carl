@@ -1,0 +1,109 @@
+{{Group
+|name=
+|image1=
+|caption-image1=
+|aliases=Team Meadow Lark
+|part_of=[[Dungeon]]
+|type=Party
+|industry=
+|base_location=Meadow Lark Adult Care Community, Wenatchee, Washington (Earth)
+|first=Book 1, Chapter 21
+|status=Active
+|head=
+*[[Imani]]
+*[[Elle McGibbons]]
+|members=
+*[[Imani]]
+*[[Elle McGibbons]]
+*[[Mistress Tiatha]] (Manager)
+*Eldercare residents
+|former_members=
+*[[Brandon Andrews]]
+*[[Chris Andrews]]
+*[[Yolanda Martinez]]
+*[[Gracie|Dr. Gracie]]
+*[[Jack]]
+*[[Randall]]
+*[[Henry]]
+|sponsored_crawlers=
+}}
+{{Quote|I know, I know. But I just can't leave them. I was hoping, maybe if we could get them all down to the second level, then we could do the same thing for the third level. And then they'd all get to choose a class and maybe they wouldn't be, you know...|[[Brandon Andrews]]{{cite|1|22}}}}
+
+'''Meadow Lark''' is a [[party]] of [[Crawler|crawlers]] made up of the overnight staff and residents of an eldercare facility in Wenatchee, Washington. It is allied with the [[Royal Court of Princess Donut|Royal Court]], which it met on the [[First Floor]].{{cite|1|22}}
+
+==Description==
+Meadow Lark takes its name from the Meadow Lark Adult Care Community, where its founding members worked or lived.{{cite|2|Epilogue}} Most of its members entered the [[Dungeon]] as elderly residents unable to fight. A small group of staff protected them, aiming to keep the residents alive until the [[Third Floor]], where race and [[class]] selection could make them viable crawlers. Four caretakers led the party on the [[First Floor]]:{{cite|1|22}}
+
+{| class="wikitable sortable"
+! Name !! Role
+|-
+| [[Brandon Andrews]] || Maintenance worker; de facto leader{{cite|1|26}}
+|-
+| [[Chris Andrews]] || Maintenance worker{{cite|1|26}}
+|-
+| [[Yolanda Martinez]] || Certified nursing assistant{{cite|1|22}}
+|-
+| [[Imani]] || Nurse{{cite|1|32}}
+|}
+
+==History==
+The party's founding members were on shift at the facility when the [[Dungeon]] arrived on Earth;{{cite|1|22}} the Andrews brothers had stayed late on overtime to repair an oven.{{cite|1|26}} After a homeless woman, [[Agatha]], set a barrel alight{{cite|1|47}} in an alley beside the facility, a fire forced the evacuation of all 250 residents into the cold. A dungeon entrance then opened in the street. [[Brandon Andrews]] and several first responders moved residents into the stairwell for warmth, but once about half the residents were inside, the Dungeon would not let Brandon leave, and the group was forced to descend before the entrance closed.{{cite|1|22}}
+
+==Story==
+===Book 1===
+On the [[First Floor]], Meadow Lark camped beside a maze containing a [[Bosses|borough boss]] and spray-painted signs{{cite|1|21}} to attract crawlers who could help them reach the stairs. When [[Carl]] and [[Donut]] found the group, only four caretakers remained: [[Brandon Andrews]], [[Chris Andrews]], [[Imani]], and [[Yolanda Martinez]]. Most of the roughly twenty other able-bodied adults who had entered with them had disappeared in the maze, and scouts sent to find another [[Stairwells|stairwell]], including [[Gracie|Dr. Gracie]], had been killed.{{cite|1|22}}
+
+With Carl and Donut's help, the caretakers defeated the borough boss, the [[Ball of Swine]], using a portable fortification they called "The Speedbump."{{cite|1|26}} The victory opened the stairwell. The two parties did not merge, but Carl and Donut continued to escort Meadow Lark.{{cite|1|27}}
+
+Meadow Lark reached the [[Second Floor]] shortly before the First Floor collapsed, though most of the residents sheltering in a First Floor [[Safe Rooms|safe room]] chose to stay behind. The caretakers then decided to take the remaining residents down to the [[Third Floor]] early,{{cite|1|31}} transporting them on a train built from wheelchair wheels. During the journey, a resident named [[Jack]] urinated on a dungeon wall,{{cite|1|37}} summoning a Level 93 [[Rage Elemental|rage elemental]]. Yolanda killed Jack with an arrow,{{cite|1|38}} earning a player-killer skull.{{cite|1|39}} The elemental killed Yolanda and a resident named [[Randall]] before the survivors reached a safe room.{{cite|1|38}} Carl and Donut destroyed the elemental by luring it into a stairwell with a bomb-laden trailer.{{cite|1|40}} Thirty-six residents then descended to the Third Floor, and Carl and Donut parted ways with the group.{{cite|1|41}}
+
+===Book 2===
+On the Third Floor, Meadow Lark arrived far from Carl and Donut{{cite|2|3}} and kept in contact by chat. Brandon remained [[Human]], while the other caretakers and the residents chose new races. Because most residents arrived without having killed or damaged anything, they received Legendary Pacifist Boxes and substantial magical gear.{{cite|2|8}} One resident, [[Elle McGibbons]], chose the [[Frost Maiden]] race and Blizzardmancer class.{{cite|2|Epilogue}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>Near the end of the Third Floor, Chris left the party after a dispute with Brandon, taking several men with him; all of the men who left with him were killed. As the floor ended, Brandon and a resident named [[Henry]] stayed behind to hold off a swarm of Shade Gremlins so the others could reach the stairs,{{cite|3|3}} and both died.{{cite|3|8}}</p>
+<p>About twenty survivors regrouped on the [[Fourth Floor]] with Imani as leader and healer, and [[Mistress Tiatha]] became the group's manager through a benefit of Elle's race.{{cite|3|8}} Imani and Elle reestablished contact with Carl at the [[Desperado Club]].{{cite|3|6}} Over the course of the floor, the group scouted for Carl{{cite|3|10}} and, together with [[Li Jun]]'s crawlers,{{cite|3|24}} held station 36 during the [[Stairwell Fight on the Fourth Floor]]{{cite|3|31}} until the stairwell opened.{{cite|3|34}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], the group was sealed into a separate bubble from Carl's, arriving in its sea quadrant.{{cite|4|1}} The group eventually cleared the bubble's castles and popped it.{{cite|4|28}}</p>
+<p>Carl learned that Chris had been controlled since the end of the Third Floor by the parasitic crawler [[Maggie My]] after Chris, his body briefly petrified, managed to send Imani a message.{{cite|4|14}} Imani and Elle later screened stranded crawlers for Carl's rescue operation using the [[Gate of the Feral Gods]],{{cite|4|32}} which saved roughly 1,500 crawlers.{{cite|4|33}} At the end of the floor, Carl removed the parasite and freed Chris.{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Chris traveled with Katia's group{{cite|5|3}} to reunite with Meadow Lark.{{cite|5|7}} The party, listed by the system as "Team Meadowlark," became the controlling party of the guild [[Safehome Yolanda]], named for Yolanda Martinez, with Imani as guildmaster. The guild grew to sixty-three crawlers across six parties, including the [[Royal Court of Princess Donut|Royal Court]].{{cite|5|21}}</p>
+<p>The group took part in the alliance's raids against the floor's [[hunters]].{{cite|5|60}} At the end of the floor, the remaining members descended while Imani and Elle stayed to attend the [[Butcher's Masquerade Ball]]{{cite|5|63}} as peacekeepers.{{cite|5|67}} Imani, Elle, and Chris survived the battle that followed.{{cite|5|77}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], the squad system split Meadow Lark: Imani and Elle were placed in separate squads, and Chris remained with the Li siblings' team.{{cite|6|1}} Imani's squad, made up of four former Meadow Lark residents, died during the key phase in an attack from one of her own totems, and the system assigned Imani four player-killer skulls. Imani then went to Cuba, where Carl and Donut were.{{cite|6|52}} A fast-travel door upgrade installed in her room allowed more than twenty allied crawlers, including Elle and Chris, to join her there.{{cite|6|63}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Meadow Lark became part of the [[Princess Posse]] during [[Faction Wars (game)|Faction Wars]], with Imani and Elle serving as Generals.{{cite|7|5}} Elle led reconnaissance,{{cite|7|13}} and Imani ran the faction's field hospital.{{cite|7|16}} The two later led one of the strike groups against the [[Blood Sultanate]].{{cite|7|46}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Imani and Elle raced together,{{cite|8|3}} driving a military APV, while Chris raced on a separate team.{{cite|8|15}} During the final heat, Chris left the crawl through the "[[Nothing]]" exit at the Desperado Club; Imani chose to remain in the crawl.{{cite|8|85}}</p>
+<p>On the [[Eleventh Floor]], Imani and Elle marched in [[The Parade in Parade of Horribles|the parade]]{{cite|8|88}} and survived the boss arena.{{cite|8|98}} With Chris gone, Imani is the last of the four founding caretakers still in the crawl.{{cite|8|85}}</p>}}
+
+==Pop Culture==
+Within the [[Syndicate]] broadcast, the party's situation was presented as a storyline. [[Odette]] asked [[Carl]] and [[Donut]] on air whether they would stay with "team Meadow Lark,"{{cite|1|28}} and a [[Dungeon Crawler World: Earth|Dungeon Crawler World]] recap episode featured the two groups.{{cite|1|39}} Carl's PR agent [[Zev]] reported that most viewers received the "save-the-elderly storyline" well, though part of one focus group viewed the residents as a burden.{{cite|1|37}} Once the residents descended to the [[Third Floor]], Zev considered the storyline complete.{{cite|1|44}}
+
+==Trivia==
+* [[Agatha]] traveled with Meadow Lark from the beginning but was never a member of the party;{{cite|1|27}} the borough boss fight's Versus screen listed her separately.{{cite|1|26}}
+* The facility's name appears in several forms across the series, including "Meadow Lark Adult Care Community,"{{cite|2|Epilogue}} "Meadow Lark retirement home,"{{cite|5|36}} "Meadowlark Adult Care community,"{{cite|6|50}} and "Meadowlark Elder Care facility."{{cite|6|Epilogue}}
+{{Spoiler|book=6|spoiler=<ul><li>A resident named [[Randall]] is killed by the rage elemental on the [[Second Floor]],{{cite|1|38}} but one of the former residents who dies in Imani's squad on the [[Eighth Floor]] is also named Randall.{{cite|6|52}} The text does not indicate whether these are two different residents or a continuity error.</li></ul>}}
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Parties]]
+[[Category:Dungeon Organizations]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]
+[[Category:Floor 8]]
+[[Category:Floor 9]]
+[[Category:Floor 10]]
+[[Category:Floor 11]]
+[[Category:Continuity Errors]]

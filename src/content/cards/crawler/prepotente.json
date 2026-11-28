@@ -1,0 +1,25 @@
+{
+  "id": "prepotente",
+  "name": "Prepotente",
+  "say": "preh-po-TEN-teh",
+  "type": "crawler",
+  "firstSeen": { "book": 2 },
+  "tagline": "Armored, upright goat with a double axe who screams for no reason.",
+  "aliases": [{ "text": "Pony" }, { "text": "the goat" }, { "text": "Prepotenti" }, { "text": "Caprid", "since": { "book": 5, "chapter": 59 } }],
+  "images": [{ "src": "prepotente-1.webp" }],
+  "art": "An armored, clearly intelligent Boer goat standing among a herd of ordinary goats. He looks down on everyone.",
+  "chips": [
+    { "kind": "species", "value": "Boer goat" },
+    { "kind": "owner", "value": "The goat lady" },
+    { "kind": "class", "value": "Forsaken Aerialist", "since": { "book": 2 } },
+    { "kind": "level", "value": 27, "since": { "book": 2 } },
+    { "kind": "floor", "value": 3 }
+  ],
+  "facts": [
+    { "id": "biscuit", "text": "Uplifted by an Enhanced Pet Biscuit, just like Donut." },
+    { "id": "herd", "text": "One of five goats left from a herd of about fifteen." },
+    { "id": "leaderboard", "text": "Third on Odette's first top-ten leaderboard.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "enhanced-pet-biscuit", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Prepotente", "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"]
+}

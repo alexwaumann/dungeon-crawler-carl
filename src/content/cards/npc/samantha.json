@@ -1,0 +1,22 @@
+{
+  "id": "samantha",
+  "name": "Samantha",
+  "type": "npc",
+  "firstSeen": { "book": 4, "chapter": 24 },
+  "tagline": "A furious minor goddess stuck inside a severed doll's head.",
+  "aliases": [{ "text": "Sam" }, { "text": "Psamathe", "since": { "book": 4, "chapter": 24 } }],
+  "images": [],
+  "art": "The human-sized severed head of a latex doll: bone-white hair with a sparkly barrette, half-gills along the neck, heavy makeup, wide unblinking eyes, bright red lips and a hinged jaw with two soft fangs. Furious, mid-threat.",
+  "chips": [{ "kind": "species", "value": "Minor deity" }, { "kind": "role", "value": "Trainer", "since": { "book": 4, "chapter": 28 } }],
+  "facts": [
+    { "id": "doll", "text": "Half her spirit is trapped in a doll's head found on the Fifth Floor." },
+    { "id": "threats", "text": "Swings between sobbing and promising to kill your mother." },
+    { "id": "hired", "text": "The team hires her as the personal space's trainer.", "since": { "book": 4, "chapter": 28 } }
+  ],
+  "links": [
+    { "to": "mordecai", "relation": "see-also", "since": { "book": 4, "chapter": 24 } },
+    { "to": "royal-court", "relation": "ally", "since": { "book": 4, "chapter": 28 } },
+    { "to": "fifth-floor", "relation": "located-in" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Samantha"]
+}

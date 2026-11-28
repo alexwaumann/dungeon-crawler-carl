@@ -1,0 +1,47 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Cornet by OutFold.jpg
+| caption-image1 = Art by u/OutFold, Reddit
+| class = 
+| floors = [[Fourth Floor]]
+| type = [[Mob]]
+| height =
+| weight =
+| bonuses =
+Aural Attack that imbues [[Queasy Debuff]]
+| penalties =
+| natural_enemies =
+}}{{Quote | quote = }}
+
+'''{{PAGENAME}}''' are a [[Fourth Floor]] [[mobs|mob]] that can be found at [[Untangling the Iron Tangle|Banshee Station, station number 116 on the Yellow Line]] of the [[Iron Tangle]] {{cite|3|5}}
+
+==AI Description==
+<blockquote><p>
+'''Red Cornet. Level 21.'''</p><p>
+''Well, what did you expect in an opera? A happy ending?''</p><p>
+The Cornet is a devolved form of the more common Lepus, one of the most widespread, semi-intelligent species across the known universe. During the early years of the [[Skull Empire]]’s expansion, a system warlord developed a taste for a dish called Lepus hasenpfeffer, which caused the Lepus on that planet to be hunted to near extinction. A band of the hunted fled to the extensive, lightless caves of the planet and disappeared for several thousand years.</p><p>
+The devolved Lepus lost its sight, but it developed its rudimentary echolocation skills into an impressive attack. They don’t normally run around without skin. We just added that part because it makes them scary as shit.
+</p></blockquote>
+
+==Description==
+Cornets look like tall, skinless, eyeless, human-sized jackrabbits walking on two legs. They are hunched forward with their rabbit ears almost reaching the ceiling. They have a massive mouth with teeth.  They make an odd humming noise.{{cite|3|5}} {{cite|3|6}}
+
+The rabbits have no sense of community and barely fight back when the crawlers go to clear out the station. The station is not an established settlement. There is no purpose or reason for the mobs presence, breaking a norm of the game. Carl comes to the realization that all the mobs are on drugs.  {{cite|3|6}}
+===Gallery===
+<gallery>
+File:Cornet by OutFold.jpg|Art by u/OutFold, Reddit
+File:Cornets.jpg |Cornets on the Iron Tangle
+</gallery>
+
+==Story==
+===Book 3===
+*The [[Royal Court of Princess Donut]] first sees these monsters as they run off the Yellow Line onto station 116 when they are escaping the [[Literal Fire Ants]] on the train. {{cite|3|5}}
+*Deeper in the station they encounter a Red Cornet who drops an empty potion vial on the floor. The cornet attacks, hitting the party with the [[Queasy Debuff]]. {{cite|3|6}}
+*[[Mordecai]] mentions that putting in earplugs won't help, but certain types of bodies (such as Mongo) are immune. Overtime individuals build immunity and it builds pretty quickly. {{cite|3|6}}
+*Before the team blows up the [[Dwarven Industrial Light-Duty Automaton Contraption]], Katia recommends killing the rest of the Cornets to clear the place out "for science". {{cite|3|6}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

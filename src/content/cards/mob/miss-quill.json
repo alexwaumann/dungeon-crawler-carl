@@ -1,0 +1,35 @@
+{
+  "id": "miss-quill",
+  "name": "Miss Quill",
+  "type": "mob",
+  "firstSeen": { "book": 2, "chapter": 18 },
+  "tagline": "Elderly bird bureaucrat. Nobody sees the Magistrate unless she says so.",
+  "aliases": [{ "text": "Quill" }, { "text": "Ms. Quill" }, { "text": "Miss Quil" }, { "text": "Remex", "since": { "book": 2, "chapter": 22 } }],
+  "images": [{ "src": "miss-quill-1.webp" }],
+  "art": "An obstructive bird-like bureaucrat with grey feathers perched behind a reception desk, hundreds of tagged collectible figurines on the shelves behind her. She looks like the worst kind of office gatekeeper.",
+  "chips": [
+    { "kind": "species", "value": "Skyfowl" },
+    { "kind": "role", "value": "Magistrate's assistant" },
+    { "kind": "role", "value": "Real ruler", "since": { "book": 2, "chapter": 22 } },
+    { "kind": "level", "value": 30 },
+    { "kind": "floor", "value": 3 },
+    { "kind": "danger", "value": 2 },
+    { "kind": "danger", "value": 4, "since": { "book": 2, "chapter": 22 } },
+    { "kind": "status", "value": "Alive" },
+    { "kind": "status", "value": "Dead", "since": { "book": 2, "chapter": 22 } }
+  ],
+  "facts": [
+    { "id": "gate", "text": "Won't disturb the Magistrate, because the murder victims weren't skyfowl." },
+    { "id": "figures", "text": "Hundreds of tagged collectible figurines fill the shelves behind her." },
+    { "id": "evidence", "text": "Carl dumps a victim's body on her desk as evidence." },
+    { "id": "shelves", "text": "Carl hides dynamite in her hollow shelves, then blows the building.", "since": { "book": 2, "chapter": 21 } },
+    { "id": "ruler", "text": "She ran the town all along; the Magistrate was long dead.", "since": { "book": 2, "chapter": 22 } },
+    { "id": "final-war", "text": "Her endgame was The Final War, a spell to slaughter the Over City.", "since": { "book": 2, "chapter": 24 } }
+  ],
+  "links": [
+    { "to": "third-floor", "relation": "located-in" },
+    { "to": "daniel-bautista", "relation": "see-also", "since": { "book": 2, "chapter": 23 } },
+    { "to": "doomsday-scenario", "relation": "see-also", "since": { "book": 2, "chapter": 25 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Miss_Quill", "https://dungeon-crawler-carl.fandom.com/wiki/Remex"]
+}

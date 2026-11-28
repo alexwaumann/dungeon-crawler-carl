@@ -1,0 +1,25 @@
+{
+  "id": "sepsis-crown",
+  "name": "Enchanted Crown of the Sepsis Whore",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 7 },
+  "tagline": "Donut's purple jeweled tiara, put on despite a very scary warning.",
+  "aliases": [{ "text": "Sepsis Crown" }, { "text": "Donut's crown" }],
+  "images": [{ "src": "sepsis-crown-1.webp" }],
+  "art": "A small, ornate jeweled crown sized for a cat, beautiful but with something faintly rotten in its glow. It sits slightly crooked on a very proud Persian.",
+  "chips": [
+    { "kind": "owner", "value": "Donut" },
+    { "kind": "rarity", "value": "Unique" },
+    { "kind": "status", "value": "Destroyed", "since": { "book": 2, "chapter": 25 } }
+  ],
+  "facts": [
+    { "id": "bonuses", "text": "+5 Intelligence, better first impressions, 15% chance any attack inflicts Sepsis." },
+    { "id": "succession", "text": "Puts the wearer in the royal line of succession of the Blood Sultanate, far below." },
+    { "id": "kill-all", "text": "Royals must kill the Sultan and every other royal before reaching floor ten." },
+    { "id": "fleeting", "text": "Fleeting: removing it crumbles it, and it regrows elsewhere for someone else." },
+    { "id": "naga", "text": "The Maestro says the Sultanate is a naga faction, usually knocked out first.", "since": { "book": 1, "chapter": 43 } },
+    { "id": "dust", "text": "Crumbles to dust in the blasts that end the Third Floor.", "since": { "book": 2, "chapter": 25 } }
+  ],
+  "links": [{ "to": "loot-boxes", "relation": "see-also" }, { "to": "ninth-floor", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore"]
+}

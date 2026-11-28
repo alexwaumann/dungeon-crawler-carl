@@ -1,0 +1,64 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = 
+| image1 = Silfa.jpg
+| aliases = 
+| origin = 
+| occupation = Baker
+| first_appearance = Chapter 22, Book 3
+| species = Human {{!}} Wisteria [[Fairy]]
+| class = [[Holistic Healer Class]]
+| age = ~50
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 25 [[Fourth Floor]]
+| highest_stat = 
+| skills = 
+| spells = * [[Heal Spell]]
+* Hidden Spell
+| weapon = 
+| party = [[Brynhild's Daughters]]
+| allies = * [[Hekla]]
+* [[Eva Sigrid]]
+* [[Katia Grim]]
+| enemies = 
+| status = Deceased
+| conditions = 
+}}{{Quote | quote = <blockquote><p>
+“I want you to heal Katia, count to five and heal her again. Keep doing it until we say stop. Keep an eye on her for any other conditions. Do you understand?”</p><p>
+Silfa looked at Hekla, who nodded.</p><p>
+“Okay,” she said.” {{cite|3|22}}
+</p></blockquote>}}
+
+'''{{PAGENAME}}''' is a [[fairy]] class healer [[crawler]] who is a part of [[Brynhild's Daughters]]. She has two daughters who came into the dungeon with her. 
+
+== Description ==
+Silfa has at least three [[Magic & Spells|spells]], a healing spell, a map hiding skill, and an ice spell.{{cite|3|24}}
+== Appearance ==
+[[Carl]] describes [[Silfa]] as a plump woman, about 50 years old, and half the size of [[Donut]].{{cite|3|22}}
+
+==Story==
+===Book 3===
+Silfa participates in the [[Vermillion Line Rescue]], riding in the engineer's car with [[Hekla]], [[Eva Sigrid]], [[Donut]], and [[Carl]] while [[Katia Grim]] acts as a cowcatcher in front of the train. She doesn't heal Katia quickly, instead listening to Hekla's advice to wait until she is below 25% total health. She hides in the room in the cab while Katia's health dips down even further. {{cite|3|22}}
+
+Hekla's plan was to have Carl get mad at Silfa for not healing Katia, have him attack Silfa so she could kill him in "defense". Then, Hekla would get [[Donut]] to join her, and gain access to [[Mordecai]]. Silfa was an acceptable sacrifice. Carl explains all this to Silfa and lets her back out of the train car to her daughters so they can maybe go join another party.{{cite|3|24}}
+
+===Book 5===
+{{Spoiler | book = 5 | spoiler =<p>
+She was killed by [[Eva Sigrid|Eva]] along with her children. </p>}}
+
+== Portrayals ==
+In Soundbooth's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Silfa is voiced by Dorrie Sacks.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref> 
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 4]]
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]

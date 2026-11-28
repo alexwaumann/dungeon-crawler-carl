@@ -1,0 +1,46 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = 
+|caption-image1=
+| aliases = 
+| occupation = Temple Recruitment Wand Bearer for the [[201st Security Group Militia]]
+| first_appearance = 
+| species = 
+| class = [[Druid|Root Druid]]
+| level = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| organizations = [[201st Security Group Militia]]
+| gods = [[Apito]]
+| allies = 
+| enemies = [[Oak Fell Class]]
+| status = 
+| conditions = Deceased
+}}{{Quote | quote = Salvatore spit on the ground. “Eat moss and die, apostate. The master told us the Oak Fell and their rotting assistants would come to the city soon, and the final battle for heaven would commence.” He looked down at Donut, snarling. “When you agreed to help that orc, we knew it was you. You even wear the filthy symbol of your blasphemy.” {{cite|2|20}}}}
+
+'''{{PAGENAME}}'''  is a member of the [[201st Security Group Militia]], a group of [[Apito]] worshiping elves on the [[Third Floor]]. 
+
+== AI Description ==
+<blockquote><p>
+'''Salvatore. City Elf. Level 16.'''</p><p>
+Root Druid.<br>
+Temple Recruitment Wand Bearer.<br>
+The Wand Bearers are the warm and fuzzy faces of the Apito Education Center, which is the outreach department of the 201st Security Group militia. While oftentimes doubling as door guards, the Wand Bearers are some of the most pious, most indoctrinated, and therefore, the most dangerous members of the silly little cult.</p><p>
+This particular group consists of members of the Magical Ops arm of the [[201st Security Group Militia|201st]]. Translation: If you’re gonna dance with these guys, be prepared to deal with all sorts of magical schools. {{cite|2|20}}
+</p></blockquote>
+
+== Appearance ==
+Salvatore is one of three robed elves outside the [[201st Security Group Militia]] headquarters. They attempt to bring people in by handing them sticks with acorns hanging off the end. {{cite|2|20}}
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] find Salvatore outside the [[201st Security Group Militia]] headquarters in the [[Medium Skyfowl Settlement]]. He immediately starts calling Donut the "Oak Fell", and challenging her to a fight. He mentions how they tortured [[GumGum]] to death to get her name. Carl and Donut square up for a fight, trying to figure out how to get the elves to attack first to not anger the [[Village Guard Swordsman]]. Eunice the pregnant [[Dwarf]] hits one of the elves over the head with a rolling pin, and in turn gets hit with a [[Frosted Debuff]]. The guards move to kill the pregnant dwarf and Carl punches a Village Guard. The guard takes a swing at Carl but cuts Salvatore in half. {{cite|2|20}}
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 3]]
+[[Category:NPCs]]
+[[Category:Characters]]

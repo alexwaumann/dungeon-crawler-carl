@@ -1,0 +1,25 @@
+{{Item
+|effects=+ 2 [[Player Stats#Constitution (CON)|Constitution]]
+'''UPGRADED'''
+* + 10% Base Constitution
+* + 2 Constitution|source=Bronze [[Boss Box]]}}{{Quote | quote = “Gordo, wake up! Wake up immediately!” Donut cried as we entered the main room. “I need my breakfast, and you need to brush me!”<ref>{{ref|2|8}} (p. 92). Dandy House. Kindle Edition.</ref>}}
+
+The '''Enchanted Fur Brush of the Ecclesiastic''' imparts a daily [[buff]] on furred creatures.  If someone else uses this item to brush the target's fur for ten (10) minutes straight, the target gains +2 [[Player Stats#Constitution (CON)|Constitution]] for the next [[Syndicate Standard Day|30-hour day]].{{cite|1|35}}
+
+==Upgraded Brush==
+On the [[Eighth Floor]], Donut receives an upgrade in a [[Scab Box]] that causes the brush to add + 10% of her base Constitution ''and'' +2 Constitution.{{cite|6|2}}
+
+==Story==
+===Book 1===
+[[Donut]] receives the Enchanted Fur Brush of the Ecclesiastic in a Bronze [[Boss Box]] after defeating the [[Krakaren Clone (Second Floor)]] on the [[Second Floor]].{{cite|1|35}}  It immediately becomes one of her daily buffs and favorite ways to be pampered.  By the [[Fourth Floor]], [[Mordecai]] imposes a schedule on the [[Royal Court of Princess Donut]] that requires him to brush Donut while [[Carl]] uses the [[Enchanted Pedicure Kit of the Sylph]] on his feet.{{cite|3|3}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+{{DEFAULTSORT:Fur_Brush_of_the_Ecclesiastic}}
+[[Category:Items]]
+[[Category:Utility Items]]
+[[Category:Donut]]
+[[Category:Floor 2]]
+[[Category:Pet Items]]

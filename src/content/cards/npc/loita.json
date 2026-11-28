@@ -1,0 +1,32 @@
+{
+  "id": "loita",
+  "name": "Loita",
+  "say": "LOY-tah",
+  "type": "npc",
+  "firstSeen": { "book": 3, "chapter": 25 },
+  "tagline": "Bloom-party Kua-Tin PR rep who wants to take over their account.",
+  "aliases": [{ "text": "Loyta" }],
+  "images": [{ "src": "loita-1.webp" }],
+  "art": "A sleek, privileged Kua-Tin PR executive with a rebreather at her throat, smiling a politician's smile. She carries herself as someone above the rules.",
+  "chips": [
+    { "kind": "species", "value": "Kua-Tin" },
+    { "kind": "allegiance", "value": "Bloom" },
+    { "kind": "role", "value": "PR agent", "since": { "book": 3 } },
+    { "kind": "status", "value": "Dead", "since": { "book": 4, "chapter": 19 } }
+  ],
+  "facts": [
+    { "id": "bloom", "text": "A member of the ruling Bloom party, so she gets the pick of crawlers." },
+    { "id": "hekla", "text": "Hekla's crew were her main account until they broke up." },
+    { "id": "bid", "text": "Claims the Royal Court because Katia is technically under her purview." },
+    { "id": "takeover", "text": "Replaces Zev as the team's PR agent at the end of the Fourth Floor.", "since": { "book": 3 } },
+    { "id": "contempt", "text": "Despises Earth culture and expects far more respect than Zev ever did.", "since": { "book": 4, "chapter": 18 } }
+  ],
+  "links": [
+    { "to": "zev", "relation": "enemy" },
+    { "to": "kua-tin", "relation": "member-of" },
+    { "to": "borant-corporation", "relation": "member-of" },
+    { "to": "katia-grim", "relation": "see-also" },
+    { "to": "hekla", "relation": "see-also" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Loita"]
+}

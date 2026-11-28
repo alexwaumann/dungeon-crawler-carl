@@ -1,0 +1,66 @@
+{{Quote|Yeah, you gotta complete the tutorial.|[[Mordecai]]{{cite|1|2}}}}
+
+The '''Tutorial''' is a [[Dungeon]] mechanic that grants new [[Crawler|crawlers]] access to the full [[Heads-Up Display (HUD)]] and [[Heads-Up Display (HUD)#Crawler Menus|Crawler Menus]].{{cite|1|4}} It is administered by the [[Game Guide|Guildmaster]] of a [[Tutorial Guild Hall]] on the [[First Floor|First]], [[Second Floor|Second]], and [[Third Floor|Third]] Floors,{{cite|1|1}} and concludes with race and class selection on the Third Floor.{{cite|2|1}}
+
+<blockquote>'''Error. You may not access this until you have completed the tutorial.'''{{cite|1|3}}</blockquote>
+
+==Description==
+Immediately after the [[Transformation]], an AI announcement directs prospective [[Crawler|crawlers]] to find a [[Tutorial Guild Hall|tutorial guild]] as soon as possible.{{cite|1|1}} The recommendation is not enforced, and a crawler may descend without ever completing a tutorial.{{cite|1|27}} [[Mordecai]] refers to the first two floors as the "training levels."{{cite|2|1}}
+
+Until the tutorial is complete, the [[Heads-Up Display (HUD)#Crawler Menus|Crawler Menu]] remains locked. Info boxes and achievement notifications still appear,{{cite|1|2}} but unread notifications collapse into a blinking folder that returns an error when opened.{{cite|1|3}} Only creatures with an Intelligence of at least 2 qualify for training; those that do not are designated [[Pets & Dungeon Familiars|pets]] and never have their [[Inventory]] activated.{{cite|1|4}} When [[Donut]] was reclassified from pet to crawler partway through a session, Mordecai said her tutorial would have to be restarted.{{cite|1|7}}
+
+Once training is complete, the Guildmaster becomes the crawler's registered [[Game Guide]]. Entering any other tutorial guild afterward transports the crawler to their guide's room, and access to the guide ends on the [[Fourth Floor]].{{cite|1|8}}
+
+{{Spoiler|book=8|spoiler=<p>According to Mordecai, an animal elevated to sapience late in the crawl, such as by an enriched pet biscuit, is likely directed to a safe room and assigned a temporary game guide to choose a class and change its race. Until then its class is listed as unassigned, though chat is available immediately. Mordecai expected to be assigned to [[Penelope|Penelope 3]], as [[Carl]]'s registered guide.{{cite|8|94}}</p>}}
+
+==Format==
+===Books===
+The session begins when the [[Game Guide|Guildmaster]]'s right hand glows and the [[crawler]] receives the notification "'''You have been granted access to the Crawler Menu'''," after which the expanded [[Heads-Up Display (HUD)|HUD]] appears.{{cite|1|4}} The Guildmaster then covers notifications and the [[Map|minimap]] (green for the crawler, blue for other crawlers, white for [[NPCs]], red for mobs, and an X for corpses),{{cite|1|4}} including its fog of war;{{cite|1|5}} the [[Player Stats]] and [[Ratings]] tabs; [[Sponsors|patrons]]; the [[Health]], [[Skills|Skill]], [[Magic & Spells|Magic]], and [[Party]] menus; the [[Heads-Up Display (HUD)#Default Layout|Hotlist]]; and, where applicable, the [[Pets & Dungeon Familiars#Bonding and the Pet Menu|Pet Menu]].{{cite|1|4}} The session ends with the activation of the crawler's [[Inventory]] and the opening of their [[Loot Boxes]], of which most crawlers have two or three.{{cite|1|5}}
+
+Other topics include stat points, which accrue at three per level but cannot be distributed until race and class selection; the hidden, fixed Wisdom stat; Ratings, which remain at zero until the crawler leaves the [[First Floor]], as it is closed to live viewers; and automatic partying of crawlers who entered the [[Dungeon]] together. Crawlers are also taught a basic [[Heal Spell]].{{cite|1|4}} A Guildmaster may warn that naming the production company or the [[Syndicate]] causes the [[System AI]] to flag the interaction for review, and that disparaging either may result in the crawler's experience being "accelerated."{{cite|1|4}}
+
+Guides vary between crawlers. [[Brandon Andrews|Brandon]] and [[Imani]]'s group trained under [[Mistress Tiatha]],{{cite|1|22}}{{cite|1|27}}{{cite|2|3}} [[Frank Q]], [[Maggie My]], and [[Yvette]] under a [[Mind Horror]],{{cite|1|43}} and [[Katia Grim|Katia]] under Bannon.{{cite|2|21}} The quality of instruction varies accordingly: the Mind Horror told its crawlers that killing other crawlers was the only way to survive,{{cite|1|43}} and Bannon steered Katia into a race and class she struggled to use.{{cite|2|21}}
+
+===Soundbooth Theater Audio Immersion Tunnel===
+In Soundbooth Theater's cinematic audio adaptation, the Guildmaster plays a cassette labeled "Video 1" on a tube television and Betamax player rather than leading the session in person.<ref name="SB1.4">[https://soundbooththeater.com/shop/audiobooks/dungeon-crawler-carl-book-1-episode-1-thank-you-for-volunteering-immersion-tunnel/ "Thank You for Volunteering - Scene 4"]. ''Dungeon Crawler Carl,'' season 1, episode 1, presented by Soundbooth Theater Cinematic Audio.</ref> In the video, a Syndicate Human narrator in a purple suit welcomes the crawler on behalf of the [[Borant Corporation]] from a classroom whose chalkboard updates itself as he speaks.<ref name="SB1.4"/> The content largely matches the books, though Player Stats are called "Crawler Statistics" and the Health segment emphasizes that death in the Dungeon is final. [[Mordecai]] fast-forwards through the introduction during [[Carl]]'s session.<ref name="SB1.4"/>
+
+:<small>See Also: [[Player Stats#Soundbooth Theater Cinematic Audio]]</small>
+
+==Race & Class Selection==
+From the midpoint of the [[Second Floor]], guides may brief crawlers on how selection works.{{cite|1|44}} Selection itself takes place on arrival at the [[Third Floor]], where crawlers report to their [[Game Guide]]'s guildhall,{{cite|2|1}}{{cite|2|7}} and is conducted off camera.{{cite|2|1}}
+
+The guide displays an alphabetical list of every available race, with the [[System AI]] supplying three recommendations. The [[class]] list is generated afterward and narrowed by the crawler's race, stats, memberships, and equipped items.{{cite|2|1}} Some classes impose stat minimums that must be paid from banked points.{{cite|2|2}} List sizes vary widely: [[Donut]] was offered 320 races and 34 classes, the shortest class list [[Mordecai]] had seen,{{cite|2|1}} while [[Carl]] was offered 398 races and over 650 classes.{{cite|2|2}}
+
+Formally choosing one's existing race is a valid selection and grants racial benefits the crawler did not previously have. Changes take effect only at the end of the process, and Mordecai keeps beds in his guildhall for the transformation.{{cite|2|1}} Guides may also advise on options; Mordecai explained an undocumented Dungeon Locator benefit attached to one of Carl's choices{{cite|2|2}} and weighed options against viewership as well as combat viability.{{cite|2|1}}{{cite|2|2}}
+
+:<small>See Also: [[Class]] for class selection and specialization on later floors.</small>
+
+==Impact on Crawlers==
+A crawler who skips the tutorial never has their [[Inventory]] activated,{{cite|1|5}} leaving the Awards and Boxes tab and any earned [[Loot Boxes]] inaccessible,{{cite|1|2}} and lacks the health and mana bars the session adds to the [[Heads-Up Display (HUD)|HUD]].{{cite|1|4}} [[Agatha]] reached level four without a session and carried her possessions in a shopping cart.{{cite|1|27}}
+
+A crawler's entry point on the [[Third Floor]] is determined by the location of their registered [[Game Guide]] rather than where they exited the floor above, scattering crawlers across the Over City{{cite|2|3}} and separating groups whose members trained under different guides.{{cite|2|7}}
+
+==Story==
+[[Mordecai]] began [[Carl]]'s session by describing his own history as a crawler{{cite|1|3}} and explaining the [[Borant Corporation]], the [[Syndicate]], and the show before starting the walkthrough, which was interrupted by a Borant announcement sealing the [[Dungeon]].{{cite|1|4}} The session concluded with the activation of Carl's inventory and the opening of his ten [[Loot Boxes]].{{cite|1|5}}
+
+The [[Enhanced Pet Biscuit]] from Carl's [[Pet Box|Legendary Pet Box]]{{cite|1|5}} transformed [[Donut]] from a pet into a crawler partway through. She declined to restart the tutorial, named the party the [[Royal Court of Princess Donut]], and left the guildhall.{{cite|1|7}} Mordecai nonetheless registered himself as guide to both.{{cite|1|8}}
+
+On the [[Third Floor]], Donut chose to remain a cat without reviewing her other options, then selected the [[Former Child Actor Class|Former Child Actor]] class for its Manager benefit, which made Mordecai the party's permanent manager; the choice had been planned in advance on [[Odette]]'s advice.{{cite|2|1}} Carl reviewed every available race over two hours before choosing [[Primal]] and [[Compensated Anarchist Class|Compensated Anarchist]].{{cite|2|2}}
+
+{{Spoiler|book=3|spoiler=<p>Because of the Manager benefit, the Royal Court retained Mordecai past the [[Fourth Floor]], and he continued advising Donut on class selection over chat.{{cite|3|1}}</p>}}
+
+==Dungeon Lore==
+Guides are required to say the organizers' name several times during training, so the organizers largely ignore what [[Game Guide|Guildmasters]] say.{{cite|1|4}} [[Mordecai]] admits he tells crawlers more than he is supposed to.{{cite|1|3}} Each [[Dungeon]] is built for the world it inhabits, and the organizers ensure locals understand the game, which is why the menus use Earth idiom and achievements reference Earth pop culture.{{cite|1|3}} Guildmasters spend years preparing for each new world before a season begins.{{cite|1|4}}
+
+==Speculation==
+*The Tutorial's availability through the [[Third Floor]]{{cite|1|1}} may be tied to race and class selection, since [[Mordecai]] explains that transfiguration is expensive and reserved for crawlers who reach that floor.{{cite|1|4}}
+
+==References==
+<references />
+
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Mechanics]]
+[[Category:Crawler Interface]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]

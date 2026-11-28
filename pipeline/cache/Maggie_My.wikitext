@@ -1,0 +1,172 @@
+{{Character info
+|name=
+|image1=Frank Q by OutFold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|aliases=Mags
+|origin=Earth: Seattle, WA
+|occupation=Police Detective
+|first_appearance=Book 1, Chapter 20
+|crawler_id=Maggie My
+|crawler_#=324,116
+|species=Human {{!}} [[Infiltrator]]
+|class=
+|age=approx. 40
+|height=
+|weight=
+|hair=Brown, close-cropped
+|eyes=
+|level=9 (Book 1, Ch 20)
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+*Pistol
+*Black dagger
+|gear_head=
+|gear_torso=Leather jacket
+|gear_hands=Ring granting area-of-effect stealth
+|gear_legs=Metallic pants
+|gear_feet=Metallic boots
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=
+|patrons=
+*Prince [[Maestro]]
+*Crown Prince [[Stalwart]]
+|gods=[[Algos]]
+|allies=
+*[[Frank Q]]
+*[[Yvette]]
+|enemies=
+*[[Carl]]
+*[[Donut]]
+|status=Deceased
+|injuries=
+|conditions=[[Player Killer Skull]] x5
+}}
+{{Quote|You don't know anything. You didn't get the whole story.|Maggie My{{cite|1|43}}}}
+
+'''Maggie My''' is a [[Crawler]] from Earth who entered the [[Dungeon]] with [[Frank Q]] and their teenage daughter [[Yvette]]. After Yvette's death on the [[First Floor]], Maggie swore revenge on [[Carl]] and [[Donut]].
+
+==Description==
+Maggie followed her [[Game Guide]]'s advice that killing other crawlers was the only way to survive. After the death of her daughter [[Yvette]], she publicly vowed revenge on [[Carl]] and [[Donut]].{{cite|1|43}}
+
+{{Spoiler|book=3|spoiler=<p>[[Frank Q]] described her as more set on revenge than he was.{{cite|3|19}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>By the end of the [[Fifth Floor]], she said she was no longer angry and described her actions as protecting what remained of her family.{{cite|4|34}}</p>}}
+
+==Appearance==
+When [[Carl]] and [[Donut]] first met her, Maggie was an athletic white woman of about forty with close-cropped brown hair, metallic pants and boots, and a leather jacket. Five [[Player Killer Skull]]s appeared beside her name.{{cite|1|20}} She later carried a black dagger with a purple halo.{{cite|1|43}}
+
+<gallery>
+Frank Q by OutFold.jpg|Art by u/OutFold, Reddit
+Safe room Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+</gallery>
+
+{{Spoiler|book=4|spoiler=<p>As an [[Infiltrator]], Maggie is a brain parasite: a lumpy black worm about the size of a human palm, able to bite through flesh and burrow.{{cite|4|34}}</p>
+<p>Other crawlers saw only her host. After the [[Third Floor]], this was [[Chris Andrews]], a seven-and-a-half-foot [[Igneous]] with stone-like joints, a heat-radiating core, and eyes like burning coals.{{cite|4|14}}</p>}}
+
+==History==
+[[Frank Q]] told [[Carl]] that Maggie had been his partner in "Customs Enforcement" and had been killed inside the [[Dungeon]]. Carl did not believe the story.{{cite|1|20}} Recap footage later showed that Maggie, Frank, and their daughter [[Yvette]] had entered the Dungeon together.{{cite|1|43}}
+
+{{Spoiler|book=3|spoiler=<p>Before the Collapse, Maggie was a detective with the Seattle Police Department, and Frank worked in Customs Enforcement; the two had separated five years earlier. On the night of the Collapse, Yvette ran away and was picked up by the Pierce County Sheriff, and Maggie's younger brother, a deputy, called both parents to collect her. All four entered the Dungeon during an argument in a parking lot. Inside, Frank choked Maggie's brother unconscious, and rat-kin killed him. The fight earned Frank a Legendary box containing the [[Enchanted Night Wyrm's Ring of Divine Suffering]].{{cite|3|19}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Maggie also had an older daughter from a first marriage, who died at home during the Collapse.{{cite|4|14}}</p>}}
+
+==Story==
+===Book 1===
+On the [[First Floor]], the family's [[Game Guide]], a [[Mind Horror]], told them that killing other crawlers was the only way to survive. Posing as a married couple, Maggie and [[Frank Q]] joined a group that included [[Rebecca W]], then opened fire on its members. Maggie tried to make [[Yvette]] kill a wounded man for the experience, but Yvette refused and took no part in the killings. The pair's kills earned them several loot boxes, including the ring that gave Maggie her stealth field.{{cite|1|43}}
+
+By day two, Maggie had five crawler kills. She and Frank tracked [[Carl]] and [[Donut]] to a [[Safe Rooms|safe room]], where Maggie hid under her stealth field while Frank told the group a false story. When Carl turned his back, Maggie fired at him as Frank fired at Donut, but the room's ban on violence froze them both before the shots left their guns.{{cite|1|20}} Yvette was hidden with her mother throughout the ambush.{{cite|1|43}} Carl and Donut fled, leaving behind a rat corpse rigged with a smoke bomb and goblin dynamite.{{cite|1|20}}
+
+When the family reached the corpse, Frank pulled out the lit dynamite despite Maggie's warning. The blast took off his hand and badly wounded Yvette, and Maggie strangled her daughter.{{cite|1|43}}
+
+On the [[Second Floor]], Maggie and Frank appeared as surprise guests on [[Maestro]]'s show [[Death Watch Extreme Dungeon Mayhem]], where the recap footage aired. Confronted about Yvette's death, Maggie refused to explain and lunged at Carl with a dagger, which passed through him because the guests were seated in a separate production trailer. She vowed to find Carl and watch him and Donut die. Maestro then gave the pair a Legendary Skill [[potion]] that would raise the [[Find Crawler Skill|Find Crawler]] skill to level 15, or to 20 for a crawler with the right class.{{cite|1|43}}
+
+===Book 2===
+Maggie did not appear on the [[Third Floor]], though Donut counted her among the people hunting the group.{{cite|2|24}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>At the [[Desperado Club]] on the [[Fourth Floor]], Frank told Carl that the pair had split at the end of the Second Floor: he wanted to sell the potion and his ring, while she wanted revenge. She chose her race and class without him. Her guide had advised her to drink the potion after class selection so the skill could reach level 20, but Frank did not know whether she had done so.{{cite|3|19}}</p>
+<p>From the description of Frank's [[Enchanted Night Wyrm's Ring of Divine Suffering]], Carl learned why Maggie had strangled Yvette. Frank had made Yvette wear the ring, and Maggie had told her which crawler to mark. Because Carl was marked but escaped, the ring's [[Marked For Death Skill|Marked for Death]] skill left Yvette unable to heal, in pain that would never stop.{{cite|3|19}}</p>
+<p>Shortly afterward, Frank was killed at the club by [[Chris Andrews]], who was then banned.{{cite|3|20}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>At class selection, Maggie had chosen the [[Infiltrator]] race, a brain parasite that takes full control of a living host over several days, leaving the host conscious but unable to act. The parasite cannot leave until the host dies. Maggie had been inside Chris since the end of the Third Floor, so it was she who had killed Frank at the club.{{cite|4|14}} She later admitted to the killing.{{cite|4|34}}</p>
+<p>On the [[Fifth Floor]], she took Chris into the assault on the Akula, where she killed the borough boss alone and took the experience.{{cite|4|25}} When the submarine flooded, she claimed she could not fit into the other survivors' escape tube.{{cite|4|14}} Those survivors, [[Vadim]] and [[Britney]], said she had kept the key code to the tubes and that their tube had room for her.{{cite|4|25}}</p>
+<p>Still disguised as Chris, she found Carl near [[Hump Town]] and asked where Donut was. Carl saw through the disguise when she mentioned an older daughter and said she could not kill another member of her own family. Before she could use a [[Celestial Grenade]] meant to summon [[Algos]], [[Katia Grim|Katia]] petrified her with a bolt from an emergency box, and Donut used her [[Hole Spell]] to trap host and parasite in a sealed, flooded chamber.{{cite|4|14}}</p>
+<p>They later escaped. In the [[Where the Red God Glows Quest|group quest]] chat, Chris reported that Maggie was cheating with outside help before the system muted him.{{cite|4|29}} By the end of the floor, the general consensus was that she had taken the stairs, though Carl was not so sure.{{cite|4|33}}</p>
+<p>Instead, she used Chris's camouflage and burrowing abilities to approach the winding box while Carl guarded it during the floor's final hours. When Carl confronted her, she said that her older daughter was being held and would be turned into a monster for someone to kill unless Maggie went through with her plan, and that a [[Caprid|caprid]] cleric and liaison had offered help if she killed Carl. Her real target was the winding box, which Chris tore from the ground and threw. Carl drank a Phase Lava Rock potion and pulled the parasite from Chris's head. It burrowed into Carl's arm until a [[Healing Potion|Double-Healing Potion]] forced it out, and on Carl's order, [[Mongo]] ate it.{{cite|4|34}}</p>}}
+
+===Later Books===
+{{Spoiler|book=5|spoiler=<p>At the start of the [[Sixth Floor]], the Syndicate liaison [[Orren]] told Carl that the liaison who had helped Maggie had been dealt with, but that Carl was not allowed to know why the liaison had helped her.{{cite|5|1}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Carl met [[Harbinger]], the caprid liaison Maggie had described. Carl's attorney [[Quasar]] said Harbinger had been sanctioned for trying to have Carl murdered.{{cite|6|12}}</p>}}
+
+==Progression==
+===First Floor===
+{| class="dccProgTable mw-collapsible"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|9{{cite|1|20}}
+|
+|-
+|Identifying Tags
+|[[Player Killer Skull]]s x 5{{cite|1|20}}
+|
+|-
+|Skills / Spells / Benefits
+|Area-of-effect stealth from her ring;{{cite|1|43}} hides her dot on the [[minimap]]{{cite|1|20}}
+|
+|-
+|Equipped Gear
+|
+*Leather jacket{{cite|1|20}}
+*Ring granting an area-of-effect stealth ability{{cite|1|43}}
+*Shining metallic pants and boots{{cite|1|20}}
+*Pistol{{cite|1|20}}
+|
+|}
+
+===Fifth Floor===
+{{Spoiler|book=4|spoiler=<p>Maggie's own class and level were never revealed; the properties readout on her host showed his.{{cite|4|14}}</p>
+<ul><li>Race: [[Infiltrator]]. Infiltrators are aquatic, and a controlling parasite can use both its own abilities and its host's.{{cite|4|14}}</li>
+<li>Host: [[Chris Andrews]], a level 35 [[Igneous]] Zulu Warrior with very high constitution and the ability to excrete lava.{{cite|4|14}} His race could also camouflage itself and burrow into sand.{{cite|4|34}}</li>
+<li>Carried: a [[Celestial Grenade]], until [[Carl]] took it from her.{{cite|4|14}}</li>
+<li>Sponsors: Prince [[Maestro]] and Crown Prince [[Stalwart]] of the [[Skull Empire]], who also sponsored Chris. They supplied a scroll for choosing a deity and steered her toward [[Algos]].{{cite|4|14}} The grenade was also a Skull Empire sponsor prize,{{cite|4|31}} and it reached her at the start of the floor.{{cite|4|14}}</li></ul>}}
+
+==Trivia==
+*Maggie's crawler number, 324,116, is three below [[Frank Q]]'s 324,119.{{cite|1|20}}
+*The [[Safe Rooms|safe room]] ambush earned [[Carl]] and [[Donut]] the [[Bitchmeat! Achievement|Bitchmeat!]] achievement, awarded for being attacked by a fellow crawler in a safe zone.{{cite|1|21}}
+*Her stealth field was static rather than mobile, covering a fixed semi-circle.{{cite|1|43}}
+{{Spoiler|book=4|spoiler=<ul><li>When Carl examined the possessed [[Chris Andrews]], the readout showed Chris's name, level, race, and class, but Maggie's crawler number.{{cite|4|14}}</li>
+<li>Maggie never used the [[Celestial Grenade]]; Carl later used it himself.{{cite|4|31}}</li>
+<li>Her inventory held a large collection of hats.{{cite|4|34}}</li></ul>}}
+
+==Speculation==
+*It is unknown whether Maggie ever drank the Legendary Skill potion that would have raised her [[Find Crawler Skill|Find Crawler]] skill.{{cite|1|43}}
+{{Spoiler|book=3|spoiler=<ul><li>[[Carl]] wondered whether Maggie held a PVP coupon, and whether killing her daughter had earned her rewards beyond experience.{{cite|3|19}}</li></ul>}}
+{{Spoiler|book=4|spoiler=<ul><li>Two earlier incidents may point to her possession of [[Chris Andrews]]. [[Imani]] reported that Chris abruptly changed, insisting on constant hunting and on finding Carl and [[Donut]], around the time Carl left the [[Third Floor]].{{cite|3|8}} After a show on the [[Fourth Floor]], [[Odette]] let slip a half-finished remark about warning someone about Chris before going mute.{{cite|3|Epilogue}}</li>
+<li>Carl suspected Maggie killed Frank in search of the [[Enchanted Night Wyrm's Ring of Divine Suffering]], which Carl had already given away.{{cite|4|14}}</li>
+<li>[[Mordecai]] suspected someone had been bribed to arrange a private meeting with Maggie in a saferoom, where Chris said a strange visitor had approached them. This may have been the caprid liaison she later described.{{cite|4|14}}</li>
+<li>Her inventory was never itemized, so whether it still held the potion when she died is unknown.{{cite|4|34}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]

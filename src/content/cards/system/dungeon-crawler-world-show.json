@@ -1,0 +1,37 @@
+{
+  "id": "dungeon-crawler-world-show",
+  "name": "Dungeon Crawler World (the show)",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "The galaxy's favorite reality show. Earth's survivors are this season's cast.",
+  "aliases": [
+    { "text": "Dungeon Crawler World" },
+    { "text": "DCW" },
+    { "text": "the show" },
+    { "text": "recap episode" },
+    { "text": "Dungeon Crawler World: Earth" },
+    { "text": "the Crawl" },
+    { "text": "recap" }
+  ],
+  "images": [{ "src": "dungeon-crawler-world-show-1.webp" }],
+  "art": "A galaxy-wide game show logo glittering over a montage of crawlers fighting monsters, watched on screens by countless alien faces. Confetti, sponsor banners and spotlights frame the carnage.",
+  "chips": [{ "kind": "theme", "value": "Survival game show" }, { "kind": "owner", "value": "Syndicate", "since": { "book": 1, "chapter": 28 } }],
+  "facts": [
+    { "id": "audience", "text": "Broadcast to quintillions of viewers across the Syndicate." },
+    { "id": "seasons", "text": "A new season roughly every 2.25 Earth years, each on a new world." },
+    { "id": "producers", "text": "Each season has a different producer. Earth's is the Borant Corporation." },
+    { "id": "disparage", "text": "Badmouthing the Syndicate or Borant on camera may get you 'accelerated'." },
+    { "id": "floor-one", "text": "The First Floor airs only as highlight reels; live feeds start one floor down." },
+    { "id": "recaps", "text": "Recap episodes air about every 30 hours, followed by patch notes.", "since": { "book": 1, "chapter": 14 } }
+  ],
+  "links": [
+    { "to": "followers-and-ratings", "relation": "see-also" },
+    { "to": "decoder-seeded-worlds", "relation": "see-also" },
+    { "to": "after-hours-with-odette", "relation": "see-also", "since": { "book": 1, "chapter": 28 } }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World_Earth",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_World_Earth_Episodes"
+  ]
+}

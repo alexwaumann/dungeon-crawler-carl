@@ -1,0 +1,144 @@
+{{Character info
+|name=Odette
+|image1=Odette by Meldinar.jpeg
+|caption-image1=Art by u/Meldinar, Reddit
+|aliases=
+|origin=Unknown seeded world
+|occupation=Host of ''[[Dungeon Crawler After Hours with Odette]]''
+|first_appearance=Book 1, Chapter 28
+|crawler_id=
+|crawler_#=
+|species=[[Human]] (non-terrestrial)
+|class=
+|age=Approximately 60
+|height=Variable
+|weight=Variable
+|hair=Normally voluminous; worn in a bun out of costume
+|eyes=Wide-set
+|level=
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=Praying mantis helmet
+|gear_torso=Prosthetic breast armor
+|gear_hands=Long fake nails
+|gear_legs=
+* Legendary attachment belt
+* Crab-body attachments
+|gear_feet=
+|gear=
+|titles=Host
+|party=
+|guild=
+|organizations=[[Titan Conglomerate]]
+|patrons=
+|gods=[[Nekhebit]]
+|allies=[[Lexis]], [[Harry Tisch]]
+|enemies=[[Huanxin Jinx]], [[Mordecai]] (one-sided, toward her)
+|status=Alive
+|injuries=Missing both legs below the stomach
+|conditions=
+}}
+
+{{Quote|Never trust someone unless you know what they're getting out of it.|Odette{{cite|1|29}}}}
+
+'''Odette''' is a former [[Crawler]] and the host of ''[[Dungeon Crawler After Hours with Odette]]'', a private program that interviews crawlers between floors of the [[Dungeon]].{{cite|1|28}} She is the former trainer of [[Mordecai]]{{cite|1|29}} and holds the rights to [[Carl]] and [[Donut|Donut's]] floor-opening interviews.{{cite|1|36}}
+
+== Description ==
+Produced by the [[Titan Conglomerate]], ''[[Dungeon Crawler After Hours with Odette]]'' is the largest and most-tunneled private program in existence. It tunnels shortly after the main ''[[Dungeon Crawler World: Earth]]'' program and, unlike it, is uncensored.{{cite|1|28}} The show holds first right of refusal on [[Carl]] and [[Donut|Donut's]] floor-opening interviews.{{cite|1|36}}
+
+Odette advises never trusting anyone without knowing what they stand to gain, and says she helps Carl and Donut because the longer they survive, the more money she makes.{{cite|1|29}} After interviews, she often gives the pair private advice about hidden [[Dungeon]] mechanics{{cite|1|29}} and the politics surrounding the crawl.{{cite|2|Epilogue}}
+
+== Appearance ==
+On air, Odette wears a costume based on the armor she used during her crawl: a black, triangular helmet resembling a praying mantis, with large mirrored compound eyes and two long antennae; the upper body of a plus-sized Black woman with exaggerated prosthetic breasts; and, in place of legs, the body of a king crab roughly the size of a brown bear.{{cite|1|28}} A new crab from her ranch is killed each time she goes on camera.{{cite|1|29}}
+
+Off camera, Odette appears to be a human woman of about 60, though her eyes are set too wide for her to pass as someone from Earth. Her body ends at the stomach, just below the black belt she received during her crawl, and she moves on a flat, hovering disk.{{cite|1|29}} She wears long, claw-like fake nails.{{cite|1|28}}
+
+{{Spoiler|book=6|spoiler=<p>As the goddess [[Nekhebit]], Odette appears as an old, heavily scarred figure with the head of an Egyptian vulture atop a slender, human-like body. She wears a threadbare red dress and tarnished jewelry and carries an oak bow.{{cite|6|36}}</p>}}
+[[File:Odette show ready.png|thumb]]
+{{Spoiler|book=7|spoiler=<p>At the [[Ninth Floor]] Warlord Council, Odette appears without her mask, breastplate, crab body, or long fingernails, floating in her wheelchair in a simple yellow shirt with her hair pulled back in a bun.{{cite|7|43}}</p>}}
+
+=== Gallery ===
+<gallery>
+How are fake breasts against your terms of service.jpg|Soundbooth Theatre Immersion Tunnel: Season 1, Episode 5: Smile and Wave!
+Odette by Meldinar.jpeg|By Meldinar
+Odette by OutFold.jpg|Art by u/OutFold, Reddit
+Odette Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+Odette Art by u-the doodlemancer, Reddit.jpg|Art by u/the_doodlemancer, Reddit
+</gallery>
+
+== History ==
+Odette was a famous [[Crawler]] in an earlier season. She carried five [[Sponsors|sponsors]], a record at the time, and reached the stairwell to the [[Thirteenth Floor]] before taking a deal rather than descending.{{cite|1|29}} She remained [[Human|human]] during [[Third Floor]] race selection{{cite|1|Epilogue}} and earned three [[Loot Boxes#Celestial Boxes|Celestial Loot Boxes]] over the course of her crawl.{{cite|2|Epilogue}} After losing her legs to a Fiend Scythe on the [[Eleventh Floor]], she drew a legendary belt from a gold box that let her attach monster body parts to herself, and continued the crawl with a crab's body in place of legs.{{cite|1|29}}
+
+Odette was [[Mordecai|Mordecai's]] trainer and still keeps an eye on him, which is how she first noticed [[Carl]] and [[Donut]] in his [[Tutorial Guild Hall]].{{cite|1|29}} The two are estranged. Mordecai describes her as smart, cunning, and self-centered,{{cite|1|35}} while Odette says she pushed him too hard and that he paid dearly for it.{{cite|1|Epilogue}}
+
+{{Spoiler|book=5|spoiler=<p>Odette was later tried on charges stemming from her time as Mordecai's manager rather than from her crawl. Mordecai testified against her, and she pleaded down to a lesser charge just before the verdict.{{cite|5|43}} Her criminal warrant was bought out by the corporation whose president she later married.{{cite|5|42}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Odette entered the Dungeon at roughly 17 alongside her best friend [[Armita]] and her younger cousin [[Pieter]]. Of the family and friends she pushed onward floor by floor, only Armita survived with her; at one point the AI forced Odette to choose between Pieter and Armita, and she chose Armita. After their exit deals, Armita became a Celestial Attendant, while Odette became a game guide and later Mordecai's manager.{{cite|6|37}} If one of her crawlers reached the Eleventh Floor, her contract would knock nine seasons off her indentureship, freeing her, and Mordecai's arrival there would earn her a bonus just large enough to buy inner-system residency, citizenship, and the regeneration of her legs.{{cite|6|Prologue}}</p>
+<p>On the [[Tenth Floor]], Mordecai's party needed god-tier storm magic to open the stairwell. Odette illegally bribed the grixist heiress [[Huanxin Jinx]], who was driving the storm goddess [[Dodola]], but broke the deal when Huanxin kept raising her price. Instead, she had [[Chaco]] worship Dodola and use the [[Bolt of Ophiotaurus|Dart of Ophiotaurus]] on Mordecai's brother Uzzi, forcing the goddess to manifest inside Chaco's Circle of Containment, where she was destroyed by her own lightning. The stairwell opened, but Mordecai vowed to find and kill Odette.{{cite|6|Prologue}}</p>
+<p>After her release, Odette filed a confession of her crimes, but before anyone acted on it, Huanxin legally killed Armita inside the Dungeon. Odette was arrested and tried, while Huanxin received only a temporary ban and the permanent loss of Dodola.{{cite|6|37}}</p>}}
+
+== Story ==
+=== Book 1 ===
+Odette first interviews [[Carl]] and [[Donut]] after they descend to the [[Second Floor]]. Her associate producer, [[Lexis]], collects them{{cite|1|27}} in a production trailer on the surface of Earth, where the show is taped on a virtual set.{{cite|1|28}} On air, Odette discusses their growing popularity and coaxes Carl into his catchphrase, "Goddamnit, Donut."{{cite|1|28}}
+
+After the taping, Odette removes her costume and advises the pair privately: Donut should remain a cat through race selection, loot boxes are never truly random, and the AI will help or harm crawlers however best serves the show. She also asks them to tell [[Mordecai]] to seek her out when the season ends.{{cite|1|29}} To show that crawlers have hidden stats, she reveals that the cat treats in the green room{{cite|1|28}} were spiked with a temporary stat boost.{{cite|1|29}}
+
+At the end of the Second Floor, Odette interviews the pair with [[Mongo]]. Off air, she warns that Mongo could get them killed if they cannot control him, explains that the [[Valtay Corporation]] has a fleet waiting to collect on [[Borant Corporation|Borant's]] debt and will run the next season, and hints at a hidden class option that would improve their odds but make someone very angry.{{cite|1|Epilogue}}
+
+=== Book 2 ===
+The hint refers to the [[Manager Benefit]]. Following Odette's instructions to make the choice look like Donut's own mistake, Donut takes the [[Former Child Actor Class|Former Child Actor]] class and Mordecai becomes her manager.{{cite|2|1}}
+
+Odette interviews Carl, Donut, Mongo, and [[Katia Grim|Katia]] as they leave the [[Third Floor]]. On air, she reveals that Borant used its single seasonal veto to strip the [[Loot Boxes#Celestial Boxes|Celestial Quest Boxes]] they had earned from the [[Remex]] blast.{{cite|2|Epilogue}}
+
+After the show, she warns Carl that the [[Enchanted War Gauntlet of the Exalted Grull|Enchanted War Gauntlet]] can summon the war god [[Grull]], that [[King Rust]] has bought a deity sponsorship, and that [[Hekla]] intends to pull Donut into [[Brynhild's Daughters]]. She also admits that she bought their interview rights early and cheaply, and that her contract becomes void if Carl dies and Donut joins Hekla's party.{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>Odette's warning about Hekla proves accurate: Hekla turns on the group and is killed by Katia.{{cite|3|23}} Carl credits the warning with saving his life, and the surviving daughters reveal that most of them were sponsored by a crab ranch.{{cite|3|24}} Odette later amends her contract to make Katia a permanent part of the post-floor interviews.{{cite|3|25}}</p>
+<p>At the end of the [[Fourth Floor]], their new PR agent, [[Loita]], tightens controls on what crawlers may learn during interviews and repeatedly mutes Odette's taping. On air, Odette reveals that the [[Fifth Floor]] theme was chosen by a paid viewer vote. Privately, she admits to Carl that the Hekla sponsorship was hers rather than her husband's, and is muted while hinting at a warning about [[Chris Andrews|Chris]].{{cite|3|Epilogue}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>After Loita's death, the liaison [[Orren]] bans third parties from teleporting crawlers for the rest of the Fifth Floor, canceling Carl and Donut's next appearance on the show.{{cite|4|19}}</p>
+<p>Meanwhile, Odette runs a covert operation on Earth through Lexis. When pirates raid the survivor camp where [[Beatrice]] is living, Lexis takes Beatrice and, on Odette's orders, leaves Beatrice's partner [[Brad]] to die, staging the scene as a fight over the stray cat [[Gravy Boat]]. Odette tells Lexis she has "a much better use" for Beatrice than selling her to Borant.{{cite|4|Epilogue}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Odette tells Carl and Donut that Beatrice is alive.{{cite|5|17}} She explains that she had Beatrice taken off-planet to keep her from being sold to Borant and turned into a country boss, saying she did it to protect her investment in them, and [[Zev]] adds that Odette is also using the situation to win a larger revenue share from Borant.{{cite|5|18}} Because a rival program plans to expose the story,{{cite|5|18}} Odette tapes an interview with a drugged, holographic Beatrice that presents a sanitized account in which Borant rescued her; Carl and Donut give her little on air.{{cite|5|19}}</p>
+<p>During the surveillance blackout that follows the Valtay takeover of Borant, Lexis warns Carl that [[Imogen|Queen Imogen]] is likely a repurposed human and that the battle ending the [[Butcher's Masquerade Ball|Butcher's Masquerade]] is designed to eliminate the top crawlers. Carl realizes the warning comes from Odette.{{cite|5|20}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], [[Huanxin Jinx]], driving the goddess [[Eileithyia]], tells Carl he must accept Odette as his [[Faction Wars (game)|Faction Wars]] adjutant in exchange for help saving Katia.{{cite|6|17}} Instead, in her final interview before her show goes on hiatus, Odette announces that she has sponsored a deity and is entering the Dungeon herself as the vulture goddess [[Nekhebit]]; Carl and Donut choose [[Victory|Baroness Victory]] as their adjutant.{{cite|6|36}}</p>
+<p>Privately, Odette tells Carl that Huanxin wanted her as adjutant in order to take revenge on her legally, and recounts her history with Mordecai. She says she has set aside a trust for Mordecai and [[Chaco]], and that she is planning something "a little more extreme" that will likely kill both her and Huanxin. She also explains that crawl worlds exist to collect fuel from seeded systems, and that the crawl must be shut down responsibly.{{cite|6|37}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>Newly onboarded as Nekhebit, Odette fills in as host of the [[Ninth Floor]] Warlord Council after Chaco is knocked unconscious, and explains how warlords have been receiving outside news by renaming channels in the feed directory, a loophole Carl then closes.{{cite|7|43}} She later drops a hint that leads Carl to realize the Blood Sultanate's troops are already dead.{{cite|7|44}}</p>
+<p>The god [[Hellik]] tells Carl that Nekhebit has returned and that he believes she is "behind it all," including the rot spreading through the All Tree.{{cite|7|54}} When someone begins killing the gods of the sub-pantheon Nekhebit shares with [[Khepri]], Carl suspects either Odette or Huanxin.{{cite|7|57}}</p>
+<p>Donut is named Champion of Nekhebit,{{cite|7|76}} which allows the goddess to order her to act on pain of a smite.{{cite|7|79}} Huanxin later complains that Odette has killed the god [[Inpewt]] and taken control of the zombies on the [[Twelfth Floor]].{{cite|7|86}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>Mordecai believes the goddess [[Sekhmet]] is under Odette's control.{{cite|8|8}} The AI reveals that Odette killed Tem, a creature from the Nothing, the moment he appeared.{{cite|8|32}} It curses her by name among its enemies when [[Scolopendra]] begins its attacks,{{cite|8|81}} and later includes Nekhebit among the players in an Ascendency whose winner "will truly be a god."{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>}}
+
+== Trivia ==
+* According to Matt and Jeff, Jeff's voice for Odette is an [https://www.youtube.com/watch?v=GiGJ-ySE1DY A tier voice].
+* Asked whether her body is fake, Odette answers, "Everything you see is fake. This is show business."{{cite|1|29}}
+* Game guides such as [[Mordecai]] are invisible and inaudible to ordinary viewers, but holders of press credentials, such as Odette, can see and hear them.{{cite|1|35}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Unlike other resurrected deities on the [[Eighth Floor]], [[Nekhebit]] serves as no other god's retainer and has a retainer of her own.{{cite|6|36}}</li><li>Odette never had her legs regenerated after her release, saying it felt wrong.{{cite|6|37}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>Odette's husband, [[Harry Tisch]], lives in the [[Skull Empire]] system, where [[King Rust]] blocked his extradition on tax fraud charges in exchange for a share of his earnings. Harry met Odette when he bought her warrant, and the two keep their finances separate.{{cite|8|88}}</li><li>In Dungeon lore, Nekhebit is the Scavenger Mother of Mothers, a vulture deity and the last of the old gods to fall.{{cite|8|69}}</li></ul>}}
+
+== Portrayals ==
+In Soundbooth Theatre's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Odette is portrayed by Tiana Camacho.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Former Crawlers]]
+[[Category:Aliens]]
+[[Category:Sponsors]]
+[[Category:God Sponsors]]
+[[Category:Crawler Sponsors]]
+[[Category:Floor 2]]

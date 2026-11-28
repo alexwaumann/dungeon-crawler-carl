@@ -1,0 +1,30 @@
+{{Dungeon Floor
+|title1=Book 1 Pop Culture References
+|image1=
+|preceded_by= None
+|followed_by= [[Book 2 Pop Culture References]]
+|theme=
+*[[First Floor]]
+*[[Second Floor]]
+}}{{SpoilH | 1}}
+The following is a list of pop culture references in [[Dungeon Crawler Carl (Book)]].
+==Book 1==
+{| class="fandom-table"
+|+
+!Mentioned In
+!Reference
+!Type
+!Citation
+!Who Makes the Reference
+|-
+|
+|
+|
+|
+|
+|}
+==References==
+<references />
+[[Category:DCC Books| {{PAGENAME}}]]
+[[Category:Floor 1 | {{PAGENAME}}]]
+[[Category:Floor 2 | {{PAGENAME}}]]

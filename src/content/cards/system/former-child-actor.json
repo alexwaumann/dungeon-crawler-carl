@@ -1,0 +1,31 @@
+{
+  "id": "former-child-actor",
+  "name": "Former Child Actor (Donut's class)",
+  "type": "system",
+  "firstSeen": { "book": 2, "chapter": 1 },
+  "tagline": "Donut's class: a comeback-kid celebrity who plays a new role every floor.",
+  "aliases": [{ "text": "Former Child Actor" }, { "text": "Character Actor" }, { "text": "Artist Alley Mogul" }, { "text": "Manager benefit" }],
+  "images": [{ "src": "former-child-actor-1.webp" }],
+  "art": "A star dressing room with a vanity mirror ringed by bulbs and a cat in a tiny director's chair. The cast list on the wall changes every floor.",
+  "chips": [
+    { "kind": "class", "value": "Former Child Actor" },
+    { "kind": "species", "value": "Cat" },
+    { "kind": "owner", "value": "Donut" },
+    { "kind": "rarity", "value": "Rare Earth class" }
+  ],
+  "facts": [
+    { "id": "requirements", "text": "Requires the 'Cut!' achievement and at least one trillion views." },
+    { "id": "character-actor", "text": "Its Character Actor skill hands her a temporary sub-class on each floor." },
+    { "id": "artist-alley", "text": "Her Third Floor role is Artist Alley Mogul." },
+    { "id": "perks", "text": "Adds +10 Charisma, immunity to poison and disease, and the Cockroach skill." },
+    { "id": "manager", "text": "Its Manager benefit, picked on Odette's advice, binds Mordecai to her as manager." },
+    { "id": "cockroach", "text": "The Cockroach skill saves her when janitor mobs attack.", "since": { "book": 2, "chapter": 12 } }
+  ],
+  "links": [{ "to": "races-and-classes", "relation": "variant-of" }, { "to": "odette", "relation": "see-also" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Former_Child_Actor_Class",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Manager_Benefit",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Cat",
+    "https://chapter-summaries.com/books/carls-doomsday-scenario/chapters/"
+  ]
+}

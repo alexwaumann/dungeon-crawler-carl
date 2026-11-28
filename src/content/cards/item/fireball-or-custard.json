@@ -1,0 +1,21 @@
+{
+  "id": "fireball-or-custard",
+  "name": "Scratch-Off Tickets",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 39 },
+  "tagline": "Lottery-style combat tickets: scratch a spot, get a random battle effect.",
+  "aliases": [{ "text": "Fireball or Custard?" }, { "text": "Dungeon Gold Rush" }, { "text": "scratch-off" }, { "text": "scratch card" }],
+  "images": [{ "src": "fireball-or-custard-1.webp" }],
+  "art": "A garish lottery scratch-off ticket whose revealed spot flickers between a tiny red fireball and a pink glob of custard. A coin is mid-scratch.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "owner", "value": "Donut" }],
+  "facts": [
+    { "id": "boxes", "text": "Platinum Lucky Bastard Box prizes after the Rage Elemental attack." },
+    { "id": "fireball-custard", "text": "Carl's Fireball or Custard? hits the nearest foe with Fireball or healing custard." },
+    { "id": "odds", "text": "Five spots, 50/50 each, with a 30-minute wait between scratches." },
+    { "id": "gold-rush", "text": "Donut's Dungeon Gold Rush: six spots, about twenty mostly good outcomes." },
+    { "id": "hold-off", "text": "Carl makes Donut promise not to scratch hers until they talk." },
+    { "id": "custard", "text": "His first scratch lands Custard, healing the bear he is fighting.", "since": { "book": 2, "chapter": 9 } }
+  ],
+  "links": [{ "to": "loot-boxes", "relation": "see-also" }, { "to": "decoder-loot-gacha", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Fireball_or_Custard%3F", "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Gold_Rush"]
+}

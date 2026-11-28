@@ -1,0 +1,112 @@
+{{SpoilH|3}}
+
+{{Character info
+|name=Princess Formidable
+|image1=
+|caption-image1=
+|aliases=Princess Formidable of the Skull Empire
+|origin=[[Skull Empire]]
+|occupation=
+*Princess of the [[Skull Empire]]
+*[[Syndicate Council]] representative
+*[[Sponsors|Crawler sponsor]]
+|first_appearance=Book 3, Chapter 12
+|crawler_id=
+|crawler_#=
+|species=[[Orc]]
+|class=
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=1 (Book 7, Ch 37)
+|highest_stat=
+|skills=
+|spells=
+|weapon=Arm-mounted weapon
+|gear_head=
+|gear_torso=Black and orange space suit
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Princess
+|party=
+|guild=
+|organizations=
+*[[Skull Empire]]
+*[[Syndicate Council]]
+|patrons=
+|gods=
+|allies=
+*[[Katia Grim]]
+|enemies=
+*[[Maestro]]
+*[[Stalwart]]
+|status=Unknown
+|injuries=
+|conditions=
+}}
+
+{{Quote|I'm starting to think the sister isn't a huge fan of her big brother.|[[Carl]]{{cite|3|29}}}}
+
+'''Princess Formidable''' is an [[orc]] princess of the [[Skull Empire]] and the [[Sponsors|sponsor]] of [[Katia Grim]], a member of the [[Royal Court of Princess Donut|Royal Court]].{{cite|3|12}} She is the youngest sibling of [[Maestro|Prince Maestro]] and [[Stalwart|Crown Prince Stalwart]],{{cite|3|29}} the sons of [[King Rust]].{{cite|2|19}}
+
+==AI Description==
+{{Spoiler|book=7|spoiler=<blockquote>'''Princess Formidable. Level 1. Orc.'''
+
+'''This is Princess Formidable. As of about twenty minutes ago, she was second in line of succession to the throne of the Skull Empire. But now, because of the death of her father, her brother Stalwart is now King Stalwart, and his own children-all six of the little brats, including that one with the weird thing growing on the side of his head-have just pushed themselves to the front of the line. They're currently in orbit around Earth, so things might get a little sticky if they die, too.'''
+
+'''Formidable was attempting to kill me. She was betrayed by you, Carl. And now she's here in this tiny room with all four of us. Awkward.'''{{cite|7|37}}</blockquote>}}
+
+==Description==
+{{Spoiler|book=6|spoiler=<p>Formidable considers herself to have inherited her father's temper and her mother's sense of honor, a trait she believes her brothers lack. She wants her family deposed, blaming their rule for the long suffering of the [[Skull Empire]]'s people, and she respects the resilience of humanity both in the [[Dungeon]] and on the surface.{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>[[King Rust]] describes her as the child most like her late mother: the most stubborn, the most superstitious, and sympathetic to the "seeds."{{cite|7|34}}</p>}}
+
+==Appearance==
+{{Spoiler|book=6|spoiler=<p>Formidable is tall enough to strike her head on her cruiser's cockpit ceiling when standing.{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>She is a large, muscular [[orc]] with piggish eyes and pig nostrils. She wears a close-fitting black and orange space suit with an arm-mounted weapon that glows blue when readied.{{cite|7|37}}</p>}}
+
+==History==
+After [[King Rust]] disowned [[Maestro|Prince Maestro]] and [[Stalwart|Crown Prince Stalwart]] failed in an attempt to assassinate [[Carl]] and [[Donut]],{{cite|2|19}} [[Zev]] predicted that Rust would also disown Stalwart, leaving their sister as heir.{{cite|2|20}} Carl assumes this sister is Formidable.{{cite|3|12}}
+
+{{Spoiler|book=7|spoiler=<p>Formidable was second in line to the throne behind Stalwart until Rust's death, when Stalwart's succession placed his six children ahead of her.{{cite|7|37}}</p>}}
+
+==Story==
+===Book 3===
+On the [[Fourth Floor]], Formidable becomes the [[Sponsors|sponsor]] of [[Katia Grim|Katia]].{{cite|3|12}} She sends Katia a silver [[Benefactor Box|benefactor box]] containing a [[Bolt of Ophiotaurus]], one of one hundred made, which suspends a [[Gods|deity]]'s invulnerability for fifteen seconds if it strikes the god in the eye.{{cite|3|29}} [[Maestro|Prince Maestro]], sponsor of the god [[Grull]], mocks the gift,{{cite|3|33}} which [[Carl]] reads as a message to her brother rather than a genuine threat.{{cite|3|34}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], [[Maggie My]], an [[Infiltrator]] sponsored by both of Formidable's brothers, confronts Carl with a [[Celestial Grenade]] capable of summoning the god [[Algos]]. Formidable sends Katia an emergency silver benefactor box containing ten [[Bolt of Petrify Rock Class|Bolts of Petrify Rock Class]], which Katia uses to petrify Maggie. [[Mordecai]] estimates the box cost Formidable a sizable share of her net worth.{{cite|4|14}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Formidable sends Katia an emergency box containing a scroll of worship, through which Katia pledges herself to the goddess [[Eileithyia]].{{cite|6|19}} Katia later gives the Bolt of Ophiotaurus to [[Paz Lo|Paz]], a totem of the goddess [[Ysalte]], who drives it into her eye and then blows himself up, decapitating her.{{cite|6|69}}</p>
+<p>As the crawlers descend to the [[Ninth Floor]], Formidable addresses an emergency session of the [[Syndicate Council]] from her cruiser in orbit around Earth. Despite being in the system herself, she demands that the system [[failsafe]] be triggered to destroy the star before the rogue [[System AI]] can spread to the center system, and she accuses the [[Burrowers|Burrower]] mantids of selling a damaged AI to the [[Kua-Tin|kua-tin]]. After Prime Minister [[Glory]] warns that destroying the system would cause galactic war and famine, the council mutes her by decorum vote. She later suspects that the AI's approval of the [[Valtay Corporation|Valtay]] plan to flood [[Faction Wars (game)|Faction Wars]] with mercenaries is a trap.{{cite|6|Epilogue}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>During Faction Wars, [[King Rust]] tells Carl and [[Donut]] at a parley that Formidable has taken one of his cruisers and a detachment of [[Skull Empire]] marines toward the failsafe monitor station orbiting Venus, and asks Carl to plead with her; Carl has already disabled the failsafe. [[Rosetta Thagra|Rosetta]] assassinates Rust shortly after the parley.{{cite|7|34}} Formidable's broadcast to the Syndicate has revealed that the Skull Empire builds backdoors into the failsafe satellites it manufactures,{{cite|7|34}} a revelation that fractures [[the Bloc]]{{cite|7|Volteeg}} and leads the [[Dream]] to deactivate all Skull Empire hardware in its fleet.{{cite|7|43}}</p>
+<p>To demonstrate its reach, the AI, speaking through [[Growler Gary]] in [[Orren]]'s office in the [[Desperado Club]],{{cite|7|36}} teleports Formidable off her ship and confirms her father's death. Upon learning the failsafe has been disabled, she concedes she is too late. The AI denies her request to join Faction Wars and offers her a choice of death, the [[Eighteenth Floor|Scolopendra Club]], backstage at the [[Pineapple Cabaret (Location)|Pineapple Cabaret]], or the surface of Earth; she chooses the surface.{{cite|7|37}} Carl later tells [[Rishi]] that she was dropped into the ocean.{{cite|7|58}}</p>
+<p>Her crew reaches the station and manually triggers the failsafe. Nothing happens in the Earth system, but the Aryl system, site of the [[Battle for Planet Aryl|previous crawl]], goes dark at the same moment.{{cite|7|41}}</p>
+<p>Dying at the hands of rebelling war mages, [[Stalwart]] tells Carl that his sister was right.{{cite|7|61}} His children are killed in orbit{{cite|7|86}} when [[York]] destroys their yacht.{{cite|7|Epilogue}} [[Huanxin Jinx]] reports that the Maestro has claimed the crown, while Formidable's fate remains unknown.{{cite|7|86}}</p>}}
+
+==Trivia==
+{{Spoiler|book=6|spoiler=<ul><li>[[Victory|Baroness Victory]], half-sister of [[Queen Consort Ugloo]], is Formidable's aunt.{{cite|6|36}}</li><li>While selecting an adjutant on [[Odette]]'s show, [[Donut]] mistakes Baroness Victory for Formidable on live television.{{cite|6|36}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>After learning of her father's death, Formidable finishes the bottle of vodka the AI's [[Growler Gary]] avatar had been drinking.{{cite|7|37}}</li></ul>}}
+
+==Speculation==
+{{Spoiler|book=7|spoiler=<ul><li>If Formidable survived, her claim to the [[Skull Empire]] throne may rival that of the [[Maestro]],{{cite|7|Rosetta}} whom their father disowned.{{cite|2|19}}</li><li>It is unclear whether her crew's activation of the [[failsafe]] caused the Aryl system to go dark or whether the AI arranged the timing.{{cite|7|41}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:Crawler Sponsors]]
+[[Category:Sponsors]]
+[[Category:Floor 4]]

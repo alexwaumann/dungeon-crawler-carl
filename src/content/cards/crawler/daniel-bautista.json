@@ -1,0 +1,31 @@
+{
+  "id": "daniel-bautista",
+  "name": "Daniel Bautista",
+  "say": "bow-TEES-tah",
+  "type": "crawler",
+  "firstSeen": { "book": 2, "chapter": 23 },
+  "tagline": "Courteous tiger-man swashbuckler, the last survivor of a big family.",
+  "aliases": [{ "text": "Bautista" }, { "text": "Batista" }, { "text": "Daniel Bautista 2" }, { "text": "Tigran" }, { "text": "Swashbuckler" }],
+  "images": [{ "src": "daniel-bautista-1.webp" }],
+  "art": "A courteous, soft-spoken tiger-man in a swashbuckler's outfit, bowing slightly. He carries grief and faith in equal measure.",
+  "chips": [
+    { "kind": "species", "value": "Tigran" },
+    { "kind": "class", "value": "Swashbuckler" },
+    { "kind": "level", "value": 18 },
+    { "kind": "floor", "value": 3 },
+    { "kind": "floor", "value": 4, "since": { "book": 2, "chapter": 25 } }
+  ],
+  "facts": [
+    { "id": "family", "text": "Lost his whole family, siblings and cousins, early on the Third Floor." },
+    { "id": "grace", "text": "Grace, Nica and Lea, the bodies Carl found in the street, were his family." },
+    { "id": "faith", "text": "Deeply religious; fears God won't recognize him in a tiger's body." },
+    { "id": "quill-job", "text": "Was sent to kill Miss Quill, but Carl's bomb got there first." },
+    { "id": "debt", "text": "Swears a debt to Carl and Donut and points them to a stairwell." }
+  ],
+  "links": [{ "to": "carl", "relation": "ally" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Bautista",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Grace_Bautista_3",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  ]
+}

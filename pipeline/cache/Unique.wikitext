@@ -1,0 +1,5 @@
+{{Glossary Entry
+| Title = Unique
+| Definition = '''Unique''' is a keyword assigned to Dungeon-created items, meaning that there can only be one iteration of the item in the Dungeon at any given time.
+}}
+<noinclude>[[Category:Keywords]]</noinclude>

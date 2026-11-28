@@ -1,0 +1,34 @@
+{
+  "id": "meadow-lark",
+  "name": "Meadow Lark",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 22 },
+  "tagline": "Eldercare staff shepherding dozens of wheelchair-bound residents through the dungeon.",
+  "aliases": [{ "text": "Meadow Lark" }, { "text": "Meadowlark" }, { "text": "Team Meadow Lark" }, { "text": "Yolanda Martinez" }],
+  "images": [{ "src": "meadow-lark-1.webp" }],
+  "art": "A camp of elderly nursing-home residents in wheelchairs and walkers gathered outside a dungeon maze, guarded by a few exhausted staff in scrubs and work clothes. Spray-painted signs on the walls point the way.",
+  "chips": [
+    { "kind": "role", "value": "Crawler party" },
+    { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 22 } },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 31 } },
+    { "kind": "floor", "value": 3, "since": { "book": 1, "chapter": 41 } }
+  ],
+  "facts": [
+    { "id": "origin", "text": "Night staff and residents of an eldercare facility in Wenatchee, Washington." },
+    { "id": "caretakers", "text": "Caretakers Brandon, Chris, Imani and Yolanda guard about 38 survivors." },
+    { "id": "signs", "text": "Their spray-painted signs on the walls try to lure crawlers to help." },
+    {
+      "id": "speedbump",
+      "text": "With Carl and Donut, they beat the Ball of Swine from a fort called the Speedbump.",
+      "since": { "book": 1, "chapter": 26 }
+    },
+    { "id": "yolanda", "text": "Yolanda dies shielding a resident from the Rage Elemental.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "descent", "text": "Thirty-six residents and three staff make it down to the Third Floor.", "since": { "book": 1, "chapter": 41 } }
+  ],
+  "links": [],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark_Elder_Care_Facility",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Yolanda_Martinez"
+  ]
+}

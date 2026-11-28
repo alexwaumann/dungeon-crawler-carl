@@ -1,0 +1,33 @@
+{
+  "id": "grimaldi",
+  "name": "Ringmaster Grimaldi",
+  "say": "grih-MAL-dee",
+  "type": "mob",
+  "firstSeen": { "book": 2, "chapter": 10 },
+  "tagline": "Circus ringmaster turned giant vine. He keeps his dead troupe coming back.",
+  "aliases": [{ "text": "Grimaldi" }, { "text": "Redstone Grimaldi" }, { "text": "the vine" }, { "text": "Pestiferous Vine" }, { "text": "Grimaldi's circus" }],
+  "images": [{ "src": "grimaldi-1.webp" }],
+  "art": "A pale-green, bushy vine monster filling the center ring of a circus big top and climbing to its roof. Tendrils reach toward the audience seats.",
+  "chips": [
+    { "kind": "species", "value": "Pestiferous Vine" },
+    { "kind": "role", "value": "City boss" },
+    { "kind": "role", "value": "Elite" },
+    { "kind": "level", "value": 85 },
+    { "kind": "floor", "value": 3 },
+    { "kind": "danger", "value": 5 }
+  ],
+  "facts": [
+    { "id": "dwarf", "text": "Once a dwarf; the cataclysm's poison cloud turned him into a vine." },
+    { "id": "revive", "text": "Circus crew who die return to the vine and are reborn next day." },
+    { "id": "poison", "text": "Carl starts killing him slowly by feeding him poisoned blood." },
+    { "id": "deal", "text": "Carl threatens to heal him unless a show signs Carl up.", "since": { "book": 2, "chapter": 11 } },
+    { "id": "worms", "text": "Carl swallows the vine's parasite worms on purpose, to talk to him.", "since": { "book": 2, "chapter": 11 } },
+    { "id": "signet", "text": "Carl talks him into lifting Tsarina Signet's banishment.", "since": { "book": 2, "chapter": 11 } }
+  ],
+  "links": [{ "to": "third-floor", "relation": "located-in" }, { "to": "tsarina-signet", "relation": "family" }, { "to": "quests", "relation": "see-also" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Grimaldi",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Grimaldi%27s_Traveling_Circus",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Pestiferous_Vine"
+  ]
+}

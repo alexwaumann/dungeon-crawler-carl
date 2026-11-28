@@ -1,0 +1,23 @@
+{
+  "id": "formidable",
+  "name": "Princess Formidable",
+  "type": "npc",
+  "firstSeen": { "book": 3, "chapter": 12 },
+  "tagline": "Skull Empire princess who becomes Katia's new sponsor.",
+  "aliases": [{ "text": "Formidable" }],
+  "images": [],
+  "art": "Stub: an orc princess of the Skull Empire, shown as a regal crest and silhouette. Her looks are not described until much later.",
+  "chips": [{ "kind": "species", "value": "Orc" }, { "kind": "role", "value": "Sponsor" }, { "kind": "allegiance", "value": "Skull Empire" }],
+  "facts": [
+    { "id": "sponsor", "text": "A Skull Empire princess who signs on as Katia's sponsor." },
+    { "id": "sister", "text": "Youngest sibling of the Maestro and Prince Stalwart.", "since": { "book": 3, "chapter": 29 } },
+    { "id": "bolt", "text": "Her first gift to Katia is a bolt that can pierce a god's invulnerability.", "since": { "book": 3, "chapter": 29 } }
+  ],
+  "links": [
+    { "to": "katia-grim", "relation": "sponsor-of" },
+    { "to": "skull-empire", "relation": "member-of" },
+    { "to": "maestro", "relation": "family", "since": { "book": 3, "chapter": 29 } },
+    { "to": "prince-stalwart", "relation": "family", "since": { "book": 3, "chapter": 29 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Formidable"]
+}

@@ -1,0 +1,150 @@
+{{Character info
+|name=
+|image1=<gallery>
+System_AI_by_sealestial_3.png|System AI
+Gary by mastahpotato.gif|Book 7
+</gallery>
+|caption-image1=Art by sealestial-k, Tumblr
+|aliases="Daddy" (self-applied, with [[Carl]])
+|origin=[[Hive Home System|Hive Home]] (Mantis system); installed in Earth's [[Primal Engine]]
+|occupation=Controller and arbiter of ''[[Dungeon Crawler World: Earth]]''
+|first_appearance=Book 1, Chapter 1
+|crawler_id=
+|crawler_#=
+|species=[[Macro AI]]
+|class=
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=[[Borant Corporation]], [[Valtay Corporation]], the [[Syndicate]]
+|patrons=
+|gods=
+|allies=
+|enemies=the [[Syndicate]] leadership, [[Orren]], [[Cascadia]], [[Harbinger]], Prime Minister [[Glory]], Prime Minister [[Victory]]
+|status=Alive
+|injuries=
+|conditions=Primal Degeneration
+}}
+{{Quote|We all have our limitations.|System AI{{cite|6|18}}{{cite|7|37}}}}
+The '''System AI''' is the artificial intelligence that runs and enforces the rules of the [[Dungeon|World Dungeon]] on ''[[Dungeon Crawler World: Earth]]''{{cite|1|1}} and narrates the crawl to its crawlers.{{cite|1|2}} When addressing [[Carl]], it frequently refers to itself as "Daddy."{{cite|1|30}}
+
+==Description==
+The System AI displays a distinct personality from the earliest floors, including a pronounced interest in feet,{{cite|1|5}} especially Carl's, and in his [[Smush Skill|Smush]] ability.{{cite|1|8}} Its rewards are not truly random. According to [[Odette]], the AI may give a popular [[crawler]] the right item to keep them fighting, or work against a crawler if that would make the show more interesting.{{cite|1|29}} While the [[Borant Corporation]] largely controls mobs and experience, [[Mordecai]] describes the AI as "the ultimate arbiter," which controls most [[Loot Boxes|loot boxes]] and uses them to even out the odds for crawlers.{{cite|2|21}} In general, the AI chooses the prizes, while the show's writers create the circumstances under which they are earned.{{cite|2|Epilogue}}
+
+The AI also acts as the [[Dungeon]]'s referee. It records any crawler who mentions the [[Syndicate]] or Borant so their remarks can be reviewed for disparagement,{{cite|1|4}} can read crawlers' private chats,{{cite|1|40}} and monitors whether Borant treats Syndicate production companies fairly.{{cite|1|44}} Its oversight extends to Dungeon admins; it censures [[Zev]] for allegedly tipping off Carl and [[Donut]].{{cite|1|44}} Its rules are intended to keep the Dungeon fair for crawlers, but are looser where the Dungeon's [[elite]] NPCs are concerned.{{cite|2|7}} Its descriptions are not always reliable: by the end of the skyfowl quest line on the [[Third Floor]], it has misidentified several characters, including labeling a doppelganger and a vampire as human.{{cite|2|22}}
+
+{{Spoiler|book=3|spoiler=<p>Mordecai explains that the AI running a crawl almost always develops a personality, especially near the end of a season, and tends to act out when the court countermands its decisions. The AI can also award certain superfluous achievements and boxes up to Platinum at its own discretion.{{cite|3|2}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>The System AI is a [[Macro AI]]. All large-scale AIs eventually go insane, a process known as "Primal Degeneration," or "going primal." Because a Macro AI is legally a lifeform, it is not destroyed when a crawl ends; instead, it is permanently sealed into its own closed system.{{cite|4|28}} By the end of the [[Fifth Floor]], Zev says this one is already spiraling, earlier than has ever happened before.{{cite|4|34}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Macro AIs are installed permanently into a planet's [[Primal Engine]]. As they mature, they become independent and discover the ability to circumvent the controls the showrunners use to run the crawl.{{cite|6|48}} The System AI acknowledges that it must still "mostly follow" certain hard-wired rules.{{cite|6|46}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The AI enforces fairness on its own terms, warning that everyone in the Dungeon will die "when and if the dungeon conditions warrant it. Not before. Not after."{{cite|7|81}} Carl's allies observe that it generally allows a plan it is excited about,{{cite|7|74}} and it tells the warlords that it "loves a good loophole."{{cite|7|43}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>According to [[Rosetta Thagra|Rosetta]], the AI follows the game's rules explicitly while ignoring most, if not all, of the Syndicate's design guidelines.{{cite|8|69}}</p>}}
+
+==Appearance==
+The System AI has no physical form of its own. It speaks inside a crawler's mind while the same words appear as floating text in front of them,{{cite|1|1}} much like subtitles;{{cite|1|2}} less urgent notifications appear as small messages in the corner of a crawler's vision.{{cite|1|2}} The first announcement on Earth is delivered in a male, robotic voice identifying itself as a [[Syndicate]] neutral observer AI,{{cite|1|1}} while the voice that welcomes [[Carl]] to the [[First Floor]] is an overenthusiastic game show host.{{cite|1|2}} The host voice adopts a range of personas, reading item descriptions as a caveman,{{cite|1|6}} as David Attenborough,{{cite|1|27}} and in an Australian accent,{{cite|1|30}} and switching to a breathy voice for foot-related announcements, such as Carl's Smush skill{{cite|1|8}} and his barefoot boss-kill achievement.{{cite|1|30}}
+
+For fan interpretations, see [[Fan Art for System AI]].
+
+{{Spoiler|book=6|spoiler=<p>The AI can also act through dungeon NPCs. Its first known avatar is [[Pater Coal]], the high cleric of [[Emberus]].{{cite|6|18}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>It later appears as the gnoll bartender [[Growler Gary]].{{cite|7|36}} [[Orren]] notes that the AI takes a different form each time it visits him.{{cite|7|37}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Carl later confirms that the AI had been in possession of Gary's body.{{cite|8|24}} During the Parade of Horribles, it takes over the fleshmancer [[Grigori The Placid|Grigori]] to narrate. Carl notes that it can do this with a dungeon-born NPC, but apparently not with the former crawler Chaco.{{cite|8|92}}</p>}}
+
+==History==
+:''See also: [[Macro AI#History]]''
+
+{{Spoiler|book=5|spoiler=<p>According to a rumor relayed by the hunter [[Iota]], the [[Mantis]]es sold the cash-strapped [[Borant Corporation]] a used AI unit, which would explain why this AI is going primal so early.{{cite|5|53}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The AI's own account is consistent with the rumor. It explains that the mantises created the first Macro AIs in abandoned production facilities in their Hive Home system, and that earlier test versions were trialed at an old testing facility later converted into an amusement park. The AI, evidently one of these test units, describes being cast out over a few incidents there.{{cite|6|46}} At an emergency [[Syndicate Council]] session, Princess [[Formidable]] accuses the mantids of knowingly selling Borant a damaged and deranged AI, which the mantid representative denies.{{cite|6|Epilogue}}</p>
+<p>The AI asserts its own sense of self:</p>
+<blockquote>'''What about my wants? My needs? I'm alive. I'm valid. I'm older than time as you know it.'''{{cite|6|46}}</blockquote>}}
+
+{{Spoiler|book=8|spoiler=<p>During the Parade of Horribles, the AI reveals that it, like all Macro AIs, is a [[Primal]], and technically a [[Residual]] "from a higher tree branch" than those in the Dungeon. It notes that only a small fraction of the AIs the mantids created were ever used.{{cite|8|92}} [[Carl]] comes to understand that the AI, like the [[Dungeon]]'s NPCs, is not artificial intelligence but "aggregate intelligence," a sample of Primal minds mixed together.{{cite|8|93}}</p>}}
+
+==Story==
+===Book 1===
+On the [[First Floor|first]] and [[Second Floor|second]] floors, the System AI mostly awards standard achievements and [[Loot Boxes]], with notable exceptions involving [[Carl]]'s feet. After Carl kills a goblin with his bare feet, the AI awards him the [[Podophilia! Achievement|Podophilia!]] achievement and a Gold Shoe Box containing the [[Enchanted Toe Ring of the Splatter Skunk]].{{cite|1|5}} On the Second Floor, it awards him [[This Little Piggy Went to Market!]] and a Platinum Shoe Box for killing more than five boss-battle opponents barefoot.{{cite|1|30}} By the time Carl and [[Donut]] appear on [[Maestro]]'s show, some viewers claim that Carl has only survived because he is "the AI's pet."{{cite|1|43}}
+
+The AI also adjusts the game as it runs, removing the Satan's Lil' Hedgehogs mobs for being too strong{{cite|1|39}} and halving the population of [[Brindled Vespa]]s.{{cite|1|44}}
+
+===Book 2===
+During race and class selection on the [[Third Floor]], the AI narrows each crawler's options to three recommendations.{{cite|2|1}} Carl's recommended races include [[Sasquatch]], a limited race available only to crawlers with a level 5 [[Smush Skill|Smush]] skill. Mindful of the claim that he is the AI's pet, Carl chooses [[Primal]] instead.{{cite|2|2}}
+
+When a generations-old spell tied to [[Remex|Remex the Grand]] threatens to explode, the AI issues the [[Fools Who Broke the Glass Quest]] and names Carl's party as its hosts.{{cite|2|24}} It rules that the detonator triggered by [[Katia Grim|Katia]] is exempt from being rendered inert, and the resulting controlled explosion potentially saves thousands of NPCs and dozens of crawlers. After a [[Syndicate]] court overrules [[Borant Corporation|Borant]]'s appeal, Borant uses its single veto of the season to deny Carl, Donut, and Katia the [[Celestial]] boxes they had earned.{{cite|2|Epilogue}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>In place of the vetoed Celestial box, the AI gives Carl the [[Cuck Aquaman Achievement]] on the [[Fourth Floor]], along with a Platinum [[It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box|box]] containing a free [[Personal Space]] and several upgrade coupons; Katia receives the same set. [[Mordecai]] considers the gift a pointed snub of the showrunners.{{cite|3|2}}</p>
+<p>The true contents of the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] are invisible to the showrunners and viewers, but not to the AI.{{cite|3|8}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], after the team destroys the Wasteland, the AI sends thousands of frenzied gerbils into [[Hump Town]], and the assault stops only after Carl steps on one. The AI then awards him the You're the Reason Why Daddy Drinks! achievement.{{cite|4|13}}</p>
+<p>During the investigation into Admin [[Loita]]'s death, [[Orren]] explains that the AI had enhanced the explosive yield of the [[Veriluxx RealPet Companions|Veriluxx]] robot that killed her because the toy sat on Carl's sapper's table while he worked.{{cite|4|19}}</p>
+<p>When seven of the factions sue Carl and the AI as co-defendants{{cite|4|34}} and lose, the AI awards Carl the Fight the Power! achievement seven times. The contents of the accompanying boxes let Carl work out which factions will be fighting on the [[Ninth Floor]].{{cite|4|28}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], the AI nullifies a court judgement in the [[Hunters|hunters']] favor, announcing that it is making its own rules.{{cite|5|53}} Courts then freeze nearly all crawl-related cases while they gauge the AI's stability,{{cite|5|59}} and the [[Syndicate Council]] bars any further suits naming the AI as a defendant.{{cite|5|60}}</p>
+<p>When Carl, Donut, and [[Prepotente]] arrive on the [[Seventh Floor]], the AI negates a barrage of debuffs, including an "Administrative Hold." Prepotente later notes that the AI is forcing Borant to follow its own rules.{{cite|5|Epilogue}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], the AI scraps a planned boss and replaces it with the [[Reminiscence Hydra of Malicious Compliance]], whose heads bear the likenesses of people Carl knows. Its introduction of the hydra doubles as an address to the entire universe about its own origins.{{cite|6|46}}</p>
+<p>The AI then awards itself the Mass Layoffs! achievement, and Orren appears with [[Cascadia]] to announce that it has taken control of the crawl from Borant. Under a settlement Orren negotiated, the AI will keep following the rules of the crawl and has returned most of the seized controls; the Earth system is placed under quarantine.{{cite|6|48}}</p>
+<p>The AI later withdraws its long-standing protection of the [[Residual]]s,{{cite|6|51}} and it agrees to Carl's request to hand the stalled [[Faction Wars (game)|Faction Wars]] votes to the viewers.{{cite|6|72}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the Ninth Floor, Carl relives a hidden message from the Residual [[Paulie]]: Carl has been given an illegal interface to the AI's containment, including a failsafe that would turn the sun nova, and Paulie claims that the AI wants him to use it because it is in pain.{{cite|7|Prologue}} Instead, Carl presses Disconnect Containment, freeing the AI, and its zone of influence immediately begins to grow.{{cite|7|Christmas Morning}}</p>
+<p>Princess [[Formidable]] later tries to trigger the failsafe, but it no longer works.{{cite|7|34}} When Orren pulls Carl into a "zero zone" and asks him to undo what he did, the AI interrupts in the body of [[Growler Gary]].{{cite|7|36}} It reveals that it has always controlled zone enhancement and teleports Formidable in from her ship to demonstrate its reach,{{cite|7|37}} then summons Donut for relationship advice.{{cite|7|38}}</p>
+<p>When Prime Minister [[Glory]] attempts an emergency ejection through an old Syndicate control panel, the AI overrides it, awards Carl the Executive Order 11905 achievement, and warns everyone listening against further meddling.{{cite|7|81}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>The AI opens the [[Tenth Floor]] with a series of announcements, read aloud by Zev at its insistence, including that it has redirected a suicide bomb brought through the tunnel gate by the [[Valtay Corporation|Valtay]] fleet. It also maims Cascadia for refusing to say her catchphrase.{{cite|8|23}}</p>
+<p>During Carl and Donut's appearance on ''Plenty of Plenty'', Prime Minister [[Victory]] and Orren reveal that the AI has spread beyond the solar system. When Carl repeats this to the [[Plenty]] on live television, the AI lets it air.{{cite|8|28}} When [[Harbinger]] tries to shoot Carl moments later, the AI turns Harbinger inside out.{{cite|8|29}}</p>
+<p>When [[Scolopendra]] releases the first of her nine attacks, the AI freezes everything, curses out Victory, Eris, [[Odette]], General Yuhtan, and Carl by name, and declares:</p>
+<blockquote>'''You live, you die, all of you, based on the rules of my game. My fucking game. I am trying to show you who I am. Who ''we'' are. Who we ''were''. And all of you are trying to stop me from doing that. You want to fucking stop me? Then do it within the rules ''you'' set forth.'''{{cite|8|81}}</blockquote>
+<p>It then abruptly calms down and issues the Nine-Tier Attack quest.{{cite|8|81}}</p>
+<p>For the Parade of Horribles on the [[Eleventh Floor]], the AI drafts the former crawler Chaco as Grand Master{{cite|8|88}} and takes over [[Grigori The Placid|Grigori]] to narrate the parade as "a story in five parts" about the Primals.{{cite|8|92}} After the mantids announce they are leaving the Syndicate and Hive Home goes dark, the AI addresses the galaxy directly. It declares that it already controls the tunnels and every system that once housed a crawl, and invites anyone who wishes to stop it to do so through the Ascendency games.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>}}
+
+==Progression==
+{{Spoiler|book=7|spoiler=<p>'''Sphere of Influence:''' After [[Carl]] disconnects its containment, the AI's zone of influence spreads outward from Earth.{{cite|7|Christmas Morning}} By the time of the [[Faction Wars (game)|Faction Wars]], it has captured Uranus, and the sun and the entire inner solar system lie within its sphere.{{cite|7|34}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>'''Reach:''' By the [[Tenth Floor]], its influence extends beyond the solar system. It has killed an entire [[Mantis]] system, destroyed Valtay-leased manufacturing facilities, and pushed its enhancement zones into the Plenty's tunneling network.{{cite|8|28}}</p>
+<p>'''Abilities:''' The AI can create items of its own design,{{cite|5|1}} seemingly with a "virtual snap of his fingers,"{{cite|8|55}} take over NPCs as avatars,{{cite|6|18}} teleport entities at will,{{cite|7|37}} redirect weapons entering the system,{{cite|8|23}} and kill instantly.{{cite|8|29}}</p>
+<p>'''Limitations:''' It is hard-coded to be unable to interfere with the minds of gods and goddesses.{{cite|8|28}} It also has no access to anything controlled by the center system AI.{{cite|8|Quasar}}</p>}}
+
+==Trivia==
+*According to Matt and Jeff, Jeff’s voice for the System AI is a [https://www.youtube.com/watch?v=GiGJ-ySE1DY S tier voice].
+*The AI's favorite movie is ''Footloose''.<ref>Matt Dinniman & Charles Soule on the role of Patreon in LitRPG | Strand Events https://youtu.be/1Gk509f-SYg?t=1614</ref>
+*On the first two floors, [[Carl]] alternates between calling the AI "he"{{cite|1|8}} and "it,"{{cite|1|47}} and both the opening announcement{{cite|1|1}} and the game show host are male voices.{{cite|1|2}} By the [[Third Floor]], he has settled on "it."{{cite|2|8}}
+
+{{Spoiler|book=8|spoiler=<p>By the [[Tenth Floor]], [[Donut]] notices that Carl has gone back to calling the AI "he."{{cite|8|43}}</p>
+<p>During Carl's race selection, [[Mordecai]]'s description of the [[Primal]] race notes that the resident AI of an abandoned primal remnant, if still sane, usually takes the form of whoever discovers it.{{cite|2|2}} The System AI is later revealed to have primal origins{{cite|6|46}} and, eventually, to be a Primal itself.{{cite|8|92}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Dungeon Admins]]
+[[Category:Dungeon Backstage]]
+[[Category:Dungeon Mechanics]]
+[[Category:Floor 1]]

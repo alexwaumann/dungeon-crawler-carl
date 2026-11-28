@@ -1,0 +1,20 @@
+{{Achievement
+|floor=[[First Floor]]
+|for=making "daddy" happy
+|reward=Platinum [[Shoe Box]]}}{{Quote | quote = “What the fuck, dude,” I muttered at the ceiling. I shuddered. I eyed Donut, who was already opening her boxes. I wasn’t going to tell her about this one.<ref name="1.30.255" />}}
+'''This Little Piggy Went to Market!''' is the logical follow-up to the [[Podophilia! Achievement]] and [[Smush Skill]]. It is most likely a unique [[achievement]] only awarded to [[Carl]].  It's also the first time that the [[System AI]] refers to itself as "Daddy."{{cite|1|30}}
+
+==AI Description==
+<blockquote>'''New achievement! This Little Piggy Went to Market!''' 
+<p>'''Oh yeah, baby. You have killed more than five opponents during boss battles using your bare feet. You are making daddy very, very happy.'''</p>
+<p>'''''Reward:'' You’ve received a Platinum [[Shoe Box]].'''<ref name="1.30.255">{{ref|1|30}} (p. 255). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+[[Carl]] receives this achievement after smushing a bunch of [[Tuskling]]s during the fight against the [[Ball of Swine]] on the [[First Floor]].{{cite|1|26}} He opens the achievement on the [[Second Floor]], and the Shoe Box contains the [[Enchanted Pedicure Kit of the Sylph]].{{cite|1|30}}
+
+==References==
+<references />
+
+[[Category:Achievements]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]

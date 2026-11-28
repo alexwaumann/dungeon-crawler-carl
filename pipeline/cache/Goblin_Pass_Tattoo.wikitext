@@ -1,0 +1,36 @@
+{{Item
+|appearance=
+|location=
+|image=Goblin pass tattoo by WimexSeven.webp
+|imagecaption=Art by WimexSeven, Reddit
+|effects=*Removes automatic goblin hostility.
+*Free passage through goblin territory.
+*Goblin enemies deal 20% more damage.|source=[[Goblin Box|Silver Goblin Box]]|title=Goblin Pass|type=Tattoo}}'''The Goblin Pass''' is a goblin skull tattoo that marks the bearer as a friend of the [[goblins]]. It is safe to assume that any [[crawler]] might receive this tattoo the first time they cause an explosion worthy of a [[Goblin Box]]. 
+
+==AI Description==
+<blockquote>'''It’s a tattoo! On your forearm! Now you’ll never get a good job!''' 
+
+'''Note: Pass tattoos cannot be hidden unless you purchase a coverup sleeve. Will show through any armor you may wear.''' 
+
+'''Removes automatic goblin hostility. Allows for free passage through goblin-controlled territory in the dungeon.''' 
+
+'''Warning: holding a Goblin Pass will cause natural goblin enemies, such as fairy-class creatures, to deal 20% more damage against you. Still, it looks kinda badass.'''<ref>{{ref|1|6}} (pp. 57-58). Dandy House. Kindle Edition.</ref></blockquote>
+
+==Natural Goblin Enemies==
+When encountering creatures considered "natural goblin enemies," the [[System AI|AI]] is kind enough to include a warning in the initial summary.  The text changes to specify whether the hostile entity is a [[mobs|mob]] or an [[NPCs|NPC]].
+<blockquote>'''WARNING: This is a fairy-class mob. Mobs of this class inflict 20% more damage against you due to your goblin pass.'''<ref>{{ref|1|32}} (p. 270). Dandy House. Kindle Edition.</ref></blockquote>
+
+Natural Goblin Enemies include:
+* [[Clurichaun]]
+* [[Fairy|Fairies]]
+* [[Naiad]]
+
+==Story==
+===Book 1===
+[[Carl]] receives the Goblin Pass in a Silver Goblin Box for the [[Boom! Achievement|Boom!]] achievement within one hour of entering the [[First Floor|first floor]], for accidentally causing the [[Goblin Murder Dozer]] to detonate from a boiler breach. It takes the form of a goblin skull tattoo on [[Carl]]'s <u>inner left forearm</u>, branded on both his skin and any clothing covering it (unless covered by a coverup sleeve).{{cite|1|5}}  
+
+Carl uses the access of the tattoo to talk to the goblin group of [[Goblins]] on the [[First Floor]] to convince them to build the [[Goblin Copper Chopper]]. {{cite|1|15}}
+== References ==
+<references />
+{{Navbox Items}}
+[[Category:Items]][[Category:Equipped Items]][[Category:Tattoos]][[Category:Carl]][[Category:Floor 1]]

@@ -1,0 +1,225 @@
+{{Dungeon Floor
+|title1=The First Floor
+|image1=First Floor.webp
+|caption-image1=Art by @MeaLusus, Instagram
+|preceded_by=[[Dungeon Entrance]]
+|followed_by=[[Second Floor]]
+|theme=[[Tutorial]] / Generic Fantasy
+|start_date=Tues Jan 03, approx. [[First Floor#Speculation|2:30 AM PST]]
+|end_date=Sun Jan 08, approx. 2:30 AM PST
+|duration=5 Days
+|exits=75,000
+|crawlers=< 13,000,000
+|crawler_levels=1 - 11{{cite|1|27}}
+|mob_levels=1 - 7{{cite|1|15}}
+|locations=* [[Tutorial Guild Hall]]
+* [[Safe Rooms]]
+|quests=
+|npcs='''GAME GUIDES'''
+* [[Mordecai]]
+* [[Mistress Tiatha]]
+'''SAFE ROOM ATTENDANTS'''
+* [[Sebastian]]
+* [[Tally]]
+'''GOBLINS'''
+* B.A.
+* Face
+* [[Lorelai]]
+* Murdock
+* [[Rory]]
+|mobs=* Axebeak{{cite|1|27}}
+* [[Bad Llama]]s
+* [[Blender Fiend]]s (patched)
+* [[Chilly Goat]]s
+* Eggplants with teeth{{cite|1|31}}
+* Fire-breathing monkeys in lederhosen{{cite|1|27}}
+* Fire blobs{{cite|1|14}}
+* Floating eyeballs{{cite|1|14}}
+* Floating stingrays{{cite|1|14}}
+* [[Gnoll|Gnolls]]{{cite|1|15}}
+* [[Goblins]]
+* [[Rat-kin#Rats|Rats]]
+* [[Rot Stickers]]
+* [[Scatterer]]s
+* [[Scat Thug]]s
+* [[Slime]]s
+* Spine-covered wolves{{cite|1|14}}
+* Three-headed baboons{{cite|1|31}}
+* [[Troglodyte]]s
+* [[Vine Creepers]]
+|bosses='''NEIGHBORHOOD'''
+* [[Hoarder]]
+* [[Goblins|Goblin]] War Chieftain
+* Demon man in a skin suit{{cite|1|22}}
+* Floating crystal{{cite|1|22}}
+* [[Juicer]]
+* [[Shambling Berserker]]s{{cite|2|18}}
+'''BOROUGH'''
+* [[Ball of Swine]]
+* Pile of mouths and eyeballs{{cite|1|14}}
+* Six-legged, tentacled rhinoceros{{cite|1|20}}
+* Street Preacher{{cite|1|20}}
+}}
+{{Quote|'''Welcome, Crawler. Welcome to the First Floor.'''|[[System AI]]{{cite|1|2}}}}
+The '''First Floor''' is the first level of the [[Dungeon]], where crawlers are urged to find a [[Tutorial Guild Hall|tutorial guild]] and complete the [[tutorial]] as soon as they arrive.{{cite|1|1}} Crawlers reach it by descending the [[Dungeon Entrance|staircases]] that appear across Earth after the [[Transformation]].{{cite|1|1}} The floor collapses five days after the Dungeon opens.{{cite|1|1}}
+
+==Overview==
+The First Floor is a network of torch-lit and lichen-lit tunnels beneath Earth's surface.{{cite|1|2}} It is divided into unconnected sections, so that crawlers from the United States, for example, cannot encounter crawlers from China.{{cite|1|4}} The floor is closed to live viewers, so crawlers' view and follower counts do not change until they reach the [[Second Floor]]. Instead, the [[Borant Corporation]] releases edited recap episodes of ''[[Dungeon Crawler World: Earth]]''.{{cite|1|4}}
+
+==Entering the Dungeon==
+After passing through the [[Dungeon Entrance|double doors]] at the bottom of the stairs, each crawler is assigned a [[Crawler#Crawler Identification|Crawler Number and Crawler Name]].{{cite|1|2}} Any biological creature above a certain weight receives a crawler ID, but only those with an intelligence of at least two qualify for training; the rest are designated as pets.{{cite|1|4}} New crawlers receive the following message, followed by any [[Achievement|achievements]] earned for entering the [[Dungeon]]:
+<blockquote><p>'''You have been designated Crawler Number ___.  You have been assigned the Crawler Name "___."'''</p>
+<p>'''You are assigned the race of [[Human]]. You are currently level 1. You may choose a new race and [[class]] as soon as you descend to the third floor. Your [[Player Stats|stat points]] have been assigned based on your current physical and mental profile. See the stat menu for more details.'''{{cite|1|2}}</p></blockquote>
+
+:<small>See Also: [[Crawler#New Crawlers|New Crawler Mechanics]] • [[Floor 1 Achievements|List of First Floor Achievements & Rewards]]</small>
+
+==Introductory Announcement==
+A female announcer makes the introductory announcement one hour after the [[Dungeon]] opens, once the stairwells from the surface have closed:{{cite|1|1}}
+
+<blockquote><p>''"Hello, Crawlers! The dungeon is now sealed. We have a diverse group joining us this season, and we are very happy to have you here. We had just under 13 million human crawlers make it through the gates and into the dungeon. We are already down to under 10 million.''</p>
+<p>''A quick note, the entrances to the second floor will not open up until the introductory episode of'' [[Dungeon Crawler World]] ''tunnels, which will be in approximately 30 of your hours. Once that happens, the entrances to the [[Second Floor|second level]] will populate. There will be no lag time for the appearance of additional levels.''</p>
+<p>''On behalf of the [[Borant Corporation]] I wanted to thank you for volunteering, and I wish you all good luck and a happy crawl."''{{cite|1|4}}</p></blockquote>
+
+The same announcer returns after each recap episode with updates and patch notes (see [[First Floor#Floor Timeline & Patch Notes|Floor Timeline & Patch Notes]]).{{cite|1|14}}
+
+{{Spoiler|book=5|spoiler=The announcer who gives the updates is [[Cascadia]].{{cite|5|Epilogue}}}}
+
+==Layout==
+[[File:First and Second Floor.webp|thumb|''Map by u/Burnt_Out_Hippo, Reddit''|400x400px]]
+The First Floor is organized into a giant grid of equal-sized squares. Wide passageways border each square, while the interior is a maze of halls, tunnels, and dead ends. Each square contains four neighborhoods, and each neighborhood has its own [[Mobs|mob]] type and neighborhood [[boss]].{{cite|1|15}} Although [[Mordecai]] describes the floor as almost the size of the planet's surface,{{cite|1|4}} [[Carl]] concludes that it is a condensed, more organized version of the city directly above.{{cite|1|15}}
+
+The first main artery that Carl finds is lit by torches and is approximately 30 feet (9.14 m) wide and 30 feet high.{{cite|1|2}} Side alleyways vary in size and lighting: some are lit by glowing, lichen-like growths{{cite|1|2}} or bright torches,{{cite|1|8}} while others are pitch black.{{cite|1|2}} The halls are humid{{cite|1|2}} and stuffy.{{cite|1|10}}
+
+===Restrooms===
+Restrooms appear roughly every quarter mile (0.4 km). Their doorways are taken from real buildings around the world, but every door is a [[portal]] to the same personal bathroom assigned to that crawler.{{cite|1|8}} Restrooms are the only place viewer cameras cannot follow a crawler, and toilet paper is complimentary,{{cite|1|4}} though after the first update it is limited to one roll per floor.{{cite|1|14}}
+
+===Safe Rooms===
+[[Safe Rooms]] are scattered throughout the floor and always appear on a crawler's map, even within the fog of war.{{cite|1|5}} Many take the form of restaurants and waiting areas teleported from Earth's surface, such as a Waffle House from Alabama and a Taco Bell from Peru.{{cite|1|22}} Some are full-service restaurants staffed by [[Bopca Protector]] [[NPCs]] such as [[Tally]]{{cite|1|9}} and [[Sebastian]],{{cite|1|26}} while smaller, unstaffed safe rooms may offer once-per-day perks such as [[Experience Cookies]].{{cite|1|19}} Every safe room has three television screens, which display countdown timers and the number of remaining crawlers,{{cite|1|9}} recap episodes when they air,{{cite|1|14}} and information specific to that safe room.{{cite|1|9}}
+
+===Stairwells===
+Roughly 31 hours after the [[Dungeon]] opens,{{cite|1|14}} 75,000 [[stairwells]] begin populating across the floor.{{cite|1|1}} Every Borough Boss and City Boss chamber contains a stairwell, but many more are placed in random, unguarded locations.{{cite|1|22}} A crawler who descends with more than six hours left before level collapse is held in stasis until the collapse; a crawler who descends with six hours or less remaining gets a head start on the [[Second Floor]].{{cite|1|14}}
+
+===Tutorial Guild Halls===
+[[Tutorial Guild Hall|Tutorial Guild Halls]] are seeded throughout the first three floors,{{cite|1|1}} often several to a neighborhood.{{cite|1|12}} Crawlers cannot access their [[Inventory]] or [[Loot Boxes]] until they complete the [[Tutorial]],{{cite|1|2}} because training is what turns on the inventory portion of the [[Heads-Up Display (HUD)]].{{cite|1|4}} Afterward, the guildmaster becomes that crawler's [[Game Guide]], and the crawler automatically portals to the Game Guide's room whenever they enter a Tutorial Guild Hall. This access lasts until the crawler reaches the [[Fourth Floor]].{{cite|1|8}}
+
+==Mobs & Bosses==
+[[File:First Floor Mobs by Outfold.jpg|thumb|Floor 1 mobs, Art by u/OutFold, Reddit|375x375px]]
+===Mobs===
+Most First Floor [[mobs]] range from level 1 to 5, though a few run higher, like the level 7 Goblin Shamankas.{{cite|1|15}} Each neighborhood has its own mob type, but level 2 [[Rat-kin#Rats|rats]] infest every neighborhood{{cite|1|15}} and serve as the floor's janitor mobs.{{cite|1|30}} Mobs stop spawning in a neighborhood after the local boss is killed, though mobs from adjacent neighborhoods may wander in.{{cite|1|15}}
+
+The first time a crawler kills a mob, they receive the [[You've Killed a Mob! Achievement]] and unlock the ability to earn [[Crawler#Levels & Experience|experience points]].{{cite|1|5}} Mobs drop skins, meat, and [[crafting]] materials,{{cite|1|8}} but do not drop [[gold]] until the [[Second Floor]].{{cite|1|4}} Some intelligent mobs, such as the [[Goblins]], know that they can never leave the floor; according to the goblin shamanka [[Rory]], any who try to climb down the stairs dissolve halfway down.{{cite|1|15}}
+
+===Bosses===
+The neighborhood bosses that the [[Royal Court of Princess Donut|Royal Court]] faces range from level 7 (the [[Hoarder]]){{cite|1|11}} to level 9 (the [[Juicer]]).{{cite|1|24}} Many are caricatures of Earth stereotypes merged with the local mob.{{cite|1|25}} Once a boss fight begins, the chamber seals, locking the crawlers inside with the boss.{{cite|1|11}} Bosses cannot leave their chambers on this floor,{{cite|1|33}} and crawlers cannot flee most boss fights on the early floors.{{cite|1|12}}
+
+All bosses drop persistent loot (a neighborhood boss drops a Neighborhood Map), and the crawlers who make the kill also receive an achievement and a [[Boss Box]]: Bronze for a neighborhood boss, Silver for a borough boss, and so on.{{cite|1|12}} Borough Bosses are less common, and their lairs can be identified by abnormal curves in the otherwise straight east and west arteries.{{cite|1|21}} The first group to defeat a Borough Boss receives Platinum [[Weapon Box]]es in addition to their Silver Boss Boxes.{{cite|1|14}}
+
+==Loot==
+The first three floors are designed to supply crawlers with plenty of low-tier loot, achievements, and beginner skills, so that they understand what suits them by the time they choose a class on the [[Third Floor]].{{cite|1|12}} On the First Floor, low-tier [[Loot Boxes]] commonly contain [[Torch (Item)|torches]] and potions,{{cite|1|5}} as well as [[bandages]].{{cite|1|9}}
+
+==Story==
+[[Carl]] and [[Donut]] escape the freezing surface of Earth{{cite|1|1}} by descending an ornate, wrought-iron staircase into the First Floor.{{cite|1|2}} After fleeing a [[Goblin Murder Dozer]] into a [[Tutorial Guild Hall|Tutorial Guild]],{{cite|1|2}} they meet [[Mordecai]],{{cite|1|2}} a [[Rat-kin|Rat Hooligan]] game guide who explains the [[Dungeon]] to them.{{cite|1|3}} The pair go on to defeat three neighborhood bosses: the [[Hoarder]],{{cite|1|11}} the [[Goblins|goblin]] War Chieftain,{{cite|1|18}} and the [[Juicer]].{{cite|1|24}} Along the way, they clash with two hostile crawlers, [[Frank Q]] and [[Maggie My]].{{cite|1|20}}
+
+With about 40 hours left, they meet a group of survivors from the [[Meadow Lark]]{{cite|1|22}} Adult Care Community.{{cite|2|Epilogue}} Together with Meadow Lark and a crawler named [[Agatha]], they defeat the [[Ball of Swine]],{{cite|1|26}} and the group claims the [[Stairwells|stairwell]] in its arena.{{cite|1|27}} Carl and Donut are interviewed on ''[[Dungeon Crawler After Hours with Odette]]''{{cite|1|28}} before arriving on the [[Second Floor]].{{cite|1|30}}
+
+==Floor Timeline & Patch Notes==
+<div class="half-space-list">
+{| class="dccTable mw-collapsible"
+!COUNTDOWN
+!EVENTS
+|-
+|5 d 00 h 00 m <br/><small>Tue 01/03 [[First Floor#Speculation|2:30AM]]</small>
+|'''[[Dungeon Entrance|Stairwells]] open on Earth's surface.'''{{cite|1|1}}
+|-
+|4 d 23 h 48 m <br/><small>Tue 01/03 2:42AM</small>
+|[[Donut]] and [[Carl]] are the 4,119th and 4,122nd crawlers to enter the Dungeon.{{cite|1|2}}
+|-
+|< 4 d 23 h 48 m <br/>
+|Carl begins the [[tutorial]] with [[Mordecai]].{{cite|1|4}}
+|-
+|4 d 23 h <br/><small>Tue 01/03 3:30AM</small>
+|'''The [[First Floor#Introductory Announcement|introductory announcement]].''' The stairwells are now closed. <br/>Just under 13,000,000 crawlers entered the dungeon.<br />'''Remaining Crawlers: < 10,000,000'''{{cite|1|4}}
+|-
+|4 d 20 h <br/><small>Tue 01/03 6:30AM</small>
+|Carl and Donut leave the [[Tutorial Guild Hall]].{{cite|1|8}}
+|-
+|4 d 17 h <br/><small>Tue 01/03 9:30AM</small>
+|'''Remaining Crawlers: 4,322,395.'''{{cite|1|9}}
+|-
+|4 d 03 h <br/><small>Tue 01/03 11:30PM</small>
+|'''Remaining Crawlers: 4,148,111.'''{{cite|1|10}}
+|-
+|~4d 00 h{{cite|1|10}} <br/><small>Wed 01/04 2:30AM</small>
+|[[Royal Court of Princess Donut]] vs. the [[Hoarder]]{{cite|1|11}}
+|-
+|3 d 18 h <br/><small>Wed 01/04 8:30AM</small>
+|'''Remaining Crawlers: 4,006,002.'''<br>'''''[[Dungeon Crawler World: Earth]]'' premieres.''' Highlights include:
+* Previously unseen mobs, including spine-covered wolves, shapeless fire blobs, floating stingrays that shoot [[Magic Missile]]s from their eye stalks, and groups of floating eyeballs.
+* 10 people armed with shotguns and bows defeat the first [[Boss|Borough Boss]] of the Dungeon, "a nightmare pile of mouths and eyeballs and flesh."{{cite|1|14}}
+* <small>''Extended episode notes [[Dungeon Crawler World: Earth#First Floor|here]].''</small>
+|-
+|3 d 17 h <br/><small>Wed 01/04 9:30AM</small>
+|'''The announcer's first update and patch notes.'''{{cite|1|14}}
+* [[Stairwells]] to level 2 are now populating.
+** Anyone who descends more than six hours before level collapse will be held in stasis until collapse; anyone who descends with six hours or less to level collapse will have a head start on the next floor.
+* Bosses Killed: 15 Borough Bosses, 1,500+ Neighborhood Bosses.
+* Bug Fixes:
+** ''[[Fire Fingers Spell]]'' is now safe to cast.
+** If you open a hallway bathroom door and someone else enters, they should no longer explode.
+** Toilet paper now limited to one roll per floor.
+** Mobs cannot be added to [[inventory]] in order to kill them.
+** Items no longer preserve momentum when added to inventory.{{cite|1|14}}
+|-
+|2 d 18 h <br/><small>Thu 01/05 8:30AM</small>
+|'''Remaining Crawlers: 3,594,517'''{{cite|1|19}}
+|-
+|2 d 12 h <br/><small>Thu 01/05 2:30PM</small>
+|'''''Dungeon Crawler World: Earth'' [[Dungeon Crawler World: Earth#First Floor|episode 2]]'''.{{cite|1|20}}
+Royal Court vs. [[Frank Q]] and [[Maggie My]].{{cite|1|20}}
+|-
+|2 d 11 h <br/><small>Thu 01/05 3:30PM</small>
+|'''The announcer's second update and patch notes.'''
+* The bathroom toilet suction and exploding issues have been resolved. Stop relieving yourselves in the hallways.
+* Support for all missing languages has been added.
+* Cross-support for native speech has been added; crawlers can now understand each other.
+* The [[Feral Rabies Debuff]] is now curable and no longer airborne. ''"Sorry about that, New Zealand."''
+* [[Blender Fiend]] mobs have been removed after killing 15,000 crawlers in one day; they will be re-introduced on a lower floor.
+* The ''Street Preacher'' neighborhood boss has been upgraded to a Borough Boss.
+* Strength levels have been tweaked for a few dozen mobs.
+* Crawlers who descend the stairs days early won't be featured on recap episodes.{{cite|1|20}}
+|-
+|1 d 16 h <br/><small>Fri 01/06 10:30AM</small>
+|Royal Court meets [[Meadow Lark]].{{cite|1|22}}
+|-
+|1 d 06 h <br/><small>Fri 01/06 8:30PM</small>
+|'''Remaining Crawlers: 2,552,085'''{{cite|1|26}}<br />'''''Dungeon Crawler World: Earth''''' [[Dungeon Crawler World: Earth#First Floor|episode 3]].
+|-
+|1 d 05 h <br/><small>Fri 01/06 9:30PM</small>
+|'''The announcer's third update and patch notes''', consisting mostly of changes to spells and mob power levels, along with a warning not to use the hallways as bathrooms.{{cite|1|26}}
+|-
+|0 d 06 h 30 m<br/><small>Sat 01/07 8:00PM</small>
+|Royal Court, Meadow Lark, and [[Agatha]] vs. the [[Ball of Swine]]{{cite|1|26}}
+|-
+|0 d 06 h<br/><small>Sat 01/07 8:30PM</small>
+|Crawlers can now descend the stairs to get a head start on the [[Second Floor]].{{cite|1|14}}
+|-
+|0 d 00 h<br/><small>Sun 01/08 2:30AM</small>
+|'''Remaining Crawlers: 1,292,526''' <br/>Crawlers killed on Level 1 when the floor collapsed: >700,000.{{cite|1|31}}
+
+'''''Dungeon Crawler World: Earth'' [[Dungeon Crawler World: Earth#First Floor|episode 4]]'''. Highlights include:
+* New First Floor mobs, including a three-headed baboon and an eggplant with teeth.
+* Quick clips of various crawler groups fighting monsters or racing for the stairs.{{cite|1|31}}
+|}
+</div>
+
+==Speculation==
+<div class="half-space-list">
+* '''Opening Time:''' The [[Transformation]] takes place at approx. 2:23 AM PST. Based on Carl's actions, about 1 minute passes before the surface AI announcement, which is 4m 53s long in the audiobook. The stairwells populate 18 seconds later. The best estimate is therefore that the Dungeon opens around 2:29 AM - 2:30 AM PST (9:29 - 9:30 AM UTC).{{cite|1|1}}
+* [[Transformation#Speculation|Speculation on Year]]</div>
+
+==References==
+<references />
+
+[[Category:Dungeon Floors]]
+[[Category:Floor 1| {{PAGENAME}}]]
+{{DEFAULTSORT:Dungeon Floor 01}}

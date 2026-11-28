@@ -1,0 +1,34 @@
+{
+  "id": "imani",
+  "name": "Imani",
+  "say": "ih-MAH-nee",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 22 },
+  "tagline": "Quiet night-shift caregiver guarding the Meadow Lark residents, longsword in hand.",
+  "aliases": [{ "text": "Imani C" }, { "text": "Imani Holt" }, { "text": "the stoic nurse", "since": { "book": 1, "chapter": 32 } }],
+  "images": [{ "src": "imani-1.webp" }],
+  "art": "A slight young woman of about twenty in medical scrubs and an enchanted cloak, holding a longsword she is clearly still learning to use. Her expression is quiet, tired and steady, like a nurse at the end of a night shift.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "role", "value": "Caregiver" },
+    { "kind": "level", "value": 10 },
+    { "kind": "level", "value": 11, "since": { "book": 1, "chapter": 27 } },
+    { "kind": "floor", "value": 1 },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 31 } },
+    { "kind": "floor", "value": 3, "since": { "book": 1, "chapter": 41 } }
+  ],
+  "facts": [
+    { "id": "top-level", "text": "Level 10 when they meet: the strongest crawler Carl has seen yet." },
+    { "id": "skulls", "text": "Has twelve player-killer skulls: mercy killings of residents she couldn't save." },
+    { "id": "speedbump", "text": "Helps build the Speedbump fortress and fights the Ball of Swine.", "since": { "book": 1, "chapter": 26 } },
+    { "id": "train", "text": "Chains wheelchairs into a train to haul the residents across the Second Floor.", "since": { "book": 1, "chapter": 37 } },
+    { "id": "shelter", "text": "Gets the survivors into a safe room when the Rage Elemental hits.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "selection", "text": "Brandon reports she chose not to stay human on the Third Floor.", "since": { "book": 2, "chapter": 8 } }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "member-of" }, { "to": "ball-of-swine", "relation": "enemy", "since": { "book": 1, "chapter": 26 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Imani",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  ]
+}

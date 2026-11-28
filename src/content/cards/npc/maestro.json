@@ -1,0 +1,41 @@
+{
+  "id": "maestro",
+  "name": "The Maestro",
+  "say": "MY-stro",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 41 },
+  "tagline": "Host of Death Watch Extreme Dungeon Mayhem. The title says it all.",
+  "aliases": [{ "text": "Maestro" }, { "text": "Mistro" }, { "text": "Pork Boy", "since": { "book": 1, "chapter": 44 } }],
+  "images": [{ "src": "maestro-1.webp", "since": { "book": 1, "chapter": 42 } }],
+  "art": "A young, very muscular orc prince about six and a half feet tall, with coarse black bristly hair and a single gold-capped tusk, hamming it up on a garish TV stage. He sneers at his guests while an audience of chanting kids cheers him on.",
+  "chips": [
+    { "kind": "role", "value": "Talk-show host" },
+    { "kind": "species", "value": "Orc", "since": { "book": 1, "chapter": 42 } },
+    { "kind": "allegiance", "value": "Skull Empire", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "facts": [
+    {
+      "id": "look",
+      "text": "Six-and-a-half-foot orc with black boar bristles, one gold tusk and a pink silk shirt.",
+      "since": { "book": 1, "chapter": 42 }
+    },
+    {
+      "id": "death-watch",
+      "text": "Yanks losing crawlers out of fights to play a guessing game for their lives.",
+      "since": { "book": 1, "chapter": 42 }
+    },
+    { "id": "piglets", "text": "His studio audience of young boys are 'piglets' who chant 'Glurp, glurp!'", "since": { "book": 1, "chapter": 42 } },
+    { "id": "potion", "text": "Gives Frank Q and Maggie My a potion that can find any crawler.", "since": { "book": 1, "chapter": 43 } },
+    { "id": "royal", "text": "A prince of the Skull Empire; Crown Prince Stalwart is his older brother.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "snick", "text": "A viral 'snick' video of him and Carl makes 'Pork Boy' stick.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [
+    { "to": "donut", "relation": "enemy", "since": { "book": 1, "chapter": 42 } },
+    { "to": "frank-q", "relation": "ally", "since": { "book": 1, "chapter": 43 } },
+    { "to": "ninth-floor", "relation": "see-also", "since": { "book": 1, "chapter": 43 } },
+    { "to": "skull-empire", "relation": "member-of", "since": { "book": 1, "chapter": 44 } },
+    { "to": "prince-stalwart", "relation": "family", "since": { "book": 1, "chapter": 44 } },
+    { "to": "grull", "relation": "sponsor-of", "since": { "book": 3, "chapter": 33 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Maestro"]
+}

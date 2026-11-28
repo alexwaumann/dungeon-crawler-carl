@@ -1,0 +1,4 @@
+{{Glossary Entry
+|Title = Debuff
+|Definition = In RPGs, '''Debuffs''' are temporary status effects that impact a character's [[Player Stats|stats]] or [[health]], incapacitate the character, or impart some other negative effect.<ref name="Wiki">[https://en.wikipedia.org/wiki/Status_effect Status Effect]. Wikipedia. Accessed Mar 25, 2024.</ref> In the [[Dungeon]], a debuff is typically displayed over the afflicted character's head,{{cite|1|8}} often alongside a countdown timer.{{cite|1|45}} A [[Crawler]] can review their own active debuffs in their health menu.{{cite|1|4}}
+:<small>See Also: [[Debuff|Debuffs]], [[:Category:Status Effects]]</small>}}

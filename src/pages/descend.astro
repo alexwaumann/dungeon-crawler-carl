@@ -1,0 +1,9 @@
+---
+import Base from '../layouts/Base.astro';
+import DescendPage from '../components/DescendPage';
+---
+<Base title="The Descent" active="descend">
+  <DescendPage client:only="preact">
+    <div slot="fallback" class="loading">Descending…</div>
+  </DescendPage>
+</Base>

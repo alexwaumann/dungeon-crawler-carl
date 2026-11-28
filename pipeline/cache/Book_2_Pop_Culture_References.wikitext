@@ -1,0 +1,387 @@
+{{Dungeon Floor
+|title1=Book 2 Pop Culture References
+|image1=
+|preceded_by= [[Book 1 Pop Culture References]]
+|followed_by= [[Book 3 Pop Culture References]]
+}}{{SpoilH | 2}}
+The following is a list of pop culture references in [[Carl's Doomsday Scenario (Book)]].
+==Book 2==
+{| class="fandom-table"
+|+
+!Mentioned In
+!Reference
+!Type
+!Chapter Citation
+!Who Makes the Reference
+|-
+|[[Incubus]] Description
+|[https://en.meming.world/wiki/Giga_Chad GigaChad]
+|Meme
+|1 {{cite|2|1}}
+|AI
+|-
+|[[Artist Alley Mogul Class]]
+|[https://en.wikipedia.org/wiki/Star_Wars Star Wars]
+|Book/Comic/Movie/TV
+|1 {{cite|2|1}}
+|Donut
+|-
+|[[Artist Alley Mogul Class]]
+|[https://en.wikipedia.org/wiki/The_A-Team A-Team]
+|Movie/TV
+|1 {{cite|2|1}}
+|Donut
+|-
+|[[Grimaldi]]
+|[https://en.wikipedia.org/wiki/Joseph_Grimaldi Joseph Grimaldi]
+|Historical Figure
+|4 {{cite|2|4}}
+|AI
+|-
+|[[Terror the Clown]]
+|[https://en.wikipedia.org/wiki/Slender_Man Slender Man]
+|Meme
+|4 {{cite|2|4}}
+|Carl
+|-
+|[[It's Elementary, My Dear Crawler Achievement]]
+|[https://en.wikipedia.org/wiki/Sherlock_Holmes Sherlock Holmes]
+|Book/Movie/TV
+|5 {{cite|2|5}}
+|AI
+|-
+|[[Earth Box]]
+|[https://en.wikipedia.org/wiki/Louis_L%27Amour Louis L'Amour]
+|Author
+|5 {{cite|2|5}}
+|Carl
+|-
+|[[Grace Bautista 3]]
+|[https://en.wikipedia.org/wiki/The_Lord_of_the_Rings Lord of the Rings]
+|Book/Movie
+|6 {{cite|2|6}}
+|Carl
+|-
+|[[Grace Bautista 3]]
+|[https://en.wikipedia.org/wiki/Guardians_of_the_Galaxy Guardians of the Galaxy]
+|Comic/Movie
+|6 {{cite|2|6}}
+|Carl
+|-
+|[[Beatrice]]'s tattoo
+|[https://en.wikipedia.org/wiki/Star_Wars Star Wars]
+|Book/Comic/Movie/TV
+|6 {{cite|2|6}}
+|Carl
+|-
+|[[Tsarina Signet]]'s pose
+|[https://en.wikipedia.org/wiki/Jesus Jesus]
+|Mythical Figure
+|7 {{cite|2|7}}
+|Carl
+|-
+|[[Mold Lion]]
+|[https://en.wikipedia.org/wiki/Medusa Medusa]
+|Mythical Figure
+|7 {{cite|2|7}}
+|Carl
+|-
+|[[Mordecai]]'s explanation of the [[Elite]]
+|[https://en.wikipedia.org/wiki/Star_Trek Star Trek]
+|Book/Comic/Movie/TV
+|7 {{cite|2|7}}
+|Mordecai
+|-
+|[[Mordecai]]'s explanation of Syndicate Shows
+|[https://en.wikipedia.org/wiki/Friday_the_13th_(franchise) Friday the Thirteenth]
+|Movie
+|7 {{cite|2|7}}
+|Mordecai
+|-
+|[[Mordecai]]'s explanation of Syndicate Shows
+|[https://en.wikipedia.org/wiki/Jane_the_Virgin Jane the Virgin]
+|TV
+|7 {{cite|2|7}}
+|Mordecai
+|-
+|[[Brynhild's Daughters]]
+|[https://en.wikipedia.org/wiki/Brunhild Brunhild]
+|Mythical Figure
+|7 {{cite|2|7}}
+|Carl
+|-
+|Crawler [[Race]] selection
+|[https://en.wikipedia.org/wiki/Kali Kali]
+|Mythical Figure
+|7 {{cite|2|7}}
+|Carl
+|-
+|Late floor [[Boss]]
+|[https://en.wikipedia.org/wiki/Godzilla Godzilla]
+|Movie
+|7 {{cite|2|7}}
+|Carl
+|-
+|[[Lucia Mar]]'s race [[Lajabless]]
+|[https://en.wikipedia.org/wiki/La_Diablesse Ladjablès]
+|Mythical Figure
+|7 {{cite|2|7}}
+|Carl
+|-
+|[[Lucia Mar]]
+|[https://en.wikipedia.org/wiki/Masters_of_the_Universe Masters of the Universe]
+|Cartoon
+|7 {{cite|2|7}}
+|Carl
+|-
+|[[Lazarus Achievement]]
+|[https://en.wikipedia.org/wiki/Of_Mice_and_Men Of Mice and Men]
+|Book
+|8 {{cite|2|8}}
+|AI
+|-
+|[[Lazarus Achievement]]
+|[https://en.wikipedia.org/wiki/Lazarus_of_Bethany Lazarus]
+|Mythical Figure
+|8 {{cite|2|8}}
+|AI
+|-
+|[[Heather the Bear]]
+|[https://en.wikipedia.org/wiki/Terminator_(franchise) Terminator]
+|Movie
+|8 {{cite|2|8}}
+|Carl
+|-
+|Voice for [[Fireball or Custard?]]
+|[https://en.wikipedia.org/wiki/Candy_Crush_Saga Candy Crush]
+|Video Game
+|9 {{cite|2|9}}
+|Carl
+|-
+|[[Ink Marauder Spell]]
+|[https://en.wikipedia.org/wiki/Shrinky_Dinks Shrinky dinks]
+|Toy
+|9 {{cite|2|9}}
+|Carl
+|-
+|Trip to circus with [[Mother]]
+|[https://en.wikipedia.org/wiki/Ringling_Bros._and_Barnum_%26_Bailey_Circus Ringling Brothers]
+|Entertainer
+|10 {{cite|2|10}}
+|Carl
+|-
+|[[Carl]]'s proposition to [[Sensation Entertainment Inc]]
+|[https://en.wikipedia.org/wiki/The_Mystery_of_Al_Capone%27s_Vaults Geraldo Rivera and Al Capone's Vault ]
+|TV event
+|11 {{cite|2|11}}
+|Carl
+|-
+|From [[Vengeance of the Daughter]]
+|[https://en.wikipedia.org/wiki/Stranger_Things Stranger Things]
+|TV
+|12 {{cite|2|12}}
+|Donut
+|-
+|[[Hadji Achievement]]
+|[https://en.wikipedia.org/wiki/Jonny_Quest Johnny Quest]
+|Cartoon
+|13 {{cite|2|13}}
+|AI
+|-
+|[[Enchanted BigBoi Boxers]]
+|[https://en.wikipedia.org/wiki/Hulk Incredible Hulk]
+|Cartoon/Comic/Movie/TV
+|13 {{cite|2|13}}
+|AI
+|-
+|[[Mongo's Teeth Caps]]
+|[https://en.wikipedia.org/wiki/Lego Lego]
+|Toy
+|14 {{cite|2|14}}
+|Carl
+|-
+|[[Pet Carrier]]
+|[https://en.wikipedia.org/wiki/Rubik%27s_Cube Rubik's Cube]
+|Toy
+|15 {{cite|2|15}}
+|Carl
+|-
+|[[Donut]] ordering a [[Dirty Shirley]]
+|[https://en.wikipedia.org/wiki/Superman Superman]
+|Cartoon/Comic/Movie/TV
+|15 {{cite|2|15}}
+|Donut
+|-
+|Main room of [[Desperado Club]]
+|[https://en.wikipedia.org/wiki/Blade_Runner Blade Runner]
+|Movie
+|15 {{cite|2|15}}
+|Carl
+|-
+|[[Quint]]'s voice 
+|[https://en.wikipedia.org/wiki/Batman Batman]
+|Cartoon/Comic/Movie/TV
+|15 {{cite|2|15}}
+|Carl
+|-
+|She and [[Zev]] have been talking about writing a new episode
+|[https://en.wikipedia.org/wiki/Gossip_Girl Gossip Girl]
+|TV
+|16 {{cite|2|16}}
+|Donut
+|-
+|[[Stuffed Figure]]
+|[https://en.wikipedia.org/wiki/Beanie_Babies Beanie Babies]
+|Toy
+|18 {{cite|2|18}}
+|Carl
+|-
+|[[Miss Quill]]
+|[https://en.wikipedia.org/wiki/Cerberus Cerberus]
+|Mythical Figure
+|18 {{cite|2|18}}
+|AI
+|-
+|[[Miss Quill]]
+|[https://en.wikipedia.org/wiki/Heimdall Heimdall]
+|Mythical Figure
+|18 {{cite|2|18}}
+|AI
+|-
+|[[Miss Quill]]
+|[https://en.wikipedia.org/wiki/Artemidoros_Aniketos Aniketos] and Alixiares
+|Mythical Figure
+|18 {{cite|2|18}}
+|AI
+|-
+|[[Miss Quill]]
+|[https://en.wikipedia.org/wiki/Qin_Shubao Qin Shubao]
+|Historical Figure
+|18 {{cite|2|18}}
+|AI
+|-
+|[[Miss Quill]]
+|[https://en.wikipedia.org/wiki/Lev_Yashin Lev Yashin]
+|Sports
+|18 {{cite|2|18}}
+|AI
+|-
+|Attempting to meet [[Magistrate Featherfall]]
+|[https://en.wikipedia.org/wiki/A_Nightmare_on_Elm_Street A Nightmare on Elm Street]
+|Movie
+|18 {{cite|2|18}}
+|Carl
+|-
+|The [[Divider]] boss description
+|[https://en.wikipedia.org/wiki/Loch_Ness_Monster Loch Ness Monster]
+|Mythical Figure
+|18 {{cite|2|18}}
+|Carl
+|-
+|[[Shambling Berseker]]
+|[https://en.wikipedia.org/wiki/Frankenstein Frankenstein]
+|Book/Movie
+|18 {{cite|2|18}}
+|Carl
+|-
+|[[Mexx|D-0NAH]]
+|[https://en.wikipedia.org/wiki/The_Jetsons The Jetsons]
+|Cartoon
+|19 {{cite|2|19}}
+|Carl
+|-
+|[[Saccathian]]
+|[https://en.wikipedia.org/wiki/Cthulhu Cthulhu]
+|Book
+|19 {{cite|2|19}}
+|Carl
+|-
+|[[Ripper Wonton]]
+|[https://en.wikipedia.org/wiki/Scooby-Doo Scooby Doo]
+|Cartoon/Movie
+|19 {{cite|2|19}}
+|Carl
+|-
+|[[Donut]]'s TV shows
+|[https://en.wikipedia.org/wiki/Law_%26_Order_(franchise) Law and Order]
+|TV
+|20 {{cite|2|20}}
+|Carl
+|-
+|[[Hekla]]
+|[https://en.wikipedia.org/wiki/Xena:_Warrior_Princess Xena: Warrior Princess]
+|TV
+|21 {{cite|2|21}}
+|Donut
+|-
+|[[Katia Grim]]'s [[Doppelgänger]] skill
+|[https://en.wikipedia.org/wiki/Juan_Gris Juan Gris]
+|Artist
+|21 {{cite|2|21}}
+|Katia
+|-
+|[[Ultimate Extreme Power Achievement]]
+|[https://en.wikipedia.org/wiki/Charlemagne Charlemagne]
+|Historical Figure
+|22 {{cite|2|22}}
+|AI
+|-
+|[[Magistrate Featherfall]]
+|[https://en.wikipedia.org/wiki/Leonardo_da_Vinci Leonardo da Vinci]
+|Artist
+|22 {{cite|2|22}}
+|Carl
+|-
+|[[Kimaris]]
+|[https://en.wikipedia.org/wiki/Kimaris Kimaris]
+|Mythical Figure
+|22 {{cite|2|22}}
+|Carl
+|-
+|[[Bautista]]
+|[https://en.wikipedia.org/wiki/Cincinnati_Bengals Cincinnati Bengals]
+|Sports
+|23 {{cite|2|23}}
+|Carl
+|-
+|[[Bautista]]
+|[https://en.wikipedia.org/wiki/Chuck_Norris Chuck Norris]
+|Actor
+|23 {{cite|2|23}}
+|Donut
+|-
+|[[Bautista]]
+|[https://en.wikipedia.org/wiki/ThunderCats Thundercats]
+|Cartoon
+|23 {{cite|2|23}}
+|Carl
+|-
+|She and [[Zev]] are planning on remaking the show for a galactic audience
+|[https://en.wikipedia.org/wiki/Gossip_Girl Gossip Girl]
+|TV
+|23 {{cite|2|23}}
+|Donut
+|-
+|[[Remex]]
+|[https://en.wikipedia.org/wiki/Ouija Ouija]
+|Toy
+|24 {{cite|2|24}}
+|AI
+|-
+|Magic pulse effect on [[Katia Grim]]
+|[https://en.wikipedia.org/wiki/Kool-Aid_Man Kool Aid Man]
+|Mascot
+|25 {{cite|2|25}}
+|Carl
+|-
+|[[Bandit Achievement]]
+|[https://en.wikipedia.org/wiki/Jonny_Quest Johnny Quest]
+|Cartoon
+|Epilogue {{cite|2|epilogue}}
+|AI
+|}
+==References==
+<references />
+
+[[Category:DCC Books| {{PAGENAME}}]]
+[[Category:Floor 3 | {{PAGENAME}}]]

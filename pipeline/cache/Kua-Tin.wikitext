@@ -1,0 +1,85 @@
+{{Race Infobox
+|title1=
+|image1=Zev Art by @frayedfables, Instagram.webp
+|caption-image1=Art by @frayedfables, Instagram
+|type=Syndicate Race
+|class=
+|floors=
+|height=~2 ft (61 cm){{cite|1|36}}
+|weight=
+|bonuses=
+|penalties=Requires a rebreather or water suit outside of water{{cite|1|36}}
+|deities=
+|natural_enemies=
+|organizations=
+*[[Borant Corporation]]
+*[[Bloom]]
+*[[Borant Emancipation Front]]
+|crawlers=
+|syndicate=[[Cascadia]]<br>[[Loita]]<br>[[Mukta]]<br>Skindle<br>[[Zev]]
+|npcs=
+}}
+
+{{Quote|I'm afraid the nuances of compelling scripted drama are lost on the average Kua-Tin.|[[Zev]]{{cite|2|12}}}}
+
+The '''Kua-Tin''' are a race of small, water-breathing humanoid fish. They are the dominant species of the [[Borant System]] and principal owners of the [[Borant Corporation]],{{cite|1|2}} which produces ''[[Dungeon Crawler World]]: [[Dungeon Crawler World: Earth|Earth]]'' for the [[Syndicate]]{{cite|1|28}} and staffs it with Kua-Tin admins such as [[Zev]].{{cite|1|36}}
+
+==AI Description==
+<blockquote>'''This is a rendition of a Kua-Tin, the dominant species of the Borant System and principal owners of the Borant Corporation. Make sure you recognize these guys. There'll be a test later.'''{{cite|1|2}}</blockquote>
+
+==Description==
+Kua-Tin breathe water and need equipment to survive outside it. Most wear a small, barely visible [[Kua-Tin Rebreather|rebreather]] around the neck, though [[Zev]] wears a bulky armored water suit with a water-filled glass helmet on her first trip into the [[Dungeon]]. Kua-Tin measure time in their own units, such as the "crutch," and schedule events relative to the [[Dungeon Crawler World: Earth/Episodes|recap episodes]]: "minus six plus one full" means six hours before the recap episode after next.{{cite|1|36}} According to Zev, no one in the [[Borant System]] may run scripted serials in the Dungeon while the Kua-Tin run the game.{{cite|2|12}}
+
+Kua-Tin are derisively called "mudskippers." The slur was rarely used until the Kua-Tin tried to have the [[Syndicate]] classify it as hate speech, which popularized it.{{cite|1|29}} The [[Maestro]] uses the term on air.{{cite|1|42}}
+
+{{Spoiler|book=3|spoiler=<p>The [[System AI]] also shows open contempt for the Kua-Tin, mocking them in achievement and loot box names.{{cite|3|2}}</p>}}
+
+==Appearance==
+Kua-Tin are small humanoid fish with fish-like arms. [[Zev]] stands about two feet tall, barely reaching [[Carl]]'s knee.{{cite|1|36}} The fish-demon carvings on the [[Dungeon Entrance]]{{cite|1|2}} and on the door to each new floor{{cite|1|27}} depict the Kua-Tin as massive, menacing figures, far larger than their actual size.{{cite|2|25}}
+
+{{Spoiler|book=3|spoiler=<p>[[Mordecai]] recalls that in his season, the doors to each new floor bore the [[Syndicate]] logo rather than a Kua-Tin carving.{{cite|3|30}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Kua-Tin have gills.{{cite|4|18}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Kua-Tin have webbed hands,{{cite|5|30}} and Carl cannot tell their genders apart.{{cite|5|41}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>[[Cascadia]] has long, droopy, catfish-like whiskers, which Carl suspects may mark her as a different kind of Kua-Tin than Zev.{{cite|6|21}}</p>}}
+
+==Government==
+The Kua-Tin system government is widely disliked across the [[Syndicate]].{{cite|1|29}} It is controlled by the ultra-nationalist [[Bloom]], usually called "the Party," which held less than 15% of the vote when [[Mordecai]] signed his indentureship contract and has since taken over the government and driven the system into bankruptcy. All Kua-Tin are required to wear a [[Bloom#Bloom Pins|badge]] indicating whether they are Party members.{{cite|1|36}}
+
+The [[Borant Corporation]] was forced to start the season early{{cite|1|29}} to forestall the [[Valtay Corporation|Valtay]], parasites that prefer aquatic hosts such as the Kua-Tin, whose fleet was hours away from launching a full-scale collection action on the [[Borant System]]'s debt.{{cite|1|Epilogue}} According to Mordecai, the government is pressuring Borant to end the game as quickly as possible, since the company receives most of the season's income only once it ends.{{cite|1|36}}
+
+{{Spoiler|book=3|spoiler=<p>Party members receive much better treatment than non-members.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>According to [[Loita]], Bloom ideology centers on system strength, "True Unity," and the "Great Consensus." The Party regards Earth's "dry," diversified culture as a contagion corrupting young Kua-Tin ("fry"), and plans to close the Borant System's borders after the crawl so that a "reawakening" can occur.{{cite|4|18}}</p>
+<p>A politburo replaces the board of directors as the principal controllers of the Borant Corporation.{{cite|4|34}} Meanwhile, the Kua-Tin underground is reported to be on the verge of a bloody civil war.{{cite|4|Epilogue}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Once the Valtay take majority ownership of Borant, the Borant System government loses all stake in Earth and the production.{{cite|5|19}} A civil war then erupts in the Kua-Tin home system,{{cite|5|21}} which soon goes dark.{{cite|5|32}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>According to [[Zev]], the Borant Corporation will be liquidated after the crawl no matter what.{{cite|6|21}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>According to [[Vinata|Princess Vinata]], the rebels hired the Valtay to help defeat the Bloom, but the war is going poorly; a derelict warship struck the liquid habitation ring around Borant Three, killing millions.{{cite|7|43}}</p>
+<p>[[Rishi]] describes the Bloom as one of the xenophobic forms of the "Great Consensus," a philosophy holding that the Syndicate was a mistake and that systems are better off on their own; the Bloom believes in racial purity and resents the cultural influence of "dry" races.{{cite|7|58}}</p>}}
+
+==Story==
+Kua-Tin employees of the [[Borant Corporation]] serve as admins in the [[Dungeon]]. An admin arrives with an audible pop, standing in a puddle, and the cameras turn off while it is present.{{cite|1|35}} The [[Crawler|crawlers']] interface usually shuts down as well, and the admin departs with another pop and a splash of water. Under the Crawler Assisted Outreach Program, [[Zev]] becomes the PR agent for the [[Royal Court of Princess Donut|Royal Court]],{{cite|1|36}} and fellow admin [[Mukta]] substitutes for her while she is suspended.{{cite|1|41}}
+
+{{Spoiler|book=3|spoiler=<p>Mukta and [[Loita]] are both [[Bloom]] members.{{cite|3|25}} After the [[Fourth Floor]], Loita takes over as the Royal Court's primary PR agent, and Zev is sent to a "temporary reeducation retreat."{{cite|3|Epilogue}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Zev is later promoted, becoming the boss of fellow admin Skindle.{{cite|5|41}} The voice of the daily announcements,{{cite|1|14}} heard since the dungeon was sealed,{{cite|1|4}} belongs to [[Cascadia]].{{cite|5|Epilogue}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Cascadia, Zev's boss,{{cite|6|21}} is the season's lead engineer and executive producer.{{cite|6|40}}</p>}}
+
+==Trivia==
+*[[Gleener|Gleeners]] resemble human-sized Kua-Tin.{{cite|2|19}}
+{{Spoiler|book=5|spoiler=<ul><li>Gleeners have more of a blue tinge to their skin than Kua-Tin.{{cite|5|31}}</li></ul>}}
+{{Spoiler|book=3|spoiler=<ul><li>The level 22 [[Pollyslog]] mobs are drawn from prehistoric Kua-Tin mythology and resemble full-sized Kua-Tin.{{cite|3|5}}</li></ul>}}
+{{Spoiler|book=6|spoiler=<ul><li>In a past season, [[Mordecai]] was turned into a Kua-Tin for a floor and had to spend it in a glass pitcher.{{cite|6|2}}</li></ul>}}
+*The name resembles that of the Kuo-toa, a race of fish people from the ''Dungeons & Dragons'' ''Forgotten Realms'' setting.<ref>[https://forgottenrealms.fandom.com/wiki/Kuo-toa Kuo-toa]. ''Forgotten Realms'' Wiki.</ref>
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Syndicate Races]]

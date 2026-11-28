@@ -1,0 +1,271 @@
+{{Character info
+| name = Miriam Dom
+| image1 = <gallery>
+Miriam Dom by peachylittlefrog.webp|Initial
+Miriam Dom and Prepotente by Andrew Mar.webp|Post Book 4
+</gallery>
+| caption-image1 = Art by u/peachylittlefrog and Andrew Mar
+| aliases = Goat Lady
+| origin = Earth: Parma, Italy
+| occupation = Goatherd
+| first_appearance = Book 1, Chapter 47
+| crawler_id = Miriam Dom
+| crawler_# = 
+| species = Human {{!}} [[Human]] {{!}} [[Vampire]] (5th Floor)
+| class = Shepherd
+| age = 40+
+| height = 
+| weight = 
+| hair = Dark
+| eyes = 
+| level = 52 (Book 5, Ch 6)
+| highest_stat = Intelligence{{cite|5|47}}
+| skills = *Once per night, can unlearn a spell and turn it into a [[Tomes|tome]].
+| spells = *Revive Spell
+*<s>[[Get Out of Jail]]</s>
+*Mass unconsciousness debuff
+*Concealment and buffing magic
+*Ranged energy bolts
+| weapon = Shepherd Staff
+| gear_head = 
+| gear_torso = Robes
+| gear_hands = 
+| gear_legs = 
+| gear_feet = Boots of Kiznet's Final Flight
+| gear = 
+| titles = Princess of Hell
+| party = *[[Prepotente]]
+*[[Bianca]]
+| guild = 
+| organizations = [[Club Vanquisher]]
+| patrons = *[[Apothecary|The Apothecary]]
+*[[Plenty|The Plenty]]
+| gods = 
+| allies = *[[Bianca]]
+*[[Carl]]
+*[[Prepotente]]
+| enemies = *Viscount Fog
+*[[Sierra]]
+*[[Nebular]] Sin Patrol
+| status = Deceased
+| injuries = 
+| conditions = [[Vampire]]
+}}
+{{Quote|There's also this one lady who brought like 15 goats in with her.|[[Mordecai]]{{cite|1|47}}}}
+
+'''Miriam Dom''' is an Earth [[crawler]] who entered the [[Dungeon]] with fifteen goats,{{cite|1|47}} two of which were later transformed by [[Enhanced Pet Biscuit]]s.{{cite|2|14}} [[Carl]] knew her only as "the goat lady" until her name appeared fifth on the first [[leaderboard]].{{cite|2|Epilogue}}
+
+==Description==
+{{Spoiler|book=3|spoiler=<p>Miriam is gentle, speaks with a soft Italian accent, and is unfazed by [[Prepotente]]'s outbursts. When he threatens someone, she strikes him with her staff and then kisses the spot; she says he does not mean his death threats and was ornery even before his transformation.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>She calls the goats her children,{{cite|5|47}} and Prepotente calls her "mother."{{cite|5|6}} She is warm toward strangers, calling [[Carl]] "sweetie" while healing him, and makes Prepotente and Carl apologize and hug when they bicker.{{cite|5|6}} Carl describes her as known for remaining calm in horrific situations.{{cite|5|47}}</p>
+<p>As a [[Vampire]], she can float, but her touch is ice cold and she needs a great deal of blood, feeding only on creatures Prepotente has just killed.{{cite|5|6}}</p>}}
+
+==Appearance==
+{{Spoiler|book=3|spoiler=<p>She appears to be about forty, a little plump and dark-haired, and carries a long shepherd's staff with a hook at the end.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>She wears robes, and as a [[Vampire]] shows twin fangs when she smiles.{{cite|5|6}} Her hands are callused, with a faded tattoo of a musical note between her thumb and forefinger. She is pale, takes on a ghoulish shimmer when she has gone too long without feeding, and weeps tears of blood.{{cite|5|47}}</p>}}
+
+===Gallery===
+See also [[Fan Art for Miriam Dom]]
+<gallery>
+Miriam Dom by OutFold.jpg|Art by u/OutFold, Reddit
+Miriam Dom by peachylittlefrog.webp|Art by u/peachylittlefrog, Reddit
+Miriam Dom Crawlertober by nullicat.jpg|Art by nulli.cat, Reddit
+Miriam Dom and Prepotente by Andrew Mar.webp|Art by @andrewmar.bsky.social, Bluesky
+Prepotente and Miriam by What Clown.jpg|Art for @What_Clown, Instagram
+Miriam Dom Art by @mabus808.bsky.social.png|Art by @mabus808.bsky.social
+Miriam and Pony by Mashermello.png|u/mashermello
+</gallery>
+
+==History==
+Her unchanged goats are Boer goats, a breed raised for meat rather than dairy.{{cite|2|14}}
+
+{{Spoiler|book=4|spoiler=<p>She was a vegan before the collapse.{{cite|4|20}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Miriam grew up on a goat farm outside Parma, Italy, and disliked it as a child. As a young woman she gave up a career and an engagement to return home and care for her aging parents and the animals. By the time her parents died twenty years later, she had come to love the farm and the goats.{{cite|5|47}}</p>}}
+
+==Story==
+===Book 1===
+On the [[Second Floor]], [[Mordecai]] mentions her to [[Carl]] as an exception to the general one-pet rule: she and all fifteen of her goats are still alive, and one show has become obsessed with her.{{cite|1|47}}
+
+===Book 2===
+A recap episode on the [[Third Floor]] shows that five of her goats remain. She has stayed [[human]] and appears to have chosen a mage-type [[Classes|class]]. Three of the goats are unchanged. Of the two transformed by [[Enhanced Pet Biscuit]]s, one walks upright in armor wielding a double-headed axe, and the other has become a horse-sized, pitch-black [[Hellspawn Familiar]] with glowing red eyes. Mordecai says a third biscuit "didn't go so well for her. Or several of her goats."{{cite|2|14}}
+
+Shortly before the [[Fourth Floor]] opens, [[Odette]] reveals a tentative draft of the [[leaderboard]] listing her fifth, as a level 27 human Shepherd with a 200,000 bounty.{{cite|2|Epilogue}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>At the start of the Fourth Floor she is ranked fifth, and Carl learns that the talking goat traveling with her is [[Prepotente]], ranked third.{{cite|3|3}} By the next leaderboard update she has dropped to seventh.{{cite|3|25}}</p>
+<p>Carl and [[Donut]] meet her near the end of the floor, shortly after Carl's team teleports a [[Boss|Province Boss]] into the abyss. Prepotente had been about two hours from killing it by keeping it asleep while lowering its blood pressure. When he threatens [[Imani]], Miriam strikes him with her staff and makes him apologize before the pair leave to find another boss.{{cite|3|32}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>A recap opening the [[Fifth Floor]] shows the pair's second province boss attempt: Miriam knocks the boss unconscious for a few seconds, and Prepotente extends it to five hours with half a dozen potions and spells before [[Quan Ch]] wakes it and forces them to flee.{{cite|4|4}} This combination of her knockout and his stacked debuffs becomes their signature method.{{cite|4|33}}</p>
+<p>While Miriam is booked on [[Dungeon Sidekicks]] to sing karaoke with [[Katia Grim|Katia]], Prepotente has a panic attack and runs off. Searching for him afterward, she is attacked and cursed, becoming a [[Vampire]].{{cite|4|20}} [[Club Vanquisher]] revokes her membership, and Prepotente retaliates by loosing their hellspawn familiar in the main lounge, where it devours several clerics. The club closes to be cleansed, and a Holy Crusade Bounty is placed on all three of them.{{cite|4|25}}</p>
+<p>Near the end of the floor, the pair use their method on the level 150 giant turkey summoned by Carl's group. Prepotente lands the kill, reaching level 55 and becoming the highest-level crawler in the Dungeon.{{cite|4|33}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>The curse becomes permanent when she descends to the [[Sixth Floor]], earning her the title Princess of Hell.{{cite|5|47}} Her hellspawn familiar, [[Bianca|Bianca Del Ciao]], is now level 32, and she carries ten unaltered Boers in pet carriers, letting them out only in saferooms after "the unfortunate incident with Angelo." In [[Zockau]], she and Prepotente attempt to turn the city's partying hunters against each other until Carl's bombing raid disrupts the plan. Finding Carl wounded outside the city, they carry him off in a cart pulled by Bianca, and Miriam heals him on the road.{{cite|5|6}}</p>
+<p>Viscount Fog, an [[elite]] and the star of [[Blood Hunter]], hunts her from her arrival on the floor,{{cite|5|47}} and the [[Nebular]] Sin Patrol also claims the pair as quarry.{{cite|5|15}} Fog first attacks while they are fighting the allosaurus [[Big Tina]],{{cite|5|47}} who escapes infected and spreads vampirism through the forest.{{cite|5|45}} Fog's mount, [[Sierra]], is also turned after Miriam wounds her.{{cite|5|46}} As the progenitor of every case, Miriam's death would end the infection.{{cite|5|47}}</p>
+<p>In Fog's second attack, Prepotente reads a Community Pool scroll to move Miriam's infection onto Fog, but the spell rebounds between their rings until both are Fragile. His [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]] then marks Miriam on its own, leaving him paralyzed at one point of health with his arm locked around her waist; she cannot pull free without shattering him. Fog crumbles to dust at sunset.{{cite|5|47}} Miriam messages Carl that she will not survive the coming dawn,{{cite|5|43}} having kept herself alive for two days by alternating her Revive spell with blood potions.{{cite|5|44}}</p>
+<p>When Carl and Donut arrive, she gives Donut a spellbook of [[Get Out of Jail]], made with her once-per-night ability to unlearn a spell, so that Donut can wake Prepotente. She asks Carl to kill her before Prepotente wakes. He refuses, and at dawn marks her with his own ring, taking the Left to Fester debuff onto himself until she dies. Having already emptied her inventory onto the ground, she turns to dust at sunrise while leaning against Prepotente, whispering "My beautiful boy."{{cite|5|47}}</p>
+<p>Her death cures thousands of crawlers, monsters, and hunters of vampirism, and Donut uses the spellbook to wake Prepotente.{{cite|5|48}} Her belongings include the Boots of Kiznet's Final Flight, which Prepotente later credits as his mother's.{{cite|5|Epilogue}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Carl counts Prepotente's screams after her sacrifice among the moments burned into his mind.{{cite|6|32}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>An interlude from the point of view of [[Milk]], guildmaster of the Calligraphy and Cartography Guilds, shows the trio's escape from Club Vanquisher on the Fifth Floor. After Bianca burns Milk, Miriam treats the burns with a magical salve. When Milk hints that she can only share information under threat, Miriam draws a knife so the coercion looks real, and Milk hands over her map of the club's secret exits.{{cite|7|Milk}}</p>
+<p>On the [[Ninth Floor]], Prepotente says he has a score to settle with the lead producer of Blood Hunter.{{cite|7|18}} Before the assault on Club Vanquisher, he mutters a litany of names, Miriam's and Bianca's among them.{{cite|7|52}}</p>}}
+
+==Progression, Gear, & Skills==
+===Third Floor: The Over City===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|
+|27{{cite|2|Epilogue}}
+|-
+|Leaderboard Rank
+|n/a
+|5 (Bounty: 200,000){{cite|2|Epilogue}}
+|-
+|Race
+|Human{{cite|2|14}}
+|Human{{cite|2|Epilogue}}
+|-
+|Class
+|Shepherd{{cite|2|Epilogue}}
+|Shepherd{{cite|2|Epilogue}}
+|}
+
+===Fourth Floor: The Iron Tangle===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+|+ Spoilers for Book 3
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|27{{cite|3|3}}
+|30{{cite|3|25}}
+|-
+|Leaderboard Rank
+|5 (Bounty: 200,000){{cite|3|3}}
+|7 (Bounty: 100,000){{cite|3|25}}
+|-
+|Race
+|Human{{cite|3|3}}
+|Human{{cite|3|32}}
+|-
+|Class
+|Shepherd{{cite|3|3}}
+|Shepherd{{cite|3|25}}
+|-
+|Equipped Gear
+|Shepherd Staff{{cite|3|32}}
+|Shepherd Staff{{cite|3|32}}
+|}
+
+===Fifth Floor: The Bubbles===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+|+ Spoilers for Book 4
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|31{{cite|4|4}}
+|52{{cite|4|34}}
+|-
+|Leaderboard Rank
+|7 (Bounty: 100,000 x2){{cite|4|4}}
+|6 (Bounty: 100,000 x2){{cite|4|34}}
+|-
+|Race
+|Human{{cite|4|4}}
+|Vampire{{cite|4|34}}
+|-
+|Class
+|Shepherd{{cite|4|4}}
+|Shepherd{{cite|4|34}}
+|-
+|Equipped Gear
+|Shepherd Staff
+|Shepherd Staff
+|}
+
+===Sixth Floor: Hunting Grounds===
+{| class="dccProgTable mw-collapsible mw-collapsed"
+|+ Spoilers for Book 5
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|52{{cite|5|6}}
+|
+|-
+|Leaderboard Rank
+|6 <br>(Bounty: 100,000 x3){{cite|5|8}}
+|(Bounty: 300,000){{cite|5|47}}
+|-
+|Race
+|Vampire{{cite|5|6}}
+|Vampire{{cite|5|47}}
+|-
+|Class
+|Shepherd{{cite|5|6}}
+|Shepherd{{cite|5|47}}
+|-
+|Titles
+|Princess of Hell{{cite|5|47}}
+|
+|-
+|Skills / Spells / Benefits
+|
+*[[Soothed]] Buff{{cite|5|6}}
+*Revive Spell{{cite|5|44}}
+|
+*Spellbook conversion, once per night{{cite|5|47}}
+*Ranged energy bolts{{cite|5|47}}
+|-
+|Equipped Gear
+|Shepherd Staff
+|Shepherd Staff <br>Boots of Kiznet's Final Flight{{cite|5|Epilogue}}
+|}
+
+==Trivia==
+{{Spoiler|book=3|spoiler=<ul><li>She calls [[Prepotente]] "Pony."{{cite|3|32}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>She played the piano and had a special song she sang for Prepotente.{{cite|5|48}} He was the only one of her goats she let into the house to hear her play.{{cite|5|Epilogue}} She had planned to play for him again at the [[Butcher's Masquerade Ball|Butcher's Masquerade]] talent competition.{{cite|5|Epilogue}}</li><li>Princess of Hell is not unique to her; any crawler who survives a floor collapse while carrying the vampirism infection receives the title, which makes the infection permanent.{{cite|5|47}}</li><li>Intelligence was her highest stat,{{cite|5|47}} so marking her raised [[Carl]]'s intelligence by three points, a bump the AI noted in the world quest announcing her death.{{cite|5|48}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>She and the herd stopped using [[Enhanced Pet Biscuit|pet biscuits]] after one of the goats killed several of the others.{{cite|8|16}}</li><li>Prepotente tells Donut that she had been teaching him how people are supposed to act.{{cite|8|16}}</li><li>A what-if apartment in the Ad Infinitum race on the [[Tenth Floor]] depicts the life she would have had if she had not returned home: a professional concert pianist living alone in New York City. Prepotente, who has to be talked away from it, says she had been lonely back home, too.{{cite|8|77}}</li></ul>}}
+
+==Portrayals==
+In the ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation by Soundbooth Theatre, Miriam Dom is voiced by Tiana Camacho.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+==Speculation==
+{{Spoiler|book=4|spoiler=<p>[[Mordecai]] suspects that her mass knockout ability is [[Cloud of Exhaust Spell|Cloud of Exhaust]], the same enhanced, legendary-tier spell held by [[Louis|Louis Santiago]].{{cite|4|5}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>[[Plenty|The Plenty]] sponsored only three crawlers: Carl, Miriam, and Prepotente.{{cite|5|43}} Both the Plenty and [[Apothecary|the Apothecary]], which also sponsored Miriam,{{cite|5|16}} sent Carl and Donut anti-vampirism gear shortly before she called for help,{{cite|5|43}} a coincidence Mordecai noted.{{cite|5|44}} Asked whether the Plenty had wanted her dead, Carl said he believed they did.{{cite|5|49}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Angelo may have been the goat who received the third biscuit. Mordecai said that biscuit "didn't go so well for her. Or several of her goats,"{{cite|2|14}} Miriam later kept her goats confined after "the unfortunate incident with Angelo,"{{cite|5|6}} and the herd stopped using biscuits after one goat killed several others.{{cite|8|16}} The text does not connect the three directly.</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]

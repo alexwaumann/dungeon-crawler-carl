@@ -1,0 +1,50 @@
+{{SpoilH | 5}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = Robot Donut
+| image1 = Robot Donut Art by @GeepStudios, Instagram.jpg
+|caption-image1=Art by @Critical-Wit, Instagram
+| aliases = 
+| origin = 
+| occupation = 
+| first_appearance = 
+| species = 
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 
+| highest_stat = 
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| party = 
+| guild = 
+| organizations = 
+| patrons = 
+| gods = 
+| allies = 
+| enemies = 
+| status = 
+| conditions = 
+}}{{Quote | quote =Have you ever felt true cold? It comes soon for us all. It's always waiting in the shadows }}
+
+'''Robot Donut''' is toy created by the [[Veriluxx RealPet Companions]]  company and owned by [[Donut]]
+
+As a part of their sponsorship deal of [[Donut]], [[Veriluxx RealPet Companions]] sends her a sponsored prize box. [[Loita]] instructs the [[Royal Court of Princess Donut]] to play with the toy and praise it. They are also informed they will be appearing on a special show where they will be asked their opinion on the toy.
+
+<!--== Description ==-->
+== Appearance ==
+
+==Story==
+===Book 4===
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 5]]
+[[Category:Characters]]

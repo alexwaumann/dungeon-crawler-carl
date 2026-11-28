@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.astro/
+.DS_Store
+*.log
+
+# Cloudflare tooling state
+.wrangler/
+
+# Full-size source art (about 180 MB); the web-sized copies in public/art are tracked
+pipeline/art/*.png

@@ -1,0 +1,36 @@
+{
+  "id": "maggie-my",
+  "name": "Maggie My",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 20 },
+  "tagline": "Frank Q's supposedly dead partner. Very alive, very armed, five skulls.",
+  "aliases": [{ "text": "Maggie" }, { "text": "Maggie Mai" }, { "text": "Maggie Mae" }, { "text": "Infiltrator", "since": { "book": 4, "chapter": 14 } }],
+  "images": [{ "src": "maggie-my-1.webp" }],
+  "art": "An athletic woman of about forty with close-cropped brown hair and a hard, watchful face. She stands slightly behind her partner, hand near a weapon, playing the part of a harmless mother.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "role", "value": "Player killer" },
+    { "kind": "level", "value": 9 },
+    { "kind": "danger", "value": 3 },
+    { "kind": "floor", "value": 1 },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 43 } }
+  ],
+  "facts": [
+    { "id": "stealth", "text": "Hides under a stealth field that also keeps her off the minimap." },
+    { "id": "ambush", "text": "Fires at Carl's back; the safe room freezes her before the shot." },
+    {
+      "id": "guide-advice",
+      "text": "Their game guide told them killing other crawlers was the only way to survive.",
+      "since": { "book": 1, "chapter": 43 }
+    },
+    {
+      "id": "trap-aftermath",
+      "text": "Strangles her own badly hurt daughter, Yvette, after Carl's trap goes off.",
+      "since": { "book": 1, "chapter": 43 }
+    },
+    { "id": "vow", "text": "Vows on the Maestro's show to watch Carl and Donut die.", "since": { "book": 1, "chapter": 43 } },
+    { "id": "potion", "text": "The Maestro hands her a Legendary potion for the Find Crawler skill.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [{ "to": "carl", "relation": "enemy" }, { "to": "maestro", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Maggie_My", "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"]
+}

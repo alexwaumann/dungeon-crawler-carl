@@ -1,0 +1,35 @@
+{{Group
+|title1={{PAGENAME}}
+|image1=
+|aliases= 
+|type=[[Party]]
+|base_location=
+|first=
+|status= Disbanded
+|head=[[Katia Grim|Katia]]
+|members=
+* [[Daniel Bautista|Bautista]]
+* [[Britney]]
+* [[Firas]]
+* [[Louis]]
+* [[Florin]]
+}}<!--{{Quote | quote = }}-->
+
+Team Katia is a group of crawlers centred around [[Katia Grim]].
+
+== Members ==
+* [[Katia Grim|Katia]]
+* [[Daniel Bautista|Bautista]]
+* [[Britney]]
+* [[Firas]]
+* [[Louis]]
+* [[Florin]]
+
+==Story==
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Parties]]
+[[Category:Dungeon Organizations]]

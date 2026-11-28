@@ -1,0 +1,21 @@
+{
+  "id": "xistera",
+  "name": "Carl's Xistera",
+  "type": "item",
+  "firstSeen": { "book": 2, "chapter": 17 },
+  "tagline": "Wicker jai-alai scoop that turns Carl into a bomb-throwing pitcher.",
+  "aliases": [{ "text": "Xistera" }, { "text": "Cesta" }, { "text": "cesta punta" }, { "text": "Shistera" }, { "text": "Zistera" }],
+  "images": [{ "src": "xistera-1.webp" }],
+  "art": "A two-foot curved wicker scoop strapped to a forearm, with a bomb sitting in its basket ready to be flung. It comes from the sport of jai alai.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "rarity", "value": "Unique" }],
+  "facts": [
+    { "id": "fan-box", "text": "Carl's first Fan Box prize, picked for him by his viewers." },
+    { "id": "cesta", "text": "His Cesta Punta hobby skill, from an Earth Hobby Potion, makes him a natural." },
+    { "id": "scoop", "text": "A two-foot curved basket strapped to his hand and forearm." },
+    { "id": "slingshot", "text": "A big upgrade on the slingshot he had been trying to throw bombs with." },
+    { "id": "summon", "text": "Items summoned from inventory drop straight into the basket.", "since": { "book": 2 } },
+    { "id": "folds", "text": "Folds flat onto his forearm when idle, leaving his hand free.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "fan-boxes", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Xistera"]
+}

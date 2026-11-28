@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { TYPE_META } from '../components/meta';
+import { CARD_TYPES } from '../lib/schema';
+import { typeHref } from '../lib/url';
+---
+<Base title="Browse" active="types">
+  <h1 class="page-h">Browse</h1>
+  <div class="type-grid big">
+    {CARD_TYPES.map((t) => {
+      const Icon = TYPE_META[t].icon;
+      return (
+        <a class="type-tile" href={typeHref(t)} style={`--c:${TYPE_META[t].color}`}>
+          <Icon size={30} strokeWidth={2.25} aria-hidden={true} />
+          <span class="type-tile-l">{TYPE_META[t].plural}</span>
+        </a>
+      );
+    })}
+  </div>
+</Base>

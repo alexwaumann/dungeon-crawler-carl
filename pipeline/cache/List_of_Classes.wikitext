@@ -1,0 +1,904 @@
+{{Quote|The AI might say it'll be best to turn into a rock monster paladin, and I'd be a badass, but it might also tank my views.|[[Carl]]{{cite|1|47}}}}
+
+A [[Crawler]] chooses a '''class''', along with a new race, upon descending to the [[Third Floor]] of the [[Dungeon]].{{cite|1|2}} Some classes can be specialized further on the [[Sixth Floor]].{{cite|1|47}} By the start of the Third Floor, the just under 700,000 crawlers who had made their choice had picked almost 40,000 different classes, a record.{{cite|2|7}}
+
+This list includes every class mentioned through Book 8, grouped by the book in which each is first mentioned and ordered by first appearance. Parenthetical notes identify NPCs and mobs, Hunters, mercenaries, and classes held during an earlier crawl. Tables for Book 3 and later are collapsed to hide spoilers. For class selection rules and other mechanics, see [[Class]].
+
+== Book 1 ==
+{| class="sortable fandom-table"
+|+ Book 1 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| Monk Class{{cite|1|6}}
+| Base
+|
+| Suggested by [[Mordecai]] for [[Carl]]{{cite|1|6}}; some monk classes are unavailable to [[Desperado Club]] members{{cite|2|2}}
+|-
+| Bard Class{{cite|1|7}}
+| Base
+|
+| Suggested by [[Mordecai]] for [[Donut]] because of her high [[Charisma]]
+|-
+| Barbarian Class{{cite|1|7}}
+| Base
+|
+|
+|-
+| Necromancer Class{{cite|1|7}}
+| Base
+|
+| A Necromancer specialty raises the cost of some existing spells, such as Magic Missile, by 10%{{cite|2|1}}
+|-
+| Fighter Class{{cite|1|47}}
+| Base
+|
+|
+|-
+| Mage Class{{cite|1|47}}
+| Base
+|
+|
+|-
+| Rogue Class{{cite|1|47}}
+| Base
+|
+|
+|-
+| Cleric Class{{cite|1|47}}
+| Base
+|
+| Unavailable to [[Desperado Club]] members{{cite|2|2}}
+|-
+| Paladin Class{{cite|1|47}}
+| Base
+|
+| Unavailable to [[Desperado Club]] members{{cite|2|2}}
+|-
+| Arcanist Class{{cite|1|47}}
+| Base
+| [[Mordecai]] (during crawl)
+| Allows a crawler to explore several schools of magic
+|-
+| Fire Mage Arcanist Class{{cite|1|47}}
+| Arcanist
+| [[Mordecai]] (during crawl)
+| Arcanist specialization chosen on the [[Sixth Floor]]; focuses on Fire Magic while still allowing other schools of magic without a large penalty
+|-
+| Storm Commander Class{{cite|1|47}}
+| [[Skyfowl]]
+| [[Mordecai]]'s brother (during crawl)
+|
+|}
+
+{{Spoiler|book=6|spoiler=<p>Mordecai's brother, the Storm Commander, is [[Uzzi]]. The class offers limited magic and a party protection spell.{{cite|6|Prologue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>[[Porthus]] was a Rogue during his crawl.{{cite|7|Porthus}}</p>}}
+
+== Book 2 ==
+{| class="sortable fandom-table"
+|+ Book 2 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| [[NecroBard Class]]{{cite|2|1}}
+| Bard, Necromancer
+|
+| One of the AI's three class recommendations for [[Donut]]
+|-
+| Magic User Class{{cite|2|1}}
+| Base
+|
+|
+|-
+| Wind Mage Class{{cite|2|1}}
+| Mage, Magic User
+| Carmine (NPC){{cite|2|20}}
+|
+|-
+| Warlock Class{{cite|2|1}}
+| Mage
+|
+| Offers good skills but costs one point of [[Constitution]]
+|-
+| Feral Cat Berserker Class{{cite|2|1}}
+| Earth
+|
+| A barbarian-type class
+|-
+| Animal Test Subject Class{{cite|2|1}}
+| Earth
+|
+| Mage specializing in poison; causes the crawler to glow green
+|-
+| Roller Derby Jammer Class{{cite|2|1}}
+| Earth
+|
+|
+|-
+| [[Artist Alley Mogul Class]]{{cite|2|1}}
+| Earth
+| [[Donut]] (Character Actor specialty, [[Third Floor]])
+| Charisma- and Intelligence-based merchant class
+|-
+| [[Former Child Actor Class]]{{cite|2|1}}
+| Bard, Rogue, Earth
+| [[Donut]]
+| Rare subclass of the Character Actor class
+|-
+| Character Actor Class{{cite|2|1}}
+|
+|
+| Parent class of the [[Former Child Actor Class]]
+|-
+| Jack-of-All-Trades Class{{cite|2|1}}
+| Bard, Rogue
+|
+| The [[Former Child Actor Class]] is based on this subclass
+|-
+| [[Bomb Squad Tech Class]]{{cite|2|2}}
+| Earth
+|
+| Requires the Boom! Achievement
+|-
+| [[Prizefighter Class]]{{cite|2|2}}
+| Monk, Earth
+|
+| Requires level 5 in the [[Pugilism Skill]]
+|-
+| [[Compensated Anarchist Class]]{{cite|2|2}}
+| Monk, Rogue, Earth
+| [[Carl]]
+| Requires level 5 in the [[Explosives Handling Skill]] and 500 billion views
+|-
+| Riot Forces Support Class{{cite|2|2}}
+| Earth
+|
+| Similar to the [[Bomb Squad Tech Class]]
+|-
+| Trebuchet Commander Class{{cite|2|2}}
+| Earth
+|
+| Similar to the [[Bomb Squad Tech Class]]
+|-
+| Rogue Trapmaster Class{{cite|2|2}}
+| Rogue
+|
+|
+|-
+| Trickster Class{{cite|2|2}}
+|
+|
+| Includes a [[Pathfinder Skill]]
+|-
+| [[Shieldmaiden Class]]{{cite|2|7}}
+| Earth
+| [[Hekla]]
+|
+|-
+| Kabaddi Raider Class{{cite|2|7}}
+| Earth
+| Unnamed crawler
+|
+|-
+| [[Black Inquisitor General Class]]{{cite|2|7}}
+| Cleric, Magic User, Warrior
+| [[Lucia Mar]]
+| A triple class
+|-
+| Root Druid Class{{cite|2|20}}
+| Druid
+| Salvatore (NPC)
+|
+|-
+| Dark Cleric Class{{cite|2|20}}
+| Cleric
+| [[Magistrate Featherfall|Featherfall]] (NPC)
+| Commands the undead; along with Necromancers, can create Soul Leeches{{cite|2|24}}
+|-
+| [[Monster Truck Driver Class]]{{cite|2|21}}
+| Juggernaut, Earth
+| [[Katia Grim]]
+| Earth version of the Staunch Barrier and Jouster classes
+|-
+| Staunch Barrier Class{{cite|2|21}}
+|
+|
+| Its Earth version is the [[Monster Truck Driver Class]]
+|-
+| Jouster Class{{cite|2|21}}
+|
+|
+| Its Earth version is the [[Monster Truck Driver Class]]
+|-
+| Juggernaut Class{{cite|2|21}}
+| Mixed
+|
+| Relatively common combined class; see the [[Monster Truck Driver Class]]
+|-
+| [[Swashbuckler Class]]{{cite|2|23}}
+|
+| [[Bautista|Daniel Bautista]]
+|
+|-
+| Ranger Class{{cite|2|25}}
+|
+| [[Conrad E]]
+|
+|-
+| Imperial Security Trooper Class{{cite|2|Epilogue}}
+|
+| [[Quan Ch]]
+|
+|-
+| [[Forsaken Aerialist Class]]{{cite|2|Epilogue}}
+|
+| [[Prepotente]]
+|
+|-
+| Shotgun Messenger Class{{cite|2|Epilogue}}
+| Earth, Fighter
+| [[Florin]]
+|
+|-
+| Shepherd Class{{cite|2|Epilogue}}
+| Healer, Earth
+| [[Miriam Dom]]
+|
+|-
+| Physicker Class{{cite|2|Epilogue}}
+| Healer
+| [[Ifechi]]
+|
+|-
+| Street Monk Class{{cite|2|Epilogue}}
+| Monk
+| [[Li Jun]]
+|
+|-
+| Blizzardmancer Class{{cite|2|Epilogue}}
+|
+| [[Elle McGibbons]]
+| Ice-based class
+|}
+
+{{Spoiler|book=4|spoiler=<p>[[Tran]] is also a Swashbuckler, with a metal-detecting ability.{{cite|4|20}}</p>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>[[Bautista]] and Tran receive a bonus when they train together as Swashbucklers.{{cite|5|36}}</li><li>[[Osvaldo]] is a Ranger.{{cite|5|77}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<p>[[Burcu]] is also a Swashbuckler.{{cite|6|8}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Radoslav, a bugbear racer from Team Free Love, is a Jack-of-All-Trades.{{cite|8|4}}</p>}}
+
+== Book 3 ==
+{| class="sortable fandom-table mw-collapsible mw-collapsed"
+|+ Book 3 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| Alley Cat Brawler Class{{cite|3|1}}
+| Melee
+|
+| Offered to [[Donut]] on the [[Fourth Floor]]
+|-
+| Nec-Cat-Mancer Class{{cite|3|1}}
+|
+|
+| Offered to [[Donut]] on the [[Fourth Floor]]
+|-
+| [[Football Hooligan Class]]{{cite|3|1}}
+|
+| [[Donut]] (Character Actor specialty, [[Fourth Floor]])
+| Comes with a momentum bonus, several team buffs, and the Mascot skill
+|-
+| Firecracker Class{{cite|3|1}}
+|
+|
+| Offered to [[Donut]] on the [[Fourth Floor]]
+|-
+| [[Song Bard Class]]{{cite|3|7}}
+| Bard
+| [[Chaco]] (NPC)
+| Held by the host of The Prize Carousel, a former Crawler champion
+|-
+| [[Fire Spiritualist Class]]{{cite|3|8}}
+| Support
+| [[Imani]]
+| A support class; [[Imani]] mostly keeps the party's health topped off
+|-
+| Knife Sharpener Class{{cite|3|9}}
+|
+| [[Ji-Hoon]]
+|
+|-
+| [[War Mage|War Mage Class]]{{cite|3|12}}
+| Mage
+| Dismember and other enemies on the train (NPC)
+| The class is the same regardless of race, but each War Mage attacks differently{{cite|3|13}}
+|-
+| Sapper Class{{cite|3|13}}
+|
+| [[Forkith]] (during crawl)
+| Trap-making class
+|-
+| Blood Assassin Class{{cite|3|19}}
+|
+| [[Frank Q]]
+|
+|-
+| Nimblefoot Enforcer Class{{cite|3|21}}
+|
+| [[Eva]]
+|
+|-
+| Holistic Healer Class{{cite|3|22}}
+| Healer
+| [[Silfa]]
+|
+|-
+| [[Illusionist Class]]{{cite|3|25}}
+|
+| [[Dmitri Popov]]
+|
+|-
+| Bogatyr Class{{cite|3|25}}
+| Melee
+| [[Maxim Popov]]
+|
+|-
+| [[Earth Mover Class]]{{cite|3|31}}
+|
+| [[Zhang]]
+| A mage-tank combo
+|-
+| Crisper Class{{cite|3|31}}
+|
+| [[Tserendolgor]]
+| Fire-based class
+|-
+| Slave Driver Class{{cite|3|32}}
+|
+| [[Li Na]]
+| Fights with multiple chains: one catches fire, another throws wind blades, and another immobilizes mobs
+|}
+
+{{Spoiler|book=7|spoiler=<p>Kristen Cronin is also a Crisper.{{cite|7|21}}</p>}}
+
+== Book 4 ==
+{| class="sortable fandom-table mw-collapsible mw-collapsed"
+|+ Book 4 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| Nine Tails Class{{cite|4|1}}
+|
+|
+| Offered to [[Donut]] on the [[Fifth Floor]]
+|-
+| Demigod Attendant Class{{cite|4|1}}
+|
+|
+| Offered to [[Donut]] on the [[Fifth Floor]]
+|-
+| Vape Shop Counter Jockey Class{{cite|4|1}}
+|
+|
+| Offered to [[Donut]] on the [[Fifth Floor]]
+|-
+| [[Glass Cannon Class]]{{cite|4|1}}
+|
+| [[Donut]] (Character Actor specialty, [[Fifth Floor]])
+| Grants +15 base [[Constitution]] but forbids adding Constitution on level-up; greatly increases spell training speed and lowers the cost of all spells
+|-
+| Boring Ol' Fighter Class{{cite|4|2}}
+| Fighter
+| [[Gwendolyn Duet]]
+| Grants fighting skills but no magic spells{{cite|4|20}}
+|-
+| Hammersmith Class{{cite|4|3}}
+| Melee
+| [[Firas]]
+| Hammer-based skills
+|-
+| Pest Exterminator Class{{cite|4|3}}
+|
+| [[Louis]]
+| Cloud-based spells have faster cooldowns and are more effective{{cite|4|5}}
+|-
+| Archer Class{{cite|4|3}}
+|
+| [[Langley]] and the rest of his party
+|
+|-
+| Legatus Class{{cite|4|4}}
+| Earth
+| [[Bogdon Ro]]
+|
+|-
+| Flesh Mechanic Class{{cite|4|6}}
+| Healer
+| [[Wynne]] (NPC)
+| A healer able to bring the long dead back to life, if only temporarily
+|-
+| D-Bag Geek Class{{cite|4|6}}
+|
+| [[Low Thi]]
+|
+|-
+| Weather Engineer Class{{cite|4|6}}
+|
+| [[Tyler Storm]]
+|
+|-
+| Banana Farmer Class{{cite|4|6}}
+| Druid
+| [[Mike Barnes]]
+| Shoots banana tree seeds from the hands and causes them to sprout quickly{{cite|4|7}}
+|-
+| Freelance Psychiatrist Class{{cite|4|7}}
+| Psionic
+| [[Morris|Morris Sp]]
+|
+|-
+| Spy Class{{cite|4|7}}
+| Rogue
+| [[Bobby|Bobby D.J.]]
+| Trap-finding class{{cite|4|20}}
+|-
+| Scholar Class{{cite|4|13}}
+|
+|
+| Scholar classes may focus on scroll production
+|-
+| Zulu Warrior Class{{cite|4|14}}
+| Warrior, Earth
+| [[Chris Andrews]]
+|
+|-
+| Sacred Paladin Class{{cite|4|17}}
+| Cleric
+| [[Chirag Ali]]
+|
+|-
+| Glass Mage Class{{cite|4|21}}
+| Mage
+| [[Ghazi]] (NPC)
+| Specializes in transmutation and the teleportation of energized particles
+|-
+| [[Trobairitz Class]]{{cite|4|21}}
+| Bard, Cleric
+| Lika (fictional character)
+| A bard cleric who has taken a vow of celibacy
+|-
+| Pit Fighter Class{{cite|4|25}}
+| Fighter
+| [[Britney]]
+|
+|-
+| Gut Rearranger Class{{cite|4|25}}
+| Healer, Rogue, Earth
+| [[Vadim]]
+|
+|}
+
+{{Spoiler|book=5|spoiler=<ul><li>[[Firas]] was unable to specialize the Hammersmith class on the [[Sixth Floor]].{{cite|5|8}}</li><li>[[Future Huntress]] is also a Boring Ol' Fighter.{{cite|5|25}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<p>Tuba is also a Boring Ol' Fighter.{{cite|7|68}}</p>}}
+
+== Book 5 ==
+{| class="sortable fandom-table mw-collapsible mw-collapsed"
+|+ Book 5 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| [[Legendary Diva Class]]{{cite|5|1}}
+| Bard
+| [[Donut]] (Character Actor specialty, [[Sixth Floor]])
+| Comes with enchantment spells and a Constitution buff{{cite|5|1}}; spells are cast by singing in key and use no mana{{cite|5|4}}
+|-
+| Prodromoi Class{{cite|5|1}}
+| Earth
+| [[Ajib]]
+| [[Carl]] assumes it is a dexterity-based fighter class
+|-
+| [[Revolutionary Class]]{{cite|5|1}}
+| Compensated Anarchist specialty
+|
+| Offered to [[Carl]] on the [[Sixth Floor]]
+|-
+| [[Guerilla Class]]{{cite|5|1}}
+| Compensated Anarchist specialty
+|
+| Offered to [[Carl]] on the [[Sixth Floor]]
+|-
+| [[Agent Provocateur Class]]{{cite|5|1}}
+| Compensated Anarchist specialty
+| [[Carl]] (Sixth Floor)
+|
+|-
+| Striver Class{{cite|5|5}}
+|
+| [[Chin'Dua]] (Hunter)
+|
+|-
+| [[Profane Vitiate Class]]{{cite|5|6}}
+|
+| [[Prepotente]] (Sixth Floor)
+| Upgrade from the [[Forsaken Aerialist Class]]
+|-
+| Pit Champion Class{{cite|5|8}}
+| Fighter
+| [[Britney]] (Sixth Floor)
+| Upgrade from the Pit Fighter Class
+|-
+| Extermination Professional Class{{cite|5|8}}
+|
+| [[Louis]] (Sixth Floor)
+| Upgrade from the Pest Exterminator Class; grants a 0.5% insta-kill bonus on mobs at or below the crawler's level{{cite|5|8}}; includes the [[Tent the House Skill]], which delivers a potion over a wide area{{cite|5|50}}
+|-
+| Visionary Class{{cite|5|8}}
+| Mage{{cite|5|40}}
+| [[Dmitri Popov]] (Sixth Floor)
+| Upgrade from the [[Illusionist Class]]
+|-
+| Tundra Princess Class{{cite|5|8}}
+| Earth
+| [[Elle McGibbons]] (Sixth Floor)
+| Upgrade from the Blizzardmancer Class; combines an Earth class with ice and allows another class pick on the [[Ninth Floor]]; part of a [[Four Seasons]] build
+|-
+| Sergeant-at-Arms Class{{cite|5|8}}
+|
+| [[Quan Ch]] (Sixth Floor)
+| Upgrade from the Imperial Security Trooper Class
+|-
+| Light Cleric Class{{cite|5|11}}
+| Cleric
+| Tam (NPC)
+|
+|-
+| Beastmaster Class{{cite|5|69}}
+|
+| [[Zabit]] (Hunter)
+| Hunts with pets, such as the night weasel scout Tootsie{{cite|5|2}}
+|-
+| [[Viper Queen Class]]{{cite|5|Epilogue}}
+|
+| [[Donut]] (Character Actor specialty, [[Seventh Floor]])
+| Lets the crawler shoot poison blobs, but lowers health; see [[Spit Poison Skill]]
+|}
+
+== Book 6 ==
+{| class="sortable fandom-table mw-collapsible mw-collapsed"
+|+ Book 6 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| Agony Urchin Class{{cite|6|1}}
+|
+|
+| Offered to [[Donut]] on the [[Eighth Floor]]; changes the crawler's appearance but helps keep them safe
+|-
+| [[Master Telephone Psychic Class]]{{cite|6|1}}
+|
+| [[Donut]] (Character Actor specialty, [[Eighth Floor]])
+| Psionic attacks, improved mapping, and offensive charm spells
+|-
+| Santero Class{{cite|6|5}}
+| Cleric, Necromancer
+| [[Paz Lo]]
+| A necromancer cleric with healing and protection spells{{cite|6|6}}; aggravates some types of undead{{cite|6|10}}
+|-
+| Fugitive Class{{cite|6|5}}
+| Rogue
+| [[Anton Lopez]]
+| Good at finding traps and escaping tough situations{{cite|6|6}}
+|-
+| Poet Laureate Class{{cite|6|5}}
+| Bard, Healer
+| [[Sister Ines]]
+| A bard healer who recites poems and prayers; requires a patron{{cite|6|6}}
+|-
+| Boring Ol' Mage Class{{cite|6|32}}
+| Mage
+| [[Zeynep]]
+|
+|-
+| Ghazi Class{{cite|6|32}}
+|
+| [[Emir Akbas]]
+|
+|}
+
+{{Spoiler|book=8|spoiler=<p>Mees Koning 2 is also a Boring Ol' Mage.{{cite|8|62}}</p>}}
+
+== Book 7 ==
+{| class="sortable fandom-table mw-collapsible mw-collapsed"
+|+ Book 7 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| Consecrated Enchantress Class{{cite|7|1}}
+|
+|
+| Offered to [[Donut]] on the [[Ninth Floor]]; a deity-themed class that comes with a sash
+|-
+| Halloween Aficionado Class{{cite|7|1}}
+|
+|
+| Offered to [[Donut]] on the [[Ninth Floor]]; comes with black lipstick and a boxcutter
+|-
+| [[Deathbed Hellcat Class]]{{cite|7|1}}
+|
+| [[Donut]] (Character Actor specialty, [[Ninth Floor]])
+| Long-range sniper and assassin class; quadruples the range of existing spells, raises dexterity and instakill odds, and allows invisibility at will
+|-
+| Hailstorm Queen Class{{cite|7|1}}
+|
+| [[Elle McGibbons]] (Ninth Floor)
+| Upgrade from the Tundra Princess Class; adds wind magic
+|-
+| Thief Class{{cite|7|Dante}}
+| Rogue
+| [[Dante]] (during crawl)
+|
+|-
+| Harii Class{{cite|7|8}}
+| Barbarian, Earth
+| [[Jurgen]]
+|
+|-
+| Poisoner Class{{cite|7|Tipid}}
+|
+| [[Tipid]] (during crawl)
+|
+|-
+| Liquid Dervish Class{{cite|7|11}}
+|
+| [[Tipid]] (mercenary)
+| Comes with the Murder Tornado spell
+|-
+| Hired Mercenary Class{{cite|7|11}}
+|
+| Mercenaries and private guards added to the other eight [[Faction Wars (game)|Faction Wars]] teams
+| Cannot change race; keeps existing weapons and gear and receives a few rudimentary spells
+|-
+| Fortification Engineer Class{{cite|7|12}}
+|
+| [[Penn]], several [[Princess Posse]] soldiers
+|
+|-
+| Big Game Spear Hunter Class{{cite|7|15}}
+|
+| [[Bodi]]
+|
+|-
+| Eviscerator Class{{cite|7|15}}
+|
+| Griffin
+|
+|-
+| Plumbing Specialist Class{{cite|7|15}}
+| Healer
+| Morales
+|
+|-
+| Battle Wizard Class{{cite|7|15}}
+|
+| Fancy Boy (NPC, Skank Skunk)
+|
+|-
+| Explosives Engineer Class{{cite|7|Everly}}
+|
+| [[Everly]] (during crawl)
+|
+|-
+| Phase Sorcerer Class{{cite|7|17}}
+|
+| Commander Stockade (NPC, warlord of the Democratic Sortion)
+|
+|-
+| Origamist Class{{cite|7|20}}
+|
+| [[Justice Light]] (mercenary)
+|
+|-
+| Legate Class{{cite|7|22}}
+|
+| [[Boomer]]
+| Allows the crawler to buff a large number of soldiers at once
+|-
+| Bombardier Class{{cite|7|22}}
+|
+| Members of the [[Dream]]
+|
+|-
+| Cartographer Class{{cite|7|Milk}}
+|
+| [[Milk]] (during crawl)
+|
+|-
+| Armored Mage Class{{cite|7|29}}
+| Mage
+| Charles Andrew
+|
+|-
+| Tank Buttress Class{{cite|7|Volteeg}}
+|
+| [[Volteeg]] (during crawl)
+|
+|-
+| Trap Master Class{{cite|7|Justice Light}}
+|
+| [[Justice Light]] (during crawl)
+|
+|-
+| Valide Class{{cite|7|68}}
+| Healer
+| Selvi
+|
+|-
+| Gazetteer Class{{cite|7|Rosetta}}
+|
+| [[Rosetta Thagra]] (during crawl)
+|
+|-
+| [[Oak Fell Class]]{{cite|7|77}}
+|
+| [[Donut]] (additional class)
+| Awarded, in addition to the crawler's original class, for casting three atrocities; comes with druid-like spells with huge areas of effect{{cite|7|79}}; tied to the court of [[Nekhebit]]{{cite|7|77}}
+|-
+| Advocate Class{{cite|7|Epilogue}}
+|
+| [[York]] (during crawl)
+|
+|}
+
+{{Spoiler
+| book = 8
+| spoiler = <p>[[Nester]], a Zebani mercenary, is also a Cartographer, with gravity spells and a radar skill.{{cite|8|73}}</p>
+}}
+
+== Book 8 ==
+{| class="sortable fandom-table mw-collapsible mw-collapsed"
+|+ Book 8 Classes
+! Class
+! Type
+! Crawlers
+! Description
+|-
+| Las Vegas Showgirl Class{{cite|8|1}}
+|
+|
+| Offered to [[Donut]] on the [[Tenth Floor]]; comes with a feathered hat for a pet
+|-
+| Zoo Warden Class{{cite|8|1}}
+|
+|
+| Offered to [[Donut]] on the [[Tenth Floor]]
+|-
+| Problematic Influencer Class{{cite|8|1}}
+|
+|
+| Offered to [[Donut]] on the [[Tenth Floor]]; comes with an upgrade to the crawler's social media board
+|-
+| [[Assassin of Sekhmet Class]]{{cite|8|1}}
+|
+| [[Donut]] (Character Actor specialty, [[Tenth Floor]])
+| From a tab of classes tied to the crawler's deity titles; comes with a healing aura and accessories for every pet in the party{{cite|8|1}}, plus the Smoke Form spell{{cite|8|7}}
+|-
+| Fink Class{{cite|8|5}}
+|
+| Lucienne (NPC racer, Team Sparkles)
+|
+|-
+| Enchanter Class{{cite|8|5}}
+|
+| Dwight (NPC racer, Team Sparkles)
+|
+|-
+| Mistress of Nunchaku Class{{cite|8|12}}
+|
+| Chiyome (NPC racer, The Wild Hunt)
+|
+|-
+| Dominator Class{{cite|8|13}}
+|
+| Genesis and Rapture (NPC racers, Lady Dominators)
+| Listed as "Lady Mantaur Dominator"; lady mantaurs use domination and submission magic{{cite|8|58}}
+|-
+| Seductress Class{{cite|8|15}}
+|
+| Dekoki (NPC racer, Team Yokai)
+|
+|-
+| Papist Class{{cite|8|15}}
+|
+| Minister of Blood-Letting (NPC racer, Bleak Congregation)
+| Listed as "Dark Ghoul Papist"
+|-
+| Moodright Class{{cite|8|15}}
+| Mage
+| Erin Stratos
+|
+|-
+| Swiftie Class{{cite|8|15}}
+|
+| Erin Gregory
+| A dexterity-based knife wielder
+|-
+| Rhythm Rider Class{{cite|8|19}}
+| Mage
+| Pontiff (hired mercenary, Team One Fine Pig)
+| Uses sound waves
+|-
+| Greaser Class{{cite|8|19}}
+|
+| Nico (NPC racer, Team One Fine Pig)
+|
+|-
+| Fursuiter Class{{cite|8|25}}
+| Temporary
+| [[Carl]] (while wearing a corpse suit)
+| Granted while wearing a corpse suit; its benefits and buffs disappear when the suit is removed
+|-
+| Pastamancer Class{{cite|8|31}}
+|
+| [[Luca Di]]
+|
+|-
+| Sipahi Class{{cite|8|49}}
+|
+| [[Mehmet Or]]
+|
+|-
+| Fleshmancer Class{{cite|8|54}}
+|
+| Grigori the Placid (hired mercenary, Team Meadow Lark)
+|
+|-
+| Armchair Pacifist Class{{cite|8|71}}
+|
+| Karac
+|
+|-
+| Soul-Struck Flesh Ripper Class{{cite|8|88}}
+|
+|
+| Offered to [[Donut]] on the [[Eleventh Floor]]
+|-
+| Comeback Kid Class{{cite|8|88}}
+| Bard, Mage
+|
+| Offered to [[Donut]] on the [[Eleventh Floor]]; grants all skills of the crawler's previous classes, leveled up significantly, along with their negative effects
+|-
+| Elite Gurkha Warrior Class{{cite|8|88}}
+| Warrior
+| [[Donut]] (Character Actor specialty, [[Eleventh Floor]])
+| Melee class with a Perpetual Tank subclass; grants extra skills to all pets and hired mercenaries, boosts melee skills, and raises the [[Cockroach Skill]] to level 15
+|-
+| Perpetual Tank Class{{cite|8|88}}
+|
+|
+| Subclass of the Elite Gurkha Warrior Class
+|}
+
+== References ==
+<references />
+
+[[Category:Classes]]
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Mechanics]]

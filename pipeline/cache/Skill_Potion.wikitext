@@ -1,0 +1,26 @@
+{{Item
+|type=[[Potion]]
+|keywords=Consumable
+|effects=+1 Level (Specific Skill)
+|source=[[Loot Boxes]]}}
+
+A '''Skill Potion''' is a special [[potion]] that, when consumed, adds a single level to a [[skills|skill]] specified in the item's description.  Typically received in [[Loot Boxes]], Skill Potions may be the only way to unlock certain [[Heads-Up Display (HUD)|Crawler Menu]] options such as sorting [[inventory]] by value.{{cite|1|19}}
+
+== AI Description ==
+<blockquote><p>
+'''Skill Potion.'''<br>
+Drinking this adds a single level to the Determine Value skill. Hopefully now you’ll realize all those Magic: The Gathering cards are nothing more than just meaningless pieces of paper, and you should have spent your money on something with actual value, like a treadmill. Or shampoo. {{cite|1|19}}
+</p></blockquote>
+
+==Story==
+[[Carl]] receives two Skill Potions of [[Determine Value Skill]] in [[Looter Box|Looter Boxes]] on the [[First Floor]], and a third in a [[Boss Box]] at the end of the [[Second Floor]].{{cite|1|19}}{{cite|1|25}}{{cite|1|47}}
+
+==References==
+<references />
+
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Potions]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+{{Navbox Items}}

@@ -1,0 +1,23 @@
+{
+  "id": "doomsday-scenario",
+  "name": "Carl's Doomsday Scenario",
+  "type": "item",
+  "firstSeen": { "book": 2, "chapter": 25 },
+  "tagline": "Carl's pocket apocalypse: an overloaded soul crystal he can never take out.",
+  "aliases": [{ "text": "Carl's Doomsday Scenario" }, { "text": "Doomsday Scenario" }],
+  "images": [{ "src": "doomsday-scenario-1.webp" }],
+  "art": "A hastily-built, unstable custom bomb humming with soul-crystal energy, its status counter ticking toward 'explosion imminent'. The man holding it looks very calm for someone who might vaporize a city.",
+  "chips": [
+    { "kind": "owner", "value": "Carl" },
+    { "kind": "danger", "value": 5 },
+    { "kind": "rarity", "value": "Pretty Damn Rare", "since": { "book": 3, "chapter": 7 } }
+  ],
+  "facts": [
+    { "id": "recipe", "text": "An about-to-blow soul crystal sealed inside a Sheol Glass Reaper Case." },
+    { "id": "trigger", "text": "Goes off the instant it leaves his inventory, leveling a city and its suburbs." },
+    { "id": "status", "text": "Status: Explosion Imminent. It can no longer be stabilized." },
+    { "id": "insult", "text": "Its description calls Carl a baby-murderer who steals collectibles from his elders." }
+  ],
+  "links": [{ "to": "third-floor", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Doomsday_Scenario_%28Item%29"]
+}

@@ -1,0 +1,41 @@
+{{SpoilH | 6}}
+{{Spells
+| image1= 
+|cost=50 mp
+|target=30m + diameter centered around caster
+|effect=2%+ chance to turn hostile intelligent [[mobs]] into allies
+|duration=
+|cooldown= 5 Hours
+|casting= approx. 5 minutes to cast
+|associated equipment= [[Beguiler Box]]
+|users= [[Donut]]
+}}{{Quote | quote = “Goddamnit, Donut,” I said. “Don’t cast it unless I tell you to. You’ll get frozen in place for five minutes. If we’re in a situation where a two percent chance to turn someone on our side is our only hope, we’ll be running, not waiting five minutes.”<ref>{{ref|3|16}} (p. 240). Dandy House. Kindle Edition.</ref>}}
+
+'''''Minion Army''''' is an expensive war [[spell]] that causes hostile enemies to fight for you rather than against you.{{cite|1|19}}{{cite|6|52}} Although it is a powerful mass-charm spell suited for battlefield sabotage, it is almost impossible to train beyond level one due to its casting time and the high risk of failure.{{cite|3|16}}{{cite|6|52}}
+
+==Description==
+The caster must have line of sight on their targets before they can begin casting.{{cite|6|65}} After spending (50) [[Magic & Spells#Mana Points (MP)|mana points]], the caster is Rooted in Place for the full casting period (5 minutes at level one, 4 minutes at higher levels) ''and'' is surrounded by a shimmering golden glow that intensifies as the timer counts down.{{cite|3|16}}{{cite|6|65}} The glow is visible even if the caster is invisible.{{cite|6|65}}
+
+The spell effects a 30 meter diameter circle centered around the caster, but the range scales up with the caster's [[Player Stats#Charisma (CHA)|Charisma]].  Once cast, all intelligent [[mobs]] in range have a 2% chance to turn on their allies and temporarily fight on the caster's side.{{cite|3|16}}{{cite|6|52}} The percentage increases with spell level.{{cite|6|65}}
+
+At level one, the spell has a 5 hour cooldown.{{cite|3|16}} 
+
+==Story==
+===Book 1===
+[[Donut]] received a [[tomes|tome]] of ''Minion Army'' in a [[Beguiler Box]] on the [[First Floor]] after charming the [[Goblins]] [[Rory]] and [[Lorelai]], but was unable to learn the spell due to its high cost.{{cite|1|19}} 
+
+===Book 3===
+On the [[Fourth Floor]], [[Donut]] takes advantage of the [[Player Stats#Stat Buffs|daily buff glitch]] to read the tome and learn the spell.{{cite|3|16}}
+
+===Book 6===
+{{Spoiler | book = 6 | spoiler = Donut casts the spell for the first time during the third phase of the [[Eighth Floor]], with boosts from both [[Imani]] and [[Samantha]] raising the percentage to 5%.  Although [[Elle McGibbons]] wipes out most of the opposing forces with ''[[Graupel]]'' while Donut is casting, Donut manages to convert a bunch of [[demons|demon birds]].{{cite|6|65}}}}
+
+==Trivia==
+*The first time the spell is cast on page, the mechanics are either ret-conned or [[Carl]] showcases his old "I don't do math" mindset.  While previous books establish that each mob has a % chance to turn on its allies, Carl states that this % of mobs will be affected by the spell.{{cite|3|16}}{{cite|6|65}}
+
+==References==
+<references />
+
+[[Category:Spells]]
+[[Category:Donut]]
+[[Category:Floor 1]]

@@ -1,0 +1,112 @@
+{{Group
+|name=
+|image1=bronze_interlocking_knot.webp
+|caption-image1=
+|aliases=
+|part_of=
+|type=Government
+|industry=
+|base_location=
+|first=Book 1, Chapter 1
+|status=Active
+|head=Prime Minister [[Glory]]<br>Prime Minister [[Victory]] (Acting)
+|members=[[Borant Corporation]]<br>[[Valtay]]<br>[[Skull Empire]]<br>[[Orcish Supremacy]]<br>[[Dream|The Dream]]<br>[[Plenty|The Plenty]]<br>[[Mantis|Mantids]]<br>[[Blood Sultanate]]<br>[[Reavers]]
+|former_members=
+|sponsored_crawlers=
+}}
+{{Quote|Thank you for being a part of the Syndicate. Have a great day.|System Announcement{{cite|1|1}}}}
+'''The Syndicate''' is an intergalactic government made up of over three billion independent star systems and quintillions of citizens.{{cite|1|4}} It seizes and mines seeded planets such as Earth,{{cite|1|1}} and it owns the main broadcast of the [[Dungeon|World Dungeon]], known as the Crawl.{{cite|1|28}}
+
+== Description ==
+The Syndicate seeds compatible worlds with one of six "starter species," including [[Human]]s, then waits for a working government to form. Revealing itself to the largest settlement legally counts as "First Contact," which entitles the Syndicate to return thousands of years later and seize the planet.{{cite|1|4}} A planet that fails to appeal for its mineral and elemental rights within 50 [[solars]] of First Contact is seized under the [[Precious Elemental Reserves Code]], and its surviving natives are offered a chance to "reclaim their lost matter" under the [[Indigenous Planetary Species Protection Act]].{{cite|1|1}}
+
+Most of the profit comes from the Crawl rather than the mined material. A new season of ''[[Dungeon Crawler World]]'' debuts roughly every two and a quarter years, run by a different corporation each time.{{cite|1|4}} The Syndicate government owns the main program, while the assigned corporation (the [[Borant Corporation]] for Earth's season) produces it.{{cite|1|28}} The producing corporation earns mining income, advertising money, a government stipend, and a commission on every [[Credits|credit]] patrons spend on crawlers.{{cite|1|4}} Private production companies may air their own programs alongside the main show if they pay for their own production and an advertising stipend.{{cite|1|28}}
+
+=== Oversight and Law ===
+A neutral Syndicate observer AI is created for each seized planet to supervise the construction of the [[Dungeon]] and enforce the rules,{{cite|1|1}} and unusual requests from showrunners must be approved by this AI referee.{{cite|2|9}} An oversight committee can formally warn a showrunning corporation over violations, as it warned Borant over the "bugs" in Earth's dungeon.{{cite|1|37}} Syndicate courts can overrule both the system AI and a showrunner's appeals, and each showrunner is granted a single veto per season.{{cite|2|Epilogue}}
+
+[[Crawler]]s may not disparage the Syndicate or the corporation running the crawl; the system AI records every mention of either, and offenders may have their experience "accelerated."{{cite|1|4}} Engineered [[NPCs]] and mobs belong to the company that creates them, but they may not exist outside a Syndicate-monitored production, and using them for anything other than sanctioned entertainment is a war crime.{{cite|2|3}}
+
+{{Spoiler|book=4|spoiler=<p>The Syndicate also retains independent, non-AI liaisons, such as [[Orren]], as neutral observers. When reports about an incident conflict, a liaison investigates and recommends a course of action, though the final decision is made in council.{{cite|4|19}} Crawlers can be named in Syndicate lawsuits; when seven factions sued [[Carl]] and the system AI as co-defendants, the defendants won.{{cite|4|28}}</p>
+<p>The [[Macro AI]]s that run each crawl are tightly regulated because all large-scale AIs eventually go insane, a process called "Primal Degeneration" or "going [[Primal]]." A Macro AI is nonetheless a lifeform protected by Syndicate law, and when a crawl ends it is given its own sealed system to inhabit.{{cite|4|28}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Members of the [[Crawl Council|Syndicate Crawl subcommittee]] sit in on liaison hearings,{{cite|5|1}} and the subcommittee oversees the crawl itself, while the [[Syndicate Council]] holds broader authority. During Earth's [[Sixth Floor|sixth floor]], the Council ruled that no further lawsuits could name the system AI as a defendant.{{cite|5|60}}</p>
+<p>The Syndicate keeps no long-term prisons. Convicts instead receive a fixed sentence plus a credit warrant, and a licensed system government or megacorporation that buys out the warrant may use the prisoner as labor, usually on frontier planets.{{cite|5|42}}</p>
+<p>When a system AI goes primal, usually after the [[Tenth Floor|tenth floor]], Syndicate procedure is for the showrunners to step back while the AI keeps running the crawl.{{cite|5|53}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The Syndicate is led by a Prime Minister, a post held by the [[gleener]] [[Glory]].{{cite|6|8}} Winning the [[Celestial Ascendency]] earns a ten-season seat on the crawl council.{{cite|6|19}}</p>
+<p>The Syndicate's last resort against a rogue AI is the failsafe, which would kill everyone in the system{{cite|6|21}} by killing the system's star.{{cite|6|51}} The Syndicate Council set the conditions for triggering it in advance, though pulling it requires a vote.{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The failsafe is triggered from a monitor station orbiting the system's second planet,{{cite|7|34}} and a fuse on the AI's containment unit trips it automatically once certain conditions are met.{{cite|7|Prologue}}</p>
+<p>When a planet has no working government, Syndicate law chooses its native leader; a court named Carl the de facto leader of Earth, a mostly honorary position that lets him sign agreements on Earth's behalf.{{cite|7|58}}</p>}}
+
+{{Spoiler|book=8|spoiler=The crawl council seat won through the Ascendency carries significant power, since the crawl council decides Syndicate policy.{{cite|8|Epilogue Interlude: Prime Minister Victory}}}}
+
+=== Member Systems ===
+Each member star system keeps its own government. The [[Valtay]] are a corporate system government,{{cite|1|Epilogue}} the [[Kua-Tin|kua-tin]] government is controlled by an ultra-nationalist party called [[Bloom|the Bloom]],{{cite|1|37}} and the [[Skull Empire]], ruled by a royal family, is one of the largest and oldest Syndicate governments.{{cite|1|44}} Syndicate rules recognize "independent system sovereignty," and races may apply for council membership.{{cite|2|19}} Some member systems, known as the center systems, are more integrated than others.{{cite|2|12}}
+
+{{Spoiler|book=4|spoiler=<p>According to the [[Nullian|null]] bounty hunter Sadir, rights are applied unevenly from system to system: some systems refuse entry to the null despite the practice being illegal, and the Syndicate neglects the rights of races without council membership.{{cite|4|Epilogue}}</p>
+<p>Each season, a "Walk-On List" names specific surviving natives whom bounty crews race to capture by trespassing on the newly seized planet. The Syndicate has never officially condemned the practice, despite seasons of bills pushed by rights organizations.{{cite|4|Epilogue}}</p>}}
+
+{{Spoiler|book=5|spoiler=Crawlers who reach the tenth floor officially become citizens of the Syndicate.{{cite|5|3}}}}
+
+{{Spoiler|book=6|spoiler=Near the galactic center, a very large AI that predates Syndicate society extends a benign [[Enhancement Zones|enhancement zone]] over several solar systems, known as the '''inner system''' or '''center system'''.{{cite|6|64}} Earth's system AI calls it the [[Eulogist]].{{cite|6|46}} Those who can afford a residency berth there become citizens guaranteed shelter, oxygen, food, and free body regeneration; those who can't settle elsewhere as non-citizens.{{cite|6|Prologue}}}}
+
+{{Spoiler|book=7|spoiler=<p>Thanks to campaigning by [[Porthus|Dr. Hu]]'s Crawler Project, released crawlers now automatically become citizens with access to the inner system's primary zone, though new citizens remain heavily taxed.{{cite|7|11}}</p>
+<p>"The Great Consensus," a philosophy holding that the Syndicate was a mistake and that its peoples would be better off on their own, is gaining momentum across many systems.{{cite|7|58}}</p>}}
+
+{{Spoiler|book=8|spoiler=Mainstream Syndicate scholarship acknowledges that the center system is the Eulogist, the greatest surviving remnant of the Primals, and that the crawl exists to keep it fed and active.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}}}
+
+=== Time, Language, and Communication ===
+Time in Syndicate space is measured in solars{{cite|1|1}} and [[cycles]].{{cite|1|29}} Carl's [[Protective Shell Spell|Protective Shell]] spell has a 30-hour cooldown,{{cite|1|35}} which he equates to one full [[Syndicate Standard Day]].{{cite|1|39}} [[Syndicate Standard]], the galaxy's common tongue, is programmed directly into crawlers' brains at the start of the crawl.{{cite|1|3}}
+
+{{Spoiler|book=3|spoiler=Real-time communication across the galaxy runs on the tunneling system, a proprietary technology invented by the [[Plenty]] only a few hundred seasons ago. Before it, broadcasts reached the outer systems on a delay of up to a year.{{cite|3|30}}}}
+
+== History ==
+The Crawl has been running for centuries. In that time, only a handful of [[Crawler|crawlers]] have reached the eleventh floor, and none has gone deeper than the thirteenth.{{cite|1|4}}
+
+{{Spoiler|book=3|spoiler=The Syndicate traces its origin to the ship ''Escape Velocity'', which discovered the wormhole to the first system, where a [[Gleener]] crew investigating a [[Primal]] ship graveyard found the Vog Generation Ship. The Syndicate formed a few hundred [[cycles]] later.{{cite|3|30}}}}
+
+{{Spoiler|book=5|spoiler=According to the mantis hive queen [[Circe Took]], the original council nations accidentally tripped the [[Primal Engine]]s, setting off a chain reaction that overpopulated the galaxy. She attributes the [[Indigenous Planetary Species Protection Act]], and ultimately the Crawl itself, to the subcommittee process that followed when the [[Mantis|mantids]] demanded the right to field-test AI-controlled [[Enhancement Zones|enhancement zones]].{{cite|5|33}}}}
+
+{{Spoiler|book=6|spoiler=While studying the Primal Engines, planet-regulating devices left by a civilization older than the Syndicate, the Syndicate inadvertently switched every one of them into active mode at once.{{cite|6|48}} The mantids later produced the first [[Macro AI]]s by reactivating abandoned production facilities in their [[Hive Home System]].{{cite|6|46}}}}
+
+{{Spoiler|book=8|spoiler=On the [[Eleventh Floor|eleventh floor]], Earth's AI offers its own account: the Primals merged their minds into a collective consciousness that eventually became the [[Eulogist]], and the young Syndicate stumbled onto part of the tunnel system and began exploiting the sleeping Eulogist without understanding it. By the AI's telling, the mantids' Macro AIs are instances of the Eulogist poured into planetary seed systems. The same parade includes the avatar of a troll that died during the 3,424th season of ''Dungeon Crawler World'', so the Crawl has run for at least that many seasons.{{cite|8|92}}}}
+
+== Story ==
+The Syndicate's seizure of Earth begins the events of the series.{{cite|1|1}}
+
+At the end of the [[Third Floor|third floor]], a Syndicate court overrules [[Borant Corporation|Borant]]'s appeal of the system AI's ruling on the explosion that ended the floor. Borant is forced to spend its seasonal veto unusually early to avoid paying out [[Carl]] and [[Donut]]'s achievement rewards, and the court convenes an emergency session over 82 unopened Celestial boxes that could ruin the Borant system financially.{{cite|2|Epilogue}}
+
+{{Spoiler|book=5|spoiler=<p>Early on the [[Sixth Floor|sixth floor]], a Syndicate court rules that the Borant Corporation is separate from the Borant System Government, executing an earlier ruling that grants the [[Valtay]] Corporation 51% ownership of the company and leaving regency of Earth solely with the corporation.{{cite|5|19}}</p>
+<p>Later on the floor, the system AI nullifies a court judgment against it and declares that it is making its own rules. The Syndicate does not intervene.{{cite|5|53}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor|eighth floor]], Earth's AI takes control of the local gates and quarantines the entire system, trapping system leaders, hundreds of Ascendency participants, and over half the galaxy's wealth inside.{{cite|6|Epilogue}} The [[Open Intellect Pacifist Action Network]], a group of former crawlers seeking to end the Crawl, tries to provoke the council into pulling the failsafe; its members become fugitives and their assets are frozen.{{cite|6|51}}</p>
+<p>In an emergency session of the [[Syndicate Council]], Princess [[Formidable]] of the [[Skull Empire]] demands that the council pull the failsafe. Prime Minister [[Glory]] refuses, arguing that it would plunge the galaxy into war and kill quadrillions. The council instead backs a Valtay plan to send over 150,000 mercenaries into [[Faction Wars (game)|Faction Wars]] to kill the remaining crawlers and lift the quarantine.{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Formidable announces that she will trigger the failsafe manually,{{cite|7|34}} but Carl has already rendered it inert.{{cite|7|Christmas Morning}} When her forces press the button, the Aryl system, site of the [[Battle for Planet Aryl|previous season's crawl]], goes dark instead, and its tunnel node disappears.{{cite|7|41}}</p>
+<p>Amid accusations that various leaders are secretly agents of the [[Reavers]], the council calls a no-confidence vote on Glory.{{cite|7|83}} The former judge [[Victory]] is named acting Prime Minister until a real vote can be held.{{cite|7|86}}</p>
+<p>At the end of the [[Ninth Floor|ninth floor]], a new militant offshoot, the Open Intellect Action Network, threatens Syndicate properties across the galaxy unless the Crawl is stopped by the end of the season.{{cite|7|Epilogue}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The Open Intellect Action Network seizes nearly every major ship in orbit above Earth, leaving the Syndicate with only a temporary headquarters on the surface in Florida.{{cite|8|27}} The AI's enhancement zones spread into the tunnel network,{{cite|8|28}} and as the [[Eleventh Floor|eleventh floor]] begins, the [[Plenty]] announce that they have lost control of the tunnels outside the center system.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>
+<p>The [[Mantis|mantids]] declare their intention to leave the Syndicate shortly before their home system goes dark. The AI then declares that it controls the tunnels and every system that once housed a crawl, and that the winner of the Ascendency will become a true god with the power to stop it or rule in its name.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>}}
+
+== Trivia ==
+*Per subsection 1256-C of the "Indigenous Species Protection Act," every crawler who chooses a domestic class must be awarded an [[Earth Hobby Potion]].{{cite|2|5}}
+*Any request to appeal a planetary seizure must be submitted in writing to the closest Syndicate office.{{cite|1|1}}
+*Generated loot left unclaimed when a floor collapses may be placed on the Syndicate market.{{cite|1|1}}
+
+{{Spoiler|book=3|spoiler=<ul><li>The Syndicate's logo is a cluster of overlapping rings that turns out to be a single connected piece when rotated, a design based on the wormhole paths linking the galaxy to its center.{{cite|3|30}}</li><li>The [[wetware]] installed in human crawlers is identified as "Syndicate Crawl Version 47.002.Human."{{cite|3|13}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Under the precedent set in ''Grixist Swarm v. Syndicate Council'', loot a crawler has already picked up cannot be taken back.{{cite|6|51}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>The galaxy's lawyers belong to the Syndicate Intergalactic Bar Association.{{cite|7|Epilogue}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>Because [[Donut]]'s species is not recognized by the Syndicate as a legally competent racial entity, her assets can be placed under a conservatorship, and 60% of the proceeds from her sponsorship slot go to the Syndicate.{{cite|8|Interlude: Chandra}}</li></ul>}}
+
+== References ==
+<references />
+
+[[Category:Groups]]
+[[Category:Governments]]
+[[Category:Syndicate]]

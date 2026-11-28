@@ -1,0 +1,304 @@
+{{SpoilH|4}}
+{{DISPLAYTITLE:The Bubbles (Fifth Floor)}}
+{{Dungeon Floor
+|floor_number=5
+|title1=The Bubbles
+|image1=FloorX.jpg
+|caption-image1=Art by u/DrSpiderman, Reddit
+|preceded_by=[[Fourth Floor|The Iron Tangle (Fourth Floor)]]
+|followed_by=[[Sixth Floor|The Hunting Grounds (Sixth Floor)]]
+|theme=Isolated bubble domes split into four elemental quadrants
+|start_date=January 31
+|end_date=
+|duration=15 Days
+|exits=4,688
+|crawlers=178,887 (at start)
+|crawler_levels=20s to 40s
+|mob_levels=20 to 55+
+|locations=
+* Bubble 543
+* The Lacuna
+* [[Hump Town]]
+* Pandinus
+* [[Wasteland|The Wasteland]]
+* Sandcastle of the Mad Dune Mage
+* Bridge of the Akula
+* [[Tomb of Anser|Necropolis of Anser]]
+|quests=
+* [[Stay Out of City Hall Quest]]
+* [[Free Wynne from His Bondage Quest]]
+* [[Squeeze out the Juice Box Quest]]
+* [[Gate of the Feral Gods Quest]]
+* [[Where the Red God Glows Quest]]
+* [[Dumber of the Flunkies Quest]]
+* [[Get Orthrus Quest]]
+* [[Find Out Who Killed My Son Quest]]
+* [[Kill Hellik Quest]]
+|npcs=
+* [[Bactrian]]
+* [[Changeling]]
+** [[Henrik]]
+** [[Juice Box]]
+** [[Ruby]]
+** [[Skarn]]
+** [[Svern]]
+* [[Dirigible Gnome]]
+** [[Bonnie]]
+** [[Commandant Kane]]
+** [[Leon]]
+** [[Wynne]]
+* [[Dromedarian]]
+** [[Clay]]
+|mobs=
+'''Air Quadrant'''
+* [[Male Thorny Devil]]
+* [[Feral Goose]]
+* [[Frenzied Gerbil]]
+* Night Fright
+'''Water Quadrant'''
+* [[Big Boy Blue]]
+* Bubble Beluga
+* [[Concierge Shark]]
+* [[Octo-Shark|Juvenile Octo-Shark]]
+* [[Pain Amplifier Jellyfish|Pain Amplifier Jelly]]
+|bosses=
+* [[Denise]]
+* [[Ruckus]]
+* [[Mrs. Ghazi]]
+* The Bugbear's Delight
+* [[Sentinel gun]]
+* [[Lusca|Lusca! Octo-Shark Brood Mother Queen!]]
+* [[Quetzalcoatlus]]
+}}
+{{Quote|Think of a sheet of bubble wrap. Every bubble is its own self-contained world. Each individual world has four zones or "quadrants."|Fifth floor opening announcement{{cite|4|1}}}}
+'''The Bubbles''' is the fifth floor of the [[Dungeon|World Dungeon]]. It consists of 1,172 sealed, dome-shaped worlds in which [[Crawler|crawlers]] must conquer four castles to unlock their [[stairwells]].{{cite|4|1}}
+
+[[File:Bubbles.JPG|431x431px|thumb|alt=Bubbles|Diagram from book 4]]
+
+== Description ==
+The fifth floor replaces the large, connected maps of earlier levels with 1,172 isolated "bubbles"{{cite|4|1}} set into a dark in-between space called the lacuna.{{cite|4|30}} Each bubble is divided into four quadrants (Land, Sea, Air, and Subterranean),{{cite|3|Epilogue}} and each quadrant contains a single castle.{{cite|4|1}} [[Crawler|Crawlers]] are distributed randomly among the bubbles, a little more than 150 per bubble.{{cite|4|1}}
+
+Like every floor from the [[Fourth Floor|fourth]] onward, the fifth floor has a random theme and guards its exits behind quests or bosses rather than placing them at random.{{cite|1|4}} Every [[Stairwells|stairwell]] sits inside a castle's throne room.{{cite|4|1}} Unlike the [[Third Floor|third]] and [[Sixth Floor|sixth]] floors, which share an ongoing NPC storyline, the fifth floor is a standalone level.{{cite|2|3}}
+
+== Introductory Announcement ==
+<blockquote>''<small>Hello, Crawlers. Welcome to the fifth floor! We are so very excited for you to enjoy this new and exciting level! We have just over 178,000 of you joining us. The last floor was somewhat of a mystery, and finding out how it worked was part of the fun. This floor is a little different. The layout is not so much a secret, and the rules are pretty simple. We want you guys to have a great time with this one.</small>''
+
+''<small>There are over 4,000 castles on this floor. Every castle contains a single stairwell. No two castles are the same. Think of a sheet of bubble wrap. Every bubble is its own self-contained world. Each individual world has four zones or "quadrants."</small>''
+
+''<small>There are a total of 1,172 bubbles. All of you are inside of a bubble, equally and randomly distributed the best we could. That comes to a little more than 150 crawlers per bubble. Like with the castles, every bubble is different.</small>''
+
+''<small>Each bubble is split into four quadrants. Land, Sea, Air, and Subterranean. Each quadrant has a single castle within. Your mission is to find the castle, raid it, and take the throne room. Once the throne room is occupied or the quadrant's boss is killed, the castle is considered conquered. The stairwell is also located in the throne room, so no need to be scrambling around, worried about not being able to find it. Easy, right? Take the castle, take the stairwell.</small>''
+
+''<small>But, there is a small hitch. In order for your stairwell to actually open up and be passable, all four castles in your bubble must first be taken. That's right, the Land, Sea, Air, and Subterranean castles must all fall in order for you to proceed to the sixth floor.</small>''
+
+''<small>Luckily for you, once you have taken your own castle, you may traverse outside of your quadrant to lend a hand to your fellow bubble buddies. Once all four castles are taken, the bubble is popped, and you may proceed outside of the bubble area if you wish. You may not enter other bubbles until they are also popped.</small>''
+
+''<small>Good luck, folks. Some of these castles are much easier to crack than others. Also, the second round of sponsorship bidding is underway. We'll have another message in a few hours after the regular recap episode. Now get out there and kill, kill, kill!</small>''{{cite|4|1}}</blockquote>
+
+== Mechanics ==
+* '''Quadrant Assignment:''' Before entering the floor, each team's leader spins two wheels.{{cite|3|Epilogue}} The first assigns a quadrant, and the second picks the team's opponent within it.{{cite|3|Epilogue}}
+* '''Party Scattering:''' [[Crawler|Crawlers]] are scattered farther apart than on previous floors. Only parties formed before the [[System AI|system]]'s announcement near the end of the fourth floor travel together.{{cite|3|29}}
+* '''Quadrant Lock:''' Crawlers cannot leave their starting quadrant until its castle is conquered, either by taking the throne room or by killing the quadrant boss.{{cite|4|1}}
+* '''Popping the Bubble:''' Each quadrant's [[Stairwells|stairwell]] stays locked until all four castles in the bubble are conquered.{{cite|4|1}} The top half of the dome then "pops" and disappears,{{cite|4|29}} opening the stairwells and allowing crawlers to cross the lacuna{{cite|4|30}} into other popped bubbles.{{cite|4|1}} There is no time limit for entering a stairwell once it opens.{{cite|4|1}}
+* '''Sponsorship Bidding:''' The fifth floor hosts the second of three rounds of [[Sponsors|patron]] auctions, held as the fourth, fifth, and sixth floors open.{{cite|1|31}}
+* '''[[Gate of the Feral Gods]]:''' A three-part artifact made of two pocket watches and a winding box, split at the start of the floor among the changeling [[Henrik]], the gnomish [[Commandant Kane]], and the Mad Dune Mage.{{cite|4|15}} When assembled, it opens a one-way teleportation portal to specific coordinates.{{cite|4|23}} Each use tears a hole into the "Nothing," and a feral god escapes at the portal's origin point{{cite|4|15}} once it closes.{{cite|4|23}}
+
+== Layout ==
+[[File:Floor 5.webp|thumb|''Map by u/Burnt_Out_Hippo, Reddit''|300x300px]]
+The floor is made up of thousands of giant domes, or "bubbles," each one a sealed world.{{cite|4|1}}
+
+=== Bubble 543 ===
+Bubble 543 is the starting bubble of the [[Royal Court of Princess Donut]]. Its four castles fell in the following order:
+* Water Quadrant: Bridge of the Akula{{cite|4|9}}
+* Air Quadrant: [[Wasteland|Wasteland Fortress]] of the [[Dirigible Gnome|Dirigible Gnomes]]{{cite|4|16}}
+* Land Quadrant: Sandcastle of the Mad Dune Mage{{cite|4|23}}
+* Subterranean Quadrant: [[Tomb of Anser|The Necropolis of Anser]]{{cite|4|29}}
+{| class="fandom-table"
+|+
+!
+!Crawlers
+!Mobs
+!Bosses
+|-
+|Air Quadrant
+|
+* [[Carl]]
+* [[Donut]]
+* [[Firas]]
+* [[Katia Grim]]
+* [[Langley]] and five other salesmen-turned-archers
+* [[Louis]]
+|
+* [[Male Thorny Devil]]
+* [[Feral Goose]]
+* [[Frenzied Gerbil]]
+* Night Fright
+|
+* [[Denise]]
+* [[Ruckus]]
+|-
+|Land Quadrant
+|
+* [[Gwendolyn Duet]]
+|
+* giant snakes
+* giant spiders
+* half-human half-scorpion punk rockers
+* Buzz-ard
+|
+* [[Mrs. Ghazi]]
+|-
+|Water Quadrant
+|
+* [[Britney]]
+* [[Chris Andrews]] (carrying [[Maggie My]])
+* [[Vadim]]
+|
+* [[Big Boy Blue]]
+* Bubble Beluga
+* [[Concierge Shark]]
+* [[Octo-Shark|Juvenile Octo-Shark]]
+* [[Pain Amplifier Jellyfish|Pain Amplifier Jelly]]
+|
+* The Bugbear's Delight
+* [[Sentinel gun]]
+* [[Lusca|Lusca! Octo-Shark Brood Mother Queen!]]
+|-
+|Subterranean Quadrant
+|
+* [[Bobby]]
+* [[Low Thi]]
+* [[Mike Barnes]]
+* [[Morris]]
+* [[Tyler Storm]]
+|
+|
+* [[Quetzalcoatlus]]
+|}
+
+== Locations ==
+* '''The Lacuna:''' The dark in-between space that holds all 1,172 bubbles. It resembles an egg carton, with each bubble set into its own sunken depression.{{cite|4|30}}
+* '''[[Hump Town]]:''' A walled town of camel-like [[Dromedarian|dromedarians]] in the Air quadrant of Bubble 543.{{cite|4|1}} Its only true saferoom{{cite|4|7}} is the Acrotomophilia Oasis tavern in Weird Shit Alley.{{cite|4|9}}
+* '''[[Wasteland|The Wasteland]]:''' The Dirigible Gnomes' castle in the sky,{{cite|3|Epilogue}} a flying fortress hovering high above the Air quadrant.{{cite|4|1}}
+* '''Sandcastle of the Mad Dune Mage:''' A three-story fortress of sand in the Land quadrant, built against the side of the necropolis and guarding the tomb's entrance.{{cite|4|20}} It is ruled by the Mad Dune Mage,{{cite|4|2}} Ghazi.{{cite|4|16}}
+* '''Pandinus:''' A Land quadrant town of half-human, half-scorpion pazuzu.{{cite|4|23}} It has a [[Club Vanquisher]] entrance but no Desperado Club.{{cite|4|25}}
+* '''[[Desperado Club]]:''' Entrances to the Desperado Club and Club Vanquisher are scattered throughout the level.{{cite|3|29}} Every entrance leads to the same shared club interior.{{cite|2|15}}
+* '''[[Tomb of Anser|The Necropolis of Anser]]:''' A tower so tall that the Air quadrant, including Hump Town, sits on top of it.{{cite|4|1}} Its trap-filled interior forms the Subterranean quadrant, with the Crypt of Anser and its stairwell at the bottom.{{cite|4|7}}
+* '''Bridge of the Akula:''' The Water quadrant's castle,{{cite|4|9}} a giant submarine{{cite|4|14}} that once belonged to the long-dead bugbear treasure hunter Shamus Chaindrive.{{cite|4|9}}
+
+== Quests ==
+The [[Royal Court of Princess Donut|Royal Court]]'s progress on the floor is tracked in four stages: "Phase One of Four. The Gnomes." on arrival;{{cite|4|1}} "Stage 2 of 4. Still on the gnomes." after the Water quadrant falls;{{cite|4|10}} "Stage 3 of 4. The Mad Dune Mage" after the Air quadrant falls;{{cite|4|17}} and "Stage 4 of 4. The Necropolis of Anser" after the Land quadrant falls.{{cite|4|23}}
+
+* [[Stay Out of City Hall Quest]]
+* [[Free Wynne from His Bondage Quest]]
+* [[Squeeze out the Juice Box Quest]]
+* [[Gate of the Feral Gods Quest]]
+* [[Where the Red God Glows Quest]]
+* [[Dumber of the Flunkies Quest]]
+* [[Get Orthrus Quest]]
+* [[Find Out Who Killed My Son Quest]]
+* [[Kill Hellik Quest]]
+
+== Story ==
+=== Conquering Bubble 543 ===
+[[Donut]]'s wheel spins placed the [[Royal Court of Princess Donut|Royal Court]] in the Air quadrant against the [[Dirigible Gnome|Dirigible Gnomes]]. The other possible Air opponents were the [[Razor Fox]] Kite City, the Nightgaunt Precipice, and the Great Dirt Island of the Wind Sirens.{{cite|3|Epilogue}} [[Carl]], Donut, and [[Katia Grim|Katia]] began the floor in Bubble 543, in a sandy bowl on top of the [[Tomb of Anser|Necropolis of Anser]].{{cite|4|1}}
+
+The first castle to fall was the Bridge of the Akula, taken by [[Chris Andrews]].{{cite|4|9}} After the [[Wasteland]] was brought crashing down, Carl and Donut infiltrated the floating house that remained of it,{{cite|4|15}} faced [[Denise]] the Feral Goose Mother, and took the Commandant's quarters, liberating the Air quadrant.{{cite|4|16}} In the Land quadrant, Carl stole the Mad Dune Mage's winding box.{{cite|4|21}} The sandcastle's guardian, a sand ooze called [[Mrs. Ghazi]], was never killed;{{cite|4|23}} the castle instead washed away when [[Gwendolyn Duet]]'s team opened the necropolis drainage valve.{{cite|4|22}}
+
+Every crawler who started in the Subterranean quadrant died inside the necropolis. [[Morris|Morris Sp]] completed his part of the plan just before he was killed, and the resulting lightning strike destroyed the tomb's guardian, [[Quetzalcoatlus]], popping Bubble 543.{{cite|4|29}}
+
+=== The Gate of the Feral Gods ===
+After killing the city boss [[Lusca]] at the bottom of the Water quadrant, Carl, Katia, and [[Tran]] were stranded. They assembled the [[Gate of the Feral Gods]] and teleported to the Land quadrant town of Pandinus.{{cite|4|27}} The feral god released behind them was [[Orthrus]], a giant two-headed puppy who belonged to the murdered son of the fire god [[Emberus]],{{cite|4|28}} Geyrun.{{cite|4|29}} Emberus came looking for the dog{{cite|4|28}} and turned Bubble 18 to lava.{{cite|4|30}} He later assigned Carl two god quests: find out who murdered Geyrun, and kill Emberus's brother [[Hellik]].{{cite|4|32}}
+
+With three days left on the floor, the Royal Court used the gate to evacuate crawlers trapped in bubbles that could not be cleared. A survivor retrieved the gate pieces through the shared [[Desperado Club]] interior and opened a portal to Bubble 543, where [[Langley]]'s team escorted the refugees to the stairwell.{{cite|4|32}} Each emptied bubble was left to the feral god that followed.{{cite|4|33}} The most dangerous of these, a giant turkey that reached level 150,{{cite|4|33}} was killed by [[Prepotente]]{{cite|4|33}} and [[Miriam Dom]].{{cite|4|34}}
+
+In the floor's final hours, Katia opened one last portal from the bottom of the Water quadrant into the faction market{{cite|4|34}} of [[Larracos]], the funnel city at the heart of the [[Ninth Floor|ninth floor]]'s [[Faction Wars (game)|faction wars]].{{cite|4|3}} Timed bombs, sharks, and pain amplifier jellies poured through, flooding the city's inverted cone. The changeling [[Juice Box]] flew through to hide among the city's NPCs, but Carl abandoned the plan to send a feral god to the ninth floor and kept the gate.{{cite|4|34}} Seven of the nine factions sued to stop the attack, and a last-minute challenge from the Skull Empire also failed.{{cite|4|34}}
+
+{{Spoiler|book=5|spoiler=<p>The flood wiped out the entire [[Dreadnought]] army, and the Dreadnoughts withdrew from faction wars altogether.{{cite|5|1}}</p>}}
+
+== Achievements ==
+{| class="mw-collapsible mw-collapsed fandom-table" style="width:100%"
+|+'''Achievements'''
+!Achievement
+!For
+!Reward
+|-
+|[[Quarry Sees Another Spring Achievement]]
+|Entering a stairwell while in the [[Leaderboard|top 10]]{{cite|4|1}}
+|Gold [[Venison Box]]
+|-
+|[[Total, Utter Failure Achievement]]
+| Failing a quest less than five minutes after receiving it{{cite|4|7}}
+| Ha.
+|-
+|[[Cannonball! Achievement]]
+| Falling from a great height and surviving{{cite|4|13}}
+| Silver [[Skydiver's Box]]
+|-
+|[[You're the Reason Why Daddy Drinks! Achievement]]
+| Raising the ire of the [[System AI]], then correcting the issue{{cite|4|13}}
+| Gold [[Makeup Sex is the Best Sex Box]]
+|-
+|[[Wild Goose Chase! Achievement]]
+| Mistaking lemonade for a potion{{cite|4|16}}
+| "It really is delicious"
+|-
+|[[Milquetoast Achievement]]
+| Winning an important boss battle without killing the boss{{cite|4|23}}
+| Silver [[Pacifist's Box]]
+|-
+|[[I was in the Pool! Achievement]]
+| Spending more than 60 seconds fully submerged{{cite|4|23}}
+| Bronze [[I'm Wet Box]]
+|-
+|[[Who Let the Gods Out? Achievement]]
+| Allowing a [[Feral]] [[God]] into your realm{{cite|4|27}}
+| You are about to hit the blooper reel
+|-
+|[[Rock Bottom Achievement]]
+| Diving more than 1,000 meters below the surface{{cite|4|28}}
+| Gold [[I'm Wet Box]]
+|-
+|[[Fight the Power Achievement]]
+| Being named co-defendants with the [[System AI]] in a lawsuit and winning (x7){{cite|4|28}}
+| Silver [[Summary Judgement Box]] (x7)
+|-
+|[[Janet Jackson’s Nipple Achievement|Janet Jackson's Nipple Achievement]]
+| Being featured during a live special event{{cite|4|28}}
+| Platinum [[Fan Box]]
+|-
+|[[Soft Vore Achievement]]
+| Being eaten by a much bigger monster and escaping unchewed{{cite|4|28}}
+| Platinum [[Spicy Box]]
+|-
+|[[Flex in the City Achievement]]
+| Killing a City [[Boss]] with five or fewer crawlers{{cite|4|28}}
+| Go open your [[Boss Box]]
+|-
+|[[Man of God Achievement]]
+| Finding religion{{cite|4|32}}
+| You have religion
+|-
+|[[Disarming Personality Achievement]]
+| Ripping off a fellow [[crawler]]'s arm{{cite|4|32}}
+| Silver [[Savage Box]]
+|}
+
+== Trivia ==
+* [[Mordecai]] expected the fifth floor to last 12 days and warned that the three extra days might signal a nasty surprise.{{cite|4|1}}
+* The announcement at the start of the crawl listed 4,688 entrances to the sixth level, half of the 9,375 entrances to the fifth (rounded up).{{cite|1|1}} This matches the fifth floor's layout of 1,172 bubbles with four castles apiece.{{cite|4|1}}
+* The AI description of [[Ralph]] names [[Frenzied Gerbil|Frenzied Gerbils]] as regular mobs of the fifth or seventh floors.{{cite|1|45}} On the fifth floor, they appear packed inside the [[Dirigible Gnome|Dirigible Gnomes]]' Live Ammo Balls.{{cite|4|13}}
+* The AI description of a mutated [[Razor Fox]] on the fourth floor promises normal versions on the fifth floor.{{cite|3|27}} A Razor Fox Kite City was one of the four Air quadrant opponents on the Royal Court's wheel.{{cite|3|Epilogue}}
+* [[Borant Corporation|Borant]] opened paid voting on the fifth floor's theme. [[Odette]] knew the winner from the preview video but would only say she was glad the crew had so many crafting tables.{{cite|3|Epilogue}}
+
+== Gallery ==
+<gallery>
+Fifth Floor by Aggravating Quail.webp|'''Fifth Floor by Aggravating Quail'''
+</gallery>
+
+== References ==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 05}}
+[[Category:Dungeon Floors]]
+[[Category:Floor 5| Fifth Floor]]

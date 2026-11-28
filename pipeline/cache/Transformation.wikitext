@@ -1,0 +1,123 @@
+{{Dungeon Floor
+|title1=The Transformation
+|image1=Book 1 Chapter 1 art.png
+|caption-image1=Official Art by Erik Wilson{{cite|1|1}}
+|preceded_by=Life as Normal
+|followed_by=[[Dungeon Entrance]]
+|theme=
+|start_date=Tuesday, January 3, approx. 2:23 AM PST (UTC-08)
+|end_date=
+|duration=Instant
+|exits=
+|crawlers=
+|crawler_levels=
+|mob_levels=
+|locations=Earth's Surface
+|quests=
+|npcs=
+|mobs=
+|bosses=
+}}
+{{Quote|It was like the building was a massive tin can that had been crushed by a giant, cosmic boot.|[[Carl]]{{cite|1|1}}}}
+
+'''The Transformation''' (or the '''Collapse'''){{cite|1|10}} was the instantaneous flattening of every roofed structure on Earth, including buildings, vehicles, tents, and even cardboard boxes, at approximately 2:23 AM Pacific Standard Time on Tuesday, January 3. Anyone indoors or beneath a roof was killed instantly.{{cite|1|1}}
+
+The Transformation began a mining operation by the [[Borant Corporation]]. Every interior on the planet was crushed and processed for the requested elements, and the remaining 99.999999% of the sifted matter was repurposed to build the [[Dungeon|World Dungeon]].{{cite|1|1}}
+
+== Background ==
+The [[Syndicate]] seeds compatible worlds with one of six basic starter species, humans among them, then reveals itself to the largest settlement once a working government has formed. Legally, this counts as "first contact." Earth's first contact took place several thousand years ago, around the time the pyramids were built.{{cite|1|4}}
+
+Because humanity never claimed Earth as a sovereign entity{{cite|1|4}} or filed an appeal for mineral and elemental rights within the 50 [[Solars]] allotted under the [[Precious Elemental Reserves Code]], the [[Borant Corporation]] was appointed Earth's "planetary regent" and granted rights to its resources.{{cite|1|1}} Preparations began decades in advance: the advance team arrived in the 1930s, and [[Mordecai]] entered the prep phase in 1964.{{cite|1|4}} Under Syndicate law, Borant was required to offer survivors the right to reclaim Earth's resources by becoming [[Crawler|crawlers]] and conquering the [[Dungeon|World Dungeon]].{{cite|1|1}}
+
+=== Early Start ===
+According to [[Odette]], the season started early. The [[Valtay Corporation]] had a fleet parked outside the Borant system, hours away from launching a full-scale collection action over a debt, when the [[Kua-Tin|kua-tin]] stopped it by starting the season.{{cite|1|Epilogue}}
+
+{{Spoiler|book=4|spoiler=<p>Because of the early start, the planet's snapshot was not captured at the moment of collection, as is normal. The probes' last backup was two days old, leaving the location data and the backup of Earth's internet out of date.{{cite|4|Epilogue}}</p>}}
+
+:<small>Read More: [[Dungeon Crawler World]]</small>
+
+== Event ==
+In an instant, every closed structure on Earth vanished, leaving only churned dirt and shallow indentations behind.{{cite|1|1}}
+
+[[Carl]] survived because he was standing outside his [[Seattle]] apartment building, trying to coax [[Donut]] down from a tree she had leapt into from his open window. He watched the seven-story building go down. His downstairs neighbor, [[Mrs. Parsons]], died mid-sentence while leaning out her window; her head landed at Carl's feet,{{cite|1|1}} while the rest of her went down with the building.{{cite|2|18}} The streetlamp beside him, the neighboring buildings, and the parked cars disappeared as well, with car-shaped indentations marking where vehicles had been dragged down through the asphalt. A few things were spared, including the trees, the bicycles in a bike rack, a stop sign (though not the street sign beside it), and a moped booted by parking enforcement.{{cite|1|1}}
+
+The Transformation coincided with a severe winter storm across North America. Seattle escaped heavy snow that night, but temperatures had dropped well below zero. Because of the hour and the cold, nearly everyone in the city was indoors, and most of the homeless had been moved into shelters ahead of the freeze.{{cite|1|1}}
+
+In Wenatchee, the night staff of an eldercare facility survived because a fire alarm forced them outside after someone lit a barrel fire beside the building. They entered the dungeon as team [[Meadow Lark]].{{cite|1|22}}
+
+{{Spoiler|book=6|spoiler=<p>Not everyone was caught off guard. Thousands of agents of the [[Apothecary]], along with a handful from a rival faction, had spent years living on Earth in human shells, waiting to enter the dungeon and recruit the system AI. Just under two hours before the collapse, a flash message warned them that the Borant System Government was starting the season early, shared the countdown, and ordered them out from under any roof and toward population centers. Neither side had expected the early start; both had gambled that a [[Valtay Corporation|Valtay]] takeover would delay the games. Apothecary agents who failed to enter the dungeon were under orders to self-deactivate after the collapse.{{cite|6|Epilogue}}</p>
+<p>The Wenatchee fire was set by [[Agatha]]. Knowing that entrances generate near points of interest, and that almost nobody would be outside at that hour, she lit it to draw people outdoors so an entrance would appear.{{cite|6|Epilogue}} She then entered the dungeon alongside Meadow Lark.{{cite|1|22}}</p>}}
+
+=== AI Announcement ===
+Moments later, the [[System AI|Syndicate neutral observer AI]] spoke directly into Carl's mind in a male, robotic voice. It wasn't speaking English, but he understood every word, and the text appeared floating in front of him, its letters crawling down rather than across.{{cite|1|1}}
+
+<blockquote>'''Surviving humans take note.'''
+
+'''Per [[Syndicate]] rules, subsection 543 of the [[Precious Elemental Reserves Code]], having failed to file a proper appeal for mineral and elemental rights within 50 [[Solars]] of first contact, your planet has been successfully seized and is currently being mined of all requested elemental deposits by the assigned planetary regent.'''
+
+'''Every interior of your world has been crushed and all raw materials—organic and inanimate—are in the process of being mined for the requested elements.'''
+
+'''Per the [[Mined Material Reclamation Act|Mined Material Reclamation act]] along with subsection 35 of the [[Indigenous Planetary Species Protection Act]], any surviving humans will be given the opportunity to reclaim their lost matter. The [[Borant Corporation]], having been assigned regency over this solar system, is allowed to choose the manner of this reclamation, and they have chosen option 3, also known as the 18-Level World Dungeon. The Borant Corporation retains all rights to broadcast, exploit, and otherwise control all aspects of the World Dungeon and will remain in control as long as they adhere to Syndicate regulations regarding world resource reclamation.'''
+
+'''Upon successful completion of level 18 of the World Dungeon, regency of this planet will revert to the successor.'''
+
+'''A Syndicate neutral observer AI—myself—has been created and dispatched to this planet to supervise the creation of the World Dungeon and to ensure all the rules and regulations are properly followed.'''
+
+'''Please pay careful attention to the following information as it will not be repeated.'''
+
+'''Per the Indigenous Planetary Species Protection Act, all remaining materials—estimated to be 99.999999% of the sifted matter—is currently being repurposed for the subterranean [[Dungeon|World Dungeon]]. The [[First Floor|first level]] of this dungeon will open approximately 18 seconds after the end of this announcement. The [[Dungeon Entrance|first-level entrances]] will be open for exactly one human hour and one hour only. Once the entrances are closed, you may no longer enter. If you enter, you may not leave until you have either completed all 18 levels of the World Dungeon or if you meet certain other requirements.'''
+
+'''If you choose not to enter the World Dungeon, you will have to sustain yourself upon the surface of your planet, and this may be the last communication you receive during your lifetime. All previously-processed matter and elements are forfeit. However, you are free to mine and utilize any remaining and naturally-occurring resources for your own benefit. The Borant Corporation wishes you luck and thanks you for the opportunity.'''
+
+'''For those who wish to exercise their right of resource reclamation, please take note.'''
+
+'''There will be 150,000 level-one entrances added to the world. These entrances will be marked and easy to spot. If you so choose to enter the first level of the dungeon, you will have five rotations of your planet to find the next level down. There will be 75,000 entrances to [[Second Floor|level two]]. There will be 37,500 entrances to [[Third Floor|level three]]. 18,750 to [[Fourth Floor|level 4]]. 9,375 entrances to [[Fifth Floor|level 5]] and 4,688 entrances to [[Sixth Floor|level 6]]. The number of available entrances to the next lower level will continue to decrease by half, rounding up until the [[Eighteenth Floor|18th level]], which will only have two entrances and a single exit.'''
+
+'''[[Crawler|Crawlers]] who choose to enter the World Dungeon must find a [[Stairwells|staircase]] and descend to the next level down before the allotted time is up for that level. Once the time has passed, the level will be reclaimed and all remaining matter in the level, organic and inanimate, will be forfeit. Generated loot and other matter that is not gathered and claimed may be placed in the Syndicate market.'''
+
+'''Each lower level will have a longer period of reclamation. Additional rules come into play once any crawlers descend to the [[Tenth Floor|tenth floor]]. These rules will be explained when and if any crawlers reach this level.'''
+
+'''If you so choose to enter the World Dungeon, it is highly recommended you immediately find and utilize a [[Tutorial Guild Hall|tutorial guild]]. Multiple tutorial guilds will be seeded throughout the dungeon on levels 1 through 3.'''
+
+'''If you have any additional questions, or you wish to file an appeal, such requests must be submitted in writing directly to the closest Syndicate office.'''
+
+'''Thank you for being a part of the Syndicate. Have a great day.'''{{cite|1|1}}</blockquote>
+
+Soon after the announcement ended, a horn blasted through the night, and spotlights burst into the sky above the newly formed entrances, one of them less than a hundred feet from Carl in the ruins of a thrift store. At risk of hypothermia, Carl ran toward it.{{cite|1|1}}
+
+== Aftermath ==
+In the hour the entrances were open, just under 13 million humans entered the dungeon as [[Crawler|crawlers]]. By the time it sealed, fewer than 10 million were still alive. According to [[Mordecai]], about ten million crawlers at the sealing is typical, and the uneven spread of entrances is deliberate, since the organizers have benchmarks they try to reach. ([[Carl]] had noticed far more entrances in [[Seattle]] than an even distribution of 150,000 would suggest.){{cite|1|4}}
+
+From inside the dungeon, Carl reasoned that those who stayed on the surface would have no shelter, no electricity, and little food. He guessed that most farm animals had also been lost, shut in coops and barns when the collapse hit.{{cite|1|10}}
+
+{{Spoiler|book=3|spoiler=<p>Production companies are barred from approaching Earth's surviving [[natives]] until the crawl is over.{{cite|3|20}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>After a planet-wide collection, a world's citizens are sorted into three categories: the [[Collected]] (those caught in the collapse, usually the largest share of the population, and especially so on Earth), the crawlers, and the Natives (everyone else). Most Natives die anyway, often at a rate mirroring the crawl's, only more slowly.{{cite|4|Epilogue}}</p>
+<p>Natives are born with [[wetware|implants]], but under the Indigenous Species Protection Act, those implants are scrambled once the crawl begins. The planet is off-limits to non-natives and patrolled by Syndicate security, and once the crawl ends, Earth will be locked down for generations. By the time of the fifth floor, a camp of 74 survivors in Seattle had begun to rebuild near an old roadway bridge.{{cite|4|Epilogue}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Children and pregnant crawlers are ineligible for the crawl; they are pulled out and transferred to a [[Kinder Facility]] on the surface.{{cite|5|77}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The Kinder Facility is located in the former city of Mumbai.{{cite|6|19}}</p>}}
+
+== Trivia ==
+* Not every world's collapse looks the same. In the recap of the previous season that opened the [[Dungeon Crawler World]] premiere, the buildings on the planet [[Dungeon Crawler World#Squim Conglomerate|Aryl]] rolled to the side and were swept away, as if by an invisible vacuum.{{cite|1|14}}
+* When [[Carl]] asked how the collapse happened in a single second, [[Mordecai]] replied that technology beyond one's understanding seems like magic.{{cite|1|4}}
+* The act's name isn't consistent. The opening announcement cites the Indigenous Planetary Species Protection Act,{{cite|1|1}} while later references, starting with a [[Third Floor]] class reward, call it the Indigenous Species Protection Act.{{cite|2|5}}
+{{Spoiler|book=4|spoiler=<ul><li>Convertibles were spared. [[Louis]] had the top off his mother's Chevy Astro van, which he and a friend had converted into a convertible, when the Transformation hit. He then skidded onto a stairwell in the middle of I-95 and crashed into the dungeon, earning a spell for being the first crawler to drive a van inside.{{cite|4|5}}</li></ul>}}
+{{Spoiler|book=6|spoiler=<ul><li>The first phase of the [[Eighth Floor]] dropped crawlers into a precise replay of Earth's surface as captured in the weeks before the collapse, including intangible "ghosts" of its people going about their lives.{{cite|6|1}}</li></ul>}}
+
+== Speculation ==
+* On the [[Third Floor]], the AI describes the [[Shambling Berserker]] as being built from parts left over after creating the [[Dungeon|World Dungeon]]. [[Carl]] wonders whether [[Mrs. Parsons]]'s headless body was used for one.{{cite|2|18}}
+* Carl suspects that even an umbrella held overhead may have been enough to get a person killed, though he isn't certain. He also guesses that far more people survived in parts of the world where it was warmer and not the middle of the night.{{cite|1|1}}
+* The year of the Transformation is never stated in the text. January 3 fell on a Tuesday in several recent years, including 2017 and 2023; a couple of later references lean toward 2023.
+{{Spoiler|book=3|spoiler=<ul><li>On the [[Fourth Floor]], an AI mob description compares a creature's mutated form to "how all you humans did after you finally got out of quarantine."{{cite|3|27}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>On the [[Ninth Floor]], a song announcement notes that "Killing in the Name" peaked at number three on the charts on June 20, 2020, pausing mid-announcement on the date.{{cite|7|23}}</li></ul>}}
+
+== References ==
+<references />
+
+[[Category:Dungeon Backstage]]
+[[Category:Syndicate History]]
+[[Category:Earth]]
+[[Category:Dungeon Floors]]
+[[Category:Events]]

@@ -1,0 +1,32 @@
+{
+  "id": "zev",
+  "name": "Zev",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 35 },
+  "tagline": "Small fish-like Borant admin. Attacking her is a capital offense.",
+  "aliases": [{ "text": "Zeb" }, { "text": "Fish Sticks", "since": { "book": 6, "chapter": 12 } }],
+  "images": [{ "src": "zev-1.webp", "since": { "book": 1, "chapter": 36 } }],
+  "art": "A small fish-like alien about two feet tall, wearing a 1950s pulp-sci-fi spacesuit of white mesh with a round glass helmet full of bubbling water fed from a bulky backpack. She is nervous, eager and very corporate.",
+  "chips": [
+    { "kind": "species", "value": "Kua-Tin" },
+    { "kind": "allegiance", "value": "Borant", "since": { "book": 1, "chapter": 36 } },
+    { "kind": "role", "value": "PR agent", "since": { "book": 1, "chapter": 36 } },
+    { "kind": "role", "value": "Social media manager", "since": { "book": 3 } },
+    { "kind": "role", "value": "PR agent", "since": { "book": 4, "chapter": 19 } }
+  ],
+  "facts": [
+    { "id": "no-violence", "text": "Arrives with a system warning: attack an admin and you're executed." },
+    { "id": "suit", "text": "Wears a retro spacesuit; most Kua-Tin make do with a neck rebreather.", "since": { "book": 1, "chapter": 36 } },
+    { "id": "pr-agent", "text": "Their PR agent: every interview request now goes through her.", "since": { "book": 1, "chapter": 36 } },
+    { "id": "not-bloom", "text": "Not in the ruling Bloom party. One wrong word could get her family killed.", "since": { "book": 1, "chapter": 36 } },
+    { "id": "gossip-girl", "text": "Fifteen solars stuck watching Earth TV made her a Gossip Girl superfan.", "since": { "book": 1, "chapter": 36 } },
+    { "id": "suspended", "text": "Suspended for tipping them off about the Rage Elemental; wins her appeal.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [
+    { "to": "kua-tin", "relation": "member-of" },
+    { "to": "borant-corporation", "relation": "member-of", "since": { "book": 1, "chapter": 36 } },
+    { "to": "royal-court", "relation": "ally", "since": { "book": 1, "chapter": 36 } },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 37 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Zev"]
+}

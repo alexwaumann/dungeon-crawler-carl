@@ -1,0 +1,339 @@
+{{Dungeon Floor
+|title1=The Over City
+|image1=Third Floor Mobs by OutFold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|preceded_by=[[Second Floor]]
+|followed_by=[[Fourth Floor]]
+|theme=Urban / [[:Category:Dungeon Lore|Dungeon Lore]]
+|start_date=January 13
+|end_date=January 22
+|duration=8 Days
+|exits=18,750
+|crawlers=~ 700,000
+|crawler_levels=13 to mid-20s
+|mob_levels=8 to 85
+|locations=
+*[[Grimaldi's Traveling Circus]]
+*[[Medium Skyfowl Settlement]]
+*[[Desperado Club]]
+*Club Vanquisher
+*Lucky's General Goods
+*The One-Eyed Narwhal
+*The Belly-Rubbed Pug
+*Apito Education Center
+|quests=
+*[[Show Must Go On Quest]]
+*[[Sex Workers Who Fell from the Heavens Quest]]
+*[[Fools Who Broke the Glass Quest]]
+|npcs=
+'''Desperado Club'''
+*[[Clarabelle]] (Crocodilian, Level 40)
+*[[Quint]] (Half-Djinn, Half-Garbage Scowl, Level 75)
+*[[Pustule]] (Hobgoblin, Level 30)
+'''Shopkeeps & Bartends'''
+*Fitz (Human, Level 30)
+*Edge Dancer (Skyfowl, Level 30)
+*Talon Strong (Skyfowl)
+*Gordo (Bopca Protector)
+'''[[Vengeance of the Daughter]]'''
+*[[Apollon the Mighty]]
+*[[Tsarina Signet]]
+'''City Employees'''
+*Burgundy ([[Human]])
+*[[Magistrate Featherfall]] (Dark Cleric, Level 32)
+*[[Miss Quill]] (Skyfowl, Level 30)
+'''Other'''
+*[[GumGum]] (Orc, Level 5)
+*Benjamin (Salamander)
+*Bubba Lane (Fathom Dwarf)
+*Carmine (City Elf, Level 16)
+*Eklund (Game Guide)
+*Eunice (Fathom Dwarf, Level 30)
+*[[Remex]] (Soul Leech Capacitor, Level 1)
+*Ricky Joe (Juvenile Fathom Dwarf, Level 2)
+*Salvatore (City Elf, Level 16)
+*Vincente (City Elf, Level 16)
+|mobs=
+*[[Brain Boiler]]
+*[[Former Circus Lemur]]
+*[[Incubus]]
+*[[Krasue]]
+*[[Mold Lion]]
+*Ruin Flocker
+*[[Shadow Leaks]]
+*[[Shambling Berseker|Shambling Berserker]]
+*[[Street Urchin]]
+*[[Terror the Clown]]
+*[[Village Guard Swordsman]]
+|bosses=
+*[[Heather the Bear]]
+*[[Grimaldi|Ringmaster Grimaldi]]
+*The [[Dispenser]]
+*The [[Divider]]
+}}
+{{Quote|Princess Donut, Carl, little Mongo, welcome to the third floor. The training levels have concluded. Now the games may truly begin.|[[Mordecai]]{{cite|2|1}}}}
+The '''Over City''' is the '''Third Floor''' of the [[Dungeon]] and the first floor of the "Volcano" storyline. It consists of hundreds of medieval-style [[Settlement|villages]] scattered across a vast expanse of monster-filled urban ruins.{{cite|2|3}}
+
+==Description==
+According to [[Mordecai]], the Over City levels are a [[Dungeon Crawler World]] tradition; from a [[Crawler|crawler's]] perspective, these urban floors appear every three floors.{{cite|2|3}} The floor covers roughly 300,000 km2, about the size of Arizona, and most of it is ruins. It and every later floor except the [[Ninth Floor]] are significantly smaller than the first two floors.{{cite|2|3}}
+
+Although still beneath the surface of Earth, the floor is dressed as an open-air environment, which Mordecai likens to a stage set built for viewers.{{cite|2|3}} An illusory sky shows a starry expanse with a colorful nebula,{{cite|2|1}} and a red sun rises during the day, bathing the villages in crimson light.{{cite|2|2}} The ground is made of wooden slats with smoke drifting up through the gaps, the air smells of sulfur and smoke, and the floor is noticeably hotter than the [[Second Floor]].{{cite|2|2}}
+
+Unlike the First Floor,{{cite|1|4}} the Third Floor is fully connected.{{cite|2|3}} Where a crawler exited the Second Floor has no bearing on where they arrive, so crawlers from around the world are now mixed together.{{cite|2|3}} The Third Floor follows a set structure,{{cite|1|4}} while floors from the [[Fourth Floor]] onward each have their own theme.{{cite|2|1}} There are no tourists on this floor, and in-game gods don't appear until the Fourth Floor.{{cite|2|3}}
+
+This season, crawlers have eight days to complete the floor.{{cite|2|2}}
+
+{{Spoiler|book=3|spoiler=<p>Mordecai later explains that the Third Floor normally runs for 20 days and is usually relatively easy; the showrunners generally aim to send six or seven hundred thousand crawlers to the Fourth Floor.{{cite|3|2}} This season, a rash of group quest events in the floor's final days drove the death toll much higher, leaving 389,441 crawlers alive at the start of the Fourth Floor.{{cite|3|2}} [[Borant Corporation|Borant]] later attributed the floor's high mortality rate to group quests gone bad.{{cite|3|3}}</p>}}
+
+===The Volcano Storyline===
+The Over City is the first of six "Volcano" storyline floors. The storyline is based on a children's story that never made it into Earth's culture, in which a magical world existed inside a massive, dormant volcano divided into six layers. The Over City is the topmost layer, where most of the people lived, and spans the length of the volcano's crater.{{cite|2|3}} Before the disaster, the [[Skyfowl]] ruled the entire Over City.{{cite|2|18}}
+
+A great monster at the bottom of the volcano then breathed out poison gas, killing or transforming 90% of the volcano world.{{cite|2|3}} That monster, [[Scolopendra]], unleashed the event known as the [[Cataclysm]],{{cite|2|7}} a "nine-tier" attack that struck in nine different ways.{{cite|2|8}} The descendants of the survivors live in the villages, while the resulting monsters roam the ruins.{{cite|2|3}}
+
+According to [[Zev]], the third, sixth, ninth, twelfth, fifteenth, and eighteenth floors all come into existence at the same time and are in use whether or not crawlers are present.{{cite|1|44}} For the floor's [[NPCs]], the next level down is the [[Sixth Floor]], the Hunting Grounds.{{cite|2|3}}
+
+{{Spoiler|book=5|spoiler=<p>The Hunting Grounds is almost identical to the Over City in layout and size, though its ruins have been overtaken by centuries of jungle.{{cite|5|1}} The nine-tier attack struck each layer differently; the Over City was devastated.{{cite|5|52}} The volcano floors are also known as the Scolopendra levels.{{cite|5|56}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>At the end of the Ninth Floor, a system message announces that Scolopendra has awakened.{{cite|7|Epilogue}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The awakened Scolopendra launches a new nine-tier attack, delivered as a nine-part quest. Its attacks strike the Scolopendra levels, including the Over City, as well as any floor with crawlers on it.{{cite|8|81}}</p>}}
+
+==Introductory Announcement==
+<blockquote>''"Welcome, again, Crawlers to the third floor!''
+
+''There are still a few stragglers working on their [[class]] and [[race]] choices, and that's okay. The vast majority of you are out and about and just starting to learn about the wonders of the Over City. We welcome you to a [[Dungeon Crawler World]] tradition.''
+
+''You all have made some wondrous and unique choices. Of the just under 700,000 crawlers who've made a decision, we have seen almost 40,000 different class choices. Can you believe that? That is a record, and we are very proud to see such diversity.''
+
+''A couple announcements regarding this third floor. While the bathroom penalties have been removed, we want to remind the crawlers that [[Bathrooms|restrooms]] still populate this floor. In the [[Settlement|villages]] you may find restrooms in any pub and in some shops. In the ruins, the toilets are just as prevalent as they were on the higher floors. Please do not force us to backtrack.''
+
+''We are already seeing much interest in the sponsorship program. And while the program doesn't officially get underway until the [[Fourth Floor|fourth floor]], potential [[sponsors]] now have the ability to put in early bids. Therefore, remember to be as entertaining as possible!''
+
+''Finally, many of you are discovering new abilities and [[Magic & Spells|spells]] and wish to try them out. We urge you to do so. But this is just a general warning that any attempts of violence against non-combatant [[NPCs]] should be avoided. While this practice is technically not against the rules, the [[Borant Corporation]] wishes to keep the citizenry as safe as possible. As a result, we have adjusted the experience counter for citizens down to zero. In addition, city guards have been given a slight boost in stats.''
+
+''That's all for now. Get out there and kill, kill, kill!''{{cite|2|7}}</blockquote>
+
+==Layout==
+[[File:Map of floor 3.webp|thumb|''Map by u/Burnt_Out_Hippo, Reddit''|400x400px]]
+===Entry Space===
+Crawlers arrive in a long hallway with golden brick walls beneath an illusory starry ceiling. A red carpet leads to the door of the crawler's [[Game Guide|game guide]], where [[Race]] and [[Class]] selection takes place.{{cite|2|1}} When crawlers step back out, the hallway is gone, and the door opens directly onto a village.{{cite|2|2}} A crawler's starting location is tied to the location of their game guide.{{cite|2|3}}
+
+{{Spoiler|book=3|spoiler=<p>Every crawler entering the Third Floor meets up with their original game guide, so crawlers who shared a guide go through character creation in the same room, one after the other.{{cite|3|25}}</p>}}
+
+Crawlers who descend more than six hours before the floor above collapses are held in stasis until the collapse; those who descend within that six-hour window arrive early.{{cite|1|14}}
+
+===Villages===
+The [[Settlement|villages]] are faux-medieval settlements with streets of wooden slats,{{cite|2|2}} filled with shops, guildhalls, and inns.{{cite|2|3}} They don't have names; the system designates them by size as tiny, small, medium, large, or extra-large, and a crawler can name a village by killing its mayor.{{cite|2|3}} Every medium village has a tutorial guild, and tutorial guilds appear only in villages.{{cite|2|3}} Small villages tend to have overpriced shops that won't buy crawlers' items.{{cite|2|3}} Each village has its own leadership structure.{{cite|2|18}}
+
+{{Spoiler|book=3|spoiler=<p>Traveling caravans also carry passengers between settlements.{{cite|3|25}}</p>}}
+
+The villages are protected by Level 75 [[Village Guard Swordsman|Village Guard Swordsmen]], who are only on duty while the sun is up.{{cite|2|3}} There is no jail, only the death penalty, for crimes such as attacking [[NPCs]], robbing stores, or passing out drunk in the street. Guards won't follow offenders into the ruins, but a crawler who flees can never return to that village.{{cite|2|3}}
+
+===The Ruins===
+The ruins are the abandoned expanses of the city outside the village gates: decrepit, moss-covered brick buildings, overgrown parks, and fog, all filled with mobs.{{cite|2|3}} [[Safe Rooms|Safe rooms]] and [[Bathrooms|restrooms]] are scattered through the ruins as on previous floors.{{cite|2|3}}
+
+Discolored rocks outside village gates can be activated to raise a holographic signpost listing directions and distances to nearby settlements, safe rooms, restrooms, and stairwells.{{cite|2|3}} A related system, the Dungeon Locator, is a concealed map legend at major intersections that intelligent and wandering mobs use to find exits and city bosses; crawlers can only read it with the right skill.{{cite|2|2}}
+
+===Notable Locations===
+[[Grimaldi's Traveling Circus]] was one of the Over City's favorite attractions before the Cataclysm; its feral, transformed performers still stalk the ruins.{{cite|2|4}} The circus is home to [[Ringmaster Grimaldi]], a Level 85 City Boss.{{cite|2|10}}
+
+The [[Medium Skyfowl Settlement]] is a village where a little more than half of the NPCs are [[Skyfowl|skyfowl]], eagle-headed humanoids who can fly.{{cite|2|12}} Smaller bird-like creatures called Chickadees also live there.{{cite|2|18}} The settlement contains the Magistrate's building,{{cite|2|18}} shops such as Lucky's General Goods, and pubs including The One-Eyed Narwhal.{{cite|2|14}}
+
+There are two main clubs in the Over City, the [[Desperado Club]] and Club Vanquisher, and access to one generally excludes a crawler from the other. Club Vanquisher is a country-club-style establishment for old clerics, while the Desperado Club resembles a mix of the Las Vegas Strip, Mardi Gras, and 1970s discos.{{cite|2|15}} The Desperado Club is not a safe room. On later floors, entering the club returns crawlers to the same room, and once crawlers reach the [[Sixth Floor]], the club's Hunting Grounds stairs open, allowing them to return to the Over City.{{cite|2|15}} Crawlers can gain club access before reaching the floor; on the [[First Floor]], some crawlers are branded with a Desperado Pass, which negates the ability to obtain a Vanquisher pass.{{cite|1|19}}
+
+===Safe Rooms===
+Inns in the villages are listed as safe rooms on crawler minimaps.{{cite|2|3}} Unlike the safe rooms of previous floors, these are styled as Renaissance-fair pubs, though they keep the familiar three television screens and are run by [[Bopca]] protectors. Sleeping rooms and food now cost gold.{{cite|2|4}} A room at The Belly-Rubbed Pug costs ten gold a night,{{cite|2|4}} while The One-Eyed Narwhal charges twenty.{{cite|2|14}} Bare-bones safe rooms with no food also appear.{{cite|2|19}}
+
+===Stairwells===
+On the First Floor, the dungeon announced 18,750 entrances down to the fourth level; the number of entrances halves with each floor.{{cite|1|1}} From this floor forward, many stairwells become visible only after certain conditions are met; a staircase to the [[Fourth Floor]] appears in the park where Grimaldi's circus had stood only after [[Carl]] and [[Donut]] resolve its quest.{{cite|2|12}} Crawlers begin leaving notes in bars listing stairwell locations.{{cite|2|23}}
+
+{{Spoiler|book=3|spoiler=<p>Carl later concludes that when a city boss sits on top of a stairwell, as Grimaldi did, the stairwell stays invisible on the map until the boss is gone.{{cite|3|29}}</p>}}
+
+==Mechanics==
+===NPC Interaction===
+Most of the Over City's [[NPCs]] are living, biological creatures engineered and owned by the [[Borant Corporation]]. Their minds are altered every time they are regenerated for a new season: they are planted with false memories, and inconvenient knowledge, such as learning they are props in an intergalactic television show, is erased.{{cite|2|3}} Printed mobs and NPCs are not allowed to exist outside a Syndicate-monitored production; using them for any purpose other than sanctioned entertainment is considered close to a war crime.{{cite|2|3}} After the floor opens, the system lowers the experience gained for killing non-combatant citizens to zero and boosts the stats of city guards.{{cite|2|7}}
+
+===Race and Class Selection===
+Crawlers choose a new [[Race]] and a [[Class]] upon arriving on the Third Floor.{{cite|1|2}} Until then, they receive three stat points per level but can't distribute them; according to [[Mordecai]], changing a crawler's race requires transfiguring them at the cellular level, so the dungeon only makes that investment in crawlers who survive this long.{{cite|1|4}} Crawlers choose their race first, then their class, then distribute their stat points; points fill automatically up to the race and class minimums, and the rest are free to allocate.{{cite|1|47}}
+
+The pool of races is unique every season and differs from crawler to crawler, and the available classes depend on the race chosen.{{cite|1|47}} Crawlers are offered hundreds of races (320 for Donut{{cite|2|1}} and 398 for Carl{{cite|2|2}}), with the [[System AI|system AI]] narrowing each list to three recommendations. Some races and classes require a minimum skill level, a specific achievement, or a minimum view count,{{cite|2|2}} and existing items and memberships can rule options out;{{cite|2|1}} holding a Desperado Pass excludes cleric, paladin, and some monk classes.{{cite|2|2}} Earth Classes, specific to the crawlers' home planet, come with a Silver Earth Box as an incentive.{{cite|2|1}} Transformations take place on beds that appear in the guide's room.{{cite|2|1}}
+
+===Guards===
+The [[Village Guard Swordsman|Village Guard Swordsmen]] are animated by a [[Soul Crystals|soul crystal]] that captures energy from lost souls in the area.{{cite|2|24}} At night they return to their depot, where they sit invulnerable in a stasis mode{{cite|2|23}} while they recharge.{{cite|2|24}}
+
+===Shops and Guildhalls===
+Villages contain class and skill guildhalls, and sometimes special halls for certain races, though quadrupeds generally don't have halls.{{cite|2|3}} Random stores also begin populating the map on this floor.{{cite|1|4}}
+
+===Quests===
+The Third Floor introduces quests. Shortly after arriving, crawlers receive an admin notice that a new Quests tab is available in their interface.{{cite|2|4}} Quests are usually simple, such as delivering something or killing a target.{{cite|2|21}} Unfinished quests disappear when the crawler leaves the floor.{{cite|2|15}} The floor also introduces group quests and event quests: the [[Fools Who Broke the Glass Quest]] is assigned to every crawler within its blast radius, with [[Carl]], [[Donut]], and [[Katia Grim]] designated as hosts who cannot opt out.{{cite|2|24}}
+
+===Leaderboard===
+The [[Leaderboard|leaderboard]] screens found in [[Safe Rooms|safe rooms]] from the [[First Floor]] onward do not populate until the third level collapses.{{cite|1|9}} Just before the [[Fourth Floor]] opens, [[Odette]] reveals a tentative draft of the top ten on her show, noting that the formula mixes views, favorites, levels, and money earned.{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<p>The official leaderboard populates after the first recap episode on the Fourth Floor.{{cite|3|2}} Each crawler in the top ten carries a bounty, payable in a loot box to whoever kills them, and crawlers on the list who survive a floor receive a percentage of their own bounty when it collapses.{{cite|3|3}}</p>}}
+
+===Night and Day Cycle===
+Monsters roam the ruins at all times but are more dangerous at night.{{cite|2|3}} During the day the villages are always safe; at night only their main roads are (usually) safe, and the alleys can be more dangerous than the ruins.{{cite|2|3}} The floor's janitor mobs, the Level 8 [[Street Urchin|Street Urchins]], only come out at night.{{cite|2|12}}
+
+===Elites===
+This floor introduces Elites: powerful, one-of-a-kind, non-boss, non-divine entities.{{cite|2|6}} Thousands of them are spread throughout the urban levels, and unlike most mobs and dungeon NPCs, they can travel freely between the urban floors. They are designed, printed, and imprinted with memories so that they can act out scripted, soap-opera-like storylines for viewers, such as the [[Vengeance of the Daughter]], and the important ones move down to the [[Sixth Floor]] to continue their stories.{{cite|2|7}} Crawlers who earn the [[Meet an Elite Achievement]] see Elites on their maps as dots marked with a black cross.{{cite|2|6}} An Elite can also be a boss, as [[Ringmaster Grimaldi]] is.{{cite|2|10}}
+
+==Mobs and Bosses==
+===Mobs===
+The first mobs [[Carl]] and [[Donut]] encounter are survivors of [[Grimaldi's Traveling Circus]], such as the Level 8 [[Former Circus Lemur|Former Circus Lemurs]] and Level 10 [[Terror the Clown|Terror the Clowns]].{{cite|2|4}} The Level 15 [[Mold Lion|Mold Lions]] were among the first creatures transformed by [[Scolopendra|Scolopendra's]] spores during the [[Cataclysm]].{{cite|2|7}} Other mobs include [[Elf|City Elves]],{{cite|2|17}} [[Shambling Berseker|Shambling Berserkers]],{{cite|2|18}} [[Brain Boiler|Brain Boilers]],{{cite|2|14}} Ruin Flockers,{{cite|2|25}} and the Level 14, ghost-class [[Shadow Leaks]].{{cite|2|21}} [[Incubus|Incubi]] are found only on the urban levels of the dungeon.{{cite|2|1}} The Level 16 [[Krasue]] is based on Southeast Asian folklore.{{cite|2|16}}
+
+The floor's janitor mobs, [[Street Urchin|Street Urchins]], clear both bodies and trash. They ignore crawlers who don't bother them but become tenacious if a crawler gets between them and the trash.{{cite|2|12}}
+
+Some mobs have a stealth ability that keeps them off crawler minimaps until they are spotted.{{cite|2|5}} Any location labeled "corrupt" on the map, such as a "Corrupt Temple," may have mobs inside.{{cite|2|20}}
+
+{{Spoiler|book=3|spoiler=<p>Near the end of the floor, the remnants of [[Meadow Lark]] are overrun by [[Gremlins|Shade Gremlins]],{{cite|3|3}} small green goblin monsters born by the thousands after one of the party's members was lured into an alley by a succubus witch.{{cite|3|8}}</p>}}
+
+===Bosses===
+Several bosses are members of Grimaldi's Traveling Circus, such as [[Heather the Bear]], a Level 19 Neighborhood Boss.{{cite|2|9}} Defeating a neighborhood boss yields a map upgrade.{{cite|2|9}} Other neighborhood bosses include the [[Dispenser]], a manta ray-like creature that camouflages itself against buildings,{{cite|2|14}} and the [[Divider]], which explodes upon death.{{cite|2|18}}
+
+[[Ringmaster Grimaldi]] is a Level 85 City Boss, a dwarf who was transformed into a [[Pestiferous Vine]] during the Cataclysm. When Carl finds him, the system notes that no crawler has yet faced a city boss this season and survived.{{cite|2|10}}
+
+{{Spoiler|book=3|spoiler=<p>Carl receives a Bronze Boss Box for killing [[Miss Quill]], confirming that she was a boss.{{cite|3|2}}</p>}}
+
+==Story==
+===Arrival and the Circus===
+[[Carl]] and [[Donut]] arrive with 3 hours and 35 minutes left before the [[Second Floor]] collapses and are reunited with [[Mordecai]], who has been transformed into a Level 50 [[Incubus]].{{cite|2|1}} Donut keeps her cat race and chooses the [[Former Child Actor Class|Former Child Actor]] class, whose [[Manager Benefit]] binds Mordecai to the party as their manager.{{cite|2|1}} Carl chooses the [[Primal]] race and the [[Compensated Anarchist Class|Compensated Anarchist]] class.{{cite|2|2}}
+
+In the ruins, the pair take on the [[Show Must Go On Quest]] at [[Grimaldi's Traveling Circus]].{{cite|2|4}} Carl kills [[Heather the Bear]]{{cite|2|9}} and poisons [[Ringmaster Grimaldi]] inside the circus tent; the quest is completed when the Elite [[Tsarina Signet]] enters the tent.{{cite|2|11}}
+
+===Medium Skyfowl Settlement===
+At the [[Medium Skyfowl Settlement]],{{cite|2|12}} an orc named [[GumGum]] draws them into the [[Sex Workers Who Fell from the Heavens Quest]], an investigation into women found dead in the alleys.{{cite|2|14}} Joined by [[Katia Grim]],{{cite|2|21}} they blow up the Magistrate's quarters, killing [[Magistrate Featherfall]] and his assistant [[Miss Quill]], and Carl becomes the settlement's acting Magistrate.{{cite|2|22}}
+
+They then learn that Quill was the true power in the village and that Featherfall had been dead the whole time.{{cite|2|22}} With the help of her husband, [[Remex]],{{cite|2|22}} a Soul Leech Capacitor bound to her,{{cite|2|24}} Quill had been preparing The Final War, a three-part heirloom spell that would have unleashed beasts to slaughter everyone in the Over City except the [[Skyfowl|skyfowl]] and Chickadees,{{cite|2|24}} whose feathers her krasue had been collecting.{{cite|2|22}} Learning this completes the quest.{{cite|2|24}}
+
+===The Fools Who Broke the Glass===
+Because Quill's spell was left unfinished, it begins to fail, triggering the [[Fools Who Broke the Glass Quest]], a group event quest that gives crawlers seven minutes before a massive explosion.{{cite|2|24}} Carl contains the initial blast inside a [[Sheol Glass Reaper Case]] salvaged from Quill's collection,{{cite|2|23}} creating [[Carl's Doomsday Scenario (Item)|Carl's Doomsday Scenario]], an unstable explosive that can never be removed from his inventory without detonating.{{cite|2|25}} Remex then begins emitting precursor bursts that turn crawlers' magical gear against them, ahead of a final wild magic explosion. Carl leads a group of crawlers to a stairwell, and they descend to the [[Fourth Floor]] with two days and 18 hours left on the Third Floor's timer.{{cite|2|25}}
+
+Just before they go through the door, Katia triggers explosives Carl had planted at the guards' depot.{{cite|2|25}} The resulting blast and mass soul crystal release greatly temper the final explosion, potentially saving thousands of NPCs and several dozen crawlers.{{cite|2|Epilogue}} The surviving quest participants earn the [[Bandit Achievement]], which upgrades their reward to a Celestial box, 83 in total. [[Borant Corporation|Borant]] uses its single seasonal veto to cancel the rewards after only one box has been opened, and patches out the Hadji and Bandit upgrade achievements.{{cite|2|Epilogue}}
+
+==Achievements==
+{| class="mw-collapsible fandom-table" style="width:100%"
+|+'''Achievements for the Third Floor'''
+!Achievement
+!For
+!Reward
+|-
+|[[It's Elementary, My Dear Crawler Achievement]]
+|getting a quest
+|Not being bored
+|-
+|[[Meet an Elite Achievement]]
+|Meeting an Elite
+|Elites show up on map
+|-
+|[[Lazarus Achievement]]
+|getting hit with an offensive spell above level 15
+|Platinum [[Lucky Bastard Box]]
+|-
+|[[You Can't Fight City Hall! Achievement]]
+|Finding a city boss
+|A lot of people get to watch you die
+|-
+|[[One Quadrillion! Achievement]]
+|First ten [[crawlers]] to get one quadrillion views
+|Gold [[Fan Box]]
+|-
+|[[Yellow-Bellied Chickenshit! Achievement]]
+|Initiated boss battle and neither are dead
+|Pussies don't get prizes
+|-
+|[[Johnny Quest Achievement]]
+|Completed a quest
+|Gold [[Quest Box]]
+|-
+|[[Hadji Achievement]]
+|Completed quest in unusual way
+|Gold Quest Box upgraded to Platinum
+|-
+|[[Assassin! Achievement]]
+|killed ranking NPC
+|Bronze [[Assassin's Box]]
+|-
+|[[Ultimate Extreme Power Achievement]]
+|Becoming town magistrate
+|Platinum [[Tyrant Box]]
+|-
+|[[CockBlock Achievement]]
+|preventing another crawler from completing quest
+|Silver Quest Box
+|-
+|[[Bandit Achievement]]
+|Completing Quest in very unique way
+|Platinum Quest Box upgraded twice to [[Celestial]] box
+|}
+
+The following achievement was earned for actions taken on the Third Floor but opened in [[Dungeon Anarchist's Cookbook (Book)|''The Dungeon Anarchist's Cookbook'']].
+
+{| class="mw-collapsible mw-collapsed fandom-table" style="width:100%"
+|+'''Achievements for the Third Floor'''
+!Achievement
+!For
+!Reward
+|-
+|[[Early Bird Gets to Squirm Achievement]]
+|Went down [[Stairwells]] more than 6 hours before level collapse
+|No reward{{cite|3|2}}
+|}
+
+==Floor Timeline==
+<div class="half-space-list">
+{| class="dccTable mw-collapsible"
+!COUNTDOWN
+!EVENTS
+|-
+| -0 d 06 h
+|[[Carl]] and [[Donut]] descend from the [[Second Floor]].{{cite|1|47}}
+|-
+| -0 d 03 h
+|Carl and Donut arrive on the Third Floor with 3 hours 35 minutes left before the Second Floor collapses.{{cite|2|1}}
+|-
+|8 d 00 h
+|The Second Floor collapses. Just over 700,000 crawlers remain, with eight days to complete the floor.{{cite|2|2}}
+
+* Views: 371.5 Trillion
+* Followers: 7.8 Trillion
+* Favorites: 1.1 Trillion{{cite|2|4}}
+|-
+|7 d 00 h
+|''Dungeon Crawler World: Earth'', episode 9.{{cite|2|7}}
+|-
+|6 d 23 h
+|
+* Views: 998.3 Trillion
+* Followers: 16.5 Trillion
+* Favorites: 3 Trillion{{cite|2|8}}
+Carl is rendered unconscious for fifteen hours.{{cite|2|8}}
+|-
+|5 d 10 h
+|
+* Views: 1.4 Quadrillion
+* Followers: 30 Trillion
+* Favorites: 6.2 Trillion{{cite|2|13}}
+|-
+|3 d 16 h
+|
+* Views: 1.9 Quadrillion
+* Followers: 72 Trillion
+* Favorites: 13.1 Trillion{{cite|2|18}}
+|-
+|2 d 18 h
+|Carl, Donut, [[Mongo]], and [[Katia Grim|Katia]] descend to the [[Fourth Floor]] during the [[Fools Who Broke the Glass Quest]].{{cite|2|25}}
+|-
+|0 d 00 h
+|The Third Floor collapses.
+|}
+</div>
+
+==Trivia==
+* [[Bopca|Bopcas]] and shopkeepers don't have access to the feed, so they receive a physical newsletter after each recap episode.{{cite|2|8}}
+
+==References==
+<references />
+
+{{DEFAULTSORT:Dungeon Floor 03}}
+[[Category:Dungeon Floors]][[Category:Floor 3|{{PAGENAME}}]]

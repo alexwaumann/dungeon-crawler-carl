@@ -1,0 +1,191 @@
+{{Item
+|title=Inventory
+|image=
+|imagecaption=
+|type=Crawler Interface
+|keywords=Dungeon Mechanic, Dimensional Space, Hotlist, Loot, UI
+|effects=
+*Effectively unlimited storage for anything the crawler can lift for about four seconds
+*Time-locked: stored food doesn't spoil
+*Living creatures placed inside die instantly
+|source=
+*[[System AI]]
+*[[Borant Corporation]]
+|buy=
+|sell=
+}}
+{{Quote|And if you can physically lift it off the ground by yourself for about four seconds, you can put it in your space, no matter how big it is.|[[Mordecai]]{{cite|1|5}}}}
+'''Inventory''' is the dimensional storage and cataloging system that each [[crawler]] in the World [[Dungeon]] uses to carry items.{{cite|1|5}} It is managed through a mental menu in the crawler's [[Heads-Up Display (HUD)]].{{cite|1|5}}
+
+==Description==
+The inventory replaced the slot-based system used in previous seasons, which had limited capacity and standard weight limits. According to [[Mordecai]], the system [[Borant Corporation|Borant]] introduced for the Earth season provides effectively unlimited storage for non-living objects.{{cite|1|5}} Crawlers can view, organize, add, and remove items at will; consumables such as potions stack up to 999 per slot and can be pinned to the [[#Hotlist|hotlist]].{{cite|1|5}}
+
+The inventory is activated during [[tutorial]] training, which requires an Intelligence of at least two; creatures that do not qualify are designated as [[Pets & Dungeon Familiars|pets]] instead.{{cite|1|4}} Until it is activated, a crawler cannot access [[Loot Boxes|loot boxes]] they have already earned,{{cite|1|2}} and crawlers who skip the tutorial guild entirely never receive an inventory.{{cite|1|27}}
+
+Stored items are time-locked, so food and other organic materials do not spoil. Mordecai explains that crawlers in previous seasons slowly starved while waiting out level timers, which made for poor television.{{cite|1|5}} Volatile explosives remain stable in storage; the description of [[Goblin Dynamite]] advises keeping it in inventory until it is needed.{{cite|1|10}} A lit fuse, however, keeps burning: a burning smoke bomb added to a corpse's inventory is still sputtering when retrieved,{{cite|1|20}} and [[Carl]] later stores pre-lit hob-lobbers to shorten their fuses.{{cite|2|18}}
+
+Crawlers cannot browse one another's inventories, though party members can examine each other's equipped gear through the [[Party#Party Menu|Party Menu]].{{cite|1|7}} The main exception is [[#Looting|looting]] a dead crawler's corpse.{{cite|1|13}}
+
+==Operation==
+===Adding and Removing Items===
+Items are added by mentally selecting an "Add Item to Inventory" prompt; the object vanishes from the physical world{{cite|1|5}} and appears in the item list under a '''New''' tab.{{cite|1|30}} Selecting an item in the menu teleports it back into the crawler's hand.{{cite|1|5}}{{cite|1|25}} A filled container, such as a filing cabinet or backpack, can be stored whole; its contents are indexed automatically, and the container can later be retrieved with or without them.{{cite|1|25}}
+
+Storage is governed by several rules:
+*The crawler must be able to lift the item off the ground unassisted for about four seconds.{{cite|1|5}}
+*A living creature placed in inventory dies instantly{{cite|1|5}} unless it is held in a [[Pet Carrier]].{{cite|2|14}} Corpses can be stored normally.{{cite|1|33}}
+*Loose powder must be bagged before it can be stored.{{cite|1|17}}
+*Equipped gear can be transferred directly into inventory.{{cite|2|25}}
+
+{{Spoiler|book=3|spoiler=<p>Prize cases cannot be stored until they have been opened.{{cite|3|5}} Liquids could originally be stored loose,{{cite|3|22}} but a patch announced before the [[Fourth Floor]] collapses requires them to be in a container.{{cite|3|29}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Crawlers feel a haptic buzz when they grab something that can be stored.{{cite|7|68}}</p>}}
+
+===Tabs and Sorting===
+The [[System AI]] automatically catalogs items as they are collected, sorting them into tabs such as Potions and Healing,{{cite|1|5}} Food Items, Pharmaceuticals, Crafting Items,{{cite|1|8}} Worthless Garbage,{{cite|1|27}} and Quest Clues.{{cite|2|18}} Unopened [[Loot Boxes|loot boxes]] are kept in an "Awards and Boxes" tab,{{cite|1|2}} where they are listed as ''Ready to Open''.{{cite|1|5}}
+
+Leveling the [[Determine Value Skill]] unlocks additional sorting options, beginning with sorting by value{{cite|1|19}} and later adding a History tab. Without the History tab, a removed item leaves no record; even with it, past items show only their names and categories.{{cite|1|47}}
+
+{{Spoiler|book=3|spoiler=<p>A further level of Determine Value displays each item's rarity, though not its monetary value.{{cite|3|7}} When a portal marks compatible keys in a crawler's inventory, a matching sort option appears.{{cite|3|15}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Stored bodies are filed in a "Graveyard" section,{{cite|7|62}} and crawlers can sort items into folders of their own.{{cite|7|71}}</p>}}
+
+===Hotlist===
+The hotlist is a ten-slot quick-access bar along the bottom of a crawler's display that holds both spells and items.{{cite|1|4}} Pinned items, such as potions, can be used with a thought instead of being handled physically.{{cite|1|5}}
+
+{{Spoiler|book=5|spoiler=<p>Remote detonator triggers can also be placed on the hotlist,{{cite|5|5}} and some items can be activated while still in inventory, such as an alarm trap primed in the item list before being thrown.{{cite|5|34}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Skill potions can expand the hotlist. A Hotlist Expansion potion increases it from 10 slots to 20,{{cite|8|10}} and a Platinum Hotlist Expansion increases it to 25 and unlocks the Contingency skill, which lets a crawler program hotlist items to activate automatically under predetermined circumstances.{{cite|8|25}}</p>}}
+
+===Equipped Gear===
+Bipedal crawlers must remove an item from inventory and physically put it on,{{cite|1|6}} which can mean fastening buckles with their teeth.{{cite|2|17}} Quadruped crawlers, such as [[Cat|cats]], use a different interface that lets them equip items and perform actions directly from the [[Heads-Up Display (HUD)|HUD]],{{cite|1|7}} such as lighting a wick.{{cite|1|40}} They can also pull nearby loose items into inventory without touching them, as long as the items are not too heavy or too far away.{{cite|1|32}} Armor equipped by [[Katia Grim]] disappears and adds to her mass.{{cite|2|21}}
+
+{{Spoiler|book=8|spoiler=<p>When a magical attack turns [[Carl]] into a quadruped, several of his equipped items are automatically moved into his inventory, and he cannot re-equip them until he returns to his normal form.{{cite|8|81}}</p>}}
+
+===Living Creatures===
+A pet carrier keeps a living creature in stasis. [[Donut]]'s carrier for [[Mongo]] is roughly the size of a Rubik's Cube; when activated, it pulls Mongo inside to rest and recover until he is called back out.{{cite|2|14}}
+
+{{Spoiler|book=4|spoiler=<p>Gnomish Live Ammo Balls use the same technology, so a mob held inside one can be stored, though the balls usually break on impact when thrown.{{cite|4|13}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A pet must be in a carrier in its owner's inventory to be taken down a stairwell.{{cite|6|60}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Pet carriers cannot hold crawlers, though an XL carrier can briefly hold a willing crawler for about ten seconds before it breaks and expels them with a Bonked debuff.{{cite|8|61}}</p>}}
+
+===Item Interactions===
+Some magical items cannot function while stored; [[Mordecai]] warns that a Suppurating Eye spy scroll will not work while it remains in Carl's inventory.{{cite|2|21}}
+
+{{Spoiler|book=3|spoiler=<p>Certain portal keys must be equipped or held outside of inventory to grant passage,{{cite|3|15}} while a player-killer bounty coupon pays out only if it is in the killer's inventory.{{cite|3|18}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Items can be combined without leaving the inventory by mentally dragging one onto another in the item list.{{cite|4|31}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Components of a stored item can be extracted separately, such as a ring from a stored severed arm.{{cite|6|58}} Some items are bound to their owner: the Filthy Little Crawler's Book of Voodoo cannot be traded, destroyed, or discarded, and returns to inventory on its own if dropped.{{cite|6|40}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Some gear, such as Donut's explosive claw caps, can be armed from within inventory,{{cite|8|9}} while storing certain magical items breaks their magical connection.{{cite|8|87}}</p>}}
+
+===Access Restrictions===
+A crawler's HUD is normally switched off inside a production trailer during a talk-show appearance.{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>[[Borant Corporation|Borant]] runs the crawl on a two-layer planetary zone system. A trailer below sea level remains in the main zone, so crawlers keep inventory access there.{{cite|3|20}} In a trailer above the surface, admins can still open a crawler's inventory briefly.{{cite|3|Epilogue}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Being below sea level does not guarantee access; Carl loses his menus and inventory in a submarine trailer on the [[Fifth Floor]].{{cite|4|18}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Inventories are locked in the Staging Area that crawlers pass through between floors,{{cite|5|1}} as well as during [[CrawlCon]], where a handler has to open Carl's inventory briefly so he can retrieve his badge.{{cite|5|30}} The [[Peace-Bonded]] status effect also prevents inventory access.{{cite|5|66}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Once deck combat begins, the squad leader loses access to magic and inventory and can use only potions, scrolls, and wands already on hand.{{cite|6|8}} Only the squad leader can hold cards; when Carl tries to store one, the system refuses,{{cite|6|4}} and he later has to carry a pile of them in the waistband of his boxers.{{cite|6|59}}</p>}}
+
+===Patches and Administration===
+The System AI describes the inventory as a privilege and patches unintended exploits, announcing changes in the patch notes that follow each episode.{{cite|1|14}} A patch announced after the show's premiere episode removed two early exploits: [[mobs]] can no longer be killed by adding them to inventory, and items no longer preserve momentum when stored.{{cite|1|14}}
+
+{{Spoiler|book=4|spoiler=<p>When a patch makes an item ineligible for storage, the crawler receives a five-second warning before it is ejected.{{cite|4|24}} The [[Syndicate]] can also place inventory items under an administrative lock pending a court appeal.{{cite|4|26}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Rules governing crawlers' inventory items limit what the showrunners can remove; [[Orren]] admits the Syndicate cannot simply take back the [[Gate of the Feral Gods]].{{cite|5|1}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>When Orren threatens to remove a bin of [[Valtay Corporation|Valtay]] pills from Carl's inventory, [[Quasar]] cites settled caselaw, since Carl obtained the loot from a legal, paid-for sponsor box.{{cite|6|51}}</p>}}
+
+==Looting==
+The crawler who lands the killing blow{{cite|1|20}} or deals the most damage{{cite|1|8}} has first rights to loot a corpse. These rights lapse after a short window{{cite|1|20}}{{cite|1|30}} or as soon as the looter cancels the creature's loot box in their [[Heads-Up Display (HUD)|HUD]].{{cite|1|20}} Items can be freely added to or removed from a corpse's inventory, as with a chest.{{cite|1|20}}
+
+When a [[crawler]] dies, other crawlers can loot everything they carried except unopened [[Loot Boxes|loot boxes]]. Non-crawlers can loot a dead crawler's body but cannot access their inventory.{{cite|1|13}}
+
+{{Spoiler|book=5|spoiler=<p>Some corpse remains crumble to dust when picked up,{{cite|5|39}} and a crawler who turns to dust leaves a body that cannot be looted.{{cite|5|48}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Looting rights also apply to whole bodies; after [[Donut]] kills [[Huanxin Jinx|Huanxin]], [[Carl]] cannot store the corpse until Donut grants him permission to loot.{{cite|7|86}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>[[Mobs]] cannot loot a crawler's inventory, but according to [[Mordecai]], [[NPCs]] can under certain circumstances.{{cite|8|21}}</p>}}
+
+==Achievements==
+{| class="dccProgTable mw-collapsible mw-collapsed" style="width:100%"
+!ACHIEVEMENT
+!FOR
+!REWARD
+|-
+|[[Loot Achievement]]
+|equipping something found in the dungeon for the first time.
+|none{{cite|1|6}}
+|-
+|[[Oooh, Magic Achievement]]
+|equipping magical gear for the first time.
+|Bronze [[Adventurer Box]]{{cite|1|6}}
+|-
+|N/A
+|looting a corpse for the first time.
+|Bronze [[Adventurer Box]]{{cite|1|8}}
+|-
+|N/A
+|equipping jewelry for the first time.
+|none{{cite|1|6}}
+|-
+|N/A
+|storing more than 1 ton of weight in inventory.
+|Gold [[Looter Box]]{{cite|1|19}}
+|-
+|N/A
+|storing more than 10 tons of weight in inventory.
+|Gold [[Looter Box]]{{cite|1|25}}
+|-
+|[[Mentally Unstable Clothing Hoarder Achievement]]
+|having over 500 of the exact same stackable clothing item in inventory.
+|none{{cite|3|25}}
+|-
+|[[Bomb's Away Achievement|Bombs Away! Achievement]]
+|dropping a huge load of bombs from inventory while floating in midair.
+|Gold Payload Box{{cite|8|10}}
+|}
+
+==Story==
+[[Carl]] routinely stores large amounts of salvage. On the [[First Floor]], he strips a goblin workshop of its tools, tables, and explosives{{cite|1|17}} and clears a gym of its weights, a broken door, and a filing cabinet.{{cite|1|25}} He also deploys stored objects in combat, at one point dropping an alchemy table over himself and [[Donut]] for cover.{{cite|1|34}}
+
+While fleeing [[Frank Q]] and [[Maggie My]], Carl leaves a lit smoke bomb and two sticks of dynamite, one of them lit, in a dead rat's inventory.{{cite|1|20}} When Frank later loots the rat, the dynamite costs him a hand.{{cite|1|43}}
+
+After unlocking the History tab, Carl finds three [[Valtay Corporation]] items he has never seen, including an illegal communications relay and a pulse pistol. He traces them to [[Agatha]]'s shopping cart, which he had stored during the [[Ball of Swine]] fight and later returned without examining its contents.{{cite|1|47}}
+
+During the final quest of the [[Third Floor]], Carl tries to store a Sheol Glass Reaper Case closed around an overloaded soul crystal and receives an error.{{cite|2|24}} After the crystal detonates inside the case, he is able to store the contained explosion, which becomes [[Carl's Doomsday Scenario (Item)|Carl's Doomsday Scenario]], an unstable explosive that would detonate less than a second after being removed.{{cite|2|25}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Carl builds an open-top "Ugly-Ass Backpack" that the system treats as a container. Loaded with heavy metal poles, it equips itself to [[Katia Grim|Katia]] and merges well over a ton of metal into her mass; she can unequip it by pulling it back into her inventory.{{cite|3|13}} When the liquids patch takes effect, the blood Katia had stored loose sprays back out of her for twenty seconds.{{cite|3|29}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Katia uses the same technique to store an entire floating house.{{cite|4|20}} [[Borant Corporation|Borant]] patches the exploit after the next recap episode, and the house is ejected inside a tavern, destroying it.{{cite|4|24}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Items taken from the [[Eighth Floor]]'s memory zones are temporary: Carl notes that a working phone he stores will turn to dust when the floor ends,{{cite|6|4}} and anything picked up inside a memory disappears once the floor collapses.{{cite|6|50}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>At the start of the [[Ninth Floor]], the system removes those items from every crawler's inventory.{{cite|7|1}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Eleventh Floor]], the goddess [[Eris]] forces nearby crawlers to swap inventories with whoever is closest; Carl receives thousands of unsorted hats while Donut receives his bombs.{{cite|8|97}} The inventories are restored when Eris leaves, but all organization is lost,{{cite|8|97}} leaving hours of Carl's sorting work in a mess.{{cite|8|98}}</p>}}
+
+==Trivia==
+[[Mobs]] do not have dimensional inventories; a dead rat's inventory is a cramped grid{{cite|1|20}} like the slot-based system crawlers used in previous seasons.{{cite|1|5}} [[Mordecai]] lacks one as well and carries items in his pockets,{{cite|2|8}} while the merchant [[Quint]] has an inventory similar to a crawler's.{{cite|2|15}}
+
+{{Spoiler|book=3|spoiler=<p>According to [[Dungeon Anarchist's Cookbook (Item)|The Dungeon Anarchist's Cookbook]], items pulled from inventory in earlier seasons had a 15-second waiting period, which made unstable explosives nearly impossible to use. A later author notes that the delay has been removed.{{cite|3|13}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Chris Andrews, an igneous crawler, claims to lose health whenever he moves items in or out of inventory, a trade-off for his very high Constitution.{{cite|4|14}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>[[Hunters]], like most [[NPCs]], use the slot-based system, which limits how much they can carry.{{cite|5|14}}{{cite|5|69}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Crawler Interface]]
+[[Category:Crawler Mechanics]]
+[[Category:Dungeon Mechanics]]
+[[Category:Items]]
+[[Category:Floor 1]]

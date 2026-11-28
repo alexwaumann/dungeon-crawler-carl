@@ -1,0 +1,51 @@
+{
+  "id": "donut",
+  "name": "Princess Donut",
+  "say": "DOE-nut",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "Bea's prize-winning Persian show cat, stuck with Carl at the apocalypse.",
+  "aliases": [
+    { "text": "Donut" },
+    { "text": "Doughnut" },
+    { "text": "Princess Donut the Queen Anne Chonk", "since": { "book": 1, "chapter": 7 } },
+    { "text": "Queen Anne Chonk", "since": { "book": 1, "chapter": 7 } },
+    { "text": "Grand Champion Best in Dungeon", "since": { "book": 1, "chapter": 7 } },
+    { "text": "Former Child Actor", "since": { "book": 2, "chapter": 1 } }
+  ],
+  "images": [{ "src": "donut-1.webp" }],
+  "art": "A fluffy, flat-faced tortoiseshell Persian show cat with a mottled coat of black, beige and white and round yellow eyes, held to impossible grooming standards. She sits imperiously on a man's shoulder as though it were a throne.",
+  "chips": [
+    { "kind": "species", "value": "Persian cat" },
+    { "kind": "role", "value": "Show cat" },
+    { "kind": "role", "value": "Party leader", "since": { "book": 1, "chapter": 7 } },
+    { "kind": "class", "value": "Former Child Actor", "since": { "book": 2, "chapter": 1 } },
+    { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 2 } },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 28 } },
+    { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 1 } },
+    { "kind": "floor", "value": 4, "since": { "book": 2 } },
+    { "kind": "floor", "value": 5, "since": { "book": 4, "chapter": 1 } }
+  ],
+  "facts": [
+    { "id": "bea", "text": "Belongs to Bea, Carl's ex, whose family raises and shows Persian cats." },
+    { "id": "snack", "text": "Snatches the Enhanced Pet Biscuit out of Carl's hand and eats it.", "since": { "book": 1, "chapter": 5 } },
+    { "id": "voice", "text": "Comes out of it talking, in a voice both sultry and pompous.", "since": { "book": 1, "chapter": 6 } },
+    { "id": "leader", "text": "Highest stats in the party, so she's in charge. She names it the Royal Court.", "since": { "book": 1, "chapter": 7 } },
+    { "id": "shoulder", "text": "Fights from Carl's shoulder, firing Magic Missile.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "caps", "text": "Types in ALL CAPS in party chat, no matter how often Carl objects.", "since": { "book": 1, "chapter": 15 } }
+  ],
+  "links": [
+    { "to": "royal-court", "relation": "leads", "since": { "book": 1, "chapter": 7 } },
+    { "to": "mongo", "relation": "pet", "since": { "book": 1, "chapter": 47 } },
+    { "to": "sepsis-crown", "relation": "owns", "since": { "book": 1, "chapter": 7 } },
+    { "to": "enhanced-pet-biscuit", "relation": "see-also", "since": { "book": 1, "chapter": 5 } },
+    { "to": "former-child-actor", "relation": "see-also", "since": { "book": 2, "chapter": 1 } },
+    { "to": "goblin-pass-tattoo", "relation": "owns", "since": { "book": 1, "chapter": 19 } },
+    { "to": "fireball-or-custard", "relation": "owns", "since": { "book": 1, "chapter": 39 } }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Donut",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  ]
+}

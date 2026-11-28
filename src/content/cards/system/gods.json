@@ -1,0 +1,19 @@
+{
+  "id": "gods",
+  "name": "The Gods",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 25 },
+  "tagline": "Dungeon deities that Mordecai says are bought, not believed in.",
+  "aliases": [{ "text": "gods" }, { "text": "deity" }, { "text": "deities" }, { "text": "god" }],
+  "images": [],
+  "art": "A pantheon of paid-for gods glimpsed as shrines and statues in the dungeon. They are sponsored like athletes.",
+  "chips": [{ "kind": "theme", "value": "Paid-for divinity" }],
+  "facts": [
+    { "id": "pay", "text": "Mordecai: there are no real gods here, only those who pay for the privilege." },
+    { "id": "grull", "text": "Carl's new War Gauntlet is named for a war god, Grull." },
+    { "id": "sponsorship", "text": "Outsiders can buy a deity sponsorship to reach crawlers before Floor 6.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "in-person", "text": "Gods don't show up in person until the Fourth Floor.", "since": { "book": 2, "chapter": 3 } }
+  ],
+  "links": [{ "to": "grull", "relation": "see-also" }, { "to": "fourth-floor", "relation": "see-also", "since": { "book": 2, "chapter": 3 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Gods", "https://dungeon-crawler-carl.fandom.com/wiki/Sponsors"]
+}

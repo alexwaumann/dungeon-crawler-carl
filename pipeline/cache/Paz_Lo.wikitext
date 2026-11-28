@@ -1,0 +1,125 @@
+{{SpoilH|6}}
+
+{{Character info
+|name=Paz Lo
+|image1=Paz by nullicat.webp
+|caption-image1=Art by u/Nullicat, Reddit
+|aliases=
+|origin=Earth (Cuba)
+|occupation=Prison guard
+|first_appearance=Book 6, Chapter 5
+|crawler_id=
+|crawler_#=8,199,454
+|species=Human {{!}} [[Human]]
+|class=Santero
+|age=Mid-thirties
+|height=
+|weight=
+|hair=
+|eyes=
+|level=45 (Book 6, Ch 5)<br>101 (Book 6, Ch 72)
+|highest_stat=
+|skills=
+*Turtle
+|spells=
+*Self-Destruct
+*Healing spells
+*Protection spells
+*Necromancy spells
+|weapon=Summoned mace
+|gear_head=Backwards baseball cap
+|gear_torso=Silver holy armor breastplate
+|gear_hands=Armored vambraces
+|gear_legs=Armored leg plates
+|gear_feet=Platform plate boots
+|gear=
+|titles=
+*The God Predator
+|party=
+*[[Anton Lopez]]
+*[[Sister Ines|Sister Ines Quiteria]]
+|guild=
+|organizations=
+*Team Sister Ines
+|patrons=
+|gods=
+*[[Ogun]] (formerly)
+|allies=
+*[[Anton Lopez]]
+*[[Carl]]
+*[[Donut]]
+*[[Mongo]]
+*[[Tserendolgor]]
+*[[Osvaldo]]
+|enemies=
+*[[Ogun]]
+*[[Ysalte]]
+|status=Deceased
+|injuries=
+*Handprint burn across face
+|conditions=
+*[[Inevitable Debuff|Inevitable]] debuff
+*Bound into a [[T'Ghee Card|Totem]] card
+*Marked for death by all deities except sworn enemies of [[Ysalte]]
+}}
+
+{{Quote|That fake god said I'd be alone, but I won't be. I know it. My soul is at peace.|Paz Lo{{cite|6|16}}}}
+
+'''Paz Lo''' is a [[Crawler]] from Earth and a Santero who entered the [[Dungeon]] with his cousin, [[Anton Lopez]], and [[Sister Ines|Sister Ines Quiteria]]. He briefly allied with [[Carl]] and [[Donut]] on the [[Eighth Floor]].{{cite|6|5}}
+
+== Description ==
+Paz is good-natured and self-deprecating,{{cite|6|6}} though easily frightened.{{cite|6|5}} He is religious, loyal to his cousin [[Anton Lopez|Anton]],{{cite|6|16}} and protective of [[Sister Ines]].{{cite|6|5}} He knows Cuba well and points out where the [[Dungeon]]'s versions of its wildlife{{cite|6|6}} and landmarks differ from the real ones.{{cite|6|10}}
+
+== Appearance ==
+Paz is a Hispanic man in his mid-thirties. He wears a backwards baseball cap and glowing silver plate armor, including platform boots that add seven or eight inches to his height. While he worshipped [[Ogun]], a glowing palm frond symbol floated over his head.{{cite|6|5}} He is missing a tooth.{{cite|6|6}} Out of his armor, he is thin, with a large, poorly inked cross depicting Jesus tattooed across his back.{{cite|6|14}}
+
+Ogun later burned a sideways handprint into his face, exposing muscle and teeth.{{cite|6|16}} The burn remained visible after he became a [[T'Ghee Card|Totem]] card.{{cite|6|56}}
+
+== History ==
+Paz and [[Anton Lopez|Anton]] were guards at a women's prison in Cuba. They survived Earth's transformation because they were outside, escorting inmates to the medical building, when it occurred. One of the inmates was [[Sister Ines]], who had been imprisoned for poisoning the sisters of her convent and was known in the press as ''El Segador de La Habana'' ("The Reaper of Havana"). The three entered the [[Dungeon]] as part of a larger group.{{cite|6|16}}
+
+== Story ==
+=== Book 6 ===
+Paz's group met [[Carl]] and [[Donut]] on the [[Eighth Floor]]. [[Sister Ines]] agreed to work with them if they helped capture a [[Monk Seal]] for her [[T'Ghee (game)|T'Ghee]] squad; a previous attempt had nearly killed Paz.{{cite|6|5}} Against the seal, [[Yago]], Paz drew aggro with Turtle and struck it down with a summoned mace, allowing Carl to flag it for Team Sister Ines.{{cite|6|6}}
+
+At the Colón Cemetery, the unsettled dead of a corrupted [[Ghommid]] settlement focused on Paz as a Santero, forcing the group into a saferoom.{{cite|6|10}} There, the orisha [[Asojano]] asked Paz to repair his shrine, and Paz bargained for an escort to the temple.{{cite|6|11}} Once they arrived, [[Ogun]] ordered Paz and [[Anton Lopez|Anton]] to repair his shrine instead, on pain of a smite.{{cite|6|14}}
+
+In the [[Thorn Room Boss Battle|Celestial Thorn Room]], Anton, charmed by [[Oshun]], threw a piece of Ogun's shrine out the door. Seeking protection from Ogun, the cousins tried to rebuild [[Legba]]'s shrine instead of [[Yemaya]]'s, against Carl's advice, but knocked it over when Asojano struck them with a bleeding debuff. Ogun then marked both cousins as shunned.{{cite|6|15}}
+
+Ogun appeared in person, revoked Paz's grace with a hand to his face, and crushed Anton to death. Cured of every condition except the [[Inevitable Debuff|Inevitable]] debuff, Paz regained his memories. He told Carl that Sister Ines's racial skill made others protect her and forget what they learned about her, that he and Anton had worshipped Ogun to resist it, and that she had killed before entering the Dungeon, though he maintained she had done nothing evil since. When Sister Ines recovered, Paz apologized and asked her to let him go; she instead stabbed him in the neck with her team flag, turning him into a common [[T'Ghee Card|Totem]] card.{{cite|6|16}}
+
+Carl resolved to tear the card.{{cite|6|17}} When Carl asked [[Mordecai]] about saving Paz, he learned that a pulpmancer in [[Larracos]] could undo card magic, but the mage was most likely dead.{{cite|6|26}} During a three-way card battle with Carl's squad and [[Quan Ch]], Sister Ines summoned Paz, who begged her, "Please. No more." Quan forced her to play a Flee card before Paz could self-destruct, and he dissipated.{{cite|6|56}}
+
+After [[Louis]] killed Sister Ines in her sleep, her corpse transformed into the goddess [[Ysalte]], who inherited her deck.{{cite|6|66}} When Ysalte summoned Paz, [[Katia Grim|Katia]] trapped him in a shield{{cite|6|68}} and handed him a bolt.{{cite|6|69}} It was her [[Bolt of Ophiotaurus]],{{cite|6|72}} which suspends a deity's invulnerability for fifteen seconds when driven into the god's eye.{{cite|3|29}} Paz drove it into Ysalte's eye and triggered a focused Self-Destruct, decapitating her. The system credited him with the kill and marked him for death by all deities except Ysalte's sworn enemies.{{cite|6|69}}
+
+The card afterward read "The God Predator. Level 101 Former Crawler." At Katia's urging and in keeping with Paz's earlier plea, Carl declined to keep it, and Donut ripped it.{{cite|6|72}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>[[Osvaldo]] later told Carl that Paz, Anton, and Sister Ines had been his friends.{{cite|8|41}}</p>}}
+
+== Progression ==
+*'''Book 6, Chapter 5:''' Level 45 Human Santero, worshipper of [[Ogun]].{{cite|6|5}}
+*'''Abilities:''' Turtle, a temporary shield that draws aggro but roots him in place until it expires, passing excess damage to him if it breaks;{{cite|6|6}} a directional Self-Destruct spell;{{cite|6|5}} healing and necromancy spells; and several protection spells granted by Ogun.{{cite|6|6}} Unsettled undead focus their aggro on him, and he gains a temporary strength boost each time one is killed.{{cite|6|10}}
+*'''Book 6, Chapter 72:''' Level 101 Former Crawler card titled "The God Predator," with armor upgraded by [[Ysalte]]'s equipment.{{cite|6|72}}
+
+== Trivia ==
+*[[Carl]] calls Paz a paladin;{{cite|6|10}} [[Sister Ines]] describes a Santero as a necromancer cleric.{{cite|6|6}}
+*Paz's breastplate weighs almost nothing unequipped but makes him extremely heavy to carry while worn.{{cite|6|14}}
+*[[Ogun]] cursed Paz to pierce the veil "alone and without armor";{{cite|6|16}} as a card, his armor was instead upgraded.{{cite|6|72}}
+*Paz learned from his father, a sugar plantation worker, that the Caribbean monk seal had been hunted to extinction.{{cite|6|6}}
+
+== Speculation ==
+*[[Carl]] wondered whether Paz remained conscious as a card;{{cite|6|17}} his plea during the [[Quan Ch]] battle suggests he did.{{cite|6|56}}
+{{Spoiler|book=8|spoiler=<ul><li>When Carl's [[Scavenger's Daughter Upgrade Patch|Scavenger's Daughter patch]] permanently summoned [[Imani]]'s card [[Jacobus]], both Carl and [[Donut]] thought of Paz. Calling it "a god thing," Carl doubted it could be repeated to free another card.{{cite|8|36}}</li></ul>}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Former Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 8]]

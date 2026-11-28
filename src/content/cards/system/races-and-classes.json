@@ -1,0 +1,29 @@
+{
+  "id": "races-and-classes",
+  "name": "Race and Class Selection",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "On Floor 3, every crawler picks a new body and a job.",
+  "aliases": [{ "text": "class" }, { "text": "race" }, { "text": "class selection" }, { "text": "race selection" }, { "text": "Earth class" }],
+  "images": [{ "src": "races-and-classes-1.webp" }],
+  "art": "A hall of glowing doors, each labeled with a strange profession or a monstrous body to try on. A man and a cat stand before it, overwhelmed.",
+  "chips": [{ "kind": "theme", "value": "Character build" }],
+  "facts": [
+    { "id": "why-wait", "text": "Transforming a crawler costs energy, so the dungeon waits to see who survives." },
+    { "id": "seasons", "text": "The menu of classes changes every season.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "ratings", "text": "A bad pick can tank a crawler's popularity overnight.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "ai-picks", "text": "The AI, not Borant, makes the recommendations, based on a crawler's skills.", "since": { "book": 1, "chapter": 47 } },
+    {
+      "id": "earth-classes",
+      "text": "Earth classes, built on human culture, are encouraged because they rate well.",
+      "since": { "book": 1, "chapter": 47 }
+    },
+    { "id": "record", "text": "Earth's crawlers pick almost 40,000 different classes, a record.", "since": { "book": 2, "chapter": 7 } }
+  ],
+  "links": [{ "to": "third-floor", "relation": "see-also" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Class",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Crawler",
+    "https://dungeon-crawler-carl.fandom.com/wiki/List_of_Classes"
+  ]
+}

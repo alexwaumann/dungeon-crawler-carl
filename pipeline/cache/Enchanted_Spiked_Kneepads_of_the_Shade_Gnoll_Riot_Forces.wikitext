@@ -1,0 +1,28 @@
+{{Item
+|effects=
+* Equipped armor gains +10% Damage Reflect
+*Cancels momentum-based attacks
+|source=Gold [[Crowd Control Box]]
+|image=Boxers and kneepads.jpg
+|imagecaption=Official Kickstarter art by Luciano Fleitas
+}}{{Quote | quote = “Remember when I said you looked ridiculous before?” Donut said, looking me up and down. “Mordecai, darling. Is there a worst-dressed award for the dungeon?”<ref>{{ref|1|12}} (p. 108). Dandy House. Kindle Edition.</ref>}}
+'''Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces''' are self-adjusting slip-on knee bracers covered in retractable 8" (20.32cm) long, thin, needle-like spikes, which seem to "magically" pop out when needed.
+
+==AI Description==
+<blockquote><p>'''Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces''' <br/>Adds 10% Damage Reflect to all equipped armor. <br/>Cancels all Momentum-based attacks.</p>
+<p>Made of skin and fur and the spiky things from the back of Thorn Cadavers, these kneepads are both good protection and they’re stylish. Stylish, that is, if your knees are cosplaying as hedgehogs.<ref>{{ref|1|12}} (pp. 107-108). Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+[[Carl]] receives the Kneepads in a Gold [[Crowd Control Box]] as an award for killing 15+ [[mobs]] in a single attack (by lobbing some [[Goblin Dynamite]] into the [[Hoarder]]'s lair).{{cite|1|11}}{{cite|1|12}} For a full breakdown of his increasingly disastrous ensemble on the [[First Floor]], see [[Carl/Floor 1]].
+
+==References==
+<references />  
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Clothing]]
+[[Category:Floor 1]]
+[[Category:Carl]]
+{{DEFAULTSORT:Spiked_Kneepads_of_the_Shade_Gnoll_Riot_Forces}}

@@ -1,0 +1,129 @@
+{{Class
+|title1=
+|image1=Desperado drinks.png
+|caption-image1=
+|type=[[Class#Earth Classes|Earth Class]] (Monk/Rogue hybrid)
+|subclass_of=
+|prerequisites=
+*Level 5 [[Explosives Handling Skill|Explosives Handling]]
+*500 billion [[Ratings|views]] by the [[Third Floor]]
+*Minimum [[Player Stats#Charisma|Charisma]]: 25
+*Minimum [[Player Stats#Dexterity|Dexterity]]: 10
+|stats=
+*+1 [[Player Stats#Intelligence|Intelligence]]
+*+5 [[Player Stats#Charisma|Charisma]]
+|skills=
+*+5 [[Backfire Skill|Backfire]]
+*+1 [[Bomb Surgeon Skill|Bomb Surgeon]]
+*+5 [[Escape Plan Skill|Escape Plan]]
+*+5 [[Find Trap Skill|Find Trap]]
+*+2 [[Hide in Shadows Skill|Hide in Shadows]]
+*+1 [[Trap Engineer Skill|Trap Engineer]]
+*+1 [[Unarmed Combat Skill|Unarmed Combat]]
+|spells=
+*[[Fear Spell|Fear]]
+|effects=
+*+5% trap-making skill progression
+*+5% bomb-making skill progression
+'''NEGATIVES'''
+*-25% damage with bladed weapons
+*+25% mana cost for damage-dealing spells
+|benefits=
+*[[Desperado Club]] access
+*[[Naughty Boys Employment Agency]] access
+*Silver [[Earth Box]] upon selection
+|6th_floor=
+*[[Agent Provocateur Class|Agent Provocateur]]
+*[[Guerilla Class|Guerilla]]
+*[[Revolutionary Class|Revolutionary]]
+|9th_floor=
+|12th_floor=
+|crawlers=
+*[[Carl]]
+}}
+
+{{Quote|Holy shit. That seems like a winner. This one has a ton of stuff attached to it. Though 'Compensated Anarchist' is kind of an oxymoron. I guess that's the point.|[[Carl]]{{cite|2|2}}}}
+
+'''Compensated Anarchist''' is a rare [[Class#Earth Classes|Earth Class]] and Monk/Rogue hybrid focused on traps, explosives, and unarmed combat.{{cite|2|2}} [[Carl]] is the only known [[Crawler]] to have chosen it, upon reaching the [[Third Floor]].{{cite|2|4}}
+
+==AI Description==
+<blockquote>'''Compensated Anarchist'''
+
+'''This rare and exclusive class is only available to [[Crawler|crawlers]] who have obtained Level five in the [[Explosives Handling Skill|Explosives Handling skill]] and have received at least 500 Billion [[Ratings|views]] by the time they've reached the [[Third Floor|third floor]].'''
+
+'''When the oligarchs want to manufacture a social movement, or better yet, stop one in its tracks, they must first bring in the big guns. The paid protestors. The Agent Provocateur. This Monk/Rogue hybrid class is a trapmaking, bomb-making, social-media dynamo. The Compensated Anarchist will happily throw a Molotov through a window one moment and step in front of a camera to plead for the violence to stop the next. Experts in hand-to-hand and dirty tactics, the Compensated Anarchist only suffers when it comes to more traditional fighting techniques.'''
+
+'''+1 to the [[Bomb Surgeon Skill]]'''
+
+'''+1 to the [[Trap Engineer Skill]]'''
+
+'''+1 to [[Unarmed Combat Skill]]'''
+
+'''-25% Damage when using bladed weapons'''
+
+'''+25% Mana cost for damage-dealing spells'''
+
+'''+5% skill progression speed in all trap-making and bomb-making skills.'''
+
+'''+ 2 [[Hide in Shadows Skill]]'''
+
+'''+ [[Fear Spell|''Fear'' spell]]'''
+
+'''+ 1 [[Player Stats#Intelligence|Intelligence]]'''
+
+'''+ 5 [[Player Stats#Charisma|Charisma]]'''
+
+'''+5 to the [[Find Trap Skill]]'''
+
+'''+5 to the [[Backfire Skill]]'''
+
+'''+5 to the [[Escape Plan Skill]]'''
+
+'''Access to the [[Desperado Club]] (already obtained)'''
+
+'''Access to the [[Naughty Boys Employment Agency]]'''
+
+'''This is an [[Class#Earth Classes|Earth Class]]. As an incentive to choose an Earth Class, you will receive a Silver [[Earth Box]] upon choosing this class.'''
+
+'''Compensated Anarchists must choose a [[Class#Class Specialization|subclass]] upon descent to the sixth floor.'''{{cite|2|2}}</blockquote>
+
+==Description==
+The class requires a minimum of 25 [[Player Stats#Charisma|Charisma]] (counting its own +5 bonus) and 10 base [[Player Stats#Dexterity|Dexterity]].{{cite|2|2}} As with all race and class minimums, a [[Crawler|crawler's]] available [[Player Stats|stat points]] are automatically distributed to meet them upon selection.{{cite|1|47}} According to [[Mordecai]], classes with [[Ratings|view-count]] requirements are generally stronger, as they are designed to boost popular crawlers.{{cite|2|2}}
+
+Three of the class's skills have specialized functions:
+*'''[[Bomb Surgeon Skill|Bomb Surgeon]]''': divides an explosive into smaller, weaker bombs, or breaks down smoke bombs for use in traps.
+*'''[[Backfire Skill|Backfire]]''': allows the crawler to pick up and dismantle a trap to reuse its materials, including its triggering mechanism.
+*'''[[Escape Plan Skill|Escape Plan]]''': makes hidden doors easier to find and grants access to the Dungeon Locator, a concealed map legend at each major [[Dungeon]] intersection showing what lies in each direction, including exits and city bosses.{{cite|2|2}}
+
+{{Spoiler|book=3|spoiler=<p>Escape Plan also reveals hidden maps once the crawler knows where to look for them,{{cite|3|1}} as well as concealed text{{cite|3|7}} and signs that can only be read with the skill.{{cite|3|26}}</p>}}
+
+==Subclasses==
+Compensated Anarchists must choose a [[Class#Class Specialization|subclass]] upon descending to the [[Sixth Floor]], a requirement [[Mordecai]] described as rare.{{cite|2|2}}
+
+{{Spoiler|book=5|spoiler=<p>On reaching the Sixth Floor, the crawler has ten minutes to choose a specialty; one is applied at random if no choice is made. The choice is permanent, all prior class upgrades are retained, and no specialty penalizes the other two. Each grants a stat bonus per level-up and faster training in its area of focus:</p><ul><li>'''[[Revolutionary Class|Revolutionary]]''' (melee): +1 [[Player Stats#Strength|Strength]] per level-up, +2 [[Unarmed Combat Skill|Unarmed Combat]], immunity to cloud-based attacks, and the [[Blend into the Crowd Benefit|Blend into the Crowd]] benefit.</li><li>'''[[Guerilla Class|Guerilla]]''' (traps and ranged): +1 [[Player Stats#Dexterity|Dexterity]] per level-up, the Advanced Trap Maker's Workshop, the [[Camouflage Spell|Camouflage]] spell, and +5 to the Crossbow skill.</li><li>'''[[Agent Provocateur Class|Agent Provocateur]]''' (explosives and sabotage): +1 [[Player Stats#Intelligence|Intelligence]] per level-up, +2 [[Explosives Handling Skill|Explosives Handling]], +1 skill level to a [[Sapper's Table]], and the advanced Bomb Maker's Workshop.</li></ul><p>The Advanced Trap Maker's Workshop is a crafting table, while the advanced Bomb Maker's Workshop is an entire room; standard versions of both are available without the specialty.{{cite|5|1}}</p>}}
+
+==Story==
+===Book 1===
+[[Carl]] met the class's prerequisites before reaching the [[Third Floor]]. On the [[First Floor]], his [[Explosives Handling Skill|Explosives Handling]] skill reached level 5 and he received a [[Desperado Pass Tattoo|Desperado Pass]] granting access to the [[Desperado Club]].{{cite|1|19}} His [[Ratings|views]] passed 500 billion on the [[Second Floor]].{{cite|1|41}} Before the descent, [[Mordecai]] explained that new [[Class#Earth Classes|Earth-specific classes]] would be offered alongside the base classes, with an incentive to choose one, and that the [[System AI]] would recommend classes based on a crawler's existing skills.{{cite|1|47}}
+
+===Book 2===
+After choosing the [[Primal]] race, Carl had more than 650 classes available. The System AI recommended three Earth Classes: [[Bomb Squad Tech Class|Bomb Squad Tech]], [[Prizefighter Class|Prizefighter]], and Compensated Anarchist. Mordecai called Compensated Anarchist potentially the best of the three but warned that it would require constant grinding. Carl chose it, with the class minimums claiming 23 of his 36 available [[Player Stats|stat points]] (17 to Charisma, 6 to Dexterity), and entered the Third Floor as a level 13 Compensated Anarchist Primal.{{cite|2|2}}
+
+No other [[crawler]] had yet chosen the class, and on Mordecai's advice Carl cast its [[Fear Spell|Fear]] spell as often as possible to level it.{{cite|2|4}} His Silver [[Earth Box]] held a potted cactus, a set of Louis L'Amour westerns, and an [[Earth Hobby Potion]].{{cite|2|5}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], the class's access to the invite-only [[Naughty Boys Employment Agency]] became available as a 500,000-gold [[Personal Space]] upgrade offering specialized quests. The party did not purchase it, as their [[Upgrade Coupon|upgrade coupons]] were capped at 250,000 gold each and could not be combined.{{cite|3|2}}</p><p>Carl's [[Find Trap Skill|Find Traps]] skill first activated on a suitcase rigged with [[Literal Fire Ants]].{{cite|3|5}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Carl chose [[Agent Provocateur Class|Agent Provocateur]] over Mordecai's preferred [[Revolutionary Class|Revolutionary]]. He sought the advanced Bomb Maker's Workshop, which several recipes in his [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] required, and a boost to his [[Player Stats#Intelligence|Intelligence]]. He emerged as a level 47 Agent Provocateur.{{cite|5|1}}</p>}}
+
+==Trivia==
+{{Spoiler|book=4|spoiler=<ul><li>According to [[Mordecai]], [[Drakea]], author of the 22nd edition of the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], held a class similar to Compensated Anarchist, though more magic-based.{{cite|4|28}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>The AI description invokes "the Agent Provocateur" as part of the class's archetype,{{cite|2|2}} a name later given to one of its subclasses, [[Agent Provocateur Class|Agent Provocateur]].{{cite|5|1}}</li><li>The subclass selection screen spells the trap specialty "[[Guerilla Class|Guerilla]]," while its benefits text uses "Guerrillas."{{cite|5|1}}</li></ul>}}
+
+==References==
+<references />
+
+[[Category:Classes]]
+[[Category:Carl]]

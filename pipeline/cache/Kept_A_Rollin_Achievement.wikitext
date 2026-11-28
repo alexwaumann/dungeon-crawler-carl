@@ -1,0 +1,24 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Achievement
+|title1= {{PAGENAME}}
+|floor= [[Fourth Floor]]
+|for=Driving a train
+|reward= Driving a Train
+|image1=
+}}
+
+The '''{{PAGENAME}}''' is an [[achievement]] awarded to [[Carl]] for taking control of the [[Nightmare Express]] with instruction from [[Fire Brandy]].
+
+== AI Description ==
+<blockquote>
+'''You're driving a train! Holy shit!
+
+''Reward:'' I'm pretty sure the act of driving a train is a badass-enough award.''' {{cite|3|14}}
+</blockquote>
+
+== References ==
+<references />
+
+[[Category:Achievements]]
+[[Category:Floor 4]]

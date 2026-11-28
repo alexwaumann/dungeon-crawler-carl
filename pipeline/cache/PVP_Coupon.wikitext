@@ -1,0 +1,43 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{Item
+|title= PVP Coupon (wrong player number on image)
+|image=PVP Coupon.jpg
+|type=
+|keywords=
+|effects= Rewards [[crawlers]] for killing [[Party]] members
+|source= [[Player Killer Skull]]
+}}{{Quote | quote = '''Ah, betrayal. Sweet, delicious betrayal.''' {{cite|3|18}}}}
+
+'''{{PAGENAME}}'''  is an item that the first [[crawler]] in a [[Party]] to receive a [[Player Killer Skull]] gets. Other players in the party who get Player Killer Skulls do not receive them. {{cite|3|18}}
+
+== AI Description ==
+<blockquote><p>
+'''PVP Coupon'''</p><p>
+Ah, betrayal. Sweet, delicious betrayal.</p><p>
+If you have this coupon in your inventory, and you kill the crawler whose name appears on the backside of this coupon, you will receive the following rewards: </p><p>
+*Gold [[Savage Box]]
+*Gold [[Weapon Box]] 
+*Gold [[Apparel Box]] 
+*Platinum [[Adventurer Box]] (This benefit may only be redeemed a max of 3 times) 
+
++1 Player Level (This benefit may only be redeemed a max of 3 times)
+
+</p></blockquote>
+
+==Description==
+The coupon looks like a black ticket with a gold leaf skull embossed on it. The coupons cannot be destroyed by burning them. {{cite|3|18}} 
+
+==Story==
+===Book 3===
+[[Donut]] receives a set of PVP coupons for the crawlers in the [[Royal Court of Princess Donut]]. [[Katia Grim]] sees Donut dispose of [[Carl]]'s coupon and secretly pulls Carl aside to talk about it. Carl asks [[Imani]] for more information about the coupons, and she mentions how she got them but Elle did not. She also mentions that [[Donut]] was asking her about them when she got her own [[Player Killer Skull]]. {{cite|3|18}}
+
+Carl asks Donut about the PVP coupons in the [[Production Trailer]] for [[Planet Beautiful]]. Donut mentions that [[Imani]] already told her Carl was asking about it, that she got rid of the coupons for him and Katia, and would rather not talk about it. {{cite|3|20}}
+
+==References==
+<references />
+
+[[Category:Floor 4]]
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Utility Items]]

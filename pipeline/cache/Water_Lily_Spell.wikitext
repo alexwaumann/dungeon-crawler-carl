@@ -1,0 +1,26 @@
+[[Category:Needs photo]]
+{{Spells
+|title1= {{PAGENAME}}
+|image1=Water Lily Spell.png
+|caption-image1=
+|target=individual target
+|duration=indefinite
+|effect=renders target unconscious
+|users= [[Tsarina Signet]]
+}}{{Quote | quote = "A water lily must not be removed, lest it die.” <small>-- [[Tsarina Signet]]<ref>{{ref|2|8}} (p. 100). Kindle Edition.</ref></small>}}
+'''Water Lily''' is powerful [[Naiad]] heirloom magic spell that renders the target [[Unconscious Debuff|Unconscious]] until the caster cancels the spell.  If the caster dies, the target will never wake up. If someone attempts to move the target, the target's [[health]] rapidly decreases.{{cite|2|8}}
+
+==Description==
+<blockquote><p>
+“What does the Water Lily spell do?”</p><p>
+“It puts you to sleep, of course,” she said. “And you don’t wake up until I cancel the spell. If I die, she dies, too.” {{cite|2|8}} </p></blockquote>
+
+[[Mordecai]] determines that ''Water Lily'', as well as all other Naiad sleep effects and curses, can be negated by [[Satch Toad Extract]] mixed with a [[Healing Potion | Standard Healing Potion]].{{cite|2|9}}
+
+==Story==
+===Book 2===
+Angry that [[Carl]] and [[Donut]] planned to abandon her [[Third Floor]] quest, [[Tsarina Signet]] casts this spell on Donut and refuses to cancel it until Carl helps her confront [[Ringmaster Grimaldi]]. Carl builds a makeshift shelter around Donut's unconscious form and leaves [[Mongo]] behind.{{cite|2|8}} After he completes the [[Show Must Go On Quest]], Signet says Donut will awaken in the morning, which she does. {{cite|2|12}}
+
+==References==
+<references />
+[[Category:Spells]]

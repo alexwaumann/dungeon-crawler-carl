@@ -1,0 +1,59 @@
+{{Location
+|title=
+|image=Obvious Trap by OutFold.jpg
+|imagecaption=Art by u/OutFold, Reddit
+|map=
+|mapcaption=
+|type=[[Safe Rooms|Safe Room]] {{!}} Dungeon Mechanic
+|system=
+|planet=Earth
+|location=[[Dungeon]]: [[First Floor]], [[Second Floor]], [[Third Floor]]
+|species=Varies
+|organization=
+|characters=*[[Mordecai]]
+*[[Mistress Tiatha]]
+|first=Book 1, Chapter 1
+}}
+
+{{Quote|It is highly recommended you immediately find and utilize a tutorial guild.|Syndicate World Dungeon Announcement{{cite|1|1}}}}
+
+'''Tutorial Guild Halls''' are [[Safe Rooms|safe rooms]] found only on the [[First Floor|first]], [[Second Floor|second]], and [[Third Floor|third]] floors of the [[Dungeon]]. A new [[crawler]] must find one in order to begin the [[Tutorial]].{{cite|1|1}}
+
+==AI Description==
+<blockquote>'''Tutorial Guild Hall''' <br/>'''This is a Safe Zone.''' <br/>'''Warning: level timers are still active.'''{{cite|1|3}}</blockquote>
+
+==Description==
+Halls are marked by simple, hard-to-see signs that blend into the [[Dungeon]] walls.{{cite|1|2}} On the first two floors they sit scattered along the corridors.{{cite|1|12}} On the [[Third Floor|third]] they exist only inside the villages and never in the Over City Ruins, and every medium-sized settlement is guaranteed to have one.{{cite|2|3}} A hall appears on the [[minimap]] as a highlighted room with the guildmaster inside registering as a white NPC dot, and, because it is a safe area, it remains visible under the fog of war covering unvisited ground.{{cite|1|4}}{{cite|1|5}}
+
+Each hall doubles as the personal room of its [[Game Guide|guildmaster]]: a recreation of the guildmaster's own home, rebuilt from their possessions when they accepted the post and extended with seating for new [[Crawler|crawlers]].{{cite|1|3}} The room is not fixed in place. It relocates each time the guildmaster moves, and, if they are a [[Changeling]], the guildmaster's body is reassigned to a mob species native to the current floor.{{cite|1|3}} [[Mordecai]]'s first-floor room held a bed, a fireplace, shelves of keepsakes, a rug, an empty desk, and six classroom chairs;{{cite|1|3}} on the third floor a pair of beds were added for crawlers undergoing race transformation, while the chairs remained.{{cite|2|1}} After the third floor a guildmaster usually transfers to a specialty guild on a deeper floor, where the room is larger and carries the guildmaster's own potions and a wider range of spells.{{cite|1|3}}{{cite|2|1}}
+
+==Access and Rules==
+A guildmaster is forbidden from opening the door while mobs stand directly outside, which can strand a pursued [[crawler]] in the corridor until the area is cleared.{{cite|1|2}} The entry door is extraordinarily durable: [[Mordecai]] likens it to absorbing a kinetic strike from a star destroyer, and it held when a [[Goblin Murder Dozer]] suffered a boiler breach in the hallway outside.{{cite|1|3}} As with all [[Safe Rooms|safe rooms]], mobs may wander in but are teleported away the moment they attack.{{cite|1|20}} Floor collapse timers continue to run inside.{{cite|1|3}} Loot boxes may only be opened in a safe area; every guildhall counts as one, though not every safe area is a guildhall.{{cite|1|5}}
+
+Viewer access inside a hall is asymmetric. Viewers can watch and hear the crawler, but cannot see or hear the guildmaster unless they hold press credentials, and all cameras shut off whenever a [[Kua-Tin]] is present.{{cite|1|35}}
+
+==Tutorial and Game Guides==
+Reading a guild sign for the first time earns a [[crawler]] the [[You've Discovered and Read an Official Dungeon Sign Achievement]], which highlights all official dungeon signage and adds nearby guilds to the [[Map|minimap]].{{cite|1|2}} Entering a hall unlocks the [[You've Entered a Guildhall! Achievement]].{{cite|1|5}} Completing the [[Tutorial]] inside unlocks the [[Heads-Up Display (HUD)|crawler menu]] (health display, minimap, stat page, [[Ratings]] page, skills list, magic menu, and party menu), and the guildmaster activates the crawler's inventory separately, at the end of the tutorial.{{cite|1|4}}{{cite|1|5}}
+
+Once a crawler completes the tutorial, their guildmaster becomes their [[Game Guide]], and every hall door that crawler finds thereafter is a [[portal]] leading to the guide's room.{{cite|1|8}} Each door opens into a private instance, so several crawlers may pass through the same doorway and arrive in separate rooms with their own guides.{{cite|2|3}} While a crawler is inside, the guildmaster can see everything on that crawler's private HUD.{{cite|1|4}} A Game Guide is normally lost when the crawler reaches the [[Fourth Floor]].{{cite|1|8}}
+
+==Story==
+Minutes after entering the [[Dungeon]], [[Carl]] was lured into a goblin ambush by a neon sign reading "Da Tutorial Guild," earning the [[Fall Into an Obvious Trap Achievement|Fall into an Obvious Trap Achievement]].{{cite|1|2}} At a genuine hall shortly afterward, [[Mordecai]] refused to unchain the door with a [[Goblin Murder Dozer]] and its crew in the corridor, shouting instructions through the gap instead, and relented only after [[Donut]] squeezed inside on her own.{{cite|1|2}} Carl stepped back out to finish the surviving goblins and raced in again ahead of the dozer's boiler breach; the blast threw him onto the floor of the hall, but the door held.{{cite|1|3}} Mordecai walked the pair through the [[Tutorial]], activated Carl's inventory, and registered as their [[Game Guide]].{{cite|1|4}}{{cite|1|5}}{{cite|1|8}}
+
+The pair visited a hall on each of the next two floors, finding Mordecai transformed into a [[Bugaboo]] on the [[Second Floor]]{{cite|1|35}} and into an incubus on the [[Third Floor]].{{cite|2|1}} Because Donut's [[Former Child Actor Class|Former Child Actor]] class carried the Manager benefit, he shifted from a temporary guide into their permanent manager and now teleports to any [[Safe Rooms|safe room]] the party occupies rather than waiting in a hall.{{cite|2|1}}{{cite|2|3}}
+
+==Trivia==
+*Every Tutorial Guild Hall in the [[First Floor]] neighborhood [[Carl]] mapped held [[Mordecai]]. When he looted a [[Neighborhood Map]], each white dot in the square resolved to a hall with the same guildmaster inside.{{cite|1|12}}
+
+==Speculation==
+*The halls may be pocket spaces rather than rooms embedded in each floor: one door reaches a different instance for each [[crawler]],{{cite|2|3}} a trained crawler entering any hall is routed to their own [[Game Guide]]'s room,{{cite|1|8}} and the room relocates intact when the [[Third Floor|third floor]] collapses.{{cite|1|3}}
+
+==References==
+<references />
+
+[[Category:Locations]]
+[[Category:Dungeon Locations]]
+[[Category:Dungeon Mechanics]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]

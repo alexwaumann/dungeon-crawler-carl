@@ -1,0 +1,52 @@
+{{Item
+|image=Carls Jug o boom by Ottoe57.jpg
+|imagecaption=Art by u/ottoe57, Reddit
+|type=Explosive, Consumable
+|effects=Intense Fire for ([[Incendiary Device Handling Skill]] Level x 15) sec.
+|source=[[Crafting]]
+|buy=7500 [[gold]] {{cite|2|16}}
+|sell=3750 [[gold]] {{cite|2|16}}}}{{Quote | quote = “Carl, look, they named it after you!” <br/>“Yeah, Donut. I see that."<ref>{{ref|1|32}} (p. 277). Dandy House. Kindle Edition.</ref>}}
+'''Carl's Jug O'Boom''' is [[Carl]]'s take on a [[Dungeon]] Molotov Cocktail.  
+
+==AI Description==
+<blockquote>'''Carl’s Jug O’ Boom''' <br />Type: Incendiary Tossable
+<p>Effect: When lit and tossed, results in a small explosion, followed by burning splash damage over a wide area. Flames will burn for 15 seconds per level of attacker’s level of [[Incendiary Device Handling Skill]].</p>
+<p>Status: Inert until torch is activated.</p>
+<p>Created by an unstable, pantsless man who talks to a cat, Carl’s Jug O’ Boom takes the bigger-is-better approach when it comes to hobgoblin fire bottles. Burns hotter, bigger, and faster than your normal Molotov Cocktail. The use of a standard torch instead of a cloth wick makes these devices much more stable. Just don’t drop it once it’s lit, lest you find yourself doing a Joan of Arc impersonation.<ref>{{ref|1|32}} (pp. 276-277). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Description==
+Carl's Jug O'Boom is crafted by emptying a clay [[Rev-Up Toilet-Grade Moonshine]] jug to about 3/4 full, adding a few ounces of [[Goblin Oil]], and corking the bottle with a [[Torch (Item)|Torch]].  The [[crawler]] only has to look at the Torch, select "Activate" in their [[Heads-Up Display (HUD)]], and throw the bottle.{{cite|1|32}}
+
+On impact, the jug shatters and an "insignificant" explosion causes crackling, angry, glowing blue flames to splash like water over a wide area and up to the ceiling.  When the fire dies out, it leaves nothing but "blackened, crumbly husks of bodies and ash" and the odd smell of whiskey and toast. The burned bodies cannot be [[Inventory#Loot|looted]].{{cite|1|32}}
+===Gallery===
+<gallery>
+Carls Jug o boom by Ottoe57.jpg|thumb|Art by u/ottoe57, Reddit
+Carls jug o boom bt Erik Wilson.jpg|Official art by Erik Wilson
+Carl's Jug O Boom by HotPinkDarkness.webp|thumb|Art by @HotPinkDarkness, Discord
+Carl's Jug o boom by Rawrg.webp|Art by Rawrg, Discord
+Jug A boom by autumnal frost.webp|thumb|Art by @autumnalfrost, Tumblr
+Carl's Jug O boom by @rosycology .prints.webp|thumb|Art by @rosycology.prints, Instagram
+Carl's Jug O Boom by FoamBrainGames.png|Art by Foam Brain Games, FoamBrainGames.com
+Carls jug o boom by zipperboi.jpg|thumb|Fan Art by @pinion_co, Instagram
+</gallery> 
+
+==Story==
+===Book 1===
+Creating this device earned Carl the [[Dungeonpreneur Achievement]]. {{cite|1|35}}
+
+The recipe for Jug O' Boom was featured on the [[recap episode]] and added to the [[Dungeon Codex]]. Carl will receive one gold coin for every kill with this device by other crawlers. Two gold plus a 25% fee, rounded up, is deducted upon cash out. Royalties from this recipe indicate that at least one other crawler has access to [[Rev-Up Toilet-Grade Moonshine|Rev-Up Moonshine]] and has used it to craft this recipe . {{cite|1|44}}
+
+Carl and Donut use the jugs to great effect on the [[Second Floor]], burning corpses to prevent [[Brindle Grub]]s from advancing to further stages. Carl uses the jugs in multiple [[boss]] battles, including against the [[Krakaren Clone (Second Floor)]] and [[Ralph]]. {{cite|1|45}}
+
+===Book 2===
+Carl uses a Jug O'Boom against some [[Former Circus Lemur]]s on the [[Third Floor]]. {{cite|2|4}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Explosives]]
+[[Category:Crafted Items]]
+[[Category:Floor 2]]

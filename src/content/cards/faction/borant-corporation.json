@@ -1,0 +1,26 @@
+{
+  "id": "borant-corporation",
+  "name": "Borant Corporation",
+  "say": "BOR-ant",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "Alien corporation that claimed Earth and now runs the dungeon.",
+  "aliases": [{ "text": "Borant" }, { "text": "the Borant Corporation" }, { "text": "Boron" }, { "text": "Borent" }],
+  "images": [{ "src": "borant-corporation-1.webp" }],
+  "art": "A sleek, sinister corporate logo of a fish-like creature over an alien mining-company boardroom of water-filled tanks. It is equal parts mining company and television studio.",
+  "chips": [{ "kind": "role", "value": "Planetary regent" }, { "kind": "allegiance", "value": "Syndicate", "since": { "book": 1, "chapter": 4 } }],
+  "facts": [
+    { "id": "regent", "text": "Assigned planetary regent of Earth under Syndicate rules." },
+    { "id": "kua-tin", "text": "Mostly owned by the Kua-Tin, the Borant System's dominant species.", "since": { "book": 1, "chapter": 2 } },
+    { "id": "mining", "text": "Technically a mining company; the crawl earns far more.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "no-insults", "text": "Badmouth Borant on camera and your experience may get 'accelerated'.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "patches", "text": "Patches exploits mid-season, like the hallway bathroom bug.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "bankrupt", "text": "Started Earth's season early to dodge bankruptcy, and wants it over fast.", "since": { "book": 1, "chapter": 36 } }
+  ],
+  "links": [
+    { "to": "syndicate", "relation": "member-of", "since": { "book": 1, "chapter": 4 } },
+    { "to": "the-dungeon", "relation": "runs" },
+    { "to": "dungeon-crawler-world-show", "relation": "runs", "since": { "book": 1, "chapter": 4 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Borant_Corporation", "https://dungeon-crawler-carl.fandom.com/wiki/Borant_System"]
+}

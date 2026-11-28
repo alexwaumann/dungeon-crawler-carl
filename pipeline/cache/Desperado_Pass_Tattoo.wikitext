@@ -1,0 +1,83 @@
+{{Item
+|title=Desperado Pass
+|image=Desperado Club Tattoo by Doodlemancer.jpg
+|imagecaption=Art by u/the_doodlemancer, Reddit
+|type=Tattoo
+|keywords=
+|effects=
+* [[Desperado Club]] access
+* Negates the ability to obtain a [[Club Vanquisher|Vanquisher]] pass
+* Excludes Cleric, Paladin, and some Monk [[Class|classes]]
+|source=
+* [[Asshole's Box]]
+* [[Quest|Quests]]
+|buy=
+|sell=
+}}
+
+{{Quote|What gives them the right to just defile me like this? What gives them the right! Oh my god! It's a disqualifying mark. It's a disqualifying mark, Carl! I'm damaged!|[[Donut]]{{cite|1|19}}}}
+
+The '''Desperado Pass''' is a tattoo that grants [[Crawler|crawlers]] access to the [[Desperado Club]]. It can be awarded in an [[Asshole's Box]], the loot box the [[System AI]] gives out for achievements earned through cruel or monstrous acts,{{cite|1|19}} or earned by completing certain [[Quest|quests]].{{cite|2|15}}
+
+== AI Description ==
+<blockquote><p>'''Great. Now you're running with the type of kids who sit in the back of the bus. What would your mother say?'''</p>
+<p>'''This pass allows access to the Desperado Club.'''</p>
+<p>'''Warning: Holding a Desperado Pass negates the ability to obtain a [[Club Vanquisher|Vanquisher]] pass.'''{{cite|1|19}}</p></blockquote>
+
+== Description ==
+=== Appearance ===
+The pass brands itself onto a [[crawler]] as soon as the box containing it is opened, burning as it is applied. Its placement and appearance vary: [[Carl]]'s appears on his neck as a dagger dripping blood, while [[Donut]]'s appears on her back, over her right shoulder blade, as a gold glow partly obscured by her fur.{{cite|1|19}} Like other pass tattoos, such as the [[Goblin Pass Tattoo|Goblin Pass]], it shows through armor and cannot be hidden without a purchased coverup sleeve.{{cite|1|6}}
+
+=== Access ===
+The pass admits its holder to the members-only areas of the [[Desperado Club]]. The first room of each club location is a public pub open to any local, where crawlers without a pass can pick up quests to earn one. A crawler with access to one of the [[Third Floor|Over City]]'s two main clubs, the Desperado Club and [[Club Vanquisher]], is generally not allowed into the other.{{cite|2|15}}
+
+{{Spoiler|book=4|spoiler=<p>Access granted by the pass can be lost. [[Chris Andrews|Chris]] kills [[Frank Q]] at the club's counter{{cite|4|10}} and is later banned from the club,{{cite|4|29}} and destroying a location's entry pub removes access to the club through that location.{{cite|4|33}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Holding a pass does not guarantee entry. On the [[Ninth Floor]], the Desperado Club's new manager bans all crawlers while continuing to admit NPCs.{{cite|7|10}}</p>}}
+
+=== Restrictions ===
+Holding the pass bars a crawler from obtaining a Vanquisher pass.{{cite|1|19}} It also limits [[Class]] selection: because the Desperado Club does not allow "goody-two-shoes," pass holders cannot choose Cleric or Paladin classes or some Monk classes.{{cite|2|2}}
+
+{{Spoiler|book=4|spoiler=<p>The bar on Club Vanquisher has exceptions. Adherents in good standing with [[Emberus]] receive free access to Club Vanquisher "regardless of previous and current affiliations," though the benefit carries an unexplained asterisk.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>According to the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], only a few gods and bard classes grant a perk allowing entry to both clubs.{{cite|6|17}}</p>}}
+
+== Story ==
+=== Book 1 ===
+[[Carl]] and [[Donut]] each receive the Desperado Pass from a Bronze [[Asshole's Box]] awarded for the [[You Monster! Achievement]], earned by killing goblin infants on the [[First Floor]]. Donut objects to the mark, calling it disqualifying.{{cite|1|19}} When Carl later asks [[Mordecai]] about the tattoo, Mordecai declines to explain it, saying Carl will learn about the [[Third Floor]] soon enough.{{cite|1|35}}
+
+=== Book 2 ===
+During [[Class]] selection, Mordecai names Donut's pass as one of four factors limiting her to 34 class choices.{{cite|2|1}} Carl receives over 650 choices, a number Mordecai notes would be higher without the tattoo.{{cite|2|2}}
+
+Mordecai later escorts Carl and Donut to the [[Desperado Club]], where the bouncer, [[Clarabelle]], confirms both hold a pass and admits them to the members-only area. Mordecai states that he held a pass early on.{{cite|2|15}} When an explosion quest later threatens the area, Mordecai directs Carl and Donut toward the club, but [[Katia Grim|Katia]] lacks a pass.{{cite|2|24}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>When Donut wants to go dancing at the club, Katia reminds her that she does not have a pass. At the club, [[Elle McGibbons]] says that she and [[Imani]] are the only members of their squad with access.{{cite|3|8}}</p>
+<p>After Katia kills [[Hekla]] and earns a [[Player Killer Skull]],{{cite|3|23}} she receives the dagger tattoo on her neck while opening her loot boxes.{{cite|3|25}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>After Carl becomes a worshipper of [[Emberus]], he gains free access to [[Club Vanquisher]] despite holding the pass.{{cite|4|32}}</p>
+<p>When the team uses the [[Gate of the Feral Gods]] to rescue crawlers trapped in the [[Fifth Floor|floor]]'s bubbles, each bubble requires at least one crawler with Desperado Club access, and bubbles whose entry pub was destroyed are cut off. [[Florin]] is among the pass holders, having obtained access by "killing" fellow crawler [[Ifechi]].{{cite|4|33}} A shot he fired at [[Lucia Mar]] had been redirected onto Ifechi by a damage-reflecting spell.{{cite|4|4}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Carl enters Club Vanquisher for the first time through a temple that serves as its entrance. Donut, who holds only the Desperado Pass, cannot follow him.{{cite|6|15}}</p>}}
+
+== Trivia ==
+* When Carl and Donut earn the pass, the [[You Monster! Achievement]] awards a Bronze Asshole's Box and the [[War Criminal Achievement]] a Gold one, but when Donut opens them, the second box is called silver. The tattoo came from the first box.{{cite|1|19}}
+
+== Gallery ==
+<gallery>
+Desperado Club Tattoo by Doodlemancer.jpg|Art by u/the_doodlemancer, Reddit
+Desperado Pass Art by WimexSeven, Reddit.webp|Art by WimexSeven, Reddit
+</gallery>
+
+== References ==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Tattoos]]
+[[Category:Desperado Club]]
+[[Category:Floor 1]]
+[[Category:Carl]]
+[[Category:Donut]]

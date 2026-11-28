@@ -1,0 +1,211 @@
+{{Character info
+|name=Katia Grim
+|image1=<gallery>
+Katia-juan-gris.png|First Meeting
+katia by Mashermello.png|Shifted
+</gallery>
+|caption-image1=
+|aliases=Katia Grimmsdottir
+|origin=Reykjavik, Iceland, Earth
+|occupation=Art teacher; art history professor
+|first_appearance=Book 2, Chapter 21
+|crawler_id=Katia Grim
+|crawler_#=9,077,265
+|species=Human {{!}} [[Doppelgänger]]
+|class='''3rd:''' [[Monster Truck Driver Class|Monster Truck Driver]] <br> '''6th:''' HAZMAT endorsement
+|age=Mid-thirties (estimated)
+|height=
+|weight=
+|hair=
+* Black (natural)
+* Blond (doppelganger form)
+* Purple mohawk (Book 3 onward)
+|eyes=Light, wide-set
+|level=60 (Book 5, Ch 77)
+|highest_stat=Constitution
+|skills=
+* [[Catcher Skill|Catcher]]
+* [[Find Crawler Skill|Find Crawler]]
+* [[Gear Head Skill|Gear Head]] (Earth Hobby)
+* [[Pathfinder Skill|Pathfinder]]
+* [[Rooted in Place Skill|Rooted in Place]]
+* [[Rush Skill|Rush]] (upgraded to [[Crowd Blast Skill|Crowd Blast]])
+* [[Second Fuel Tank Skill|Second Fuel Tank]]
+* [[Steely Skin Skill|Steely Skin]]
+* [[Walk in Their Shoes Skill|Walk in Their Shoes]]
+|spells=
+* [[Hanzo Spell|Hanzo]]
+* [[I Need My Personal Space Spell|I Need My Personal Space]]
+|weapon=
+* [[Enchanted Repeating Crossbow of the Scavenger Mother of Mothers|Crossbow of the Scavenger Mother]] (given to [[Donut]])
+* [[Enchanted Shade Gnoll Riot Forces Telescoping Crowd Control Baton|Crowd Control Baton]]
+* [[Bolt of Ophiotaurus]]
+* [[Left Fang of the Green Sultan]]
+|gear_head=
+* Helmet (looted from an assassin)
+* Knit beanie (given to [[Carl]])
+* [[Enchanted Crown of the Sepsis Whore|Crown of the Sepsis Whore]]
+|gear_torso=
+* Magical leather jerkin
+* [[Ugly Ass Backpack With a Completely Useless Design that Only an Idiot Would Wear|Ugly Ass Backpack]]
+* Adjustable mass-storage backpack
+* Shoulder pads (looted from an assassin)
+* [[Enchanted Wrestling Belt of the Great Gorgo|Wrestling Belt of the Great Gorgo]]
+|gear_hands=
+* [[Silver Ring|Ring of CON+15]]
+* [[Ring of Water Breathing]]
+* [[Enchanted Shade Gnoll Riot Forces Crowd Control Shield|Crowd Control Shield]]
+* [[Enchanted Auto Buckler of the Peach Pit|Auto Buckler of the Peach Pit]] (given to [[Carl]])
+|gear_legs=
+* Greaves (looted from an assassin)
+* [[Enchanted Spiked Knee Pads of the Munificent Goddess Kina|Spiked Knee Pads of the Munificent Goddess Kina]] (given to [[Donut]])
+|gear_feet=
+|gear=
+|titles=General of the [[Princess Posse]]
+|party=[[Royal Court of Princess Donut|Royal Court]] (formerly)<br>[[Brynhild's Daughters]] (formerly)<br>[[Team Katia]]
+|guild=[[Safehome Yolanda]]
+|organizations=[[Desperado Club]]
+|patrons=[[Formidable|Princess Formidable]]<br>[[Squim Conglomerate]]<br>[[Apothecary]]
+|gods=[[Eileithyia]]
+|allies=
+* [[Carl]]
+* [[Donut|Princess Donut]]
+* [[Mongo]]
+* [[Mordecai]]
+* [[Daniel Bautista]]
+* [[Gwendolyn Duet|Gwen]]
+* [[Louis]]
+* [[Firas]]
+* [[Florin]]
+* [[Imani]]
+* [[Li Na]]
+|enemies=
+* [[Hekla]]
+* [[Eva Sigrid]]
+* [[Fannar]]
+|status=Alive
+|injuries=
+* Missing fingers on right hand
+* Missing right arm
+* Missing left leg
+* Missing right leg below the knee
+* Missing ear
+|conditions=
+* Permanently susceptible to addictive spells
+* Pregnant
+}}
+
+{{Quote|Hekla warned me that you were crazy.|Katia Grim{{cite|2|23}}}}
+
+'''Katia Grim''' is a [[Doppelgänger]]{{cite|2|21}} [[Crawler]] from Iceland{{cite|2|23}} in ''[[Dungeon Crawler World: Earth]]''. A member of [[Hekla]]'s [[Brynhild's Daughters]], she became separated from the group on the [[Third Floor]]{{cite|2|19}} and joined [[Carl]] and [[Donut]]'s party,{{cite|2|21}} the [[Royal Court of Princess Donut|Royal Court]].{{cite|2|Epilogue}}
+
+== Description ==
+Katia is introduced as timid and soft-spoken{{cite|2|21}} and is uncomfortable being the center of attention.{{cite|2|Epilogue}} She credits [[Hekla]] with saving her life.{{cite|2|21}}
+
+{{Spoiler|book=3|spoiler=<p>Katia dislikes violence{{cite|3|2}} but does not avoid fights.{{cite|3|18}} She initially regards her place in the [[Royal Court of Princess Donut|Royal Court]] as temporary{{cite|3|2}}{{cite|3|3}}{{cite|3|18}} but becomes a permanent member after Hekla and [[Eva Sigrid|Eva]] betray her.{{cite|3|25}} She serves as the party's navigator and mapmaker.{{cite|3|12}}{{cite|3|29}}{{cite|3|30}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Katia grows more assertive and challenges [[Gwendolyn Duet|Gwen]] over strategy.{{cite|4|20}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>By the [[Sixth Floor]], Katia leads her own party{{cite|5|11}}{{cite|5|21}} and is in a romantic relationship with [[Daniel Bautista|Bautista]].{{cite|5|36}}{{cite|5|57}} She secretly smokes [[Blitz Sticks|blitz sticks]], an addictive hallucinogen, to see visions of moments that never happened.{{cite|5|Epilogue}}</p>}}
+
+== Appearance ==
+Katia's natural form is a pale woman in her mid-thirties with short black hair and light, wide-set eyes.{{cite|2|Epilogue}} As a [[Doppelgänger]], she must mentally sculpt her appearance, a painful process. Her body and equipped gear form a fixed mass that she can shape into any form of equal mass, though she gains none of that form's non-physical abilities. She reverts to her natural appearance only while asleep or in a bathroom.{{cite|2|21}} Her first human form has blond hair, oversized eyes set too high, and a crooked nose,{{cite|2|21}} which improve with coaching from [[Mordecai]].{{cite|2|21}}{{cite|2|23}}
+
+{{Spoiler|book=3|spoiler=<p>After a makeover from [[Donut]], Katia adopts a purple mohawk,{{cite|3|6}} which she keeps even in her natural form.{{cite|3|10}} By absorbing scrap metal,{{cite|3|13}} she can form large constructs, such as a plow on the front of a train{{cite|3|22}} and a replica of [[Carl]].{{cite|3|33}} In combat she typically takes a hulking, pink-skinned form{{cite|3|15}} about eight feet tall.{{cite|3|31}} She loses four fingers on her right hand in the fight with [[Gore-Gore]].{{cite|3|12}} She bears a golden player-killer skull{{cite|3|23}} and the dagger tattoo of the [[Desperado Club]] on her neck.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Katia can grow additional eyes, including eye stalks on the back of her neck,{{cite|6|64}} and regrows an entire arm after losing it in battle.{{cite|6|72}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>When [[Eileithyia]] restores Katia to human form, she is missing her right arm, her left leg, her right leg below the knee, and one ear. She replaces them with cybernetic limbs of her own design, finished by [[Daniel Bautista|Bautista]].{{cite|7|86}}</p>}}
+
+
+===Gallery===
+See also: [[Fan Art for Katia]]
+<gallery>
+Katia Grim by Meldinar.jpeg|Book 3 Chapter 15 - By Meldinar (Traditional Digital Art)
+Katia-juan-gris.png|Art by u/Mashermello, Reddit
+Katia by ReignKid copy.jpg|Art by u/Reign-Kid, Reddit
+Katia by siennahorodecki.jpg|Art by @siennahorodecki, Instagram
+Katia Grim by kii.webp|Art by @aru-kii, Tumblr
+Katia by Mashermello.png|u/mashermello
+Katia Art by @kebirch, Instagram.jpg|thumb|Art by @kebirch, Instagram
+</gallery>
+
+== History ==
+Before the [[Dungeon]], Katia was an art teacher{{cite|2|21}} in Iceland.{{cite|2|23}}
+
+{{Spoiler|book=3|spoiler=<p>Katia was an art history professor{{cite|3|6}} at a university in Reykjavik{{cite|3|21}} and speaks Icelandic, German, Russian, and English.{{cite|3|12}} A man named [[Fannar]]{{cite|3|13}} left her for one of his students,{{cite|3|23}} and she was about to adopt a child when Earth was destroyed.{{cite|3|16}}</p><p>Katia casually knew [[Eva Sigrid|Eva]], an economics professor at the same university.{{cite|3|21}} The two entered the Dungeon together and joined [[Hekla]]'s group,{{cite|3|25}} but Eva left while Katia was still in character creation on the [[Third Floor]].{{cite|3|23}}{{cite|3|25}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Katia was unable to have children. She received pre-approval to adopt but was later disqualified.{{cite|4|15}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Katia's full surname is Grimmsdottir.{{cite|7|86}} Before the crawl, she had been clean from an earlier addiction for about ten years.{{cite|7|17}}{{cite|7|Several Days Earlier}} After she reported Fannar, with whom she had planned to adopt, for sleeping with a student,{{cite|7|18}} he told the adoption authorities about her past and a cancer diagnosis she had hidden,{{cite|7|17}} and her application was denied.{{cite|7|Several Days Earlier}}{{cite|7|18}} The child she had hoped to adopt was Annie, a nine-month-old infant{{cite|5|Epilogue}} hospitalized with brain cancer, who died alone in the hospital before the collapse.{{cite|7|Several Days Earlier}}</p>}}
+
+== Story ==
+=== Book 2 ===
+Katia chooses the [[Doppelgänger]] race and [[Monster Truck Driver Class|Monster Truck Driver]] class on the advice of her game guide, Bannon.{{cite|2|21}} After she is separated from [[Brynhild's Daughters]] on the [[Third Floor]], [[Hekla]] asks [[Carl]] and [[Donut]] to help her during an interview on ''[[Danger Zone with Ripper Wonton]]''.{{cite|2|19}} At Hekla's request, they add Katia to their party at level 9 at the One-Eyed Narwhal, where [[Mordecai]] is already coaching her.{{cite|2|21}}
+
+When the event quest [[Fools Who Broke the Glass Quest|The Fools Who Broke the Glass]] cuts her off from any saferoom, Katia tells Carl and Donut to leave without her while she helps local NPCs back into their homes; instead, they stay to help her and the other trapped crawlers escape.{{cite|2|24}} At the stairwell, she detonates the explosives{{cite|2|25}} that Carl had placed around the swordsmen's warehouse.{{cite|2|23}} The kills raise her from level 9 to 21, and [[Odette]] introduces her as the newest member of the [[Royal Court of Princess Donut|Royal Court]].{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Katia serves as the party's tank.{{cite|3|1}} She blocks a blow meant for Carl{{cite|3|11}} and loses four fingers,{{cite|3|12}} after which Carl builds her the [[Ugly Ass Backpack With a Completely Useless Design that Only an Idiot Would Wear|Ugly Ass Backpack]], allowing her to absorb more than a ton of metal into her mass.{{cite|3|13}}</p><p>Hekla later arrives to reclaim Katia and asks for help rescuing crawlers stranded on the Vermillion line. Katia proposes forming herself into a plow on the front of the train{{cite|3|21}} and does so.{{cite|3|22}} During the rescue, Hekla secretly shoots her with invisible crossbow bolts.{{cite|3|22}} When [[Eva Sigrid|Eva]] admits to having abandoned Katia on the Third Floor, Katia uses [[Rush Skill|Rush]] against Eva but kills Hekla instead, earning a bounty, a golden skull, and a jump from level 24 to 37.{{cite|3|23}} She takes Hekla's crossbow{{cite|3|24}} and debuts at number eight on the top ten list.{{cite|3|25}}</p><p>Katia's map of the [[Untangling the Iron Tangle|Iron Tangle]] lets Mordecai recognize the pattern of the Syndicate logo, and she deduces that each line is mirrored on the opposite side of a hidden tunnel,{{cite|3|30}} which allows Carl to predict the [[Krakaren]] assault on the stairwell stations.{{cite|3|30}}{{cite|3|32}} Near the end of the floor, she transforms into a copy of Carl to lure the god [[Grull]] away from him.{{cite|3|33}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Katia helps Carl build the [[Tracked All-Terrain Suicide Machine. The Royal Chariot|Royal Chariot]]{{cite|4|3}}{{cite|4|4}} and serves as its driver.{{cite|4|4}} While Carl and Donut are removed from the floor for five days, she works out how to breach the [[Ghazi|Mad Dune Mage]]'s sandcastle{{cite|4|20}} and returns to the top ten list.{{cite|4|19}} She later decodes the coordinates of the [[Gate of the Feral Gods]]{{cite|4|23}}{{cite|4|32}} and helps coordinate the rescue{{cite|4|32}} of roughly 1,500 crawlers.{{cite|4|33}}</p><p>After Eva's new party gets [[Silfa]] and her two daughters killed, Katia decides to split off on the [[Sixth Floor]] with her own group, including [[Louis]], [[Firas]], [[Gwendolyn Duet|Gwen]], [[Daniel Bautista|Bautista]], and [[Florin]], to protect the remaining former Daughters. Carl gives her the [[Left Fang of the Green Sultan]], half of Eva's lost weapon.{{cite|4|34}} Before descending, she uses the Gate to flood the faction market of [[Larracos]].{{cite|4|34}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>Katia chooses the HAZMAT endorsement for her class.{{cite|5|1}} On the Sixth Floor, she formally leaves the Royal Court, and her party joins the guild [[Safehome Yolanda]].{{cite|5|21}} Her team repeatedly hunts Eva without success{{cite|5|21}}{{cite|5|52}} while she grows closer to Bautista.{{cite|5|36}} She survives the [[Butcher's Masquerade Ball|Butcher's Masquerade]] and reaches level 60.{{cite|5|77}}</p><p>After the battle, Katia finds Eva unconscious beneath the dead and kills her with the Left Fang,{{cite|5|Epilogue}} claiming Eva's bounty and a second golden skull.{{cite|5|77}} With her dying act, Eva equips the [[Enchanted Crown of the Sepsis Whore|Crown of the Sepsis Whore]] onto Katia. Because Donut first owned the crown, only one of the two will be allowed to descend from the [[Ninth Floor]] to the Tenth.{{cite|5|Epilogue}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Katia reveals that a celestial prize box she received for flooding Larracos contained a locked box holding the [[Orchid of Eileithyia's Grace|orchid]] of the goddess [[Eileithyia]].{{cite|6|19}} The orchid offers three possible boons: tripled constitution, service as a Celestial Attendant, or a pregnancy that would remove her from the game. To open the box, she must complete an assassination job for the [[Guild of Suffering]] by killing [[Astrid]], the assistant manager of the [[Desperado Club]].{{cite|6|19}}{{cite|6|22}}</p><p>While preparing for the job, Katia falls ill, and Mordecai reveals that she is addicted to four drugs: [[Blitz Sticks|blitz sticks]], [[Travis Priest]], Creamsicle Charm, and [[Glory Bound]]. Treatment by Mordecai and [[Imani]] begins, but the drugs leave her stats scrambled and her permanently susceptible to addictive spells.{{cite|6|30}} With Carl's help, she kills Astrid{{cite|6|32}} and receives the orchid, which she declines to eat until her squad reaches the Ninth Floor.{{cite|6|33}}</p><p>During the battle against [[Sister Ines]], Katia gives her [[Bolt of Ophiotaurus]] to [[Paz Lo|Paz]], who uses it to kill the goddess [[Ysalte]].{{cite|6|68}}{{cite|6|69}} Katia recovers the unbroken bolt afterward.{{cite|6|72}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>On the Ninth Floor, Katia serves as a general in Donut's [[Princess Posse]].{{cite|7|1}}{{cite|7|55}} Her final rehab treatment requires her to relive one of her worst memories,{{cite|7|16}} the denial of her adoption application, and Carl is drawn into the memory with her.{{cite|7|Several Days Earlier}}{{cite|7|18}}</p><p>To free Katia and Donut from the Crown of the Sepsis Whore, the party plans to kill the line of succession of the [[Blood Sultanate]],{{cite|7|46}} and Katia infiltrates [[Club Vanquisher]] disguised as a mantaur.{{cite|7|51}}{{cite|7|52}} The raid kills the Sultana and eliminates the Blood Sultanate.{{cite|7|55}} For her part in the attack, Katia receives the [[Enchanted Spiked Knee Pads of the Munificent Goddess Kina|Spiked Knee Pads of the Munificent Goddess Kina]] in a celestial box.{{cite|7|56}}</p><p>When [[Emberus]] threatens to destroy the floor, Katia eats the orchid ahead of schedule.{{cite|7|84}} Donut rips [[Huanxin Jinx]] out of Eileithyia and kills Huanxin with Katia's crossbow. Katia then selects the pregnancy boon so that she can reach and protect the children on the surface. Eileithyia restores her to human form and makes her pregnant with a boy, with Louis as the father. Declared ineligible, she disappears from the dungeon.{{cite|7|86}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>Katia is on the surface at the [[Kinder Facility|kinder facility]]{{cite|8|15}} and is believed to be safe.{{cite|8|27}}</p>}}
+
+== Progression ==
+=== Book 2 ===
+* '''Class:''' [[Monster Truck Driver Class|Monster Truck Driver]], a tank class whose Constitution bonus grows the faster she moves.{{cite|2|21}}
+* '''Level:''' 9,{{cite|2|21}} 21.{{cite|2|Epilogue}}
+* '''Stats (level 9):''' Strength 11, Intelligence 8, Constitution 51 (including a ring that adds 15), Dexterity 30, Charisma 8.{{cite|2|21}}
+* '''Skills:''' [[Second Fuel Tank Skill|Second Fuel Tank]], [[Rush Skill|Rush]], [[Pathfinder Skill|Pathfinder]], and [[Gear Head Skill|Gear Head]] from her [[Earth Hobby Potion]].{{cite|2|21}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<ul><li>'''Level:''' 22 and 23,{{cite|3|6}} 24,{{cite|3|12}} 37.{{cite|3|23}}</li><li>'''Constitution:''' 102 with her class momentum bonus,{{cite|3|1}} which applies while riding a moving train.{{cite|3|5}}</li><li>'''Skills:''' [[Catcher Skill|Catcher]],{{cite|3|3}} [[Walk in Their Shoes Skill|Walk in Their Shoes]],{{cite|3|10}} [[Find Crawler Skill|Find Crawler]],{{cite|3|25}} [[Rooted in Place Skill|Rooted in Place]], and Rush upgraded to [[Crowd Blast Skill|Crowd Blast]].{{cite|3|29}}</li><li>'''Top ten:''' Number eight, with a bounty of 100,000 gold.{{cite|3|25}}</li><li>'''Sponsor:''' [[Formidable|Princess Formidable]].{{cite|3|12}}</li></ul>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<ul><li>'''Level:''' 41,{{cite|4|20}} 44.{{cite|4|28}}</li><li>'''Skills:''' Catcher raised to level 11.{{cite|4|2}}</li><li>'''Spells:''' [[Hanzo Spell|Hanzo]].{{cite|4|32}}</li><li>'''Top ten:''' Drops off the list at the start of the floor{{cite|4|4}} and returns while Carl and Donut are away.{{cite|4|19}}</li><li>'''Sponsor:''' [[Squim Conglomerate]].{{cite|4|7}}</li></ul>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<ul><li>'''Class:''' Monster Truck Driver with the HAZMAT endorsement.{{cite|5|1}}</li><li>'''Level:''' 52,{{cite|5|3}} 55,{{cite|5|67}} 60.{{cite|5|77}}</li><li>'''Skills:''' [[Steely Skin Skill|Steely Skin]], earned when her base constitution passes 100.{{cite|5|3}}</li><li>'''Spells:''' [[I Need My Personal Space Spell|I Need My Personal Space]].{{cite|5|63}}</li><li>'''Sponsor:''' [[Apothecary|The Apothecary]].{{cite|5|16}}{{cite|5|63}}</li></ul>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<ul><li>'''Top ten:''' Number six.{{cite|6|8}}</li><li>'''Stats:''' Drug use lowers her constitution and charisma and raises her strength.{{cite|6|30}}</li><li>'''Deity:''' [[Eileithyia]].{{cite|6|18}}</li></ul>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<ul><li>'''Rank:''' General of the [[Princess Posse]].{{cite|7|55}}</li><li>'''Gear:''' [[Enchanted Spiked Knee Pads of the Munificent Goddess Kina|Spiked Knee Pads of the Munificent Goddess Kina]], which grant the Swim, [[Iron Stomach Skill|Iron Stomach]], and [[Eater of the Dead Skill|Eater of the Dead]] skills, among other effects. Before unequipping them, she gains 20 intelligence by eating magical items.{{cite|7|56}}</li><li>'''Boon:''' Pregnancy boon of Eileithyia; restored to the human race and declared ineligible to continue the crawl.{{cite|7|86}}</li></ul>}}
+
+== Trivia ==
+* Before [[Mordecai]] helped her fix her ears, the system listed her race as "What the f-word?"{{cite|2|21}}
+* Although her Earth Hobby Potion gave her the Gear Head skill, she had never fixed an engine.{{cite|2|21}}
+* On seeing her reflection in a shard of mirror [[Carl]] gave her, she remarked that she looked like a painting by the Cubist artist Juan Gris.{{cite|2|21}}
+* According to Matt and Jeff, Jeff’s voice for Katia is a [https://www.youtube.com/watch?v=GiGJ-ySE1DY C tier voice].
+
+{{Spoiler|book=4|spoiler=<ul><li>[[Louis]] calls her "Lazy Town" because she is from Iceland.{{cite|4|6}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Her squad flag depicts the faces of [[Hekla]] and [[Eva Sigrid|Eva]] with Xs over their eyes.{{cite|6|32}}</li><li>One of her totem cards, a crow with the skull of an infant for a head,{{cite|6|32}} is named Annie.{{cite|7|Several Days Earlier}}</li></ul>}}
+
+== Portrayals ==
+In Soundbooth Theatre's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Katia is portrayed by Andrea Parsneau<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>.
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Former Crawlers]]
+[[Category:Floor 3]]

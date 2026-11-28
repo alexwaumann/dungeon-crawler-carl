@@ -1,0 +1,50 @@
+{{Item
+|title=
+|image=Carl Art by fionnde.jpg
+|imagecaption=Art by u/fionnde, Reddit
+|type=Clothing
+|keywords=
+|effects=*+7 [[Regeneration Skill]]
+*Negates melee-based damage [[Debuff|debuffs]]
+*No negative reaction from [[Troll|trolls]]
+|source=*Gold [[Apparel Box]] from the [[Why Aren't You Wearing Pants? Achievement]]
+|buy=
+|sell=
+}}
+{{Quote|This is an extremely valuable cloak... But the shirt is better. Much better.|[[Mordecai]]{{cite|1|6}}}}
+
+The '''Enchanted Trollskin Shirt of Pummeling''' is a magical shirt made of [[troll]] skin, worn by [[Carl]].{{cite|1|6}}
+
+== AI Description ==
+<blockquote><p>'''Enchanted Trollskin Shirt of Pummeling.'''</p>
+
+<p>'''The wearer of this shirt gains +7 to the [[Regeneration Skill|Regeneration skill]]. In addition, all melee-based damage debuffs such as [[Stun Debuff|Stun]], [[Knockback Debuff|Knockback]], [[Disarm Debuff|Disarm]], and [[Out-of-Breath Debuff|Out-of-Breath]] are negated. The shirt is also quite stylish. Maybe a little ''too'' stylish. Unlike most monster-skin apparel items, this shirt will not grant a negative reaction amongst trolls. In fact, lady trolls might just want to haul you away for some one-on-one time if they see you in this.'''{{cite|1|6}}</p></blockquote>
+
+== Description ==
+The shirt grants +7 to the [[Regeneration Skill|Regeneration skill]] and negates melee-based damage [[Debuff|debuffs]]. According to [[Mordecai]], a level-seven Regeneration skill can return the wearer to full [[health]] within as little as two minutes of taking damage, and an item of this kind is usually found in a Platinum or Legendary [[Loot Boxes|box]].{{cite|1|6}}
+
+== Appearance ==
+The shirt is short-sleeved and made of [[troll]] skin. It is cool to the touch and form-fits to the wearer's body.{{cite|1|6}}
+
+== Story ==
+=== Book 1 ===
+[[Carl]] entered the [[Dungeon]] without pants{{cite|1|1}} and earned the [[Why Aren't You Wearing Pants? Achievement]] for it.{{cite|1|2}} Its reward, a Gold [[Apparel Box]], contained the shirt and the [[Enchanted Nightgaunt Cloak of Stoutness]] when Carl opened it in the [[Tutorial Guild Hall]].{{cite|1|5}} He wore the shirt beneath his leather jacket, with the cloak over both.{{cite|1|6}}
+
+The shirt's [[Regeneration Skill|Regeneration skill]] healed a broken hand Carl suffered fighting a [[Bad Llama]] in about a minute.{{cite|1|8}} It also negated the [[Take Down Effect|Take Down]] effect of [[Rot Stickers|rot stickers]], which normally knocks a [[crawler]] to the ground.{{cite|1|19}}
+
+=== Book 2 ===
+As the [[Third Floor]] collapsed, pulses of wild soul magic from [[Remex]] began turning crawlers' magical items against them. On [[Mordecai]]'s advice, Carl moved his magical gear, including the shirt, into his [[inventory]], sparing it from a later pulse that destroyed all equipped armor.{{cite|2|25}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=A [[Scroll of Upgrade]] upgrades a random one of the reader's equipped items.{{cite|3|10}} On the [[Fourth Floor]], Carl read one he had received from a neighborhood boss box, and it added +3 [[Player Stats#Dexterity|Dexterity]] to the shirt.{{cite|3|15}}}}
+
+== Trivia ==
+* After race and class selection on the [[Third Floor]], Carl attributes a +4 Constitution buff to his shirt. The bonus actually comes from the [[Enchanted Nightgaunt Cloak of Stoutness]].{{cite|2|2}}
+
+== References ==
+<references />
+
+{{Navbox Items}}
+
+{{DEFAULTSORT:Trollskin Shirt of Pummeling}}
+[[Category:Items]][[Category:Equipped Items]][[Category:Clothing]][[Category:Armor]][[Category:Floor 1]][[Category:Carl]]

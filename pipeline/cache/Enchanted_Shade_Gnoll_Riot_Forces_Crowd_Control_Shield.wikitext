@@ -1,0 +1,52 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title={{PAGENAME}}
+|image=Shield devilfern.draws.png
+|imagecaption=Art by @devilfern.draws, Instagram
+|type= Shield
+|keywords=
+|effects=
+* +5% to [[Constitution]].
+* +5 to the [[Rooted in Place Skill]]
+* +Upgrades [[Rush Skill]] to [[Crowd Blast Skill]].
+|source= [[Fan Box]]
+}}<!--{{Quote | quote = <small></small>}}-->
+
+'''{{PAGENAME}}'''  is a shield given to [[Katia Grim]] from a [[Fan Box]] on the [[Fourth Floor]]. {{cite|3|29}}
+
+== AI Description ==
+<blockquote><p>
+'''Enchanted Shade Gnoll Riot Forces Crowd Control Shield.'''</p><p>
+Sometimes the galaxy isn’t a happy place. Sometimes the unwashed masses forget their place in the machine. And sometimes these dregs bubble up to the surface, causing a phenomenon widely known as “Civil Unrest.”</p><p>
+And when that happens, the powers that be don’t want to become the powers that were. So they hire backup. An outside force to come down and kick everything back into order, and maybe commit a few war crimes in the process just so the filth knows their place. One such outfit, trained specifically for this sort of situation, is the [[Gnoll|Shade Gnoll Riot Forces.]]</p><p>
+This enchanted shield offers both offensive and defensive crowd control options. A frontline defender utilizing this item is afforded the following benefits:
+* +5% to [[Constitution]].
+* +5 to the [[Rooted in Place Skill]] 
+* +Upgrades [[Rush Skill|Rush]] ability to [[Crowd Blast Skill]].
+* Warning: You may not equip this item. The [[Rush Skill|Rush ability]] is required to equip this item.
+
+'''Rooted in Place:''' This skill makes it much more difficult to knock you over or back. That’s not necessarily a good thing, physics being what they are. Be careful with this one.{{cite|3|29}}
+</p></blockquote>
+
+==Appearance==
+The shield is a 6 foot tall, curved riot shield with a plastic window in the top. There are loops on the back to hold the shield. Painted on the front in white block letters are the words "Get Back" in Syndicate Standard. {{cite|3|29}}
+
+==Gallery==
+<gallery>
+Shield devilfern.draws.png|Art by @devilfern.draws, Instagram
+Katia Art by @exaggeratedrealit, Instagram.jpg|thumb|Art by @exaggeratedrealit, Instagram
+</gallery>
+
+==Story==
+===Book 3===
+Katia gets this shield in a [[Fan Box]] for most new views in 30 hours. The upgrade to her [[Rush Skill]] is in reference to the way she accidentally killed [[Hekla]]. {{cite|3|22}}
+
+==References==
+<references />
+{{Navbox Items}}
+[[Category:Floor 4]]
+[[Category:Equipped Items]]
+[[Category:Accessories]]
+
+{{DEFAULTSORT:Shade_Gnoll_Riot_Forces_Crowd_Control_Shield}}

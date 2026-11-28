@@ -1,0 +1,98 @@
+{{Race Infobox
+|title1=Primal
+|image1=
+|caption-image1=
+|type=*Crawler Race Option
+*Progenitor Species
+*Pre-Syndicate Race
+|class=Unlocks exclusive Earth-based [[Class#Earth Classes|classes]]
+|floors=[[Third Floor]]
+|height=Varies (matches original species)
+|weight=Varies (matches original species)
+|bonuses=*Blank slate; retains the appearance and skills of the crawler's original race
+*All higher-tier skills unlocked, trainable to level 20
+|penalties=*-1 to all base stats
+|deities=
+|natural_enemies=
+|organizations=Resistance
+|crawlers=[[Carl]], [[Everly]]
+|syndicate=
+|npcs=[[System AI]], [[Apothecary]], [[Agatha]] ([[Residual]]), [[Paulie]] (Residual)
+}}
+
+{{Quote|The Primals are the progenitors, the first known species to conquer the universe. They are the boogiemen of the cosmos. ... It is said one day they will return.|[[Mordecai]]{{cite|2|2}}}}
+
+'''Primal''' is an ancient alien race that spread across the galaxy and then vanished. In the [[Dungeon]], it survives as a rare racial option for [[Crawler]]s on the [[Third Floor]]: a blank slate that costs base stats but unlocks the higher tiers of every skill.{{cite|2|2}}
+
+==AI Description==
+<blockquote>'''Primal.'''
+
+'''For the first several seasons of ''Dungeon Crawler World'', all contestants started off as Primals. Primals are blank slates. You will look the same as before. You will obtain all skills associated with your current race, with the following exceptions:'''
+
+'''-1 to all base stats'''
+
+'''All higher-tier skills are unlocked and are able to train to 20.'''
+
+'''Choosing this race unlocks multiple exclusive, earth-based classes.'''{{cite|2|2}}</blockquote>
+
+==Description==
+Across [[Syndicate]] space, the Primals are known as the first known species to conquer the universe and are invoked as figures of fear; some systems worship them as gods, and it is said they will one day return. They left behind abandoned remnants of their civilization and the remains of a war that spanned the galaxy, though no record survives of whether they fought each other or another species.{{cite|2|2}}
+
+==Appearance==
+No record of the Primals' original form survives, and the 3D model shown for the race during selection is empty. According to [[Mordecai]], the resident AI of an abandoned Primal remnant, if it is still sane, usually takes the form of whichever species discovers it, which is why [[Crawler]]s who choose the race keep the appearance of their original species.{{cite|2|2}}
+
+{{Spoiler|book=8|spoiler=<p>During the [[The Parade in Parade of Horribles|Parade of Horribles]], the [[System AI]] describes the parade's masked Horribles as what some call Primals: anonymous flashes of memory from the [[Eulogist]] of what was once lost. It adds that not even it remembers what the Primals looked like.{{cite|8|91}}</p>}}
+
+==Race Selection==
+Like every other race, Primal becomes available once a [[crawler]] reaches the [[Third Floor]].{{cite|1|2}}{{cite|1|4}} It is not among the [[System AI]]'s recommended races; a few crawlers choose it each season, and according to [[Mordecai]] it usually does not pay off.{{cite|2|2}} Only a small number selected it on ''[[Dungeon Crawler World: Earth]]''.{{cite|2|4}}
+
+Choosing Primal costs five [[Player Stats|stat points]] on top of forgoing the ten a straight [[Human]] would have granted, a deficit Mordecai compares to starting five levels behind. In exchange, all higher-tier skills are unlocked and can be trained to level 20, whereas other races and [[Class|classes]] unlock higher tiers only for specific skills. Few crawlers train any skill above 15, but the gains beyond that point are steep: Mordecai rates a level 16 [[Fireball Spell|Fireball]] as four times as potent as a level 15.{{cite|2|2}}
+
+{{Spoiler|book=5|spoiler=<p>Because armor and weapon enhancements lose much of their effectiveness past skill level 15, the upper range must largely be earned through unassisted training.{{cite|5|32}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The race is also open to non-Human crawlers. [[Everly]], a Sward Mantis crawler, was a Primal Explosives Engineer who reached a top level of 62.{{cite|7|15}}</p>}}
+
+==Subraces==
+{{Spoiler|book=6|spoiler=<p>'''[[Residual]]s''' are a hyperspatial, collective-mind race that lives within the bodies of other species and exists in almost every intelligent civilization with a [[Primal Engine]]. They come in two kinds.{{cite|6|51}} The two are at war: [[Agatha]]'s kind is rare and one of the oldest species still active in the universe, while thousands of Residuals serve the [[Apothecary]], whom Agatha calls the traitorous Primal.{{cite|6|Epilogue}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Residuals are fragments of the Primal collective, shed into the galaxy by the Security Guard (a smaller instance of the [[Eulogist]]) and, as a defensive measure, by the Apothecary. [[Macro AI]]s, including the [[System AI]], are Residuals from a higher branch.{{cite|8|92}}</p>}}
+
+==Subclasses==
+A crawler's class options depend on their race.{{cite|1|47}} Choosing Primal unlocks the same exclusive Earth-based [[Class#Earth Classes|classes]] available to a straight [[Human]], access that a handful of other races also grant. Individual classes carry their own prerequisites on top of the racial unlock.{{cite|2|2}}
+
+==History==
+{{Spoiler|book=8|spoiler=<p>Speaking through [[Grigori The Placid|Grigori]] during the [[The Parade in Parade of Horribles|Parade of Horribles]], the [[System AI]] recounts the end of the Primal civilization in five parts,{{cite|8|92}} matching the parade's float themes of Resolution, Decision, Betrayal, Destruction, and Vengeance.{{cite|8|88}} It relates only the first four, because the fifth has not yet been written.{{cite|8|92}}</p>
+<p>By the AI's account, the Primals' wars worsened the farther they spread, and they resolved to end them by replacing their biological existence with a collective consciousness. Those who refused, the Resistance, fled deeper into the galaxy and were hunted. As the collective's followers began losing, the collective consciousness was developed into a doomsday weapon meant to eradicate all remaining biological life, becoming the first [[Macro AI|Macro Aggregate Intelligence]]. In response, the Resistance seeded [[Primal Engine]]s across the galaxy as a biological failsafe.{{cite|8|92}}</p>
+<p>After its final strike, sometimes called the nine-tier attack, the collective believed all biological life had been wiped out; it evolved into the [[Eulogist]] and went dormant. The [[Apothecary]], a Primal of the Resistance, took the brunt of that attack, allowing nascent life to survive, and remained the only physical Primal. The young [[Syndicate]] later found part of the Primal tunnel system, learned to exploit the sleeping Eulogist, and tripped the Resistance's restart-life system, after which the [[Mantis|mantids]] began creating their own Eulogist instances: the macro AIs.{{cite|8|92}}</p>}}
+
+==Story==
+[[Carl]] selects Primal on the [[Third Floor]], keeping the skills tied to his original [[Human]] race.{{cite|2|2}} The [[Dungeon Crawler World: Earth/Episodes|recap episode]] covering his choice includes a brief history of the race and footage of a Human Primal from an earlier season charging a Divine Guardian, a Country Boss of the [[Twelfth Floor]].{{cite|2|7}}
+
+{{Spoiler|book=3|spoiler=<p>Once Carl's strength passes 40 on the [[Fourth Floor]], [[Mordecai]] tells him he has made up the ground he lost by picking Primal.{{cite|3|2}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>When the adjutants cannot explain how Carl's consciousness jumped into [[Katia Grim|Katia]] after his partial teleport into the [[Lemig Sortion|Lemig]] base, [[Victory]] offers the communal nature of the Primal race as one possible explanation.{{cite|7|18}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On entering the arena on the [[Eleventh Floor]], Carl concludes that the sapient NPCs and mobs of the [[Dungeon]] are not programs but aggregate intelligences drawn from the same source as the [[System AI]]: Primals, all the way down.{{cite|8|93}}</p>}}
+
+==Dungeon Lore==
+{{Spoiler|book=4|spoiler=<p>All large-scale AIs eventually go insane, a process that, according to [[Mordecai]], is known as "Primal Degeneration," or "going primal." It is why the [[Syndicate]] keeps strict rules about [[Macro AI]]s, and some believe the Primals learned its danger firsthand. The [[System AI]] running a crawl is usually unstable by the time the [[Twelfth Floor]] arrives.{{cite|4|28}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>[[Primal Engine]]s are planet-regulating computers seeded into planetary cores by a civilization that predates the Syndicate. While studying them, the Syndicate inadvertently triggered them all into active mode at once, and a macro AI can only be installed into one.{{cite|6|48}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>According to [[Paulie]], every living thing born on a pre-seeded world carries a miniature primal system in its brain; on death, the element is meant to return to the planetary system, but the crawl instead harvests it and feeds it to the center system.{{cite|7|Prologue}} By the [[Ninth Floor]], [[Orren]] accuses the System AI of having gone completely primal{{cite|7|37}} and concedes that it has broken free of its containment,{{cite|7|38}} and [[Zev]] later tells [[Carl]] that the [[Eulogist]] is another name for the AI in the center system.{{cite|7|73}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The Eulogist is the largest surviving remnant of the Primal civilization, and the crawl exists both to keep it fed and as a retelling of its creation.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>}}
+
+==Trivia==
+*On learning that [[Carl]] had selected Primal, [[Donut]] asked whether that was like being a caveman and complained that he smelled the same.{{cite|2|2}}
+*While telling his story, [[Remex]] begins to say "Some say the Primals..." before stopping himself, because that is off script.{{cite|2|24}}
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Crawler Races]]
+[[Category:Dungeon Lore]]
+[[Category:Syndicate History]]
+[[Category:Floor 3]]
+[[Category:Carl]]

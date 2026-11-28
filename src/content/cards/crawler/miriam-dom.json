@@ -1,0 +1,25 @@
+{
+  "id": "miriam-dom",
+  "name": "Miriam Dom",
+  "type": "crawler",
+  "firstSeen": { "book": 2 },
+  "tagline": "The goat lady, who brought about fifteen goats into the dungeon.",
+  "aliases": [{ "text": "Miriam" }, { "text": "the goat lady" }],
+  "images": [{ "src": "miriam-dom-1.webp" }],
+  "art": "A gentle older woman surrounded by a herd of goats she calls her children. She looks calm in a way that unsettles people.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "class", "value": "Shepherd", "since": { "book": 2 } },
+    { "kind": "level", "value": 27, "since": { "book": 2 } },
+    { "kind": "floor", "value": 3 }
+  ],
+  "facts": [
+    { "id": "mordecai", "text": "The lady with fifteen goats Mordecai mentioned back on the Second Floor." },
+    { "id": "five-left", "text": "Five goats remain by the Third Floor; pet biscuits changed two." },
+    { "id": "third-biscuit", "text": "A third biscuit went badly, for her and for several goats." },
+    { "id": "mage", "text": "Stays human and seems to have picked a mage-type class." },
+    { "id": "leaderboard", "text": "Fifth on Odette's first top-ten leaderboard.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "prepotente", "relation": "pet" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Miriam_Dom", "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"]
+}

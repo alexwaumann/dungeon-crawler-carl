@@ -1,0 +1,32 @@
+{{Item
+|image=Talisman of the Slate Butterfly.jpg
+|imagecaption=Art by @luxfatale, Instagram
+|type=Jewelry / Pendant
+|effects=
+* +4 [[Light on Your Feet Skill]]
+* +1 INT
+* removes winged [[fairy]] hostility
+|source=Gold Magic Item [[Loot Boxes|Loot Box]]
+}}{{Quote | quote = “You don’t want to wear a damn bell around your neck. Do you know why people put them on cats? So the birds and squirrels can hear them sneaking up on them.”<ref>{{ref|1|9}} (p. 84). Dandy House. Kindle Edition.</ref>}}
+
+The '''Talisman of the Slate Butterfly''' is a small silver butterfly charm on a small silver ring, so it can be attached to collars or other jewelry. It jingles when it moves.{{cite|1|9}}
+
+See also: [[Stuffed Slate Butterfly Figure]] (Book 5)
+== AI Description==
+<blockquote><p>'''Talisman of the Slate Butterfly'''</p>
+<p>Those who remember and commemorate the sad tale of the Slate Butterfly are given a boon by the [[Fairy|fairies]] of the world. That story even made ''me'' cry.</p>
+<p>Adds +4 to the [[Light on Your Feet Skill]]. Adds +1 to [[Player Stats#Intelligence (INT)|Intelligence]]. Winged fairies will no longer be automatically hostile toward you.<ref>{{ref|1|9}} (p. 85). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+Within seven hours of entering the [[First Floor]], [[Donut]] receives the talisman (and 25 [[Potion of Mana|Potions of Mana]] in a Gold [[Magic Item Box]] awarded for being one of the first (100) [[crawler|crawlers]] to level ''[[Magic Missile]]'' up to level three.  She promptly insists on attaching it to her collar, ignoring [[Carl]]'s protests that now everything will hear them coming.{{cite|1|9}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Floor 1]]
+[[Category:Jewelry]]
+[[Category:Donut]]

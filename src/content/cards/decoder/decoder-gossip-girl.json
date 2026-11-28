@@ -1,0 +1,23 @@
+{
+  "id": "decoder-gossip-girl",
+  "name": "Gossip Girl",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 36 },
+  "tagline": "Teen TV drama that Donut, Mordecai and Zev bond over.",
+  "aliases": [{ "text": "Gossip Girl" }, { "text": "XOXO" }],
+  "images": [],
+  "art": "A cat, a weary guide and a fish-alien in a helmet huddled around a screen of glamorous teen drama. Everyone has opinions.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "show", "text": "Gossip Girl (2007 to 2012) follows rich Manhattan teens and their scandals." },
+    { "id": "narrator", "text": "An anonymous blogger narrates every rumor, signing off 'XOXO, Gossip Girl.'" },
+    { "id": "reboot", "text": "A streaming reboot followed in 2021." },
+    { "id": "remake", "text": "Donut and Zev plot a remake for a galactic audience.", "since": { "book": 2, "chapter": 23 } }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Gossip_Girl",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Pop_Culture_References"
+  ]
+}

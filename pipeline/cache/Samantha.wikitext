@@ -1,0 +1,191 @@
+{{SpoilH|4}}
+
+{{Character info
+| name = Psamathe
+| image1 = <gallery>
+samanthacover.jpeg|Cover
+Forest Samantha by Eliza.jpg|Fan
+</gallery>
+| caption-image1 = 
+| aliases = *Samantha
+*Lika Love Doll Head
+| origin = [[Celestial Ascendency]] ([[Twelfth Floor]])
+| occupation = Trainer for the [[Royal Court of Princess Donut]]
+| first_appearance = Book 4, Chapter 21
+| crawler_id = 
+| crawler_# = 
+| species = [[Gods|Minor Deity]] {{!}} [[Withering Spirit]]
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = Bone-white
+| eyes = 
+| level = 
+| highest_stat = 
+| skills = *Spell Enhancement
+*Flight
+| spells = *Paint the Target
+| weapon = Teeth (biting)
+| gear_head = 
+| gear_torso = 
+| gear_hands = 
+| gear_legs = 
+| gear_feet = 
+| gear = 
+| titles = *Goddess of Unrequited Love
+| party = 
+| guild = 
+| organizations = [[Royal Court of Princess Donut]] (hired staff)
+| patrons = 
+| gods = 
+| allies = *[[Carl]]
+*[[Donut]]
+*[[Mongo]]
+*[[Katia Grim|Katia]]
+*[[Mordecai]]
+*[[Louis]]
+*[[Elle McGibbons]]
+*[[Shi Maria]]
+*[[Juice Box]]
+*Kandy "Bigs" Newton
+*[[Mrs. Ghazi]] (daughter)
+| enemies = *[[Slit]]
+*[[Minge]]
+*[[Theia]] (mother)
+*Tish
+*[[Vrah]]
+*[[Diwata]]
+*[[Ysalte]]
+*[[Yarilo]]
+*[[Emberus]]
+*[[Kimaris]]
+| status = Alive
+| injuries = *Decapitated; only the head remains
+*Chipped chin
+*Frequently burned and charred
+| conditions = *[[Withering Spirit]] (1 HP; functionally indestructible)
+}}
+
+{{Quote|I'm going to kill your mother.|Samantha{{cite|4|24}}}}
+
+'''Psamathe''', better known as '''Samantha''', is a banished minor [[Gods|deity]] and [[NPCs|NPC]] whose [[Withering Spirit|withering spirit]] inhabits the severed head of a [[Lika]] love doll.{{cite|4|24}} The [[Royal Court of Princess Donut]] recovers her crystallized head on the [[Fifth Floor]]{{cite|4|21}} and later hires her as the trainer for its [[Personal Space|personal space]].{{cite|4|28}}
+
+==AI Description==
+When [[Carl]] first takes the crystallized head, its description reads '''"Decapitated glass head depicting Lika from Troubadour's Bounty. It's sticky."'''{{cite|4|21}} Once the crystallization is broken, the tooltip reads '''Decapitated Lika Sex Doll Head.''' After the head begins to talk, the description updates:{{cite|4|24}}
+
+<blockquote>'''Lika Love Doll Head.'''
+
+'''This item is possessed with the Withering Spirit of Psamathe.'''
+
+'''Psamathe, or Samantha as her friends used to call her, is a minor deity who was banished to the [[Nothing]] by her father after he found out she was kicking around with some ancient king guy. She's usually accompanied by her trusty sidekick, a sand ooze familiar who also happens to be the cursed child of her union with the king. You know, typical god stuff.'''
+
+'''''And if you think that's peculiar, you ain't seen nothing yet. Those guys hanging out in the halls of the [[Celestial Ascendency]] on the 12<sup>th</sup> floor get themselves involved in some serious whackadoodle business, let me tell you. You ever see a guy give birth to a fortune-telling, snake-headed cow out of his thigh? Or a woman whose menstrual blood is sentient? That's the sort of shit that's waiting for you down there.'''''
+
+'''Psamathe is as intelligent as she is quick-tempered. Unfortunately for her, her first escape attempt from the Nothing resulted in a split, and half of her essence was forced to take refuge in the closest unoccupied naiad vessel she could find, which happened to be a sex doll based on the fictional Lika, who, oddly enough, was actually based loosely on an inaccurate history of Psamathe. She's had to live in the doll for many years, unable to move until the rest of her spirit could be reunited.'''
+
+'''The story gets kind of weird from there.'''{{cite|4|24}}</blockquote>
+
+== Description ==
+Samantha is volatile and foul-mouthed, alternating between violent threats and sobbing.{{cite|4|24}} She repeatedly threatens to kill the mothers of those around her, including [[Carl]]{{cite|4|24}} and [[Firas]].{{cite|4|28}} She is willing to fight regardless of the odds{{cite|4|34}} and is devoted to her child, a sand ooze familiar.{{cite|4|24}}
+
+{{Spoiler|book=5|spoiler=<p>Samantha describes herself as the goddess of unrequited love.{{cite|5|26}} Her stated goals are to regain a physical body,{{cite|5|25}} to reunite with her daughter, whom she believes is alive on the [[Ninth Floor]], and to return to her king,{{cite|5|26}} [[King Blaine]].{{cite|5|25}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Samantha becomes infatuated with the crawler [[Louis]].{{cite|6|26}} When pressed to explain her growing abilities, she breaks down, saying that she is useless and that everyone leaves her.{{cite|6|57}} The demon prince [[Amayon]] claims to know her true identity.{{cite|6|69}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>[[Juice Box]] also claims to know Samantha's true identity.{{cite|7|70}} Samantha shows gaps in her memory, suddenly recalling forgotten details about the [[Fifteenth Floor|Sheol]] prince [[Kimaris]].{{cite|7|87}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Samantha's thoughts become unclear whenever she tries to think about her daughter.{{cite|8|Samantha's Book 7 Recap}} The fleshmancer [[Grigori]] states that the abilities Carl describes should be impossible for a withering spirit.{{cite|8|59}}</p>}}
+
+== Appearance ==
+Samantha's vessel is the human-sized severed head of a latex love doll{{cite|4|24}} modeled on [[Lika]], a half-[[human]], half-[[naiad]] character.{{cite|4|21}} It has bone-white hair held by a sparkly barrette reading "Wet for you," a half set of gills along each side of the neck, heavy makeup, wide and unblinking eyes, bright red lips, and a hinged jaw with two soft latex fangs.{{cite|4|24}} The chin was chipped when the statue shattered,{{cite|4|21}} and the jaw must be set at the right angle for her speech to be intelligible.{{cite|4|24}}
+
+{{Spoiler|book=5|spoiler=<p>Because she is regularly thrown into battle, Samantha is frequently scorched and caked in gore. Her hair catches fire during the hunter attack on an [[Ursine]] town{{cite|5|22}} and again during a raid on a hunter camp,{{cite|5|61}} and it has burned off entirely by the end of the [[Butcher's Masquerade Ball|Butcher's Masquerade]].{{cite|5|75}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Her hair regrows by the start of the [[Eighth Floor]].{{cite|6|2}} [[Katia Grim|Katia]] gives her a stick-and-poke [[Desperado Club]] tattoo on her neck,{{cite|6|57}} which serves as a club pass.{{cite|6|31}} When her power surges, she glows a crackling blue{{cite|6|29}} or bluish-white.{{cite|6|65}} The opening at the base of her neck becomes a storage cavity, deeper on the inside than it should be,{{cite|6|33}} and filled with a flesh-burning acid she calls her "Juice."{{cite|6|57}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Samantha writes messages on her forehead in red lipstick.{{cite|7|45}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>She wears a glowing red lipstick from a bootleg line of [[Donut]]-branded makeup{{cite|8|11}} and, on the [[Eleventh Floor]], a wide-brimmed Gurkha hat.{{cite|8|90}}</p>}}
+
+===Gallery===
+For more fan depictions, see [[Fan Art for Samantha]]
+<gallery>
+File:samanthacover.jpeg|Official art by Luciano Fleitas
+File:Samantha.jpeg|By clembot53000 (Trad. digital art)|link=File:Samantha.jpeg
+File:Crocheted Smantha Head.webp|thumb|Art by Amber Vincent, u/MrsMentals, Reddit
+Samantha by Luxfatale.webp|thumb|Art by @luxfatale, Instagram
+File:Samantha by Eliza.jpg|thumb|Art by @eliza.bolli.artwork, Instagram
+Samantha by autumnalfrost.jpg|thumb|Art by @autumnalfrost, Tumblr
+</gallery>
+
+== History ==
+Psamathe was banished to the [[Nothing]] by her father after he discovered her relationship with an ancient king. Their union produced a cursed sand ooze child, [[Mrs. Ghazi]], who serves as her familiar{{cite|4|24}} and accompanied her into banishment.{{cite|4|21}} According to Samantha, her mother, who was also involved with the king, vowed to kill her if she ever escaped.{{cite|4|34}} Samantha also states that the god [[Emberus]] is her great-uncle and possibly her cousin,{{cite|4|28}} and that a harem of feral demons in the Nothing, including [[Slit]], hates her because they believe she slept with their king.{{cite|4|34}}
+
+Her first attempt to escape the Nothing split her essence, and half of it took refuge in a love doll{{cite|4|24}} modeled on [[Lika]], the heroine of a series of stage plays in [[Larracos]].{{cite|4|21}} She remained trapped and immobile in the doll for years.{{cite|4|24}} The doll belonged to the mage [[Ghazi]], who sought the [[Gate of the Feral Gods]] to contact the banished god [[Yarilo]]{{cite|4|21}} and used the gate's winding box to open a portal to the Nothing.{{cite|4|23}} His council concluded that Psamathe had deceived him by posing as Yarilo. The summoning crystallized Ghazi's castle, including the doll,{{cite|4|21}} but in the brief time she had, Samantha arranged for her child to marry Ghazi. She blames Ghazi's former lover, Tish, for nearly ruining the plan.{{cite|4|24}}
+
+{{Spoiler|book=5|spoiler=<p>Samantha identifies her king as [[King Blaine]], whom she hopes to win back from her mother,{{cite|5|25}} and says her mother once humiliated her in front of him.{{cite|5|34}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Before her banishment, Samantha drew power from worship, which she says her father took away.{{cite|6|57}} The king whom the demon harem believes she slept with is the eldest of the four crown princes of [[Fifteenth Floor|Sheol]] and the brother of [[Amayon]].{{cite|6|58}} The goddess [[Ysalte]] also holds a grudge against her over a joke Samantha made at a party.{{cite|6|66}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Samantha's mother is the goddess [[Theia]].{{cite|7|49}} Samantha says she could not conceive until her friend [[Kimaris]], a Sheol prince, gave her a potion.{{cite|7|87}} Yarilo believes she helped get him banished to the Nothing.{{cite|7|64}} She claims some involvement in the death of [[Geyrun]], son of Emberus,{{cite|7|83}} and later tells the god that she agreed to help because his dog would be sent to the Nothing, but that she does not know the identity of the hooded figure involved.{{cite|7|86}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Samantha says she was told that Theia is not really her mother.{{cite|8|Samantha's Book 7 Recap}} By the end of the book, she believes that a former friend and his demon mother tricked her into giving birth to a monster that will destroy all of creation.{{cite|8|Epilogue Interlude: Louis Santiago 2}}</p>}}
+
+== Story ==
+=== Book 4 ===
+While clearing the glass castle of the [[Ghazi|Mad Dune Mage]] on the [[Fifth Floor]], [[Carl]] recovers the head of a crystallized statue of [[Lika]] after [[Mongo]] knocks it over and shatters it.{{cite|4|21}} After the castle's crystallization spell is broken, the head returns to latex in the team's [[Personal Space|personal space]] and begins to speak, and Carl names her Samantha. At [[Mordecai]]'s suggestion, [[Donut]] uses a loophole that lets certain NPCs travel between floors{{cite|4|24}} and hires her as the personal space's trainer. Samantha reveals that the god [[Emberus]] is searching for his son's dog, [[Orthrus]], who was pulled into the [[Nothing]].{{cite|4|28}}
+
+Near the end of the floor, the feral demon [[Slit]] escapes and hunts Samantha. Using an Enchanted [[Xistera]] Extension Slot, Carl throws her more than 50 kilometers with Slit in pursuit, and a multi-armed god, whom Samantha claims is her mother, tears Slit in two.{{cite|4|34}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>Samantha demands to meet [[Tsarina Signet|Signet]], believing she can restore her body;{{cite|5|17}} Signet offers only a vague promise of one.{{cite|5|25}} Carl begins using Samantha as a nearly indestructible projectile, scout, and distraction, including against hunters shelling an [[Ursine]] town{{cite|5|22}} and as the opening distraction in the assault on [[Fort Freedom]].{{cite|5|25}}</p><p>At the [[Butcher's Masquerade Ball|Butcher's Masquerade]], Samantha reaches the castle's security room{{cite|5|72}} and holds off the goddess [[Diwata]] by biting down on the room's soul crystals; the explosion knocks Diwata unconscious and blows open the floors between the ballrooms.{{cite|5|73}} As Signet is dragged into the Nothing, a voice from the tear calls out to Psamathe.{{cite|5|74}} Samantha urges Carl to take the flesh golem of Signet's mother, [[Lunette|Princess Lunette]], intending to have her spirit bound into it, then flies off on her own.{{cite|5|75}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>Samantha returns on her own and rejoins the team on the [[Eighth Floor]].{{cite|6|2}} While scouting, she lands in the web of the spider demigod [[Shi Maria]]{{cite|6|57}} and is eaten by her.{{cite|6|8}} The two become friends, and Shi Maria agrees to become a card in the [[Royal Court of Princess Donut|Royal Court]]'s deck, launching the quest "The Bedlam Bride."{{cite|6|26}}</p><p>In the [[Desperado Club]] casino, a portal to the Nothing tears open near Samantha{{cite|6|33}} and releases the demon [[Minge]], who hunts her through the club.{{cite|6|32}} When Carl recalls Samantha after she bites [[Sister Ines]], the teleport brings back the nun and her entire charmed army, revealing that Samantha can enhance spells.{{cite|6|55}} During the fight with [[Amayon]], Carl teleports into her{{cite|6|68}} to trigger his Martyr's Path benefit.{{cite|6|69}} As the floor ends, she announces that she is leaving Carl to return to her king.{{cite|6|72}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>In [[Larracos]] on the [[Ninth Floor]], Samantha senses her daughter in the water beneath the dwarves' castle.{{cite|7|5}} She later sneaks aboard [[Louis]]'s bomber, [[Party Planner]].{{cite|7|20}}</p><p>While planning the raid on [[Club Vanquisher]], Carl learns that the goddess who killed Slit was Samantha's mother, [[Theia]], who is sponsored by an agent of the [[Open Intellect Pacifist Action Network]].{{cite|7|49}} During the raid, Samantha opens the door into the temple of [[Khepri]] in exchange for entry to her mother's temple, where she finds a male skyfowl instead of Theia; Carl concludes that the skyfowl is Theia's sponsor.{{cite|7|55}} Samantha is later left near an open portal from the [[Gate of the Feral Gods]] to lure out a Nothing demon against the [[Reavers]], but the feral god [[Yarilo]] emerges instead{{cite|7|63}} and pursues her.{{cite|7|64}}</p><p>When the implanted heart and lungs of [[Epitome Tagg]] hold Louis's life hostage, Samantha tells Carl she believes her daughter has died, then offers the heart and lungs of the Princess Lunette golem for Louis's transplant. Shortly after, she reveals that she may have had a hand in the death of [[Geyrun]], and his father, Emberus, enters the realm{{cite|7|83}} and demands that she be brought to him.{{cite|7|84}} Carl throws her to the god to buy time;{{cite|7|86}} she persuades Emberus to throw her into the volcano, and Carl recalls her.{{cite|7|87}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>During the final heat of the race on the [[Tenth Floor]], Donut adds Samantha as a driver.{{cite|8|82}} When Louis leaves through a portal in the Desperado Club casino, she offers to go with him, and he declines.{{cite|8|87}}</p><p>On the [[Eleventh Floor]], after the god [[Taranis]] seizes [[Krakaren]], Samantha whispers in his ear, and he disappears with both of them.{{cite|8|97}} In a later message to Louis, she says she intends to kill "the demon mother lady and her jerk son."{{cite|8|Epilogue Interlude: Louis Santiago 2}}</p>}}
+
+== Progression ==
+Samantha has no displayed level or stats. Hired as the [[Royal Court of Princess Donut|Royal Court]]'s trainer{{cite|4|28}} through the [[Personal Space|personal space]] menu,{{cite|4|24}} she remains with the team between floors{{cite|4|24}} and can be approved for party chat as a staff member.{{cite|4|34}}
+
+{{Spoiler|book=5|spoiler=<ul><li>As a withering spirit, she has a single hit point but is effectively indestructible, and she is immune to poison.{{cite|5|22}}</li><li>She learns to roll and open her mouth on her own{{cite|5|17}} and can bite ankles.{{cite|5|22}}</li><li>When recalled via the xistera extension, she can bring creatures and objects back with her.{{cite|5|22}}</li><li>She first levitates briefly{{cite|5|62}} and can fly under her own power by the end of the [[Butcher's Masquerade Ball|Butcher's Masquerade]].{{cite|5|75}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Her power is nearly depleted at the start of a floor{{cite|6|4}} and builds as the floor goes on.{{cite|6|54}}</li><li>She can enhance other casters' spells,{{cite|6|55}} sometimes unintentionally{{cite|6|57}} and with unpredictable results.{{cite|6|65}}</li><li>Once her power returns, she can fly again{{cite|6|26}} and even briefly carry [[Carl]],{{cite|6|68}} but she cannot teleport.{{cite|6|57}}</li><li>Her neck cavity can store objects such as coins, but it dissolves flesh left inside it.{{cite|6|33}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Carl makes her an officer, granting her the Paint the Target spell.{{cite|7|63}}</li><li>She survives a nuclear blast{{cite|7|80}} and being thrown into a volcano.{{cite|7|87}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>Her power again builds over the [[Tenth Floor]], and she can once more float at eye level.{{cite|8|52}}</li><li>At the start of the [[Eleventh Floor]], she is again reduced to struggling to roll.{{cite|8|89}}</li></ul>}}
+
+== Trivia ==
+<div class="half-space-list">
+* The name '''Psamathe''' derives from the Greek ''psamathos'', meaning "sand of the sea-shore."<ref name="Wiki C">[https://en.wikipedia.org/wiki/Psamathe_(daughter_of_Crotopus) Psamathe (daughter of Crotopus)]. Wikipedia. Accessed May 31, 2024.</ref> In Greek mythology, Psamathe is usually a nereid (sea nymph) who bears a son named Phocus and later sends a monstrous wolf after his killers.<ref name="Wiki N">[https://en.wikipedia.org/wiki/Psamathe_(Nereid) Psamathe (Nereid)]. Wikipedia. Accessed May 31, 2024.</ref> A different Psamathe, the daughter of Crotopus, bears a son who is killed by dogs.<ref name="Wiki C"/>
+* [[Carl]] calls her "Samantha" because he finds "Psamathe" too strange; the AI notes that Samantha is what her friends used to call her.{{cite|4|24}}
+* Before Samantha is identified, the AI notes that [[Lika]] was "very loosely based on a minor deity."{{cite|4|21}}
+* Matt Dinniman and Jeff Hays have described Jeff's audiobook voice for Samantha as an [https://www.youtube.com/watch?v=GiGJ-ySE1DY "A-tier voice"].
+</div>
+{{Spoiler|book=8|spoiler=<ul><li>''A Parade of Horribles'' opens with Samantha's recap of the previous book.{{cite|8|Samantha's Book 7 Recap}}</li></ul>}}
+
+== Speculation ==
+{{Spoiler|book=6|spoiler=<p>[[Mordecai]] says withering spirits should not be able to do what Samantha does and that he does not understand how she is gaining power.{{cite|6|2}} Samantha herself does not know why her power comes and goes.{{cite|6|57}} [[Donut]] suggests she grows stronger whenever someone is rejected, while [[Carl]] suspects she gains power every time somebody dies.{{cite|6|54}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Carl privately wonders whether the "Scavenger's Daughter" the war mages claim to have taken might be Samantha's sand ooze child, and whether that would make Samantha the scavenger.{{cite|7|83}}</p>}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Deities]]
+[[Category:NPCs]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]
+[[Category:Floor 8]]
+[[Category:Floor 9]]
+[[Category:Floor 10]]
+[[Category:Floor 11]]

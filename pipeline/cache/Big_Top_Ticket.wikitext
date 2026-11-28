@@ -1,0 +1,33 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title={{PAGENAME}}
+|image=Big Top Ticket by FoamBrainGames.png
+|imagecaption=Art by Foam Brain Games, FoamBrainGames.com
+|type= Key
+|keywords=
+|effects=
+|source= [[Terror the Clown]]
+}}{{Quote | quote = Something told me I wasn’t going to be having a good time. <small>[[Carl]]</small> {{cite|2|9}}}}
+
+'''{{PAGENAME}}'''  is an item looted from [[Terror the Clown]] on the [[Third Floor]]. It allows entry into [[Grimaldi's Traveling Circus]].
+== AI Description ==
+<blockquote><p>
+'''Big Top Ticket.'''</p><p>
+Lucky you! This ticket admits one adult into the Grimaldi’s Traveling Circus Big Top Show.</p><p>
+The holder of this ticket is guaranteed Safe Passage through the public areas only. Grimaldi reserves the right to rescind this safe passage guarantee to drunks and purveyors of violence.</p><p>
+Guaranteed good time or your money back! {{cite|2|9}}
+</p></blockquote>
+===Gallery===
+<gallery>
+Big Top Ticket by FoamBrainGames.png|Art by Foam Brain Games, FoamBrainGames.com
+Big Top ticket by @topshelfcookiespnw.jpg|thumb|Fan art (cookie) by @topshelfcookiespnw, Instagram
+</gallery> 
+==Story==
+===Book 2===
+[[Carl]] gets a Big Top Ticket from [[Terror the Clown]] on the [[Third Floor]]. It allows entry into [[Grimaldi's Traveling Circus]].{{cite|2|4}} He uses the ticket to come into the circus when he and [[Tsarina Signet]] attack the following night. {{cite|2|9}}
+
+==References==
+<references />
+
+[[Category:Floor 3]]
+{{Navbox Items}}

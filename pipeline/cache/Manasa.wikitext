@@ -1,0 +1,46 @@
+{{Character_info
+| title1 = Manasa
+| image1 = SBT Official Art Manasa by Dave Law.jpg
+|caption-image1=SBT Official Art Manasa, Art by Dave Law
+| species=[[Naga]] {{!}} [[Gondii]]
+| occupation=Singer
+| first_appearance=Book 2, Chapter 19
+| organizations = [[Valtay Corporation]] 
+| allies = [[D'nadia]]
+| status = Deceased
+}}{{Quote | quote = “MANASA HAD THE VOICE OF AN ANGEL. NOBODY BENEFITS FROM IT."<ref>{{ref|2|20}} (p. 254). Dandy House. Kindle Edition.</ref>}}
+
+'''Manasa''' is a famous [[Naga]] pop singer with a haunting soprano voice.{{cite|2|19}}{{cite|2|20}} Physically large, her black-and-silver cobra head appears to have a meter-wide hood.{{cite|2|19}}
+
+==Description==
+Although Manasa died years ago, she contracted with the [[Valtay Corporation]] to continue her career after death; now, her most recent single is ranked 8th in the universe and she regularly appears on ''[[Danger Zone with Ripper Wonton]]'' to argue in favor of the Valtay. As one of the Valtay's "entertainment assets," she brings in a ton of money for the Valtay Corporation each year.{{cite|2|19}}  
+
+She is also close friends with [[D'nadia]].{{cite|2|19}}
+===Gallery===
+<gallery>
+Manasa by Erik Wilson.jpg|Official art by Erik Wilson, Book 2
+SBT Official Art Manasa by Dave Law.jpg|thumb|SBT Official Art Manasa, Art by Dave Law
+</gallery>
+
+==Story==
+===Book 2===
+[[Carl]], [[Donut]], and [[Hekla]] are called to participate in ''Danger Zone'' during the [[Third Floor]]. Manasa, Princess D'nadia, and [[Tucker]] are panel guests, weighing in on political topics including the Valtay's recent attempts to collect its debt from the [[Borant System]].{{cite|2|19}}
+
+Before filming, Manasa volunteered to trade [[Production Trailer]]s with Carl and Donut so that they could use the shower facilities. During the live show, after Carl encourages sedition against the [[Skull Empire]], [[Stalwart|Prince Stalwart]]'s personal yacht fires a pulse at the trailer he believes to hold Carl and Donut; instead, he kills Manasa.{{cite|2|19}} 
+
+In the immediate aftermath of her death, D'nadia claims that the [[Prism Kingdom]] will file a grievance against the Skull Empire in Syndicate Courts, and [[Ripper Wonton]] speculates that Stalwart's mistake will both severely impact the Valtay's income and degrade the strong alliance between the Valtay and Skull Empire.{{cite|2|19}} Carl privately suspects that Stalwart had planned to kill him and Donut regardless of what he said on camera, and [[Borant Corporation]] deliberately switched their trailers to provoke the Valtay.{{cite|2|20}}
+
+The Valtay retaliate by destroying Stalwart's yacht. Both [[Queen Consort Ugloo]] and [[Maestro|Prince Maestro]] were believed killed in the attack.{{cite|2|20}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>In the [[Desperado Club]] [[Casino]] on the [[Fourth Floor]], Carl notes the sultry jazz-like music playing and wonders if it's Manasa's music.{{cite|3|9}}</p>}}
+==Trivia==
+*At the time of the [[Danger Zone with Ripper Wonton]], Manasa's latest single is 8th in the entire universe {{cite|2|19}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:Floor 3]]

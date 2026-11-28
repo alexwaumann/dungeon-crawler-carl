@@ -1,0 +1,237 @@
+{{SpoilH|3}}
+{{Item
+|title=Enchanted Night Wyrm's Ring of Divine Suffering
+|image=Ring of Divine Suffering Art by @danaortegaart, Instagram.jpg
+|imagecaption=Art by @danaortegaart, Instagram
+|type=Jewelry
+|keywords=
+|effects=
+*+5% to all stats
+*Grants the [[Marked For Death Skill|Marked for Death]] skill
+|source=
+*Legendary [[That's the Spirit Box]] awarded to [[Frank Q]] on the [[First Floor]]
+*Gifted to [[Carl]] by Frank Q in the [[Desperado Club]]
+|buy=
+|sell=300,000 gold (offered to Frank Q)
+}}
+
+{{Quote|It's like winning the lottery. Of course you take the money if you win. But it ends up ruining you.|[[Frank Q]]{{cite|3|19}}}}
+
+The '''Enchanted Night Wyrm's Ring of Divine Suffering''' is a magical ring that grants its wearer +5% to all stats and the [[Marked For Death Skill|Marked for Death]] skill. Originally awarded to [[Frank Q]], it was given to [[Carl]] on the [[Fourth Floor]].{{cite|3|19}}
+
+==AI Description==
+<blockquote>'''Enchanted Night Wyrm's Ring of Divine Suffering.'''
+
+'''Oooh, that's scary sounding.'''
+
+'''For the discerning Crawler Killer, this magical ring can be one of the most formidable items in the dungeon. If utilized properly, this ring's wielder can grow exponentially in strength, especially on the deeper floors. But beware. If poorly wielded, this ring will kill you quicker than an exploding rage elemental. Either way, this ring imparts one of the dungeon's most highly sought-after skills.'''
+
+'''The wearer of this ring receives the following benefits:'''
+
+'''+5% to all stats.'''
+
+'''The Marked for Death Skill'''{{cite|3|19}}</blockquote>
+
+==Description==
+The ring is one of the [[Dungeon]]'s Divine Suffering artifacts, several of which are generated each season; none can be brought in from outside. The factions of [[Faction Wars (game)|Faction Wars]] acquire them through [[hunters]] on the [[Sixth Floor]] Hunting Grounds, where [[Crawler|crawlers]] who own the rings are the first to be targeted. According to [[Mordecai]], no Faction Wars army is known to have won without a champion who owns one. Magic pulses and certain traps can activate the ring unintentionally.{{cite|3|30}}
+
+{{Spoiler|book=4|spoiler=<p>Most hunters belong to no faction; they win gear such as the ring on the Sixth Floor and sell it to the factions.{{cite|4|24}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Using the ring brands the wearer with a spiderweb tattoo,{{cite|5|6}} [[Night Wyrm's Nasty Little Web of Suffering Tattoo|The Night Wyrm's Nasty Little Web of Suffering]], which grants access to the [[Guild of Suffering]], a cult devoted to the Night Wyrm.{{cite|5|8}} Mordecai describes the ring as addictive.{{cite|5|6}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The ring belongs to the same collection as the [[Necklace of Indelible Woe]].{{cite|7|32}}</p>}}
+
+==Appearance==
+The ring is a small band of green glass set with a red jewel, and it glows with enchantment.{{cite|3|19}}
+
+{{Spoiler|book=5|spoiler=<p>It gives off a warmth that is more noticeable in the rain.{{cite|5|14}}</p>}}
+
+===Gallery===
+<gallery>
+Night Wyrm's Ring.webp|Art by @sealestial-k, Tumblr
+Ring of Divine Suffering Art by @danaortegaart, Instagram.jpg|Art by @danaortegaart, Instagram
+</gallery>
+
+==Operation==
+Activating [[Marked For Death Skill|Marked for Death]] displays every [[crawler]] within range of the wearer's map; only targets at full health can be marked. When a mark dies, from any cause, the wearer permanently gains +1 to the mark's current highest stat, a bonus that increases by one for every three marks killed. Until the mark dies, the wearer cannot heal, and any injury, poison, or other ill effect persists.{{cite|3|19}}
+
+On the [[Scolopendra]] Lair levels (floors 3, 6, 9, 12, 15, and 18), the wearer may also mark non-dungeon-generated combatants. Cooldowns and targeting rules vary by floor:{{cite|3|19}}
+
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+Marking Rules by Floor
+!Floors
+!Eligible Marks
+!Cooldown
+!Time to Mark
+|-
+|1-2, 4-5, 7-8
+|Crawlers only; one at a time
+|5 hours
+|30 seconds
+|-
+|3
+|Crawlers and non-dungeon-generated combatants; one at a time
+|5 hours
+|30 seconds
+|-
+|6
+|Crawlers and non-dungeon-generated combatants; one at a time
+|None
+|Instant
+|-
+|9
+|Crawlers and non-dungeon-generated combatants; '''multiple at a time'''
+|15 minutes
+|30 seconds
+|-
+|10-11, 13-14, 16-17
+|Crawlers only; one at a time
+|None
+|Instant
+|-
+|12, 15, 18
+|Crawlers and non-dungeon-generated combatants; one at a time
+|None
+|Instant
+|}
+
+{{Spoiler|book=5|spoiler=<p>The healing restriction is a debuff called Left to Fester, which can be spread to others: [[Carl]] copied his onto [[Xindy]]{{cite|5|6}} using the Super Spreader benefit of his [[Enchanted Toe Ring of the Leprous Bandit|Toe Ring of the Leprous Bandit]], leaving her unable to heal until his mark died.{{cite|5|5}}</p><p>NPCs and elites cannot be marked. A magical burst can trigger the ring without the wearer's intent: a spell bouncing between [[Prepotente]] and a vampire hunter activated Prepotente's ring and marked [[Miriam Dom]], the only eligible target in range.{{cite|5|47}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>A target can avoid being marked by staying injured.{{cite|7|26}} A mark can be canceled while it is still forming.{{cite|7|72}} A crawler can wear only one Ring of Divine Suffering at a time, and on the [[Ninth Floor]] two rings cannot mark the same target.{{cite|7|40}} If a mark permanently escapes, the debuff becomes permanent.{{cite|7|82}}</p>}}
+
+==Story==
+===Book 3===
+[[Frank Q]] received the ring in a Legendary box on the [[First Floor]] after fighting his ex-brother-in-law, whom the dungeon counted as a family member. Because his daughter, [[Yvette]], refused to fight, Frank made her wear it. She marked [[Carl]] thirty seconds before her parents attacked him in a [[Safe Room|saferoom]].{{cite|3|19}} Badly injured{{cite|1|43}} and unable to heal while Carl lived,{{cite|3|19}} Yvette was killed by her mother, [[Maggie My]].{{cite|1|43}}
+
+Frank later wanted to sell the ring to a jeweler on the [[Third Floor]] who had offered 300,000 gold, but Maggie wanted revenge. On the [[Fourth Floor]], Frank gave the ring to Carl in the [[Desperado Club]], expecting it to ruin him as it had ruined his family.{{cite|3|19}} Carl wore it for the stat bonus, resolving never to use Marked for Death.{{cite|3|20}} After [[Mordecai]] warned that ring owners are the hunters' first targets and told him to sell it, Carl removed it.{{cite|3|30}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Frank was killed in the Desperado Club shortly afterward{{cite|4|10}} by Maggie, now an [[Infiltrator]] in the body of [[Chris Andrews]]; Carl suspected she had come looking for the ring.{{cite|4|14}}</p><p>As the [[Fifth Floor]] neared collapse, Carl ignored Mordecai's order to discard the ring and instead held it up for viewers, daring the hunters to come for it on the [[Sixth Floor]].{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Carl first used the ring during his raid on [[Zockau]], marking the hunter [[Chin'Dua]] and using him as bait,{{cite|5|5}} which earned him the [[You Crossed a Line You Didn't Even Know Was There Achievement|You Crossed a Line You Didn't Even Know Was There]] achievement.{{cite|5|6}} He went on to mark hunters throughout the floor, often having captured hunters healed to full health so they could be marked.{{cite|5|13}}{{cite|5|22}}</p><p>After [[Prepotente]]'s ring accidentally marked [[Miriam Dom]], Carl secretly marked her himself as dawn broke,{{cite|5|47}} and sunlight killed her. Prepotente later swallowed his own ring.{{cite|5|48}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], where marks took thirty seconds to form, Carl chose not to mark Ren or Khulan because a target might sense the mark forming.{{cite|6|60}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>During the assault on the [[Prism Kingdom|Prism]]'s headquarters, Carl healed [[D'nadia|D'Nadia]], who had injured herself to avoid being marked, so that he could mark her.{{cite|7|26}} After [[Mongo]] killed her, Carl refused [[Donut]]'s request to discard the ring.{{cite|7|27}}</p><p>[[King Rust]] of the [[Skull Empire]] also wore a Ring of Divine Suffering. After [[Rosetta Thagra|Rosetta]] beheaded him,{{cite|7|34}} Carl pulled Rust's corpse into his inventory,{{cite|7|35}} obtaining a second ring,{{cite|7|39}} which he gave to [[Li Na]].{{cite|7|57}} Li Na marked thousands of combatants trapped inside Donut's ball, raising all of her base stats to the maximum of 300.{{cite|7|77}} Three of her marks escaped to the 18th floor through the Desperado Club's Cosmic Lounge, leaving her permanently unable to heal.{{cite|7|82}}</p><p>Carl marked [[Rishi]]{{cite|7|58}} and began to mark [[Lucia Mar]] before canceling it.{{cite|7|72}} At the end of [[Faction Wars (game)|Faction Wars]], he gave the ring to Donut, who swallowed it.{{cite|7|85}} Because her [[Enchanted Spiked Knee Pads of the Munificent Goddess Kina|knee pads]] grant the [[Iron Stomach Skill|Iron Stomach]] skill, which destroys consumed magical items,{{cite|7|56}} Carl considered the ring destroyed.{{cite|7|86}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>The system AI awarded Carl the [[Wastrel Achievement|Wastrel]] achievement, with no reward, for feeding such a powerful item to a cat.{{cite|8|10}}</p>}}
+
+===Carl's Completed Marks===
+{| class="mw-collapsible mw-collapsed sortable fandom-table"
+|+Carl's Completed Marks (spoilers for Books 5, 7, and 8)
+!Name
+!Race
+!Class
+!Faction
+!Stat Increase
+|-
+|[[Chin'Dua]]{{cite|5|5}}
+|Draconian
+|Striver
+|Unaffiliated
+| +1 DEX{{cite|5|6}}
+|-
+|[[Bravvo]]{{cite|5|13}}
+|[[Yenk]]
+|Unknown
+|Unaffiliated
+| +1 DEX{{cite|5|14}}
+|-
+|[[Akland]]{{cite|5|22}}
+|[[Elf|Moon Elf]]
+|Artillery Specialist
+|[[Dream|The Dream]]
+| +1 CON{{cite|5|23}}
+|-
+|[[Future Huntress]]{{cite|5|25}}
+|[[Orc|Wire-Haired Orc]]
+|Boring Ol' Fighter
+|[[Skull Empire|The Skull Empire]]
+| +2 CHA
+|-
+|Unnamed hunter (name begins with Q){{cite|5|35}}
+|[[Human]]
+|Unknown
+|[[Nebular|Nebulars]]
+| +2 INT
+|-
+|Unnamed hunter{{cite|5|35}}
+|Unknown
+|Unknown
+|[[Nebular|Nebulars]]
+| +2 INT
+|-
+|Unnamed hunter{{cite|5|35}}
+|Unknown
+|Unknown
+|[[Nebular|Nebulars]]
+| +3 INT
+|-
+|[[Miriam Dom]]{{cite|5|47}}
+|[[Vampire]]
+|Shepherd
+|[[Crawler]]
+| +3 INT{{cite|5|48}}
+|-
+|[[Iota]]{{cite|5|53}}
+|[[Crafter]]
+|Coin Tinker
+|The Crafter Alliance
+| +3 INT
+|-
+|Unnamed hunter{{cite|5|61}}
+|Unknown
+|Unknown
+|Unknown
+| +4 CON
+|-
+|Unnamed hunter{{cite|5|61}}
+|Unknown
+|Unknown
+|Unknown
+| +4 CON
+|-
+|Unnamed hunter{{cite|5|61}}
+|Unknown
+|Unknown
+|Unknown
+| +4 CON
+|-
+|[[Vrah]]{{cite|5|75}}
+|[[Mantis]]
+|Unknown
+|[[Dark Hive|The Dark Hive]]
+| +5 DEX
+|-
+|[[D'nadia|D'Nadia]]{{cite|7|27}}
+|[[Saccathian]]
+|Unknown
+|[[Prism Kingdom|The Prism]]
+| +5 INT
+|-
+|[[Rishi]]{{cite|7|58}}{{cite|8|10}}
+|[[Naga]]
+|Unknown
+|[[Princess Posse|The Princess Posse]] (conscripted from [[Blood Sultanate|The Blood Sultanate]])
+| +5 DEX
+|}
+
+==Trivia==
+*The skill's name references ''Marked for Death'', a 1990 Steven Seagal action film.{{cite|3|19}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+
+{{DEFAULTSORT:Night Wyrm's Ring of Divine Suffering}}
+[[Category:Items]]
+[[Category:Jewelry]]
+[[Category:Equipped Items]]
+[[Category:Artifacts]]
+[[Category:Faction Wars]]
+[[Category:Floor 4]]

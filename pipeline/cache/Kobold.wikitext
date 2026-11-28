@@ -1,0 +1,26 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Race_Infobox
+| image1 = Danger Dingos by OutFold.webp
+| caption-image1 = Art by u/OutFold, Reddit
+| type = Mob
+| class = Canine-class
+| floors = [[Second Floor]]
+| height = Small
+}}{{Quote | quote = “Dogs riding dogs,” [[Donut]] spat as the pair of Danger-Dingo-riding kobolds charged at us. “I’ve had nightmares like this.”<ref>{{ref|1|41}} (p. 357). Dandy House. Kindle Edition.</ref>}}'''Kobolds''' are a [[Second Floor]] [[mobs|mob]] that resemble chihuahuas in size and appearance, but stand upright and walk on their hind legs. They wear metal caps with a spike, and chainmail armor that appears to have been made from beer tabs.{{cite|1|41}}
+
+==Classes==
+===Kobold Riders===
+<blockquote>'''Kobold Rider – Level 5'''
+<p>Here’s an interesting fact. The DNA of a kobold and the DNA of a chihuahua are almost identical. That should tell you almost everything you need to know about these yappy little assholes.</p>
+<p>Small, angry, think they are bigger than they really are, there is nothing more terrifying than a pack of these little bastards charging at you across the battlefield, at least in their own minds. But don’t underestimate them, either. They are fearless, they are intelligent, and they bite first, ask questions later.</p>
+<p>Their mounts, the [[Danger Dingo]]es, should probably worry you.<ref>{{ref|1|41}} (pp. 356-357). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+On the [[Second Floor]], Kobold Riders ride level 5 [[Danger Dingo]]es into battle, and wield long, feathered spears like lances.{{cite|1|41}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 2]]

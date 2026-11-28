@@ -1,0 +1,35 @@
+[[Category:Needs photo]]
+{{Item
+|image=
+|type=[[Crafting]] Tool
+|effects=reshape materials
+|source=[[Loot Boxes]]
+}}{{Quote | quote = "Those tools are no joke. Being in a saferoom may keep you from dying if you fuck something up at a workbench, but if you fuck up good enough, you’ll wish you were dead." [[Mordecai]] {{cite|3|4}}}}
+
+The '''Goo-Inator 3000''' can be used at an [[Engineer's Table]] to reshape existing materials.  It looks like "a silver, oversized lollipop with a button on the handle."<ref name="1.30.256" />
+
+==AI Description==
+<blockquote>'''The Goo-Inator 3000.''' <br />'''This is a shaping tool. May only be used at a workbench. Assists in shaping materials into something else. You might want to keep the business end away from your face.'''<ref name="1.30.256">{{ref|1|30}} (p. 256). Dandy House. Kindle Edition.</ref></blockquote> 
+
+==Functional Description==
+[[Carl]] uses the Goo-inator to shape an iron breastplate on his [[Engineer's Table]] on the [[Fourth Floor]]. When he points it at the iron, the whole breastplate starts blinking. A menu with multiple shape options pops up, like the ability to flatten the shape, and reform the thickness into a sheet. The tool also has a '''Freeform''' option, which is similar to computer graphic design programs. 
+
+[[Mordecai]] mentions how using the imprecise tool can lower the strength of the item, so if you use it too much it will break. {{cite|3|4}}
+
+==Story==
+===Book 1===
+[[Carl]] receives the Goo-Inator 3000 in a Silver [[Mechanic's Box]] awarded for the [[Battlefield Construction Achievement]] on the [[Second Floor]].{{cite|1|30}} He is unable to use it until he purchases a [[Personal Space]].
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+*Once he acquires a Personal Space, Carl uses the Goo-Inator on a breastplate to shape the metal on his [[Engineer's Table]]. He receives the [[Martha Stewart Achievement]] and a Bronze [[Crafter's Box]] for doing so. {{cite|3|4}}
+*What Carl made are [[Gangway Chock]]s and Exterior Door Blocks. 
+</p>}}
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Crafting Materials]]
+[[Category:Crafting]]
+[[Category:Utility Items]]

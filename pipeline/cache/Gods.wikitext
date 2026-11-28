@@ -1,0 +1,344 @@
+{{Race Infobox
+|title1=Gods / Deities
+|image1=
+|caption-image1=
+|type=Dungeon Entities
+|class=Deity / Immortal
+|floors=[[Fourth Floor]] onward; primarily the [[Twelfth Floor]]
+|height=Variable; can change size at will
+|weight=Variable
+|bonuses=Grant worshippers spells, stat boosts, and boons
+|penalties=Can inflict [[Smite|smites]] and debuffs on worshippers who break their rules
+|deities=
+|natural_enemies=[[Feral]] Gods, [[Demons]]
+|organizations=Various mythological pantheons
+|crawlers=[[Carl]] ([[Emberus]]), [[Katia Grim|Katia]] ([[Eileithyia]]), [[Prepotente]] ([[Midnight Epicure]]), [[Jurgen]] (Donar)
+|syndicate=Sponsored and piloted by wealthy players
+|npcs=Retainer Deities, Bijou, [[Vorpal|Vorpals]]
+}}
+
+{{Quote|There are no gods here. Just those who pay for the privilege.|[[Mordecai]]{{cite|1|25}}}}
+
+'''Gods''', also called '''Deities''', are powerful beings in the [[Dungeon]], many of them drawn from real-world mythologies.{{cite|6|17}} Despite the name, they are not true gods,{{cite|1|25}} and a deity can be sponsored for a price.{{cite|1|44}}
+
+== Description ==
+Gods do not begin appearing until the [[Fourth Floor]].{{cite|2|3}} A deity sponsorship is one of the few pathways an outside individual, organisation, or government can purchase to reach [[Crawler|crawlers]] before the [[Sixth Floor]].{{cite|1|44}} The [[Celestial Ascendency]] is a special segment of the season; like [[Faction Wars (game)|Faction Wars]], it is absent from seasons run in the Battle Royale format.{{cite|1|43}}
+
+{{Spoiler
+| book = 3
+| spoiler = <p>There are thousands of gods, but only a few are dungeon regulars; most never leave the [[Twelfth Floor]].{{cite|3|2}} Gods are invulnerable on every floor before the twelfth. Some that crawlers will encounter are genuine NPCs, but the major deities, such as [[Apito]] and [[Eris]], are regularly sponsored by wealthy players who pay extra to compete in the Celestial Ascendency, a game on the twelfth floor with its own followers and storyline. The gods are Soul Armor: their off-world sponsors inhabit and pilot them.{{cite|3|32}}</p>
+}}
+{{Spoiler|book=4|spoiler=<p>Anyone who sees a god, finds its temple, or finds a scroll of prayer may choose to worship that deity, gaining benefits in exchange for following its rules. According to the crawler Sinjin, keeping the rules for five consecutive days earns a boon. Missing a day cuts off all benefits, missing two brings a debuff, and missing three means falling from grace, which bars the worshipper from that god permanently and carries a 50% chance of a [[Smite|smite]]. Leaving a faith voluntarily brings an automatic smite.{{cite|4|30}}</p>
+<p>Clerics and paladins must pick a god upon class selection. Other worshippers are capped in rank: [[Carl]], an adherent of [[Emberus]] without a cleric or paladin class, can never rise above Devotee. A faith's rules can include daily blood offerings, tithing a share of looted gold, bans on a rival god's gear, and mandatory church quests, while its benefits can include temple access, bonus experience against a rival god's followers, and elemental immunities.{{cite|4|32}}</p>}}
+{{Spoiler|book=5|spoiler=<p>Worshippers of the same god may not harm one another, so worship can serve as protection. Hunters on the Sixth Floor worshipped Emberus to shield themselves from Carl, and when Carl killed one anyway, Emberus cancelled his boon, placed him in a state of Penitence, and doubled his tithe.{{cite|5|60}} A crawler bearing an Enemy of the Church tattoo is attacked on sight by that god's adherents anywhere outside a [[Club Vanquisher]], and can no longer worship that god or any of its allies.{{cite|5|36}}</p>}}
+{{Spoiler|book=6|spoiler=<p>Only around a hundred gods are usually equipped to seriously contest a given season's Ascendency. The winner earns a ten-season seat on the [[Syndicate]] crawl council.{{cite|6|19}}</p>
+<p>Gods can also fade. As the worshippers of the Orishas died out and their temples crumbled, these deities slipped beyond the veil, able to visit the physical world only occasionally.{{cite|6|11}} Crawlers can return such forgotten gods to the Halls by repairing their shrines,{{cite|6|15}} and the system announces each return.{{cite|6|25}}</p>}}
+{{Spoiler|book=7|spoiler=<p>The bond between a worshipper and their god is a physical thread of invisible light. When a new adherent pledges themselves, a tiny fairy mob called a Bijou attaches a tendril from the god to the worshipper's heart. The link runs through the strongest temple on the floor, which from the third floor through the eleventh is almost always inside Club Vanquisher.{{cite|7|49}} Being named a god's champion works much like worship: the god's enemies receive a bounty for killing the champion, and the god can order the champion to act or face a smite.{{cite|7|79}}</p>}}
+
+== Appearance ==
+{{Spoiler|book=3|spoiler=<p>A god can change size at will, but summoning rules override this: a summoned god grows until it fills the chamber it is summoned into.{{cite|3|32}} Summoned into the vast Trainyard E, the war god [[Grull]], a bull-headed centaur, stood about four stories tall, yet still appeared to be a miniature of his true form.{{cite|3|33}}</p>}}
+{{Spoiler|book=5|spoiler=<p>A sponsor can override a god's usual form. [[Diwata]] is usually depicted as a moss-covered, antlered squirrel,{{cite|5|55}} but when driven by [[Circe Took]], she took the form of Circe's true identity, a flaming giant mantis.{{cite|5|76}}</p>}}
+{{Spoiler|book=6|spoiler=<p>Not all gods are giants. [[Ogun]] appears human-sized,{{cite|6|16}} and [[Ysalte]], summoned into an ordinary hallway, appeared as a regular-sized dwarf.{{cite|6|66}}</p>}}
+{{Spoiler|book=7|spoiler=<p>Midway through the [[Ninth Floor]], an Emergency Action Item changed the Ascendency rules: sponsors may no longer choose whether to pilot their deities when summoned off the twelfth floor, and they may no longer appear as themselves. All deities now appear as designed, driven by their sponsors.{{cite|7|61}}</p>}}
+
+== Subraces ==
+{{Spoiler|book=3|spoiler=<p><b>Sponsored Gods:</b> The major deities are inhabited and controlled by wealthy sponsors who pay extra to compete in the [[Celestial Ascendency]]. God-summoning equipment is placed throughout the dungeon partly to sell special guest appearances, and celebrities often purchase deity spots as a safe way into the game.{{cite|3|32}}</p>}}
+{{Spoiler|book=4|spoiler=<p><b>[[Feral]] Gods:</b> Immortal beasts who roamed the heavens before the current pantheon banished them into [[Nothing|the Nothing]] and created the world. The banishment has driven them mad.{{cite|4|15}} Other gods tend to react when a feral god is let out,{{cite|4|27}} and each escaped feral can summon a corresponding deity.{{cite|4|33}}</p>
+<p><b>Unsponsored Gods:</b> Gods without a sponsor act on their own as NPCs. Some deities are "locked," meaning they will have no sponsor that season.{{cite|4|31}}</p>}}
+{{Spoiler|book=8|spoiler=<p><b>Subjugated Gods:</b> Under the Ascendency rules, a defeated deity with no remaining worshippers can be subjugated. Her level is cut in half and she loses most of her powers, becoming a mortal who lives only as long as her subjugator does; if the subjugator is subjugated in turn, her power is halved again and she passes to the new master. The AI claims to have subjugated Lamashtu the Donkey this way.{{cite|8|92}}</p>}}
+
+== Subclasses ==
+{{Spoiler|book=6|spoiler=<p><b>Retainer Deities:</b> Under a rule new this season, once the Ascendency games begin on the [[Twelfth Floor]], a deity may recruit a second, unsponsored god to help them.{{cite|6|19}} [[Yemaya]], a locked goddess re-ascended after crawlers repaired her shrine, serves as a retainer to [[Eileithyia]].{{cite|6|17}}</p>
+<p><b>[[Vorpal|Vorpals]]:</b> Vorpal is a condition rather than a species: creatures of any race deputized by the gods to serve as celestial guards and foot soldiers. They sense and are drawn to demons, growing stronger the closer they get, and once fed demon blood they dissipate back to the celestial realm.{{cite|6|33}}</p>}}
+
+== Story ==
+On the [[First Floor]], [[Carl]] receives the [[Enchanted War Gauntlet of the Exalted Grull]], which carries a 1.5% chance of transfiguring a struck adherent of the war god [[Grull]] into the deity himself.{{cite|1|25}} On the [[Third Floor]], Carl and [[Donut]] clash with the [[201st Security Group Militia|201st Security Group]], a cult of [[Elf|city elves]] devoted to [[Apito]], the mother of all gods.{{cite|2|17}} The elves brand Donut the Oak Fell, a figure destined to kill all the gods.{{cite|2|20}} At the end of the floor, [[Odette]] warns Carl that the [[Skull Empire]] has just bought a deity sponsorship.{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Carl deliberately summons Grull through a [[ManTauR|mantaur]] adherent to fight a [[Station Mimic|Mimic Rex]] in Trainyard E.{{cite|3|32}} The summoning reveals Grull's sponsor as [[Maestro|Prince Maestro]], once thought dead. After the god kills the mimic, the crawlers summon him into a second mantaur and throw him through a portal.{{cite|3|33}}</p>}}
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Carl assembles the [[Gate of the Feral Gods]], which releases an ancient feral god whenever it closes.{{cite|4|15}} Through it he frees a feral god,{{cite|4|27}} which turns out to be [[Orthrus]], the lost dog of [[Emberus]]'s murdered son; the grieving Emberus soon arrives searching for him.{{cite|4|28}} Carl pledges himself to the god and summons him with a celestial grenade, and Emberus departs with Orthrus.{{cite|4|31}} The god grants Carl a boon and two church quests: find out who murdered his son, [[Geyrun]], and kill Emberus's twin brother, the sun god [[Hellik]].{{cite|4|32}} The most dangerous of the escaped ferals, a giant turkey, is eventually killed by [[Prepotente]].{{cite|4|33}}</p>}}
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Carl shatters the shrine of a desecrated Temple of Diwata{{cite|5|35}} and is branded an enemy of [[Diwata]]'s church.{{cite|5|36}} Diwata, driven by [[Circe Took]] of the [[Dark Hive]],{{cite|5|55}} later enters the realm to heal Circe's daughter, the hunter [[Vrah]].{{cite|5|70}} In the final battle of the [[Butcher's Masquerade Ball]], Donut casts a boosted [[Laundry Day Spell|Laundry Day]] on the goddess, stripping Circe out of her, and Diwata returns to the Halls of Ascendency.{{cite|5|76}}</p>}}
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Carl's party becomes entangled with the Orishas, forgotten gods of an ancient pantheon. The unsponsored [[Ogun]] kills the crawler [[Anton Lopez|Anton]] for failing him.{{cite|6|16}} [[Yemaya]], resurrected when the party repairs her shrine, rises from her temple alongside [[Eileithyia]], who is driven by [[Huanxin Jinx]].{{cite|6|17}} Odette announces that she will pilot the newly re-ascended goddess [[Nekhebit]] in the Ascendency.{{cite|6|36}} At the floor's climax, the former crawler [[Paz Lo]] kills [[Ysalte]] using [[Katia Grim|Katia]]'s [[Bolt of Ophiotaurus]].{{cite|6|69}}</p>}}
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], a raid on the temple of the light god [[Khepri]] leaves the crawlers marked for death as trespassers,{{cite|7|52}} caught in a trap: their target had summoned the god into his own temple.{{cite|7|53}} Hellik later appears to Carl, insists he did not kill Geyrun, and warns that Apito has been corrupted, likely by Nekhebit.{{cite|7|54}} The floor's battles draw more gods into the realm, including [[Eris]],{{cite|7|61}} the feral god [[Meatus]] and his old enemy [[Harpocrates]],{{cite|7|59}} and the feral [[Yarilo]].{{cite|7|63}} When Eileithyia is summoned to collect Katia as her prize,{{cite|7|84}} Donut rips Huanxin Jinx out of the goddess with Laundry Day, and a crossbow bolt loaded by [[Mordecai]] kills her.{{cite|7|86}} At the floor's end, the crawler [[Justice Light]] breaks open [[Nothing|the Nothing]], draining it into the Halls of the Ascendency, [[Sheol]], and [[Scolopendra]]'s Lair.{{cite|7|87}}</p>}}
+{{Spoiler|book=8|spoiler=<p>As the [[Tenth Floor]] begins, the breach releases the Nothing's long-imprisoned gods and demons onto the twelfth, fifteenth, and eighteenth floors, and many unsponsored gods roam beyond the dungeon near the tunnel nodes, outside the control of both the operators and the AI.{{cite|8|28}} Eris, now unsponsored, urges Carl to abandon Emberus and worship her, promising to send him and his friends to safety once she wins the Ascendent throne.{{cite|8|35}} A goddess new to the dungeon, Chalchiuhtlicue, makes herself known through the crawler [[Lucia Mar]], who relays her warning that the trapped are coming, all of them seeking the prize on the twelfth floor.{{cite|8|51}} [[Rosetta Thagra|Rosetta]], who knows her by Samantha's nickname, Chachi, describes her as a rarely sponsored goddess of childbirth and women, water and fire, and harvests.{{cite|8|53}} During a tenth-floor race, Grull, driven by Prince Maestro, comes to smite the mantaur [[Corcunda]] for failing his faith. Donut ejects Maestro from the god with Laundry Day, but Grull keeps coming until Corcunda and [[Dong Quixote]] charge him together.{{cite|8|66}}</p>}}
+
+== Dungeon Lore ==
+''For a more complete look at the relationships that exist between the various deities, see the'' [[Diety Family Tree|''Diety Family Tree'']]{{Spoiler|book=3|spoiler=<p>Item lore holds that the vulture goddess [[Nekhebit]], enraged when the elf mothers abandoned her to worship [[Apito]], cursed the high elf court's seed, creating the Fae Diaspora.{{cite|3|24}}</p>
+<p>According to notes in the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], crawlers and NPCs can summon gods in three ways, all of which require a physical vessel, usually a mob:</p>
+<ul><li><b>Celestial Boons:</b> a worshipper prays to their god, who comes to fight on the worshipper's behalf.</li><li><b>Indentured Summonings:</b> a powerful mage summons the deity to fight for them for a short time, against the god's will, which usually enrages the god.</li><li><b>Involuntary Summonings:</b> someone summons the god by accident, through a trap, a spell, or plain bad luck. The god, usually just as angry, arrives untethered and free to smash everything in sight.</li></ul>
+<p>The crawler Coolie warns that, in their experience, all three end in the summoner's death.{{cite|3|32}}</p>
+<p>Triggering a summoning starts a ten-second countdown over the vessel,{{cite|3|11}} after which the god bursts out of the vessel's body.{{cite|3|33}} An involuntarily summoned god lasts a number of seconds equal to the vessel's level plus its own; [[Grull]], at level 250, summoned through a level-40 mantaur, lasts 290 seconds. A god can be contained by a proper sigil drawn by a level-20 summoner, but there is no cooldown, so a second summoning by a worshipper can pull it out of the sigil and into a new vessel.{{cite|3|32}}</p>
+<p>Though invulnerable on floors one through eleven, gods still feel pain and bleed, and their drivers suffer for it. The crawler Tin theorized that because the gods are Soul Armor, spells designed to remove biological armor, such as [[Take That Shit Off Spell|Take That Shit Off]] or [[Laundry Day Spell|Laundry Day]], could strip a sponsor out of a god once its invulnerability had been defeated.{{cite|3|32}} The [[Bolt of Ophiotaurus]] pauses a god's invulnerability for fifteen seconds when shot directly into its eye.{{cite|3|29}}</p>}}
+{{Spoiler|book=4|spoiler=<p>Outside the twelfth floor, gods tend to fight or mate (usually both) whenever they encounter one another, after which they are unsummoned fairly quickly, so the best way to distract a god is with another god.{{cite|4|32}} A celestial grenade summons a random god, unless the thrower worships a deity, in which case it summons that god.{{cite|4|31}}</p>}}
+{{Spoiler|book=5|spoiler=<p>A god normally stays in the realm only briefly, but if it has already cast a spell, it will not leave until that spell finishes.{{cite|5|70}} The battle against [[Diwata]] refined Tin's theory: spells aimed at a soul armor's driver rather than at the god itself work even while the god is invulnerable. Laundry Day can only strip a god's own armor at level 20, but at level 15 it can strip the driver underneath, leaving the god intact.{{cite|5|76}}</p>
+<p>A temple's shrine is nearly indestructible until the temple is desecrated (its attendants murdered and its treasury looted). When an outsider destroys a shrine improperly, the god loses some of its power in full view of the other gods.{{cite|5|36}} Fallen gods and demigods leave behind memorial crystals, which usually hold god-tier spells and knowledge and are released by charging the crystal through killing.{{cite|5|69}}</p>
+<p>The [[Butcher's Masquerade Ball]] reenacts a myth in which [[Taranis]] and Apito held the first masquerade as a night of peace for their feuding family. The peace collapsed into slaughter after Apito banished the lust god [[Yarilo]] to [[Nothing|the Nothing]].{{cite|5|65}}</p>}}
+{{Spoiler|book=6|spoiler=<p>A deity standing within its own temple operates under special temple appearance rules.{{cite|6|17}} Slaying a deity marks the killer for death by every other god save the slain deity's sworn enemies, permanently afflicts all of that god's worshippers with the Despondent debuff, and generates a memorial crystal.{{cite|6|69}}</p>}}
+{{Spoiler|book=7|spoiler=<p>Every god has at least one temple, numbered in a codex, and gods can always appear in their own temples. A temple door can only be opened by the god's adherents or by the "damned," a tradition rooted in the requirement that churches shelter anyone who asks.{{cite|7|52}} When an imprisoned being escapes the Nothing, the god who banished it usually comes to deal with it.{{cite|7|64}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The gods exist as a checks-and-balances system for the dungeon. To keep an insane AI from using them to kill everything, the AI is programmed so that it cannot interfere with their minds, the same limitation that allows sponsors to drive them. The dungeon's operators normally hold a separate ability to control unsponsored gods, but that control has been turned off.{{cite|8|28}} Within the dungeon's enhancement zone, the deities hold more power than the AI itself, and the AI warns that the winner of the Ascendency will stand above everyone.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>
+
+<p>Taranis is the elder brother of [[Emberus]], [[Hellik]], and [[Eris]], and was married to Apito, who was also his mother.{{cite|8|19}} According to the dungeon's myth, as [[Rosetta Thagra|Rosetta]] tells it, older and wilder gods existed before the current pantheon and were banished, murdered, or left to fade as their worshippers were killed or converted. Nekhebit, also called the Scavenger Mother of Mothers, was the last of the old gods to fall, defeated when her daughter Apito absorbed the last of her worshippers.{{cite|8|69}}</p>
+<p>Whether stripping a sponsor out of a god kills them depends on the floor's rules. Tourists can only be killed on floors whose rules allow it, so when Donut ejects [[Maestro|Prince Maestro]] from Grull on the tenth floor, he simply regenerates.{{cite|8|66}}</p>}}
+
+== Trivia ==
+The war god [[Grull]] is worshipped by equine-class creatures, including horses, centaurs, and tikbalangs, who smear themselves with blue makeup.{{cite|1|25}}
+
+The chaos goddess [[Eris]] is first named in the description of the [[Krakaren Clone (Second Floor)|Krakaren Clone]] boss, which claims that even she wants nothing to do with the [[Krakaren]].{{cite|1|34}}
+
+{{Spoiler|book=4|spoiler=<p>Summoning a god into the dungeon earns the "Let There Be Chaos" achievement,{{cite|4|2}} while pledging oneself to a god earns "Man of God!"{{cite|4|32}} [[Pawna]], goddess of peace, is Grull's sister and arch-enemy within the pantheon.{{cite|4|2}}</p>}}
+{{Spoiler|book=5|spoiler=<p>[[Samantha]] claims to be the goddess of unrequited love.{{cite|5|26}}</p>}}
+{{Spoiler|book=6|spoiler=<p>The giant feral turkey that [[Prepotente]] killed on the [[Fifth Floor]] was the god Wakinyan, also known as Meleagris Gallopavo Rex.{{cite|6|42}}</p>}}
+{{Spoiler|book=8|spoiler=<p>The system AI despises the gods above all other groups.{{cite|8|86}} Prepotente's god, the [[Midnight Epicure]], began as a tale meant to scare non-caprid children: an apocalyptic god who protects all prey animals by destroying all existence. Among caprids, it became a symbol of hope and comfort.{{cite|8|70}}</p>}}
+
+== List of Known Gods ==
+{| class="fandom-table sortable mw-collapsible mw-collapsed"
+|+List of named gods (through Book 8)
+!Name
+!God Of
+!First Mentioned
+|-
+|[[Grull]]
+|War
+|Book 1, Chapter 25
+|-
+|[[Eris]]
+|Chaos
+|Book 1, Chapter 34
+|-
+|[[Apito]]
+|Mother of All Gods
+|Book 2, Chapter 17
+|-
+|[[Mana Genita]]
+|Unknown
+|Book 3, Chapter 2
+|-
+|[[Nekhebit]]
+|Life and Protection; the Scavenger Mother of Mothers (vulture goddess)
+|Book 3, Chapter 24
+|-
+|[[Taranis]]
+|Thunder, Regent of the Heavens
+|Book 3, Chapter 33
+|-
+|[[Pawna]]
+|Peace
+|Book 4, Chapter 2
+|-
+|[[Hellik]]
+|Sun and Life, Half of the Sun Duology
+|Book 4, Chapter 3
+|-
+|[[Algos]]
+|Pain
+|Book 4, Chapter 14
+|-
+|[[Enyo]]
+|War
+|Book 4, Chapter 14
+|-
+|[[Yarilo]]
+|Lust
+|Book 4, Chapter 21
+|-
+|[[Psamathe]]
+|Unrequited Love
+|Book 4, Chapter 21
+|-
+|[[Emberus]]
+|Sun and Ash, Half of the Sun Duology
+|Book 4, Chapter 28
+|-
+|[[Orthrus]]
+|Guard Dog
+|Book 4, Chapter 28
+|-
+|[[Cerberus]]
+|Guard Dog
+|Book 4, Chapter 29
+|-
+|[[Geyrun]]
+|Unknown
+|Book 4, Chapter 29
+|-
+|[[Kuraokami]]
+|Ocean
+|Book 4, Chapter 30
+|-
+|[[Ysalte]]
+|Hopelessness and Insanity
+|Book 4, Chapter 33
+|-
+|[[Capa]]
+|Unknown
+|Book 5, Chapter 24
+|-
+|[[Hehaka]]
+|Unknown
+|Book 5, Chapter 24
+|-
+|[[Diwata]]
+|Forest Protector
+|Book 5, Chapter 35
+|-
+|[[Inpewt]]
+|Unknown
+|Book 5, Chapter 56
+|-
+|[[Eileithyia]]
+|Childbirth and Female Pain
+|Book 5, Chapter 62
+|-
+|[[Adad]]
+|Storms
+|Book 6, Prologue
+|-
+|[[Dodola]]
+|Storms
+|Book 6, Prologue
+|-
+|[[Ogun]]
+|Blacksmiths and Protection
+|Book 6, Chapter 5
+|-
+|[[Shi Maria]]
+|Demigod of Trickery, Illusion, and Mind Magic
+|Book 6, Chapter 8
+|-
+|[[Asojano]]
+|Smallpox
+|Book 6, Chapter 11
+|-
+|[[Inle]]
+|Healing
+|Book 6, Chapter 15
+|-
+|[[Legba]]
+|Unknown
+|Book 6, Chapter 15
+|-
+|[[Oshun]]
+|Unknown
+|Book 6, Chapter 15
+|-
+|[[Shango]]
+|Unknown
+|Book 6, Chapter 15
+|-
+|[[Yemaya]]
+|Rivers, Oceans, and All Bodies of Water; Queen of Love and Bringer of Life
+|Book 6, Chapter 15
+|-
+|Semiramis
+|Unknown
+|Book 6, Chapter 25
+|-
+|[[Wakinyan]] (Meleagris Gallopavo Rex)
+|Turkeys
+|Book 6, Chapter 42
+|-
+|[[Unk Tehi]]
+|Unknown
+|Book 6, Chapter 42
+|-
+|[[Áine]]
+|Unknown
+|Book 6, Chapter 52
+|-
+|[[Ibeji]]
+|Unknown
+|Book 6, Chapter 64
+|-
+|[[Issitoq]]
+|Arbiter of the truce between Gods and [[Demons]]
+|Book 7, Chapter 2
+|-
+|[[Donar]]
+|Thunder and Lightning
+|Book 7, Chapter 8
+|-
+|Mazu
+|Unknown
+|Book 7, Chapter 46
+|-
+|[[Theia]]
+|Light
+|Book 7, Chapter 49
+|-
+|[[Khepri]]
+|Light, Rebirth, and Sunrise
+|Book 7, Chapter 49
+|-
+|The [[Dagda]]
+|Unknown
+|Book 7, Chapter 50
+|-
+|[[Midnight Epicure]]
+|Apocalyptic Protector of Prey Animals
+|Book 7, Chapter 52
+|-
+|[[Adrasteia]]
+|Unknown
+|Book 7, Chapter 53
+|-
+|[[Khnum]]
+|Unknown
+|Book 7, Chapter 53
+|-
+|[[Kina]]
+|The Sea
+|Book 7, Chapter 56
+|-
+|[[Meatus]]
+|Unknown
+|Book 7, Chapter 59
+|-
+|[[Harpocrates]]
+|Silence
+|Book 7, Chapter 59
+|-
+|Wepwawet
+|Unknown (Court of Nekhebit)
+|Book 7, Chapter 75
+|-
+|Resheph
+|Unknown
+|Book 7, Chapter 86
+|-
+|[[Sekhmet]]
+|Unknown
+|Book 8, Chapter 1
+|-
+|Tupa
+|Unknown
+|Book 8, Chapter 40
+|-
+|[[Chalchiuhtlicue|Chalchiuhtlicue (Chachi)]]
+|Childbirth and Women; Water and Fire; Harvests
+|Book 8, Chapter 51
+|-
+|Gula
+|Unknown
+|Book 8, Chapter 54
+|-
+|[[Lamashtu]]
+|Unknown (subjugated)
+|Book 8, Chapter 92
+|}
+
+== References ==
+<references />
+
+[[Category:Races]]
+[[Category:Mob Types]]
+[[Category:Deities]]
+[[Category:Celestial]]
+[[Category:Dungeon Lore]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]
+[[Category:Floor 8]]
+[[Category:Floor 9]]
+[[Category:Floor 10]]
+[[Category:Floor 11]]
+[[Category:Floor 12]]

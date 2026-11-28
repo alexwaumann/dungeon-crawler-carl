@@ -1,0 +1,48 @@
+{{DISPLAYTITLE:The Dungeon Anarchist's Cookbook}}
+{{Book|title=The Dungeon Anarchist's Cookbook
+|author=Matt Dinniman
+|previous=[[Carl's Doomsday Scenario (Book) | Carl's Doomsday Scenario]]
+|next=[[The Gate of the Feral Gods (Book) | The Gate of the Feral Gods]]
+|illustrator='''FIRST EDITION'''
+* ''Cover:'' [https://www.artstation.com/lucianofleitas Luciano Fleitas]
+'''ACE EDITION'''
+*''Cover:'' [https://unusualco.work/about Will Staehle]
+|datePublished=
+* March 19, 2021 (Book)
+* May 14, 2021 (Audiobook)
+|publisher=Matt Dinniman
+|image=<gallery>
+DCC Book Cover 03 v1.jpg|1st
+DCC Book Cover 03 vAce 2024.jpg|Ace
+</gallery>
+|pages=532 (Paperback Edition)
+|isbn=979-8724495066}}'''''The Dungeon Anarchist's Cookbook''''' is a fictional LitRPG fantasy adventure novel by Matt Dinniman, and the third installment in the ''Dungeon Crawler Carl'' book series. The novel was self-published by Matt Dinniman in March 2021 in paperback and digital formats, followed by an audiobook release on May 14, 2021.  
+
+As of April 2024, Matt Dinniman sold print rights ''only'' for the first three books to Ace, an imprint of Penguin Random House. This publishing is separate from and does not affect the digital editions, audiobooks, or any future adaptations. Ace's hardcover edition will include a new cover and the final part of an exclusive three-part short story called ''[[Backstage at the Pineapple Cabaret]]'', and will be released in bookstores and Amazon around October 22, 2024.<ref>[https://www.amazon.com/Dungeon-Anarchists-Cookbook-Crawler-Carl/dp/0593820282/ The Dungeon Anarchist's Cookbook]. Amazon. Retrieved July 7, 2024.</ref> It is currently available for pre-order on Amazon and Barnes & Noble.
+
+== Official Summary ==
+'''Welcome to the Gun Show!'''
+
+The top ten list is populated. The sponsorship program is open. The difficulty is ramping up. The first three floors were nothing compared to what Carl and Donut now face.
+
+The Iron Tangle. An impossibly-complicated subway system built out of the world's subterranean railway systems, all combined and then tied together into a knot. Up is down. Down is up. Close is far. The cars are filled with monsters, the railway stations are less than safe, and the exit is always just a few stops away.
+
+But there is hope. For the first time, the crawlers are all working together. The loot is better than ever. And the secret to unraveling it all may be hidden in the pages of a seemingly-useless book. Welcome, crawlers. Welcome to the fourth floor of the dungeon.
+
+==Cover Gallery==
+<gallery type="noline" widths="200" position="center">
+File:DCC Book Cover 03 v1.jpg|First Edition, art by Luciano Fleitas
+File:DCC Book Cover 03 vAce 2024.jpg|Ace Edition, art by Will Staehle
+File:Book_3_cover_without_lettering.jpg|First Edition (without lettering), art by Luciano Fleitas
+B3 Czech Edition Ondřej Hrdina.jpg|thumb|Czech Edition, Art by Ondřej Hrdina
+</gallery>
+
+==Content==
+For Chapter Summaries, See [[Book 3 Chapter Summaries]]
+
+For List of Pop Culture References, See [[Book 3 Pop Culture References]]
+==References==
+<references />
+
+[[Category:DCC Books]]
+{{DEFAULTSORT:03 The Dungeon Anarchist's Cookbook (Book)}}

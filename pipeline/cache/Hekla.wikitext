@@ -1,0 +1,108 @@
+{{Character info
+|name=Hekla
+|image1=Hekla by OutFold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|aliases=
+|origin=Reykjavik, Iceland{{cite|3|21}}
+|occupation=Psychiatrist{{cite|3|21}}
+|first_appearance=Book 1, Chapter 20
+|crawler_id=
+|crawler_#=
+|species=[[Human]] {{!}} [[Amazonian]]{{cite|2|7}}
+|class=[[Shieldmaiden Class|Shieldmaiden]]{{cite|2|7}}
+|age=
+|height=Approx. 7 feet (9 inches taller than Carl{{cite|3|21}}, who stands 6'3"{{cite|1|3}})
+|weight=
+|hair=Blonde{{cite|2|7}}
+|eyes=Sapphire{{cite|2|19}}
+|level=33 (Book 3, Ch 21)
+|highest_stat=
+|skills=
+|spells=Physical shield spell{{cite|3|22}}
+|weapon=
+* [[Enchanted Repeating Crossbow of the Scavenger Mother of Mothers]]{{cite|1|20}}{{cite|3|24}}
+* Twin curved knives{{cite|3|22}}
+|gear_head=Valkyrie-style helmet{{cite|1|20}}
+|gear_torso=Glittering breastplate{{cite|1|39}}
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=[[Brynhild's Daughters]]{{cite|1|39}}
+|guild=
+|organizations=
+|patrons=Crab ranch{{cite|3|24}} (owned by [[Odette]]'s husband{{cite|3|Epilogue}})
+|gods=
+|allies=[[Eva Sigrid]]{{cite|3|21}}, [[Silfa]]{{cite|3|22}}
+|enemies=[[Carl]]{{cite|3|24}}, [[Katia Grim]]{{cite|3|22}}
+|status=Deceased{{cite|3|23}}
+|injuries=
+|conditions=
+}}
+{{Quote|He didn't leave me a choice. He was going to get us both killed. Now he's dead, and I'm not.|Hekla{{cite|2|19}}}}
+[[File:Hekla.png|thumb]]
+'''Hekla''' is an Earth [[Crawler]] from Iceland and the leader of [[Brynhild's Daughters]], an all-female crawler party.{{cite|1|39}} She was one of the highest-ranked crawlers on the early floors of the crawl.{{cite|2|Epilogue}}
+
+==Description==
+According to [[Odette]], Hekla was practical and cunning rather than evil or psychotic, but she did not share [[Carl]]'s sense of justice and considered him unstable.{{cite|2|Epilogue}} During a live broadcast, Hekla spoke with little emotion and stayed composed.{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>Hekla was calculating and willing to sacrifice members of her own party for an advantage. She commanded strong loyalty within [[Brynhild's Daughters]], and [[Eva Sigrid]] served as her lieutenant.{{cite|3|24}}</p>}}
+
+==Appearance==
+Early in the crawl, Hekla wore snow gear and a Valkyrie-style helmet;{{cite|1|20}} the AI later gave her a glittering breastplate.{{cite|1|39}} Before her [[Third Floor]] upgrade, she was a fit blonde woman. After choosing the [[Amazonian]] race, she became roughly a foot taller and much broader, with a bodybuilder's build.{{cite|2|7}} Her eyes are sapphire-colored.{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], she stood about nine inches taller than [[Carl]]{{cite|3|21}} and wore no makeup.{{cite|3|10}}</p>}}
+
+===Gallery===
+<gallery>
+Hekla by OutFold.jpg|Art by u/OutFold, Reddit
+Hekla Art by Mstang Thompson, Facebook.jpg|Art by Mstang Thompson, Facebook
+Hekla Art by @mabus808.bsky.social.png|Art by @mabus808.bsky.social
+</gallery>
+
+==History==
+Hekla entered the dungeon with her husband and left him to fend for himself; he did not survive. Asked about this during a live audience Q&A, she said he had left her no choice and that she regretted it.{{cite|2|19}}
+
+{{Spoiler|book=3|spoiler=<p>Before the crawl, Hekla lived in Reykjavik, Iceland, and worked as a psychiatrist. One of her patients was [[Eva Sigrid]], an economics professor.{{cite|3|21}}</p><p>A later tribute broadcast showed that Hekla and her husband, a man about twenty years her senior, were arguing as they entered the dungeon. After a walking cactus mob poisoned him, she left him behind. When she returned and found rats eating his body, she killed one with his exposed rib bone, earning a Legendary [[Grrl Power Box]] as the first woman in the dungeon to kill a mob with a human male's corpse.{{cite|3|25}}</p><p>Eva and [[Katia Grim]] entered the dungeon together and soon joined Hekla.{{cite|3|18}}</p>}}
+
+==Story==
+===Book 1===
+Hekla first appears, unnamed, in an early recap of [[Dungeon Crawler World: Earth]], killing [[Gnoll|Gnolls]] with an [[Enchanted Repeating Crossbow of the Scavenger Mother of Mothers|enchanted crossbow]] that fires firebolts.{{cite|1|20}} By the time the [[First Floor]] collapses, she has teamed up with three other women, and the group kills a yeti [[Boss|borough boss]] before taking the stairs down.{{cite|1|31}} She is first named in a recap on the [[Second Floor]], by which point her growing group of female warriors has taken the name [[Brynhild's Daughters]]. [[Donut]] expresses a wish to join them.{{cite|1|39}}
+
+===Book 2===
+Hekla is the first crawler shown taking her [[Third Floor]] upgrade, choosing the [[Amazonian]] race and the Earth class [[Shieldmaiden Class|Shieldmaiden]].{{cite|2|7}} Her regrouped party defeats an owlbear borough boss, and she becomes the second crawler to reach level 25, a few hours after [[Lucia Mar]].{{cite|2|19}}
+
+Hekla appears with [[Carl]] and Donut as a panelist on [[Danger Zone with Ripper Wonton]], where she asks the [[Royal Court of Princess Donut|Royal Court]] to help a member of the Daughters level up so she can rejoin the party. Donut agrees.{{cite|2|19}} The crawler is [[Katia Grim]], who credits Hekla with saving her life. At Hekla's request, Carl and Donut allow Katia to join their party.{{cite|2|21}}
+
+At the end of the floor, [[Odette]]'s draft leaderboard ranks Hekla second at level 28, behind Lucia Mar, with a bounty of 500,000 gold. Odette warns Carl that Hekla wants to recruit Donut, since [[Mordecai]] would come with her as a permanent manager.{{cite|2|Epilogue}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Hekla stays in contact with Katia through chat, sharing information about the train lines.{{cite|3|4}} When Katia reports that Donut discarded a [[PVP Coupon]] bearing Carl's name, Hekla explains that a crawler who earns a [[Player Killer Skull]] while in a party receives a [[Savage Box]] containing one coupon for each party member.{{cite|3|18}}</p><p>Near the end of the floor, Hekla, now level 33, arrives with about thirty Daughters at the [[Royal Palace of Princess Donut]] and asks the Royal Court to join the [[Vermillion Line Rescue]], an attempt to save more than a thousand crawlers trapped by ghoul hordes at station 101 on the Vermillion line. The plan uses a Vermillion train she had taken by shooting its engineer, with Katia shaped into a plow on its front. Carl agrees to take part.{{cite|3|21}}</p><p>As the train pushes through the horde, Donut sees Hekla fire two [[Dirty Little Phased Bolt|Dirty Little Phased Bolts]] into Katia. Together, the bolts reduce a target's health to 1% and credit any resulting death to another source, so the shooter receives neither the kill nor a skull. Carl removes the bolts before Katia dies, and Donut strikes Hekla with a [[Magic Missile]].{{cite|3|22}}</p><p>After being healed by [[Silfa]], Hekla calls a halt, dismisses the attack as a mistake, and proposes "a pause and a reset." [[Eva Sigrid]] reveals that they had meant to provoke Carl rather than kill Katia. Katia uses her Rush skill against Eva, but it veers off course and kills Hekla instead, making Katia the season's first crawler to kill a top-ten crawler and claim a bounty.{{cite|3|23}}</p><p>Donut reanimates Hekla's corpse with [[Second Chance Spell|Second Chance]] and copies it with [[Clockwork Triplicate]], and the three Heklas help hold off the remaining Daughters. Katia loots Hekla's crossbow. Silfa later admits that Eva had told her to stop healing Katia, and that Hekla had ordered two mages to kill Carl first if anything went wrong. Carl concludes that Hekla meant to provoke him into attacking Silfa, giving the Daughters cause to kill him and leaving Donut and Mordecai to join them.{{cite|3|24}}</p><p>The crossbow can only be wielded by a woman and grows stronger with each woman in the party, which Carl believes explains the party's all-female membership. After Hekla's death, leadership passes to Eva and the Daughters dissolve.{{cite|3|24}} That night's recap is a tribute to Hekla that portrays Katia's killing blow as an act of rage rather than an accident.{{cite|3|25}}</p>}}
+
+==Trivia==
+* According to Matt Dinniman and Jeff Hays, Jeff's audiobook voice for Hekla is a [https://www.youtube.com/watch?v=GiGJ-ySE1DY "D tier" voice].
+* [[Donut]] describes Hekla as "like Xena Warrior Princess, but better."{{cite|2|21}}
+
+{{Spoiler|book=3|spoiler=<ul><li>Hekla was sponsored by an interstellar ranch,{{cite|3|12}} a crab ranch she shared with most of [[Brynhild's Daughters]] and which reportedly never sent them anything.{{cite|3|24}} It belonged to [[Odette]]'s husband.{{cite|3|Epilogue}}</li><li>At Donut's request, Hekla named the kick she performs before firing her crossbow the "Donut Kick."{{cite|3|5}}</li><li>[[Katia Grim]] used her shapeshifting to copy Hekla's appearance, achieving only a 65% match.{{cite|3|10}}</li><li>Hekla's bolts were fire-tipped and sometimes electrically charged, an effect that came from the rest of her gear. In Katia's hands, the crossbow fires plain bolts, and more slowly.{{cite|3|27}}</li><li>Hekla's outreach associate was [[Loita]].{{cite|3|25}}</li></ul>}}
+
+{{Spoiler|book=4|spoiler=<ul><li>Donut's combat move of casting [[Second Chance Spell|Second Chance]] on a corpse and copying it with [[Clockwork Triplicate]] became known as "Hekla," after what she did with Hekla's body.{{cite|4|23}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>Among the fans cosplaying as famous crawlers at [[CrawlCon]] is an elf woman dressed as Hekla.{{cite|5|41}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>During [[Faction Wars (game)|Faction Wars]], the goddess [[Eris]] sounds like Hekla because her pilot that season, Nami, was a [[Syndicate]] model who had undergone surgery to look and sound like Hekla.{{cite|7|62}} Even after Nami's death, Eris still sounds somewhat like Hekla.{{cite|7|76}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>Odette's husband, whose crab ranch sponsored Hekla, is later identified as [[Harry Tisch]].{{cite|8|88}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]

@@ -1,0 +1,126 @@
+{{SpoilH|3}}
+{{Character info
+|name=
+|image1=Astrid Art by u-mistyfigs, Reddit.png
+|caption-image1=Art by u/mistyfigs, Reddit
+|aliases=
+|origin=
+|occupation=
+*Assistant Manager of the [[Desperado Club]]
+*Owner of the [[Naughty Boys Employment Agency]]
+|first_appearance=Book 3, Chapter 9
+|crawler_id=
+|crawler_#=
+|species=Bloodlust Sprite ([[Fairy]])
+|class=
+|age=
+|height=Hand-sized
+|weight=
+|hair=Raven, worn in a severe bun
+|eyes=
+|level=125 (Book 3, Ch 9)
+|highest_stat=Intelligence (150, Book 6, Ch 31)
+|skills=
+*Cosmic Sense
+*[[Summon Guard Spell|Summon Guard]]
+|spells=
+*Cardiovascular Magic
+|weapon=
+|gear_head=
+|gear_torso=
+*Tuxedo
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=
+*[[Desperado Club]]
+*[[Naughty Boys Employment Agency]]
+|patrons=
+|gods=
+|allies=
+*[[Orren]]
+*[[Damascus Steel]]
+*[[Anaconda]]
+*[[Doctor Bones]]
+*[[Night Wyrm]]
+|enemies=
+*[[Katia Grim|Katia]]
+*[[Carl]]
+|status=Deceased
+|injuries=
+|conditions=
+}}
+
+{{Quote|On behalf of management, I'd like to personally apologize for our security's inexcusable failure. While we guarantee no one's safety within this establishment, that changes the moment someone employs personal security.|Astrid to [[Donut]]{{cite|3|9}}}}
+
+'''Astrid''' is a Bloodlust Sprite [[NPCs|NPC]] and the Assistant Manager of the [[Desperado Club]].{{cite|3|9}}
+
+==AI Description==
+<blockquote>'''Astrid - Bloodlust Sprite. Level 125.'''
+
+'''Assistant Manager of the [[Desperado Club]].'''
+
+'''The Bloodlust Sprite is one of the rarest, most deadly of the Sprites. They are naturally imbued with Cardiovascular Magic, allowing them a wide range of attacks and abilities over any creature that uses a circulatory system. It is said they have the ability to cause one's heart to beat so quickly, it literally bursts into flames, which is both disgusting and one of the most metal things ever.'''
+
+'''WARNING: This is a fairy-class NPC. NPCs of this class inflict 20% more damage against you due to your [[Goblin Pass Tattoo|goblin pass]].'''{{cite|3|9}}</blockquote>
+
+==Description==
+Astrid is formal, stern, and efficient. She speaks for [[Desperado Club]] management and commands its bouncers.{{cite|3|9}}
+
+{{Spoiler|book=6|spoiler=<p>She co-managed the club with [[Orren]]{{cite|6|48}} and owned the [[Naughty Boys Employment Agency]].{{cite|6|19}} [[Carl]] regarded her as the effective head of club security.{{cite|6|22}}</p>}}
+
+==Appearance==
+Astrid is a hand-sized female fairy with buzzing wings. She wears a tuxedo like the club's bouncers and keeps her raven hair in a severe bun. Tiny red sparkles trail behind her as she flies, and her voice is deep and serious.{{cite|3|9}}
+
+===Gallery===
+<gallery>
+Astrid-painted.png
+Astrid by nullicat.jpg|Art by nulli.cat, Reddit
+Astrid Art by u-mistyfigs, Reddit.png|Art by u/mistyfigs, Reddit
+Astrid by Mstang Thompson.jpg|Art by Mstang Thompson, Facebook
+</gallery>
+
+==History==
+{{Spoiler|book=6|spoiler=<p>Astrid was married to the [[Night Wyrm]], whose real name is [[Hamed]]{{cite|6|32}} and who heads the [[Guild of Suffering]].{{cite|6|33}} Their two sons, [[Damascus Steel]] and [[Anaconda]], were dancers at the [[Penis Parade]]. According to Damascus, neither son was ever a crawler; Astrid had arranged their placement there, and the family had been promised its freedom.{{cite|6|34}}</p>}}
+
+==Story==
+===Book 3===
+On the [[Fourth Floor]], after a crawler named [[Ji-Hoon]] attacked [[Donut]] in the [[Desperado Club]] and was killed, Astrid apologized to her on behalf of management. She refunded 400 gold for Donut's stunned bodyguards, [[Bomo]] and [[Sledge|The Sledge]], and granted Donut and [[Carl]] complimentary security. At Carl's request, she assigned Bomo and The Sledge as the pair's personal security on every visit.{{cite|3|9}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], [[Carl]] and [[Donut]] used a secret stairwell to reach the club's off-limits Hunting Grounds. Astrid confronted them, boiling Carl's blood through a closed door and knocking him unconscious,{{cite|5|58}} then brought the pair to [[Orren]]'s office.{{cite|5|59}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], [[Katia Grim|Katia]] needed to complete a [[Guild of Suffering]] contract from the [[Night Wyrm]] to open the [[Engaged Lock Box of the Night Wyrm|Lock Box of the Night Wyrm]]. The contract required her to kill Astrid and deliver the body, and [[Carl]] agreed to help.{{cite|6|19}}</p><p>They planned to ambush Astrid in a hidden passage she used to travel between the club's top and middle floors. A test with a cherry bomb briefly drew her out, letting Katia read her abilities with a [[Size-Up Potion|Size Up]] potion.{{cite|6|31}} The plan failed when the demon [[Minge]] broke loose in the casino and Astrid took the main stairs instead.{{cite|6|32}}</p><p>Carl found her panicking in the kitchens. She told him she had been forced to release [[Vorpal|vorpals]] that might kill her too, revealed that her husband was the Night Wyrm, and asked Carl to tell him she had acted to protect him and their children.{{cite|6|32}}</p><p>Katia then attacked. Astrid boiled the blood of one of Katia's totems and froze Katia mid-strike, but Carl tore off her wings, breaking the spell, and Katia's crow totem blinded her. Astrid pleaded for her children before Katia killed her with a spike through the head.{{cite|6|32}} Katia delivered the body to the Guild of Suffering, completing the contract.{{cite|6|33}}</p><p>Her sons, [[Damascus Steel]] and [[Anaconda]], were found weeping in the [[Penis Parade]].{{cite|6|33}} Damascus blamed their father for her death, and the brothers left to confront him. The [[Desperado Club]] temporarily closed.{{cite|6|34}}</p>}}
+
+==Progression==
+Astrid was level 125 when [[Carl]] and [[Donut]] met her on the [[Fourth Floor]].{{cite|3|9}}
+
+{{Spoiler|book=6|spoiler=<p>She was still level 125 on the [[Eighth Floor]].{{cite|6|19}} [[Katia Grim|Katia]]'s [[Size-Up Potion|Size Up]] read showed an Intelligence of 150 and the following abilities:{{cite|6|31}}</p><ul><li>Cardiovascular Magic spells that boil a target's blood, deprive it of oxygen, turn it to acid, or animate its heart into a mob that uses the veins and arteries as limbs.</li><li>Psionic control over rock creatures, lizard creatures, and the Armored Sai, the regular guards of the club's [[Larracos]] level.</li><li>Cosmic Sense, a passive ability that detects [[gods]] and [[demons]].</li><li>[[Summon Guard Spell|Summon Guard]], usable five times per day with no cooldown, which teleports one to three club guards to her location.</li></ul><p>In her final fight, she also used an unidentified spell that froze an attacker mid-strike.{{cite|6|32}}</p>}}
+
+==Trivia==
+*Astrid's system description lacks the note that usually marks an NPC as a non-combatant.{{cite|3|9}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Astrid was the bard patron of [[Doctor Bones]], the [[Penis Parade]]'s DJ; [[Carl]] became his patron after her death.{{cite|6|52}}</li><li>A note by [[Rosetta Thagra|Rosetta]] in the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] advises pulling the wings off fairies and sprites, where they store their magic.{{cite|6|31}} Carl did so during the fight and kept Astrid's wings in his inventory.{{cite|6|32}}</li><li>Astrid's office and living quarters were reportedly a hollowed-out tree interior, reached through a small vent at the end of the employees-only hallway on the club's top floor.{{cite|6|32}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>A framed painting of Astrid hangs in the hallway outside [[Orren]]'s office.{{cite|7|36}}</li></ul>}}
+
+==Speculation==
+{{Spoiler|book=6|spoiler=<ul><li>[[Carl]] theorizes that Astrid, the [[Night Wyrm]], and their sons are "natural" beings rather than generated NPCs, possibly indentured servants like the [[Bopca]].{{cite|6|34}} Her dying remark that she was almost done{{cite|6|32}} and Damascus's claim that the family had been promised freedom{{cite|6|34}} may indicate she was nearing the end of a term of service.</li><li>Carl suspects the Night Wyrm had Astrid killed so her earnings would pass to him; Damascus claims their father now gets everything she had.{{cite|6|34}}</li><li>Carl concluded that Cosmic Sense warned Astrid of [[Minge]], leading her to avoid the hidden passage.{{cite|6|32}}</li><li>Carl suspects Astrid arranged for [[Rosemarie]] to run a hidden Meat Shields location in the [[Penis Parade]], keeping her sons and the other dancers registered as mercenaries under her watch.{{cite|6|34}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Desperado Club]]
+[[Category:Desperado Club Employees]]
+[[Category:Floor 4]]
+[[Category:Floor 6]]
+[[Category:Floor 8]]

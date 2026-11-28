@@ -1,0 +1,112 @@
+{{Quote|Getting skills up to ten or eleven is relatively easy as long as you use them regularly... But each level after that is a slog unless you really dedicate yourself to training.|[[Mordecai]]{{cite|2|2}}}}
+
+'''Skills''' are the talents, proficiencies, and nonmagical attacks that [[Crawler|crawlers]] and [[NPCs]] possess and can train to increase their effectiveness inside the [[Dungeon]]. They are tracked separately from [[Player Stats]], which are broader ability scores,{{cite|1|4}} and are distinct from [[Benefit|Benefits]], passive bonuses granted by races, classes,{{cite|2|2}} and gear.{{cite|2|13}}
+
+== Skills Menu ==
+[[Crawler|Crawlers]] gain access to the Crawler Menu, including the '''Skills Menu''', once they begin the [[Tutorial]] at a [[Tutorial Guild Hall|Tutorial Guild]];{{cite|1|4}} before then, the system will not open it.{{cite|1|3}} Like the rest of the Crawler Menu, it opens by thought within the crawler's [[Heads-Up Display (HUD)]].{{cite|1|4}}
+
+The menu lists skills across hundreds of pages. Skills in which a crawler has no levels appear blurred out, with unreadable descriptions.{{cite|1|4}} Check-box filters shorten the list (one hides every skill at level 1 or 2),{{cite|1|4}} and a search box can locate specific skills, including those the filters hide.{{cite|1|6}} The menu shows a crawler's current level in each skill, but not progress toward the next level.{{cite|3|1}}
+
+Each skill has a description, which the AI reads aloud when the skill is gained{{cite|1|8}} or leveled.{{cite|1|5}} The description of [[Smush Skill|Smush]], for example:
+<blockquote>'''Smush: Skill Level 3<br>Killing with your feet. Your bare, beautiful feet.<br>Taking your bare foot, placing it on top of a living, conscious life, and then pressing lovingly down until that life ceases to be. Is there a more noble way to kill?<br>The amount of pressure you can bring to bear upon an enemy with your unshod foot is increased by 10% with each level of this skill.'''{{cite|1|8}}</blockquote>
+
+== Starting Skills ==
+New [[Crawler|crawlers]] enter the [[Dungeon]] with a long list of skills drawn from their lives on Earth, most of them at very low levels. With his level 1 and 2 skills filtered out, nearly all of [[Carl]]'s remaining skills are at level 3, and only Basic Electrical Repair (level 6) is above level 5.{{cite|1|4}} Some skills are hidden by the menu's default filters, including Carl's level 8 in [[Frogger Skill|Frogger]].{{cite|1|6}}
+
+{| class="dccTable mw-collapsible mw-collapsed" style="width:100%"
+!Example of Starting Skills
+!Base Level (Carl)
+|-
+|[[Basic Electrical Repair Skill|Basic Electrical Repair]]
+|6{{cite|1|4}}
+|-
+|[[Breathing Skill|Breathing]]
+|3{{cite|1|4}}
+|-
+|Dumpster Diving
+|?{{cite|1|12}}
+|-
+|[[Frogger Skill|Frogger (1981 Video Game Cabinet Version)]]
+|8{{cite|1|6}}
+|-
+|[[Lacing Boots Skill|Lacing Boots]]
+|3{{cite|1|6}}
+|-
+|[[Operating a Sony Brand RMVLZ620 Universal Remote Control Skill|Operating a Sony Brand RMVLZ620 Universal Remote Control]]
+|1{{cite|1|4}}
+|-
+|[[Swimming Skill|Swimming]]
+|4{{cite|1|4}}
+|-
+|[[Walking Skill|Walking]]
+|4{{cite|1|4}}
+|-
+|[[Unarmed Combat Skill|Unarmed Combat]]
+|3{{cite|1|4}}
+|}
+
+== Acquiring Skills ==
+Skills can be acquired through character level-ups,{{cite|1|8}} [[Potion|potions]],{{cite|1|19}} specialised guildhalls,{{cite|1|4}} [[Inventory#Equipped Gear|equipped gear]],{{cite|2|6}} race and [[class]] selection,{{cite|2|2}} or actions taken in the [[Dungeon]]; a single explosion can raise several skills at once.{{cite|1|11}} According to [[Mordecai]], the first three floors are designed to give [[Crawler|crawlers]] a large number of beginner skills, so that they know what works for them by the time they choose a class.{{cite|1|12}} Gaining a new skill produces a notification:
+<blockquote>'''You have gained a skill!'''<br>'''You are now Level 3 in the Cesta Punta skill.'''{{cite|2|5}}</blockquote>
+
+{{Spoiler|book=3|spoiler=Reaching a stat milestone can unlock a new skill. When [[Donut]]'s Charisma reaches 100, she chooses [[Love Vampire Skill|Love Vampire]] from three options.{{cite|3|15}}}}
+
+{{Spoiler|book=5|spoiler=A crawler's stats can also affect how well a skill performs. Love Vampire does not work reliably until Donut's Charisma is raised extremely high.{{cite|5|76}}}}
+
+== Skill Levels ==
+Skills generally cap at level 15. A crawler's race or class may unlock higher-tier versions of specific skills, allowing them to be trained to level 20, and the [[Primal]] race unlocks every higher-tier skill.{{cite|2|2}} According to [[Mordecai]], only a rare few of the crawlers who choose the Primal race ever manage to train even one or two skills above 15.{{cite|2|2}} The difference in power between levels grows as a skill climbs; a level-16 Fireball is four times as potent as a level-15 one.{{cite|2|2}}
+
+Other races and classes unlock higher tiers for narrower sets of skills: the [[Sasquatch]] race for [[Smush Skill|Smush]], the [[Hobgoblin]] race for explosives and trapmaking skills, and the [[Prizefighter Class|Prizefighter]] class for [[Pugilism Skill|Pugilism]].{{cite|2|2}} Skills can also serve as prerequisites. The limited Sasquatch race is offered only to crawlers with level 5 in Smush, the limited Hobgoblin race to crawlers with level 5 in [[Explosives Handling Skill|Explosives Handling]], and the exclusive [[Compensated Anarchist Class|Compensated Anarchist]] class to crawlers with level 5 in Explosives Handling and at least 500 billion views by the [[Third Floor]].{{cite|2|2}}
+
+Reaching certain levels unlocks additional effects within a skill. At level 5, [[Carl]]'s Explosives Handling provides additional information whenever he examines a bomb-type device.{{cite|1|19}} [[Donut]]'s [[Cockroach Skill|Cockroach]] skill guarantees her one free lethal hit per fight at level 5, and at level 10 the first fatal strike costs her no health.{{cite|2|1}} Gear bonuses count toward these thresholds: Carl's [[Iron Punch Skill|Iron Punch]] reaches level 10 with help from his gauntlet, adding the Breadbasket effect, a 10% chance to stun a mob with a solid blow.{{cite|2|14}}
+
+== Training Skills ==
+=== Practice ===
+Most skills are trained by using them; according to [[Mordecai]], practice is always the best method.{{cite|1|4}} A skill can reach level 10 or 11 relatively easily with regular use, but each level after that requires dedicated training.{{cite|2|2}} Not every skill trains through use: [[Donut]]'s [[Character Actor Skill|Character Actor]] skill increases only when she descends to the next floor.{{cite|2|1}} Each level gained produces a notification, often followed by the skill's description:
+<blockquote>'''You've gained a skill level!'''<br>'''[Skill Name] Level #'''{{cite|1|5}}</blockquote>
+
+{{Spoiler|book=3|spoiler=<p>Skill experience is a hidden metric. Unlocking a skill at level 1 requires a large amount of it, but once unlocked, the skill is kept.{{cite|3|1}}</p><p>A crawler who levels a class-granted skill at least once keeps that skill after changing classes, minus the levels the class provided. Donut's Negotiation skill, granted at level 5 by her Artist Alley class, reaches 7 through use; when she loses the class, it drops to 4.{{cite|3|1}}</p>}}
+
+{{Spoiler|book=4|spoiler=Some skills stall for long periods despite regular training.{{cite|4|23}} Catch-all skills such as [[Powerful Strike Skill|Powerful Strike]] are especially difficult to train, particularly past level 15, although items that boost them are more common.{{cite|4|2}}}}
+
+{{Spoiler|book=7|spoiler=Skills granted by gear can be trained like any other. [[Carl]]'s [[Enchanted Toe Ring of the Well-Balanced|Toe Ring of the Well-Balanced]] grants the Mind Balance skill at level 5,{{cite|7|4}} and repeated attempts to control his mind train the skill enough that he would keep it, minus the ring's five levels, without the ring.{{cite|7|14}}}}
+
+=== Other Methods ===
+Besides practice, Mordecai lists guilds, equipment boosts, expensive potions, unreliable spells, and gifts from generous sponsors as ways to raise a skill.{{cite|2|2}} Guildhalls can help crawlers level skills, especially magic ones;{{cite|1|4}} crawlers can train at halls tied to their class, and some halls are reserved for specific races.{{cite|2|3}}
+
+Some races, classes, and benefits increase "skill progression" for certain categories of skills. The [[Human]] race grants +2% to all skill progression, and the [[Hobgoblin]] race and [[Compensated Anarchist Class|Compensated Anarchist]] class each grant +5% to trap- and bomb-related skills.{{cite|2|2}} The [[Freeballing Benefit|Freeballing]] benefit makes every skill that originates below the waist train 20% faster.{{cite|2|13}}
+
+{{Spoiler|book=3|spoiler=<p>A [[Training Room]] is a 250,000-gold [[Personal Space|personal space]] upgrade that allows one non-magical skill to be trained for an hour each day,{{cite|3|2}} though the space must be large enough to hold it.{{cite|3|3}} Explosives-based skills cannot be practiced there and require a tier-two upgrade called a Bomber's Studio.{{cite|3|2}} Only one skill can be trained per day, even if skills overlap.{{cite|3|3}} Higher-level skills require more sessions to advance: at level 8, Carl's Bare Knuckles skill does not improve after one hour,{{cite|3|4}} and reaches level 9 only after two consecutive days of training.{{cite|3|10}}</p><p>Specialized training guilds offer similar training for a fee, and some require a minimum skill level for entry; the Dodge guild admits only crawlers with a [[Dodge Skill|Dodge]] skill of 7 or higher.{{cite|3|9}} Its first session is free and raises the skill one level, while further levels cost 20,000 gold for level 9 and 250,000 gold for level 10.{{cite|3|14}} Crawlers also earn extra skill experience for successfully haggling with a [[Bopca]].{{cite|3|2}}</p>}}
+
+{{Spoiler|book=5|spoiler=Higher-tier training rooms are more effective. At [[CrawlCon]], Carl uses a tier-four training room, normally unavailable until the [[Twelfth Floor]], which allows up to six skills to be trained for up to six hours a day, displays progress toward the next level, and supports spells and crafting.{{cite|5|32}}}}
+
+=== Potions ===
+Certain potions raise a skill permanently. A basic [[Skill Potion]] adds one level to a specific skill.{{cite|1|19}} A [[Cheat Code Potion|"Cheat Code" potion]] adds three levels to a randomly chosen, recently used combat or magic skill.{{cite|1|30}} A Legendary Skill Potion raises an eligible skill to level 15, or to 20 if the crawler can train that skill that high;{{cite|1|43}} such potions are rare, and one would cost many millions of gold if it could be bought at all.{{cite|2|2}}
+
+{{Spoiler|book=4|spoiler=[[Pawna's Tears]], a rare potion, adds +5 to any spell or skill of the drinker's choice and can be stored indefinitely.{{cite|4|2}}}}
+
+{{Spoiler|book=5|spoiler=[[Pawna's Cries]] adds +3 to any spell or skill of the drinker's choice and must be used before the end of the floor.{{cite|5|55}}}}
+
+{{Spoiler|book=7|spoiler=A Celestial-quality skill potion, the Hell-Kissed Celestial Skill Potion of the Prince of Woe, grants a random combat-based, Celestial-tier skill that the drinker does not already have, at a level between 10 and 15; Carl receives [[Gloom Wraith Phase Skill|Gloom Wraith Phase]] at level 13.{{cite|7|4}}}}
+
+== Skill Buffs ==
+Enchanted gear and daily [[buff|buffs]] can raise a crawler's level in a skill by a set number of points (written as "+#"), stacking on top of the trained base level. [[Carl]]'s [[Enchanted Trollskin Shirt of Pummeling|Trollskin Shirt]] grants +7 to Regeneration,{{cite|1|6}} [[Donut]]'s [[Enchanted Anklet of the Fallen Oak|anklet]] grants +3 to Double Tap,{{cite|2|6}} and nightly use of Carl's [[Enchanted Pedicure Kit of the Sylph|Pedicure Kit]] adds +3 to [[Smush Skill|Smush]] for 30 hours.{{cite|1|30}}
+
+{{Spoiler|book=3|spoiler=Bonuses from multiple pieces of gear stack. With a base level of 7 in [[Powerful Strike Skill|Powerful Strike]], +5 from his toe ring, and +1 from his gauntlet, Carl has an effective level of 13.{{cite|3|9}}}}
+
+{{Spoiler|book=5|spoiler=Equipment-based enhancements lose effectiveness past level 15, with diminishing returns for each additional level. With all his buffs and [[Primal]] race benefits, Carl's Powerful Strike should reach 16, but it displays as 15.{{cite|5|32}}}}
+
+{{Spoiler|book=6|spoiler=The effect can appear below level 15. Carl's base Smush of 12 plus his pedicure kit's +3 should equal 15, but the menu lists the skill at 14.{{cite|6|40}}}}
+
+== Trivia ==
+Under the [[Syndicate]]'s Indigenous Species Protection Act, every crawler who chooses a domestic class must receive an [[Earth Hobby Potion]], which grants level 3 in a random Earth-based hobby skill the crawler does not already have. [[Donut]] receives Scutelliphily, and [[Carl]] receives Cesta Punta.{{cite|2|5}} Carl initially assumes Cesta Punta is a martial art, but on picking up a xistera, he realizes it is the sport better known as jai-alai.{{cite|2|17}}
+
+Hobby skills can grant real knowledge: [[Katia Grim|Katia]], an art teacher who has never repaired an engine, becomes skilled at fixing them through her "gear head" hobby skill.{{cite|2|21}}
+
+== References ==
+<references />
+
+[[Category:Skills]]
+[[Category:Crawler Mechanics]]
+[[Category:Crawler Interface]]
+[[Category:Glossary Entries]]

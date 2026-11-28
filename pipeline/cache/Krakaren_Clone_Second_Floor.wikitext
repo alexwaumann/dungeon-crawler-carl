@@ -1,0 +1,54 @@
+{{Character_info
+| title1 = Krakaren Clone
+| image1 = File:DCC-AIT-S01E06-Cover.jpg
+| origin = [[Dungeon]] - [[Second Floor]]
+| first_appearance = Book 1, Chapter 34
+| species = [[Apothecary]]
+| class = Neighborhood [[Boss]]
+| height = 20' (6.096m)
+| level = 10
+| skills = * Inflicts [[Taint]]
+* Inflicts [[Vigorous Measles]]
+| organizations = [[Rev-Up]]
+| status = Deceased
+}}{{Quote | quote = “It smells like that time you tried microwaving Fancy Feast,” Donut said. 
+<br/>“I was drunk,” I said. “And you ate that shit right up.”<ref>{{ref|1|35}} (p. 300). Dandy House. Kindle Edition.</ref>}}
+
+The '''Krakaren Clone''' is a [[Boss|Neighborhood Boss]] on the [[Second Floor]], and part of the running [[Rev-Up]] storyline.{{cite|1|34}}  There are at least three separate instances of the Krakaren Clone on the level.{{cite|1|39}}
+
+==AI Description==
+<blockquote>'''Krakaren Clone!''' <br />'''Level 10 Neighborhood Boss!'''
+<p>First off, this isn’t ''the'' [[Krakaren]]. This is ''a'' Krakaren. For every one that is killed, Krakaren Prime births two more.</p>
+<p>Part of a collective mind intent upon destroying any semblance of scientific progress in the universe, the Krakaren is the only communal brain entity in the galaxy who actually gets stupider as time moves on. Consisting of multiple, shrieking tentacles, members of the Krakaren cooperative spend their days birthing their disease-laden minions, creating and selling harmful products, attempting to debate scientific experts, and proselytizing to the weak-minded, all in an attempt to… Well, nobody knows what the hell their end goal is.</p>
+<p>Even [[Eris]], Goddess of Chaos, doesn’t want anything to do with these crazy assholes.<ref>{{ref|1|34}} (pp. 291-292). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Description==
+<blockquote>''They’d taken some sort of cosmic octopus creature and combined it with your average, suburban, anti-vax, let-me-talk-to-your-manager mom. At least that was my impression.''<ref>{{ref|1|35}} (p. 301). Dandy House. Kindle Edition.</ref></blockquote>
+The Krakaren Clone is a 20 ft tall, immobile, octopus monster with a beaked mouth and groups of eyes.{{cite|1|35}}  She is comprised largely of 15 ft long pink tentacles, each covered in dozens of massive human-shaped mouths with bright red lips{{cite|1|33}}; the mouths screech and scream endlessly, and drip with gooey snot that inflicts the [[Taint]] debuff.{{cite|1|33}}{{cite|1|34}} A longer, thinner tentacle is covered in orifices that spray a fine green mist that causes [[Vigorous Measles]].{{cite|1|34}}
+===Gallery===
+<gallery type="noline" navigation="true" widths="200" position="center">
+File:DCC-AIT-S01E06-Cover.jpg|Official Art for SBT
+File:Krakaren Clone Fight by OutFold.jpg|thumb|Art by u/OutFold, Reddit
+</gallery> 
+
+==Boss Chamber==
+Cutout wooden letters spell "Live, Laugh, Love" above the door to the Krakaren Clone's boss chambers, which is accessed from the large room where [[Rev-Up Toilet-Grade Moonshine]] is distilled.  The distillery includes a metal tub bolted to the ground and filled with moonshine, 60 jugs of moonshine, 80 empty jugs, an [[Alchemy Table]], two bicycle-powered blenders, and the recipe for a [[Rev-Up Immunity Smoothie]].{{cite|1|33}}
+
+Her chamber includes [[Unvaccinated Clurichaun Rev-Up Consultant]]s. 
+
+==Story==
+===Book 1===
+The Krakaren Clone is the first boss that [[Carl]] and [[Donut]] fight on the Second Floor.  They receive the [[Wait, Bosses Can Leave Their Rooms? Achievement]] when she blasts open the door to her chamber and blindly sends her screaming tentacles into the room.{{cite|1|33}}  Although Carl noted that the Second Floor's cinderblock walls are protected from breaking, the Krakaren Clone's tentacles destroy them.{{cite|1|34}}
+
+Carl is infected with the Taint before he consumes a [[Rev-Up Immunity Smoothie]], and is unable to heal. Donut casts her ''[[Second Chance Spell]]'' and sends a resurrected clurichaun into the Krakaren Clone's chamber with a [[Carl's Jug O'Boom]] and a stick of [[Goblin Dynamite]]. Carl and Donut hunker down behind a makeshift fortress made of old bits of the "Speedbump," and cover their heads with the Alchemy Table. As Carl curls protectively around Donut, he tells her he's probably about to die and she should return to [[Brandon Andrews]].{{cite|1|34}}
+
+The blast kills the boss and nearly kills Carl, whose [[health]] is down to 6%. The Alchemy Table had broken his legs, but his [[Unbreakable Buff| Unbreakable]] feet ultimately kept him alive long enough for Donut to drag him from the burning room by his cloak.{{cite|1|35}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Bosses]]
+[[Category:Neighborhood Boss]]
+[[Category:Floor 2]]
+[[Category:Mob Types]]

@@ -1,0 +1,153 @@
+{{SpoilH|6}}
+{{Character info
+|name=Shi Maria
+|image1=ShiMaria.png
+|caption-image1=
+|aliases=The Screamer, The Reviled, Kwaku's Love, The Corrupted Paramour, The Bedlam Bride, The Widow Endless, MaeMae
+|origin=The Celestial Realm (banished to the [[Eighth Floor]])
+|occupation=Totem [[T'Ghee Card]] (formerly)
+|first_appearance=Book 6, Chapter 8
+|crawler_id=
+|crawler_#=
+|species=[[Reaper Spider Minion]] (Demi-god)
+|class=
+|age=
+|height=
+|weight=Abdomen the size of a Volkswagen Beetle
+|hair=Long, dangling, greasy black
+|eyes=Four bulbous black eyes plus a fifth jewel-like eye
+|level=140 [[Boss|City Boss]] (Book 6, Ch 26)
+|highest_stat=
+|skills=
+* Spinneret
+* Venomous Bite
+* [[Cockroach Skill|Cockroach]] (Level 15)
+|spells=
+* Unending Insanity (Level 15)
+* Lights Out (Level 15)
+* Illusions
+* Fear-based paralysis
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=
+|patrons=
+|gods=
+|allies=[[Samantha]] (feigned)
+|enemies=[[Carl]], [[Donut|Princess Donut]]
+|status=Alive
+|injuries=
+|conditions=Trapped within [[Carl]]'s [[Eye of the Bedlam Bride Tattoo]]
+}}
+
+{{Quote|A broken window still lets the wind inside, Carl.|Shi Maria{{cite|6|26}}}}
+
+'''Shi Maria''' is a demi-god [[Reaper Spider Minion]] and Level 140 [[Boss|City Boss]]{{cite|6|26}} who lives in a swamp on the southern coast{{cite|6|8}} of the Cuba area of the [[Eighth Floor]].{{cite|6|1}} She briefly serves as a Totem [[T'Ghee Card]] in [[Donut|Princess Donut]]'s deck{{cite|6|27}} before binding herself to [[Carl]] as a living tattoo.{{cite|6|71}}
+
+==AI Description==
+<blockquote>'''The Bedlam Bride. Reaper Spider Minion.'''
+
+'''Level 140 City Boss.'''
+
+'''This is a demi-god.'''
+
+'''Warning: This mob inflicts Permanent Insanity.'''
+
+'''Warning: This mob inflicts Permanent Blindness.'''
+
+'''Yeah, good luck with that.'''
+
+'''Reaper Spider minions are regular mobs one may find on the fifteenth floor, working as minions of something kinda fucked up we're not ready to talk about yet. They have celestial blood. They're scary as shit, and if you're not prepared for their special attacks, you'd just be better off killing yourself instead. When one encounters them outside of the 15<sup>th</sup> floor, they're usually working as traveling merchants, selling rare and valuable wares. Anything one buys from them is usually quite dangerous.'''
+
+'''But not all of them are merchants. Some have escaped out into the lower levels and have found their own path. Some have grown in power beyond that of a regular Reaper Spider Minion. This particular one is special. She has had many names. She currently goes by Shi Maria, and her story is long and tragic and can't possibly be fully told here. Once upon a time, she found herself married to a god. It didn't go so well. It's said she killed him. It was pretty much his own fault. Don't stick it in crazy, and all that. The thing is, she doesn't remember actually killing him. Honestly, it's not really important. What is important is that she was kicked out of the celestial realm and banished to this swamp where she spends her days plotting on how to get revenge on everyone and everything who has ever done her wrong.'''
+
+'''That list is very, very long.'''{{cite|6|26}}</blockquote>
+
+==Description==
+Shi Maria is a demi-god from the celestial realm whose abilities center on trickery, illusion, and mind-affecting spells. The [[Book of Lore]] states that she searches endlessly for her missing husband and closes with the warning "Beware her lies."{{cite|6|25}}
+
+[[Samantha]] considers her a best friend and calls her "MaeMae," while Shi Maria privately refers to Samantha as "that fool." [[Carl]] concludes that she deliberately mirrors the behavior of whomever she is dealing with.{{cite|6|26}} In combat, she tends to toy with and partially devour opponents before killing them.{{cite|6|29}}
+
+According to [[Odette]], the Bedlam Bride also appears in the mythology of Odette's people, whose saying "Never stare into the blinding eye of the Bedlam Bride" warns against becoming so obsessed with something that one is blind to everything else.{{cite|6|37}}
+
+{{Spoiler|book=7|spoiler=<p>The adjutant [[Panford]] describes her as a "demonic demigod,"{{cite|7|17}} a special Reaper Spider Minion merchant who is part demon and part demi-god.{{cite|7|18}} [[Victory|Baroness Victory]] adds that "she, in turn, has a god within herself."{{cite|7|18}}</p>}}
+
+==Appearance==
+Shi Maria is a colossal, translucent, beige-and-brown spider speckled with black dots and covered in hair, with an abdomen the size of a Volkswagen Beetle. In place of a torso, she has the human-sized head of a haggard older woman with long, stringy black hair, flaking skin, a jaw hinged open as if screaming, and hairy fangs dripping with venom. Instead of human eyes, she has four black orbs set in a row: two large ones in the center, bracketed by a smaller pair.{{cite|6|25}}
+
+In person, her face appears less burned and aged than in the [[Book of Lore]]'s illustration. Her head sits on a long, putty-like neck that can twist upside down and corkscrew in full circles, and the underside of her abdomen is nearly translucent, with organs visibly throbbing inside. Her eight legs are long and thin, and move in a way that is both jerky and graceful. A fifth eye sits in the center of her head; closed, it is about the size of a marble.{{cite|6|26}} Open, it shines like a jewel, black, white, yellow, and red all at once.{{cite|6|28}}
+
+===Gallery===
+<gallery>
+Shi Maria Carl fusion.webp|Art by Jillian Fleck
+Bedlam Bride.jpg|Art by @JohnRubio, Instagram
+Shi Maria Art by Mstang Thompson, Facebook.jpg|Art by Mstang Thompson, Facebook
+Shi Maria by Jesuka.webp|Art by Jesuka
+Shi Maria by Jesuka V2.jpg|Art by Jesuka
+Shi Maria by Any-Client-9867.jpg|Art by u/Any-Client-9867, Reddit
+</gallery>
+
+==History==
+According to the [[Book of Lore]], Shi Maria was once married to a god from a long-forgotten pantheon. Legend holds that she murdered and ate him, and she was banished from the celestial realm to a swamp on the [[Eighth Floor]] for the crime. She maintains that she is blameless, though she is less certain in her more lucid moments.{{cite|6|25}} The [[System AI]] notes that she doesn't remember killing him, and she tells [[Carl]] she must find her husband to prove her innocence.{{cite|6|26}}
+
+{{Spoiler|book=7|spoiler=<p>Her husband is the god [[Hapanzi]], who can appear as either a spider or a large, dark-skinned man with an accent like [[Asojano]]'s. Carl recognizes his voice as the one that occasionally speaks in his mind.{{cite|7|18}}</p><p>In a shared dreamscape, Shi Maria relives killing and devouring Hapanzi while sobbing,{{cite|7|17}} insisting that she loves him and would never hurt him.{{cite|7|19}} When she screams that she did not kill him, a voice answers, "Bitch, you swallowed me whole."{{cite|7|68}}</p>}}
+
+==Skills & Spells==
+Shi Maria commands dozens of spells, most of which cause paralysis through illusion or fear. She also has a Venomous Bite and the skill Spinneret, which shoots adhesive webbing. The [[Book of Lore]] lists psionic attacks as her only weakness.{{cite|6|25}} Her webbing sticks at the slightest touch and shrivels away from fire.{{cite|6|26}} In battle, she can split herself into multiple illusory copies.{{cite|6|28}}
+
+Her two signature spells, '''Unending Insanity''' and '''Lights Out''' (both Level 15), inflict permanent insanity and blindness respectively; neither can be cured without divine intervention.{{cite|6|25}} Both are cast through her fifth eye and affect anyone who looks at it while it is open.{{cite|6|26}} [[Mordecai]] brews the [[Liquid Therapy]] potion to protect the [[Royal Court of Princess Donut|Royal Court]] from both spells and other fear-based debuffs.{{cite|6|25}}
+
+Her Level 15 [[Cockroach Skill|Cockroach]] skill saves her from a fatal blow; [[Carl]] believes that at this level it fully heals her, can activate twice in one fight, and grants a brief shield.{{cite|6|26}} As a totem card, the skill instead returns her card to the deck rather than the discard pile when she is killed.{{cite|6|29}}{{cite|6|46}}
+
+==Story==
+
+===Book 6===
+Shortly after arriving on the [[Eighth Floor]], [[Samantha]] seeks out a mage capable of giving her a body and is eaten by Shi Maria. From inside the spider's stomach, she messages [[Carl]] that Shi Maria is "the right kind of mage" and has promised to help.{{cite|6|8}}
+
+When Carl and [[Donut]] arrive, Samantha introduces the spider as "MaeMae." Presented with [[Lunette]]'s flesh golem body, Shi Maria fails to cast the promised spell and claims she needs supplies; when Samantha threatens her, she collapses in tears and turns non-hostile, which Carl suspects is an act. Carl offers to escort her as deep into the dungeon as she needs on the condition that she become a card. She agrees, naming [[Larracos]] as her destination, where she claims a master pulpmancer could free her from the card and give Samantha a body. The agreement triggers the [[Bedlam Bride Quest]].{{cite|6|26}} Carl punches her down to capture range,{{cite|6|26}} and Donut adds her to the deck{{cite|6|27}} as one of six totem [[T'Ghee Card]]s.{{cite|6|28}}
+
+Shi Maria is the deck's strongest summon.{{cite|6|29}} On her first summoning in the practice arena, she kills the allied [[Uzi Jesus]] totem after he shoots her.{{cite|6|28}} She continues to mistreat her fellow totems, once using [[Raul the Crab]] as a cudgel.{{cite|6|29}} Carl and Donut consider discarding her as too dangerous but decide they need her to survive phase two.{{cite|6|34}}
+
+During the fight against the [[Reminiscence Hydra of Malicious Compliance]], she bites off several heads. When Carl silently wishes for the head of [[Asher]] to be put out of his misery, she opens her fifth eye on him and tells him telepathically that she has "muffled" the echo of his kin and that he will soon do something for her. She is then killed by [[Monobrow Sam]], but [[Cockroach Skill|Cockroach]] returns her card to the deck.{{cite|6|46}}
+
+In the floor's final battle, Carl has Donut fuse Shi Maria and [[Alpha Male Carl]]{{cite|6|70}} with the [[Combo Card|Golden Combo]] card.{{cite|6|43}} Shi Maria immediately kills Alpha Male Carl, so the combo merges her with the real Carl instead.{{cite|6|70}} In control of his body, she accuses him of planning to betray their deal, and a male voice in Carl's mind tells her that she killed him, which she denies. She brews a tattoo ink from [[toraline]], casting Carl's [[Self-Immolation Spell]] and badly injuring [[Mongo]] and [[Katia Grim]] in the process.{{cite|6|71}}{{cite|6|72}} She then stabs out [[Li Jun]]'s eye with the tattoo needle, eats it, and tattoos her fifth eye onto Carl's chest so that she is attached to something he cannot discard.{{cite|6|71}} Before the combination times out, she mixes healing potions from his inventory for those she injured and tells Carl that she is now part of him until he frees her: he can keep her power or release her, and "either way, I win." The tattoo then closes, identified as the [[Eye of the Bedlam Bride Tattoo|Eye of the Bedlam Bride]].{{cite|6|71}} Donut rips Shi Maria's card after the battle, but the escort quest remains active.{{cite|6|72}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>When the [[Royal Court of Princess Donut|Royal Court]] reaches [[Larracos]] on the [[Ninth Floor]], the [[Bedlam Bride Quest]] updates rather than completing, since Shi Maria is still inside Carl.{{cite|7|1}} Carl gains [[Li Jun]]'s [[Walk on Air Skill|Walk on Air]] skill,{{cite|7|4}} as Shi Maria had predicted when she took the eye.{{cite|6|71}} During the [[Faction Wars (game)|Faction Wars]] ceasefire, she repeatedly tries to cast spells and activate skills through Carl, held back by his [[Mind Balance Skill|Mind Balance]] skill.{{cite|7|14}}</p><p>[[Mordecai]] treats Carl with a modified version of [[Glory Bound]] and a potion meant to lock Shi Maria inside her own memories.{{cite|7|16}} While Carl is unconscious, [[Commander Stockade]] of the [[Lemig Sortion]] times a Summon Ally invitation that Shi Maria accepts, teleporting Carl as a non-corporeal avatar{{cite|7|18}} to the [[High Elf Castle]].{{cite|7|17}} When Mordecai applies a salve to expel her, Carl's body becomes Shi Maria in the castle ballroom. She kills dozens of Lemig soldiers, including the general [[Luke]], and her open eye drives the survivors to kill one another before she is pulled back into Carl.{{cite|7|19}} The Bedlam Bride Quest fails.{{cite|7|17}} Stockade, who looked into the eye, later succumbs to her insanity spell.{{cite|7|19}}</p><p>In the dream, [[Hapanzi]] tells Carl he now has her "good and trapped" and advises him not to free her unless all is lost.{{cite|7|17}} Carl gains control of the eye and of her containment: he can summon her once, at which point she will either take over his body or expel herself back into her own form.{{cite|7|19}} He can see through the tattooed eye but must consciously keep it closed.{{cite|7|17}} Shi Maria continues to urge him to set her free,{{cite|7|54}}{{cite|7|62}} and the eye drives the naga princess [[Vinata]] mad when she attacks Carl.{{cite|7|54}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>Shi Maria remains largely dormant on the [[Tenth Floor]]. When the goddess [[Eris]] forces a five-sided coin of fates on Carl, the eye opens and burns a hole through his shirt{{cite|8|35}} until he forces it closed.{{cite|8|36}}</p><p>While [[Carl]] is temporarily transformed into a dog in the [[Desperado Club]], the tattoo moves to his forehead and Shi Maria begs him to let her take over. He refuses, but moments later reflexively opens the eye on the mimic Mitch, freezing it in place until [[Donut]] kills it.{{cite|8|86}} The tattoo returns to his chest when he changes back.{{cite|8|88}}</p>}}
+
+==Progression==
+<ul><li>'''Level 140 City Boss''': encountered in the swamp on the Eighth Floor.{{cite|6|26}}</li>
+<li>'''Totem [[T'Ghee Card]]''': captured by [[Donut]],{{cite|6|27}} becoming the strongest summon in her deck.{{cite|6|29}}</li>
+<li>'''[[Eye of the Bedlam Bride Tattoo|The Eye of the Bedlam Bride (Tattoo)]]''': bound into [[Carl]]'s chest as a living tattoo.{{cite|6|71}}</li></ul>
+{{Spoiler|book=7|spoiler=<ul><li>'''Trapped Entity''': locked within Carl,{{cite|7|17}} who can summon her a single time; she will then either take over his body or return to her own form.{{cite|7|19}}</li></ul>}}
+
+==Trivia==
+*The sixth book, ''[[The Eye of the Bedlam Bride (Book)|The Eye of the Bedlam Bride]]'', is named for her.
+*The [[toraline]] used for her tattoo ink{{cite|6|71}} is the same vegetable [[Carl]] received in a sponsor box on the [[Fifth Floor]],{{cite|4|8}} which a later benefactor box note told him to "Save."{{cite|5|55}}
+
+==Speculation==
+{{Spoiler|book=7|spoiler=<ul><li>Baroness Victory's remark that Shi Maria "has a god within herself," together with Carl hearing [[Hapanzi]]'s voice, may indicate that part of her husband survives inside her, and therefore inside Carl.{{cite|7|18}}</li><li>Her alias "Kwaku's Love"{{cite|6|8}} may indicate that Hapanzi is based on Kwaku Ananse, the shapeshifting spider trickster of Akan folklore, known in the Caribbean as "Nanzi" and often depicted as both a spider and a man.<ref>[https://en.wikipedia.org/wiki/Anansi Anansi]. ''Wikipedia''.</ref></li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Bosses]]
+[[Category:Celestial]]
+[[Category:Characters]]
+[[Category:City Boss]]
+[[Category:Deities]]
+[[Category:Floor 8]]
+[[Category:NPCs]]
+[[Category:T'Ghee Cards]]

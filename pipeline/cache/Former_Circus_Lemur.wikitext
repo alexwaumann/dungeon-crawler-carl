@@ -1,0 +1,44 @@
+{{Race Infobox
+| image1 = Lemur by Pixelforge.jpg
+| caption-image1 = Art by @pixelforgedesigns.aus, Instagram
+| type = Mob
+| floors = [[Third Floor|Floor 3]]
+| bonuses = stealth trait (invisible on map)
+| organizations = Grimaldi's Traveling Circus
+}}{{Quote
+| quote = “They were my sisters and cousin. All five of them died in seconds. It happened so fast. I was with my other cousin, and we barely got away.” <small>—[[Daniel Bautista]]{{cite|2|23}}</small>
+}}
+Once an attraction at [[Grimaldi's Traveling Circus]] on the [[Third Floor|third floor]], '''Former Circus Lemurs''' were transformed into knife-throwing mobs by [[Scolopendra]]'s curse. 
+
+==AI Description==
+<blockquote><p>
+'''Former Circus Lemur – Level 8'''</p><p>
+
+Grimaldi’s Traveling Circus was one of the Over City’s favorite attractions before that fateful day so long ago. Hundreds of years later, the feral and transformed descendants of that circus still stalk the ruins, seeking out adults and children alike to dazzle and entertain.</p><p>
+
+And by dazzle and entertain, we mean devour the flesh from their bones and use their remains as armor. Grimaldi’s Amazing Juggling Lemurs were one of the circus’s key attractions. Children from all over the realm would laugh and clap as they watched these funny little creatures juggle all manner of items, from balls to pins to knives.</p><p>
+
+You can probably guess where this is going.<ref>Dinniman, Matt. ''Carl's Doomsday Scenario'' (p. 40; chapter 4). Dandy House. Kindle Edition.</ref>
+</p></blockquote>
+==Description==
+The red-furred lemurs wear black and red-painted human skulls to cover their own furless, skinless faces and bulbous blood-shot eyes.  Their bandoliers contain six or more throwing knives.<ref name=":0">Dinniman, Matt. ''Carl's Doomsday Scenario'' (chapter 5).</ref>
+
+An unnamed stealth ability makes them invisible on a crawler's minimap until the crawler actually lays eyes on them.<ref name=":0" />   They appear to travel in groups and either stake out high vantage points, waiting for unsuspecting targets, or ride along on artillery giraffes that then fling the lemurs like bombs.<ref>Dinniman, Matt. ''Carl's Doomsday Scenario'' (chapter 9).</ref>
+===Gallery===
+<gallery>
+Lemur by Pixelforge.jpg|Art by @pixelforgedesigns.aus, Instagram
+SBT Grimaldi Circus Official Art, Art by Dave Law.jpg|thumb|SBT Grimaldi Circus Official Art, Art by Dave Law
+</gallery>
+
+==Dropped Loot==
+*Poor lemur skin
+*Small bandolier with throwing knives<ref name=":0" />
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] come across the Lemurs at the beginning of the [[Third Floor]]. They run away from them, defeat [[Terror the Clown]] and run into a [[Safe Rooms|safe room]].{{cite|2|4}} When they go exploring the next day, they find the corpses of [[Bautista|three crawlers]].{{cite|2|5}}
+
+==References==
+<references />
+[[Category:Mob Types]]
+[[Category:Floor 3]]

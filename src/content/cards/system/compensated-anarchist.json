@@ -1,0 +1,30 @@
+{
+  "id": "compensated-anarchist",
+  "name": "Compensated Anarchist (Carl's class)",
+  "type": "system",
+  "firstSeen": { "book": 2, "chapter": 2 },
+  "tagline": "Carl's class: bomb-making, trap-setting rabble-rouser with a knack for cameras.",
+  "aliases": [{ "text": "Compensated Anarchist" }, { "text": "Primal" }, { "text": "Primal race" }, { "text": "Compensated Anarchy" }],
+  "images": [{ "src": "compensated-anarchist-1.webp" }],
+  "art": "A class-selection screen glowing with a molotov-and-microphone emblem, describing a bomb-making, trap-setting media star. It is a class chosen by a man who didn't want to be famous.",
+  "chips": [
+    { "kind": "class", "value": "Compensated Anarchist" },
+    { "kind": "species", "value": "Primal" },
+    { "kind": "owner", "value": "Carl" },
+    { "kind": "rarity", "value": "Rare Earth class" }
+  ],
+  "facts": [
+    { "id": "requirements", "text": "Requires level 5 Explosives Handling and 500 billion views by Floor 3." },
+    { "id": "hybrid", "text": "A Monk/Rogue hybrid: traps, bombs, fists, and a gift for publicity." },
+    { "id": "perks", "text": "Adds Charisma, the Fear spell and trap skills; bladed weapons do 25% less." },
+    { "id": "desperado", "text": "Includes Desperado Club access, which Carl already had." },
+    { "id": "primal", "text": "Carl pairs it with the Primal race: -1 to all stats, every skill trainable to 20." },
+    { "id": "primal-lore", "text": "The Primals were the galaxy's first conquerors, long vanished and still feared." }
+  ],
+  "links": [{ "to": "races-and-classes", "relation": "variant-of" }, { "to": "desperado-club", "relation": "see-also" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Compensated_Anarchist_Class",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Primal",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Class"
+  ]
+}

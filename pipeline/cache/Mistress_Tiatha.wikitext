@@ -1,0 +1,51 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| name = Mistress Tiatha
+| image1 = Mistress tiatha portrait.jpg
+| species = Half [[elf]]
+| occupation = Manager for [[Elle McGibbons]]
+| first_appearance = Book 1, Chapter 22
+| level = 50
+| status = Alive
+| aliases = Miss T
+| origin = Former [[Crawler]]
+| class = [[Green Caster]]
+| age = 
+| height = 
+| hair = 
+| eyes = 
+| party = 
+| organizations = 
+| allies = *[[Elle McGibbons]]
+*Team [[Meadow Lark]]
+| enemies = 
+}}
+
+<!--{{Quote | quote = }}-->
+
+''{{PAGENAME}}''' is the manager for team [[Elle McGibbons]]. She has a drinking problem and smokes [[Blitz Sticks|blitz sticks]].
+
+She once managed to charm a boss.
+
+==Description==
+[[Mistress Tiatha]] isn't as helpful as [[Mordecai]] as a [[Manager Benefit|manager]]. She mostly treats the manager experience as a "spring break", spending her days drinking and smoking [[Blitz Sticks]].{{cite|3|22}}
+
+==Appearance==
+
+==Story==
+===History===
+When she was a [[crawler]], she had a "space pony". {{cite|3|22}}
+===Book 1===
+[[Brandon Andrews]] mentions how Misstress Tiatha said all borough and city [[bosses]] on the first four or five levels would have [[Stairwells]]. {{cite|1|22}}
+===Book 2===
+[[Elle McGibbons]] chooses the [[Frost Maiden]] race because it comes with the [[Manager Benefit]] that [[Carl]] had recommended to [[Brandon Andrews]]. Mistress Tiatha “was over the moon. I’d never seen her excited before. Turns out she wasn’t allowed to say anything. But the moment I picked it, she actually cried.” {{cite|3|8}}
+
+=== Book 5 ===
+As a part of the big plan to fight [[Imogen|Queen Imogen]], Mistress Tiatha comes up with the idea to buff [[Donut]]'s charisma up enough to be able to charm [[Ferdinand]] into being her direct subordinate, same as what she did to [[Kiwi]]. Mordecai did not think it would work on the [[Boss|province boss]], but Mistress Tiatha insisted that she had done it before.
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:Former Crawlers]]
+{{Navbox Char}}

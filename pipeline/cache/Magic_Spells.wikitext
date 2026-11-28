@@ -1,0 +1,69 @@
+{{Quote|A level 15 Fireball is a powerful spell that can ruin the day of most mobs. A level 16 Fireball is literally four times as potent. A level 20 can turn a mountain into an active volcano.|[[Mordecai]]{{cite|2|2}}}}
+
+'''Magic''' is a core [[Dungeon]] mechanic through which [[Crawler]]s and other entities use [[Syndicate]] technology so advanced that it is effectively indistinguishable from fantasy spellcasting.{{cite|1|4}} It is accessed through learned spells, consumable scrolls,{{cite|1|7}} enchanted gear,{{cite|1|35}} [[Potion|potions]],{{cite|1|5}} and class or race features.{{cite|2|1}}
+
+== Mana and the Magic Menu ==
+A [[crawler]]'s access to magic begins in the [[tutorial]] at a [[Tutorial Guild Hall]], where their [[Game Guide]] activates the [[Heads-Up Display (HUD)|HUD]] and grants a basic [[Heal Spell]] along with a small pool of mana.{{cite|1|4}} Learned spells are held in the '''Magic Menu''' and can be moved to the '''hotlist''',{{cite|1|35}} a ten-slot quick-access bar along the bottom of the HUD.{{cite|1|4}}
+
+'''Mana Points''' (MP) generally equal a crawler's [[Player Stats#Intelligence|Intelligence]] and appear as a bar beneath the [[Health|Health Bar]].{{cite|1|4}} According to [[Odette]], Intelligence expands the mana pool and improves memory but does not make a crawler smarter.{{cite|1|29}}
+
+Mana regenerates on its own at a rate that varies between crawlers. [[Carl]], with an Intelligence of 3, starts with three MP and recovers about one point per hour,{{cite|1|4}} while [[Donut]], with an Intelligence of 17, recovers about one per minute.{{cite|1|8}} Items such as a [[Potion of Mana]],{{cite|1|5}} mana restoration potions,{{cite|1|9}} and [[Mana Toast]]{{cite|1|41}} restore mana more quickly.
+
+== Spells and Scrolls ==
+A learned '''spell''' remains with a [[crawler]] permanently, while a '''scroll''' is a consumable that casts its effect once{{cite|1|7}} and can be read even by a crawler who has not learned the spell.{{cite|1|25}} Spells are commonly learned from '''tomes''' (spell books), each of which teaches one specific spell.{{cite|1|7}} A crawler cannot learn a spell whose mana cost exceeds their mana pool; [[Donut]] cannot read her [[Minion Army Spell|Minion Army]] tome while its 50-point cost exceeds her 24-point pool.{{cite|1|19}}
+
+A scroll's strength can scale with the reader's Intelligence. [[Carl]]'s [[Confusing Fog Spell|Confusing Fog]] scrolls last only fifteen seconds at his Intelligence of 3, where Donut's Intelligence would extend each one to 120 seconds.{{cite|1|25}} A scroll also fails without a valid target. Since the tutorial, Donut has been classified as a regular crawler rather than a pet,{{cite|1|7}} so when Carl reads a Scroll of [[Heal Critter]] on her, the scroll evaporates.{{cite|1|24}}
+
+Some spells are granted by enchanted gear rather than learned. These cost no mana but are available only while the item is equipped, and unequipping it removes access without resetting the cooldown. Carl's [[Enchanted BigBoi Boxers]], for example, grant a level 15 [[Protective Shell Spell|Protective Shell]] once every 30 hours.{{cite|1|35}}
+
+{{Spoiler|book=5|spoiler=<p>'''[[Sheet Music|Sheet music]]''', exclusive to bards, falls between a scroll and a spell book. It can be used more than once and lets a bard perform a song they otherwise could not, with the system assisting. A botched performance tears the page, and too many tears ruin it. Performing the song perfectly from start to finish adds it to the bard's spellbook, called a repertoire, without using up the sheet music.{{cite|5|69}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Magical tattoos made with [[toraline]] ink let a crawler borrow a spell or skill from a willing donor, who temporarily loses levels in it.{{cite|7|40}} The tattoo is permanent, but the borrowed ability gradually fades, though the donor can re-energize it by giving again.{{cite|7|47}} The same ink can take an ability permanently from an unwilling subject, and a newer variant lets a crawler learn a spell or skill from a fallen crawler.{{cite|7|74}}</p>}}
+
+== Casting ==
+Spellcasting runs through the crawler interface and usually produces visible effects. [[Carl]] glows red when he casts [[Heal Spell|Heal]],{{cite|1|4}} and both [[Donut]] and her raised minion glow purple when she casts [[Second Chance Spell|Second Chance]].{{cite|1|32}}
+
+A spell's description lists its cost, target, duration, and cooldown, and many of these values scale. [[Wisp Armor Spell|Wisp Armor]] lasts five minutes plus one minute per spell level,{{cite|1|12}} while the radius of [[Protective Shell Spell|Protective Shell]] grows with the caster's Intelligence.{{cite|1|35}} Casting may also involve a delay, a cooldown, or both; [[Puddle Jumper Spell|Puddle Jumper]] costs 20 mana and has a ten-second delay and a five-hour cooldown.{{cite|1|25}} A crawler's class can raise costs as well: the [[NecroBard Class|NecroBard]] class, or a Necromancer specialty, adds a 10% mana penalty to spells outside its own schools.{{cite|2|1}}
+
+== Spell Levels and Training ==
+Spells level up through use, much like [[skills]];{{cite|1|8}} even a basic spell such as [[Torch Spell|Torch]] grows more powerful the more it is cast.{{cite|1|12}} Casting at random does eventually level a spell, though the system distinguishes practice from actual combat use.{{cite|2|12}} Crawlers who follow a magic-based path can also obtain and train spells at a magic guild,{{cite|1|3}} and from the third floor on, crawlers can train at guildhalls tied to their class, and occasionally at halls for particular races.{{cite|2|3}}
+
+Spells gain new capabilities at milestone levels such as level 5. At that level, [[Donut]]'s [[Magic Missile]] lets her spend three to six mana per cast,{{cite|1|23}} her [[Puddle Jumper Spell|Puddle Jumper]] reduces its casting delay from ten seconds to two,{{cite|2|18}} and [[Carl]]'s [[Fear Spell|Fear]] works on groups of mobs.{{cite|2|12}}
+
+According to [[Mordecai]], raising a spell or skill to level ten or eleven is relatively easy with regular use, but each level after that is difficult, and only a rare few crawlers train one or two skills past 15. Those higher levels are dramatically stronger: a level 16 [[Fireball Spell|Fireball]] is four times as potent as a level 15 one. Carl's [[Primal]] race unlocks all higher-tier skills for training up to level 20.{{cite|2|2}}
+
+== Restrictions and Counter-Magic ==
+Most spells cannot be cast inside a saferoom, though a few, such as [[Donut]]'s [[Clockwork Triplicate]], are exceptions.{{cite|2|5}} In '''muted zones''', such as a [[krasue]] nest, menu spells and scrolls will not fire, while potions, magical items, and already-active effects continue to work.{{cite|2|22}}
+
+{{Spoiler|book=4|spoiler=<p>Some mobs project anti-magic auras. Under a feral goose's aura, Donut cannot cast her spells, and the soul crystal powering a hot air balloon stops feeding it.{{cite|4|17}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A Ralphie card dispels all active magic and mutes the targeted team's minions and [[T'Ghee Card|T'Ghee totems]] from casting while it remains in play.{{cite|6|42}} [[Carl]] gains Book Burner, a once-per-day anti-magic benefit that makes an opponent of his level or lower forget a named spell (or the last spell they cast) for 30 hours.{{cite|6|49}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>During the ninth floor's [[Faction Wars (game)|Faction Wars]], the 180-hour Ramp-Up phase places a suppression field over the entire floor that blocks celestial summonings, offensive magic, and teleport-based spells and skills. Magical weapons still work, though not separate spells attached to them.{{cite|7|14}}</p>}}
+
+== Types of Magic ==
+Beyond ordinary spellcasting, the [[Dungeon]] contains several distinct magical traditions, many tied to particular cultures or mobs.
+
+'''Bardic magic''' is channeled through an entertainment-based [[Skills|skill]] such as singing, storytelling, or playing an instrument. It can bypass mana entirely; a [[NecroBard Class|NecroBard]] casts many of its necromancer spells through its instrument at no mana cost.{{cite|2|1}}
+
+{{Spoiler|book=5|spoiler=<p>As a bard on the sixth floor, [[Donut]] casts without mana by singing; a spell succeeds only if the song is in key, and its power depends on how well she sings.{{cite|5|4}} Easy songs simply fail when sung off-key, but attempting a powerful song off-key can be dangerous.{{cite|5|16}}</p>}}
+
+'''Necromancy''' reanimates the dead. Donut's [[Second Chance Spell|Second Chance]], which [[Carl]] recognizes as a necromancy spell,{{cite|1|30}} raises a slain enemy as a temporary undead minion under a visible countdown.{{cite|1|32}}
+
+'''Anguish Magic''' is a [[Goblins|goblin]] school of dark magic that focuses and enhances the damage of other attacks; goblin shamans specialize in it.{{cite|1|15}}
+
+'''Blood Magic''' requires a genuine sacrifice. [[Signet]] uses it to summon a battle squad whose strength depends on the quality of the spilled blood, but she cannot kill the sacrifice herself.{{cite|2|7}}
+
+'''Heirloom Magic''' passes down royal or family lines; Signet calls it the strongest form of magic and learned the [[Water Lily Spell|Water Lily]] spell from her mother.{{cite|2|8}} [[Miss Quill]]'s Final War is a three-part heirloom spell, cast first by her grandfather and then her mother, and left for Quill to complete.{{cite|2|24}}
+
+'''Soul magic''' stores and channels the power of the dead. In the Skyfowl Settlement, an elf-made [[Soul Crystals|Soul Crystal]] collects the soul power of everything killed in the area and recharges the town's guards each night.{{cite|2|24}}
+
+{{Spoiler|book=3|spoiler=<p>'''Sigil magic''' is used as a gating tool by the dungeon's secondary programs and sometimes by its creators. A crawler-castable form exists, but it requires far more mana than Carl will ever have.{{cite|3|6}}</p><p>'''Deity summoning''' is described in the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] in three types, all of which require a physical vessel, usually a mob: celestial boons, in which a god answers a worshipper's prayer and fights for them; indentured summonings, in which a powerful mage forces a god to fight for a short time; and involuntary summonings, in which a trap, spell, or item summons a god by accident. An involuntarily summoned [[Gods|god]] lasts as many seconds as the vessel's level plus the god's level.{{cite|3|32}}</p>}}
+
+== References ==
+<references />
+
+[[Category:Spells]]
+[[Category:Crawler Interface]]
+[[Category:Crawler Mechanics]]
+[[Category:Dungeon Mechanics]]

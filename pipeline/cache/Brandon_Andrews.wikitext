@@ -1,0 +1,164 @@
+{{Character info
+|name=Brandon Andrews
+|image1=Brandon and Chris Art by @frayedfables, Instagram.webp
+|caption-image1=Art by @frayedfables, Instagram
+|aliases=
+|origin=Earth: Wenatchee, WA
+|occupation=Maintenance
+|first_appearance=Book 1, Chapter 22
+|crawler_id=Brandon An
+|crawler_#=12,330,671
+|species=[[Human]]
+|class=
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=9 (Book 1, Ch 37)
+|highest_stat=
+|skills=
+|spells=
+|weapon=*Enchanted Hammer
+*Magic Boomerang
+|gear_head=
+|gear_torso=*Heavy winter jacket
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=[[Meadow Lark]]
+|guild=
+|organizations=[[Meadow Lark Elder Care Facility]]
+|patrons=
+|gods=
+|allies=*[[Chris Andrews]]
+*[[Yolanda Martinez]]
+*[[Imani]]
+*[[Carl]]
+*[[Donut]]
+|enemies=
+|status=Deceased
+|injuries=
+|conditions=
+}}
+
+{{Quote|We'll take our chances on the third floor.|Brandon Andrews{{cite|1|31}}}}
+
+'''Brandon Andrews''' is a [[crawler]] from Wenatchee, WA, and a member of the [[Meadow Lark]] [[party]]. He and his older brother [[Chris Andrews]] entered the [[Dungeon]] alongside the elderly residents they were paid to look after, and are the first friendly crawlers [[Carl]] and [[Donut]] meet.
+
+==Description==
+Cheerful and talkative, Brandon is a maintenance worker rather than a caregiver.{{cite|1|26}} He took responsibility for the residents of the [[Meadow Lark Elder Care Facility]] anyway and never seriously entertained leaving them behind, planning to shepherd the group down floor by floor to the [[Third Floor]] on the theory that a class might make them something other than helpless.{{cite|1|22}}
+
+He is mechanically minded and pedantic about detail. He grasped the compounding damage on [[Carl]]'s [[Enchanted Shuriken of Bloodlust|shuriken]] immediately and worked out what repeated strikes would do to a boss,{{cite|1|26}} and he overruled Carl on the weight distribution of the rolling bombs.{{cite|1|40}} He is close to his older brother [[Chris Andrews]], who rarely speaks; Brandon describes him as a Silent Bob, not slow but worth listening to on the rare occasions he says something.{{cite|1|22}}
+
+==Appearance==
+Brandon is a "chubby black guy," a little stocky and shorter than his brother. He wears a heavy winter jacket despite the heat of the [[Dungeon]] and carries a comically massive hammer looped over his shoulder; the head is nearly as wide as a [[Goblin Copper Chopper|chopper]] tire, and it glitters, obviously made of some lightweight magical metal.{{cite|1|22}} The weapon throws off lightning when he swings it.{{cite|1|26}} He wears no armor and carries no other visible gear.{{cite|1|22}}
+
+===Gallery===
+<gallery>
+Brandon and Chris Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+Brandon Art by u-rcquintino, Reddit.webp|Art by u/rcquintino, Reddit
+</gallery>
+
+==History==
+Before the collapse, Brandon and [[Chris Andrews]] were the maintenance staff at the [[Meadow Lark Elder Care Facility]] in Wenatchee, WA, not nurses. Neither normally worked nights, but both were pulling overtime on a broken oven that evening.{{cite|1|26}} A barrel fire lit by [[Agatha]] caught the building, and all 250 residents had to be evacuated into the freezing night. The [[Dungeon Entrance|entrance]] opened in the middle of the gathered crowd, and Brandon helped move about half of the residents down into the warmth before the [[Dungeon]] caught his foot and refused to let him leave. Chris was trapped as well when he reached for his hand.{{cite|1|22}}
+
+==Story==
+===Book 1: First Floor===
+Brandon and [[Chris Andrews]] chose to protect their wards rather than strike out for a [[Stairwells|stairwell]], though they ranged far enough to kill a neighborhood [[boss]], a floating crystal thing that shattered after a few blows from Brandon's hammer. In the next neighborhood over he was [[Poison Debuff|poisoned]] by a biting lizard mob and survived only by slamming [[Healing Potion|health potion]]s until the poison ran out on its own.{{cite|1|22}} The group spray-painted directions to [[Meadow Lark]]'s position on Dungeon walls,{{cite|1|21}} hoping to gather enough crawlers to storm the borough boss's maze.{{cite|1|22}} [[Carl]] first learned the brothers' names off a field of chilly goat corpses logged as killed by Brandon with an assist from Chris.{{cite|1|21}}
+
+When Carl returned to Meadow Lark with a plan, Brandon and Chris helped him engineer spike strips and the "Speedbump" from looted tables, weight equipment, and [[Enchanted Shuriken of Bloodlust]], using only goblin-made tools; embedding the shuriken in the ramp face was Brandon's idea.{{cite|1|26}} His maul brought down the level eight Tuskling Dominatrix, the last of the [[Ball of Swine|boss]]'s minions to fall,{{cite|1|27}} and he received a magic boomerang in his [[Boss Box]].{{cite|1|31}}
+
+===Book 1: Second Floor===
+On the [[Second Floor]], Brandon trained against [[Mind Horror]]s alongside Chris and [[Yolanda Martinez]], and salvaged wood from a blimp-shaped boss became the frame of a ten-car parade float built to move the residents toward the stairwell.{{cite|1|37}} The move ended in disaster: a [[Rage Elemental]] killed Yolanda and a resident before the survivors could reach a safe room.{{cite|1|38}} Trapped inside with the elemental battering the door, Brandon was a substantial help building the MOAB device Carl used to destroy it.{{cite|1|40}} He then helped bring the 36 surviving residents through on three crude wheeled contraptions he called "people buckets," pushing a group of six himself. He pulled Carl into a hug before taking his people down to the [[Third Floor]].{{cite|1|41}}
+
+===Book 2: Third Floor===
+Brandon messaged Carl that third-floor selection was moving slowly: no Meadow Lark resident could stay [[Human]] without remaining feeble, and those with cognitive issues had to pick strange races to stay viable. Brandon stayed human; Chris and [[Imani]] did not. Because the residents had reached the floor without killing anything or dealing any damage, they were receiving Legendary Pacifist Boxes and enough magical gear that some would soon outclass Imani. Carl advised him to steer anyone still facing selection toward the manager benefit.{{cite|2|8}}
+
+{{Spoiler|book=3|spoiler=<p>Chris chose a rock race, [[Igneous]], and came out of selection very strong and, within a couple of days, very different. He wanted to spend every minute hunting and killing, and he wanted to reconnect with Carl, whose aggression he respected. Brandon wanted to stick close to the stairwell and train. The brothers fought, and Chris left with several of the men, right around the time Carl and Donut left the floor.{{cite|3|8}} Brandon blamed himself, saying he had said something stupid. By the end of the floor every man who left was dead except Chris, who was still alive but no longer accepting his messages.{{cite|3|3}}</p>
+<p>Acting on Carl's advice, Brandon pushed [[Elle McGibbons]] toward Frost Maiden, a difficult race but one of the few that carried the manager benefit, over any of the other races that would have restored her mind.{{cite|3|8}}</p>
+<p>Brandon died in the final minutes of the floor. With the collapse timer at ten minutes and the stairwell twenty minutes away, he and a resident named [[Henry]] held the line against advancing [[Gremlins|Shade Gremlins]] so Imani, Elle, and the others could get away.{{cite|3|3}}</p>
+<p>His final message to Carl, copied to Imani and Elle, was mostly about his brother: he asked Carl to pass along that he was sorry, that Chris had been right, and that he loved him, and signed off asking Carl to "get them for me, brother. Get them all." Carl found the message only after the [[Fourth Floor]] opened, in a folder reserved for deceased crawlers.{{cite|3|3}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Chris's silence had a cause Brandon never learned. An [[Infiltrator]] parasite, the crawler [[Maggie My]], had burrowed into his head by the end of the third floor and locked him out of his own body; the change the others had put down to his race change was hers.{{cite|4|14}} Carl passed Brandon's message along while Chris was still under her control,{{cite|4|14}} and repeated it after pulling the worm from his head, promising that what came next would be done in Brandon's honor.{{cite|4|34}}</p>}}
+
+==Progression==
+===First Floor===
+{| class="dccProgTable mw-collapsible" style="width:100%"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|~40 Hours{{cite|1|22}}
+|6 Hours 30 Minutes{{cite|1|26}}
+|-
+|Level
+|6{{cite|1|22}}
+|8{{cite|1|27}}
+|-
+|Identifying Tags
+|Bronze Star x 1{{cite|1|22}}
+|Bronze Star x 1 <br/>Silver Star x 1{{cite|1|31}}
+|-
+|Skills / Spells / Benefits
+|
+|
+|-
+|Equipped Gear
+|Enchanted Hammer{{cite|1|22}}
+|Enchanted Hammer{{cite|1|22}} <br/>Unspecified Strength-boosting Item{{cite|1|26}}
+|}
+
+===Second Floor===
+{| class="dccProgTable mw-collapsible mw-collapsed" style="width:100%"
+! scope="col" |FIELD
+! scope="col" |FIRST MENTION
+! scope="col" |LAST MENTION
+|-
+|Countdown
+|6 Days{{cite|1|31}}
+|4 Days 6 Hours{{cite|1|41}}
+|-
+|Level
+|8{{cite|1|27}}
+|9{{cite|1|37}}
+|-
+|Identifying Tags
+|Bronze Star x 1 <br/>Silver Star x 1{{cite|1|31}}
+|Bronze Star x 2{{cite|1|37}} <br/>Silver Star x 1{{cite|1|31}}
+|-
+|Skills / Spells / Benefits
+|
+|
+|-
+|Equipped Gear
+|Enchanted Hammer{{cite|1|22}} <br/>Unspecified Strength-boosting Item{{cite|1|26}} <br/>Magic Boomerang{{cite|1|31}}
+|Enchanted Hammer{{cite|1|22}} <br/>Unspecified Strength-boosting Item{{cite|1|26}} <br/>Magic Boomerang{{cite|1|31}}
+|}
+
+==Trivia==
+*He named two things in the [[Dungeon]] before [[Carl]] could: "the Speedbump"{{cite|1|26}} and "people buckets."{{cite|1|41}} "Bomb Chicken," his substitute for Carl's "Mother of All Bombs," did not stick, though [[Donut]] admitted she liked it better.{{cite|1|40}}
+*He first explained to Carl why alien mobs wear tuxedoes and lederhosen: his guildmaster [[Mistress Tiatha]] had told him that the powers behind the crawl seeded Earth millions of years ago and have steered its culture ever since. He caught himself halfway through saying "[[Syndicate]]" and switched to calling them "the big guys."{{cite|1|27}}
+*Despite calling [[Agatha]] a crazy asshole, his parting request to Carl was that he try to find her, on the grounds that she was their crazy asshole.{{cite|1|27}}
+
+== Portrayals ==
+In the ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Brandon Andrews is voiced by Justin Thomas James<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>.
+
+==Speculation==
+*The interface renders the brothers as "Brandon An" and "Chris Andrews 2" despite their being siblings.{{cite|1|22}} Given how the system truncates other crawler names, rendering [[Elle McGibbons]] as "Elle McGib," "An" is most likely a shortened form of "Andrews" rather than a different surname.{{cite|1|37}}
+*Brandon received a strength-related benefit early, from an unidentified item, pronounced enough that he and [[Imani]] placed four of the five Speedbump wall sections between them.{{cite|1|26}} Whether the item was loot from the neighborhood [[boss]] his group killed before they met [[Carl]] is never stated.{{cite|1|22}}
+*Brandon's class is never revealed. His properties read "Not yet assigned" on the [[First Floor]],{{cite|1|22}} and his message about third-floor selection says only that he stayed [[Human]].{{cite|2|8}} His maintenance background, the transport rigs, and the launcher work all point toward an engineering, sapper, or trap-focused class.{{cite|1|40}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 1]]

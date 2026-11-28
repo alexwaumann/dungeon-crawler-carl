@@ -1,0 +1,32 @@
+{
+  "id": "tally-and-the-bopca",
+  "name": "Tally and the Bopca",
+  "say": "BOP-kah",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 9 },
+  "tagline": "Surly, shaggy Bopca who runs the first safe room. Superb vindaloo.",
+  "aliases": [{ "text": "Tally" }, { "text": "Bopca" }, { "text": "Bopca Protector" }, { "text": "Bobca" }, { "text": "Bopka" }],
+  "images": [{ "src": "tally-and-the-bopca-1.webp" }],
+  "art": "A stout, shaggy, green-tinted dwarfish cook about three feet tall, standing behind the counter of a cheerful fast-food-style restaurant with a children's play area. He smells faintly of wet moss and is very proud of his curry.",
+  "chips": [
+    { "kind": "species", "value": "Bopca" },
+    { "kind": "role", "value": "Safe room attendant" },
+    { "kind": "level", "value": 63 },
+    { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 9 } }
+  ],
+  "facts": [
+    { "id": "look", "text": "Barely taller than his counter: all hair, black eyes and a red bulbous nose." },
+    { "id": "restaurant", "text": "His safe room looks like a fast-food joint, play area included." },
+    { "id": "vindaloo", "text": "Cooks Carl a Murgh Vindaloo so good Carl wants to move in." },
+    { "id": "royalty", "text": "Treats Donut like the royal princess she insists she is." },
+    { "id": "rules", "text": "Can't discuss the dungeon, but explains safe rooms and personal spaces.", "since": { "book": 1, "chapter": 10 } },
+    { "id": "deal", "text": "Bopca work for Borant so their own homeworld is spared.", "since": { "book": 1, "chapter": 14 } }
+  ],
+  "links": [
+    { "to": "safe-rooms", "relation": "located-in" },
+    { "to": "first-floor", "relation": "located-in" },
+    { "to": "personal-space", "relation": "see-also", "since": { "book": 1, "chapter": 10 } },
+    { "to": "borant-corporation", "relation": "member-of", "since": { "book": 1, "chapter": 14 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Tally", "https://dungeon-crawler-carl.fandom.com/wiki/Bopca"]
+}

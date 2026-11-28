@@ -1,0 +1,51 @@
+{{spoilH|3}}
+
+{{Item
+|title=
+|image=Mbrew.jpg
+|type=
+|keywords=
+|effects= [[Immortality]] for 30 seconds
+|source= [[Mordecai]]'s [[Alchemy Table]]
+|buy=
+|sell=
+|imagecaption=Art by u/DrSpiderman, Reddit}}
+
+<!--{{Quote | quote = }}-->
+
+[[Mordecai]] brews '''{{PAGENAME}}''' on the [[Fourth Floor]] using the level 3 [[Alchemy Table]]. The potion is constant healing mixed with rapid regeneration, healing almost anything for 30 seconds. It won't protect from anything that will kill instantly, like being blown up or decapitated.{{cite|3|7}}
+
+Once the potion has been taken, it ups the potion sickness to 10 hours and crawlers won't be able to take any potions in that time. Crawlers can only take two of them before they stop working altogether.{{cite|3|7}}
+
+== AI Description ==
+<blockquote>
+'''Mordecai’s Special Brew'''
+
+'''A potion designed by a shifty [[Changeling]] who has a tendency to kill those who count on him the most, this special potion combines the effects of a Gold Standard [[Healing Potion]] and the Troll’s Second Wind to create a de facto [[Immortality]] for a period of thirty seconds. It has a few unfortunate side effects.''' 
+</blockquote> 
+
+==Story==
+===Book 3===
+Mordecai brews this potion on his level 3 [[Alchemy Table]].{{cite|3|7}} Later, in Trainyard E, Carl uses it to survive being stepped on by [[Grull]], piloted by the [[Maestro]].{{cite|3|33}}
+
+
+===Book 6===
+{{Spoiler | book = 6 | spoiler =<p>
+The "shifty changeling" comment is most likely related to Mordecai's past as a crawler. 
+</p>}}
+
+
+
+===Book 7===
+{{Spoiler | book = 7 | spoiler =<p>
+This potion is used to keep [[Louis]] alive while his lungs and heart are removed and replaced with the organs from the flesh golem of [[Lunette]].{{cite|7|84}}
+</p>}}
+
+== References ==
+
+<References/>
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Potions]]

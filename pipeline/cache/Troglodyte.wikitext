@@ -1,0 +1,40 @@
+{{Race_Infobox
+| image1 = Troglodyte Art by @frayedfables, Instagram.webp
+| caption-image1 = Art by @frayedfables, Instagram
+| type = Dungeon [[Mobs]]
+| class = Lizard-class
+| floors = [[First Floor]]
+| height = varies
+| bonuses = * [[Poison Debuff]] 
+}}
+
+'''Troglodytes''' are humanoid, unintelligent [[mobs]].  On the [[First Floor]], they occupy the [[Juicer]]'s neighborhood.{{cite|1|23}}
+
+==Description ==
+Troglodytes are muscular, humanoid [[mobs]] dressed in loincloths.  Their head and torsos resemble Komodo dragons, but their scaly legs are long and bent, almost kangaroo-like.{{cite|1|23}}  Their attacks may inflict a devastatingly painful [[Poison Debuff]].{{cite|1|22}} 
+
+===Gallery===
+<gallery>
+Juicer by Erik Wilson.png| Official art by Erik Wilson {{cite|1|23}}
+Troglodyte Art by @frayedfables, Instagram.webp| Art by @frayedfables, Instagram
+</gallery>
+
+==Classes==
+There are several variations of Troglodytes with different attributes.
+
+===Troglodyte Bashers===
+On the First Floor, Troglodyte Bashers are generally level 3 and almost human-sized, with "more regular legs" than their counterparts.  They do not appear to have any other special abilities.{{cite|1|23}}
+
+===Troglodyte Pygmy===
+<blockquote>'''Troglodyte Pygmy – Level 2''' <br />'''Oh, these fuckers. With an intelligence just shy of an oft-dropped toddler, the standard troglodyte pygmy warrior would be harmless if it wasn’t so damn fast. Or venomous.'''<ref>{{ref|1|23}} (p. 183). Dandy House. Kindle Edition.</ref></blockquote>
+
+Troglodyte Pygmies stand approximately 3ft (91.44cm) tall, wear loincloths, and drag crude clubs.  They leap at their victims, hissing and bearing their fangs. They do not seem to drop loot when killed.{{cite|1|23}}
+
+===Troglodyte Virtuosos===
+On the First Floor, Troglodyte Virtuosos are around level 4, and stand approximately 3ft (91.44cm) tall.  Their thin, wet tongues can lash out up to 15ft (4.57m) and both sting like a whip and inflict the [[Poison Debuff]].{{cite|1|23}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 1]]

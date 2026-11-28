@@ -1,0 +1,145 @@
+{{Character info
+|name=Zhang
+|image1=Li na Art by @becca.bird artwork, Instagram.png
+|caption-image1=Art by @becca.bird_artwork, Instagram
+|aliases=
+|origin=China, Earth
+|occupation=Warehouse Worker
+|first_appearance=Book 1, Chapter 42
+|crawler_id=
+|crawler_#=
+|species=[[Human]]
+|class='''3rd:''' [[Earth Mover Class|Earth Mover]]
+|age=
+|height=
+|weight=
+|hair=Bald
+|eyes=
+|level=7 (Book 1, Ch 42)<br>28 (Book 3, Ch 31)
+|highest_stat=
+|skills=
+*[[Dodge Skill|Dodge]]
+*[[Roll the Dice Skill|Roll the Dice]]
+|spells=
+*Dirt Clod
+|weapon=
+|gear_head=
+|gear_torso=
+*[[Zhang's Cape of Odds]]
+*Glowing, black and gold segmented armor
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Colonel, [[Princess Posse]]
+|party=[[Team Li Na]]
+|guild=[[Safehome Yolanda]]
+|organizations=
+*[[Princess Posse]]
+*[[Desperado Club]]
+|patrons=
+|gods=
+|allies=
+*[[Li Jun]]
+*[[Li Na]]
+*[[Royal Court of Princess Donut]]
+*[[Katia Grim|Katia]]
+*[[Imani]]
+*[[Elle McGibbons|Elle]]
+*[[Tran]]
+*[[Prepotente]]
+*[[Bodi]]
+|enemies=
+*[[Maestro]]
+|status=Alive
+|injuries=
+|conditions=
+}}
+
+{{Quote|She's my best friend's sister. She's like my own sister.|Zhang, on [[Li Na]]{{cite|1|42}}}}
+
+'''Zhang''' is a [[Crawler]] from China on [[Dungeon Crawler World: Earth]]. He entered the [[Dungeon]] with his best friend, [[Li Jun]], and Li Jun's sister, [[Li Na]].{{Spoiler|book=3|spoiler=The three form the core of [[Team Li Na]], a close ally of the [[Royal Court of Princess Donut]].}}
+
+==Description==
+Before the [[Dungeon]], Zhang worked at a warehouse with [[Li Jun]]. He entered the dungeon in a party of four with Li Jun, Li Jun's sister [[Li Na]], and the two men's manager.{{cite|1|42}}
+
+{{Spoiler|book=3|spoiler=<p>Zhang is in love with Li Na. [[Elle McGibbons|Elle]] notices this, though Li Jun has no idea.{{cite|3|27}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Zhang had long hoped to marry Li Na, and he had promised Li Jun that he would watch over her.{{cite|8|54}}</p>}}
+
+==Appearance==
+Zhang is a bald Asian man of roughly [[Carl]]'s age.{{cite|1|42}}
+
+{{Spoiler|book=3|spoiler=<p>By the [[Fourth Floor]], he wears glowing, black and gold segmented armor.{{cite|3|31}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>He later wears [[Zhang's Cape of Odds]], a white cape marked with the concentric black, blue, red, and yellow rings of an archery target.{{cite|7|57}}</p>}}
+
+===Gallery===
+<gallery>
+Li na Art by @becca.bird artwork, Instagram.png|Art by @becca.bird_artwork, Instagram
+Zhang and Li Jun Li Na.png|u/Mashermello
+Zhang by Meldinar.jpg|Art by u/Meldinar, Reddit
+Zhang Art by u-rcquintino, Reddit.webp|Art by u/rcquintino, Reddit
+</gallery>
+
+==Story==
+
+===Book 1===
+On the [[Second Floor]], Zhang's party fled a group of [[Troglodyte]] bashers into a cluster of [[Brindle Grub|grub]] pupae, where a newly hatched Brindled Vespa spat acid across the manager's face. A Time Freeze spell halted the scene, and Zhang and [[Li Jun]] were brought onto the [[Maestro]]'s stage on ''[[Death Watch Extreme Dungeon Mayhem]]'', where [[Carl]] and [[Donut]] were also present. The two men earned two teleport points by guessing whether the crawlers in a series of clips lived or died. Zhang refused to say whether he would save the manager or [[Li Na]]. When the Maestro demanded a decision, Li Jun declared that they would all die together; Zhang instead asked that Li Jun and Li Na be saved, but Li Jun refused to be separated from him.{{cite|1|42}}
+
+After whispering escape instructions to the two men, Carl provoked the Maestro into returning them to the frozen hallway early. Zhang carried the injured manager while Li Jun took his sister, and all four slipped past the distracted monsters. Zhang gave the manager a healing potion before the group took shelter in a [[Safe Rooms|safe room]].{{cite|1|42}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>Zhang's group, [[Team Li Na]], was among the crawlers stranded at station 101 on the Vermillion line{{cite|3|21}} and was evacuated by train during the [[Vermillion Line Rescue]]; by then the group numbered twelve.{{cite|3|24}}</p>
+<p>Zhang carried a [[Shrink Wand]], which the group had used against several bosses; using it on an oncoming train had killed everyone aboard and raised him six levels. When an [[Interdiction Rapid-Response Railway Repair Cart|interdiction cart]] proved too wide for the hallways of station 36, he used the wand's last charge to shrink it.{{cite|3|31}}</p>
+<p>Zhang, Li Jun, and Li Na then escorted Carl back to his last interdiction cart, with Zhang using his Dirt Clod spell to kill monsters that Li Na had paralyzed with her chains. Outside [[Train yard|Trainyard E]], he operated the cart during an ambush of two [[ManTauR|mantaur]] guards.{{cite|3|32}} After the first mantaur dragged Carl through the cart's portal, Zhang drove the cart into the trainyard so the second could be thrown through as well, removing the god [[Grull]] from the floor.{{cite|3|33}} He shut the portal down afterward.{{cite|3|34}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Zhang's team assaulted an underwater castle, the last of the four quadrant castles in their bubble.{{cite|4|20}} The rising water submerged the bubble before the team defeated a crab monster and took the castle. The team then descended the stairs, while Li Jun and Li Na stayed behind to watch a neighboring bubble for Carl.{{cite|4|33}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Zhang's team worked with [[Katia Grim|Katia]]'s team in the hunt for [[Eva|Eva Sigrid]].{{cite|5|21}} When Li Jun was turned into a vampire, Zhang and Li Na were the only people he told, and Zhang kept the secret until Li Jun was cured.{{cite|5|50}} During a [[Hunters|hunter]] attack, Zhang extended the unconsciousness timers on a group of mushroom guards that Li Na had knocked out.{{cite|5|62}}</p>
+<p>He attended the [[Butcher's Masquerade Ball|Butcher's Masquerade]] with Li Jun and Li Na, the three having entered the talent show as jugglers,{{cite|5|64}} and they performed a brief knife-juggling act on stage.{{cite|5|73}} He was knocked unconscious in the final battle against [[Imogen|Queen Imogen]] but survived.{{cite|5|77}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Zhang's team was based in Beijing. He was among the friends gathered at the [[Desperado Club]] when Carl and Donut arrived early in the floor.{{cite|6|22}} After the Battle of Beijing, [[Lucia Mar]] gave the team five [[Doggie Door]] personal space upgrades; Zhang came through the one installed in [[Imani]]'s room with more than twenty crawlers to join Carl's mission in Havana.{{cite|6|63}}</p>
+<p>Because of Zhang's experience with shrinking magic, Carl lent him his own shrink wand for the controlled demolition of the church and the excavation of the escape channel beneath it.{{cite|6|64}} Zhang used two charges and returned the wand.{{cite|6|72}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>At the start of the [[Ninth Floor]]'s [[Faction Wars (game)|Faction Wars]] campaign, Zhang and several of his party members received officer ranks in the [[Princess Posse]]'s army.{{cite|7|5}} During the assault on [[Club Vanquisher]], he and Li Jun ran the capacitor wire from Li Na's clock tower into the temple of the Dagda,{{cite|7|50}} and Zhang held the vestibule door open so her aura would carry into the club.{{cite|7|51}} He survived the resulting boss battle{{cite|7|55}} and was one of five crawlers awarded a Celestial box for the fight,{{cite|7|56}} which contained [[Zhang's Cape of Odds]].{{cite|7|57}}</p>
+<p>Zhang was outside when [[Eris]] cast Bear Witness{{cite|7|65}} and was among the crawlers it froze.{{cite|7|66}} During this time, Li Jun died drawing [[Harpocrates]] away from Donut. His last message asked Li Na to tell Zhang that he was sorry he could not say goodbye in person, and that he had won their bet.{{cite|7|68}} After the frozen crawlers were released, Zhang responded to Donut's apology by telling her that Li Jun had always feared he would never do anything important, and that she had helped Li Na grow strong enough to protect herself.{{cite|7|77}}</p>
+<p>Li Na afterward stopped answering messages from everyone except Zhang, to whom she replied only that she was "hunting."{{cite|7|79}} She eventually stopped speaking to him while remaining in his party, and he descended the stairwell alone.{{cite|7|86}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Zhang and Li Na shared a biological mount,{{cite|8|3}} an octopus-like creature{{cite|8|15}} named Torpedo.{{cite|8|54}} Li Na killed most of the other teams in their first heat;{{cite|8|6}} two of the four replacement teams in their next heat were crawler teams, including [[Tran]]'s.{{cite|8|17}} In the fourth heat, Zhang let Tran pass rather than race him, and only their two teams survived.{{cite|8|51}}</p>
+<p>Before the fifth heat, believing that anyone who tried to stop Li Na would be killed, Zhang proposed killing Torpedo while she rode it so that the system would kill them both. Carl pointed out that Li Na no longer needed a mount to finish and instead arranged for her to leave the [[Dungeon]], with [[Bodi]] replacing her as Zhang's jockey.{{cite|8|54}} The plan, which used a [[Cleaner Bot|cleaner bot]] to smuggle her out to the [[Pineapple Cabaret (Location)|Pineapple Cabaret]], was approved.{{cite|8|55}}</p>
+<p>Zhang was tasked with zapping Li Na into a pet carrier. Beforehand, he apologized to her for outliving her brother and for failing to watch over her; she replied that she had never needed protecting, said she had once imagined the two of them married, and asked him not to die.{{cite|8|61}} He rode the fifth heat behind Bodi{{cite|8|62}} and finished just behind [[Florin]]'s team, which won the heat.{{cite|8|67}}</p>
+<p>He and Tran later cleared the commons of [[Hungry Eyes Village]] for the gathering of crawlers volunteering for the Cabaret escape.{{cite|8|69}} Zhang chose the Cabaret route{{cite|8|71}} and was among the 227 crawlers transferred out before the sixth heat.{{cite|8|73}}</p>}}
+
+==Progression==
+When Zhang appeared on ''[[Death Watch Extreme Dungeon Mayhem]]'', he was level 7 and displayed a single bronze star, with a constitution of 15 and a strength of 8. He carried no visible weapon and wore no armor.{{cite|1|42}}
+
+{{Spoiler|book=3|spoiler=<p>Zhang remained [[Human]] after [[Third Floor]] race selection.{{cite|3|3}} By the [[Fourth Floor]], he was a level 28 [[Earth Mover Class|Earth Mover]], a mage and tank combination.{{cite|3|31}} His known abilities and equipment at this point included:</p>
+<ul><li>Dirt Clod, a rock-pummeling attack spell{{cite|3|32}}</li><li>Immunity to acid attacks, chosen in response to the [[Brindle Grub|brindle grubs]] and their vespas on the [[Second Floor]]{{cite|3|32}}</li><li>A [[Shrink Wand]] with one charge remaining{{cite|3|31}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<p>He can extend the unconsciousness timers on knocked-out [[mobs]], stretching a one-minute knockout to ten minutes.{{cite|5|62}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Without being activated, [[Zhang's Cape of Odds]] grants a flat fifteen percent to all stats and a level 10 [[Dodge Skill|Dodge]] skill, which raised Zhang's existing Dodge from 11 to 14. Its [[Roll the Dice Skill|Roll the Dice]] ability can be used once an hour and produces one of 333 possible outcomes, sixty-six of which are harmful; after nineteen spins, the wearer can select an outcome manually. Zhang stated that he did not intend to activate Roll the Dice unless it was absolutely necessary.{{cite|7|57}}</p>}}
+
+==Trivia==
+*The [[Maestro]] did not use either crawler's full name on air, introducing Zhang as the man "we'll just call Zhang."{{cite|1|42}}
+
+{{Spoiler|book=7|spoiler=<ul><li>During the [[Club Vanquisher]] boss battle, the AI displayed a "2X Jackpot if Zhang Lives!" bet over his head and referred to him as "that Zhang guy since nobody ever talks about him anymore."{{cite|7|53}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=<ul><li>When [[Carl]] greeted Zhang and [[Tran]] as generals before the [[Pineapple Cabaret (Location)|Pineapple Cabaret]] transfer, Zhang pointed out that he had only been made a colonel in the [[Princess Posse]].{{cite|8|71}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 2]]

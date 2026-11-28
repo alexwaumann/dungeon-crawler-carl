@@ -1,0 +1,41 @@
+{{Item
+ | title         = Enchanted Necklace of Haute Bourgeoisie
+ | image         = 00183.jpg
+ | type          = Necklace
+ | keywords      = Enchanted
+ | source        = Platinum [[Tyrant Box]]
+}}
+
+[[Carl]] gains the '''Enchanted Necklace of Haute Bourgeoisie''' at the start of the [[Fourth Floor]] as a reward for conquering the [[Medium Skyfowl Settlement]] on the [[Third Floor|Third]].{{cite|3|2}}
+
+His hand finds the necklace when Kayia asks what the Zurzura spell does. Carl notes that the yellow gem on the charm is warm to the touch. 
+
+== AI Description ==
+<blockquote>
+'''Enchanted Necklace of Haute Bourgeoisie'''
+
+The second smallest of the chains of leadership, it is still considered a great honor to be the custodian of this burden. Each jewel encrusted upon this charm represents a settlement owned and controlled by the bearer. If one still maintains a settlement’s jewel upon the collapse of the level, the holder of this necklace will permanently receive a tax stipend every ten days from that settlement based on size and population. In addition, each gem will impart additional benefits based on the town.
+
+In order to upgrade this necklace, one must first conquer a Large-sized Settlement. Upgraded necklaces will also upgrade all existing gems.
+
+One Attached Gem:
+
+Poor Sapphire. [[Medium Skyfowl Settlement]] (Third Floor).
+
+* +5 to [[Dexterity]].
+*[[Talon Strike Skill]] (Level 5)
+* Taxes received: 432 Gold every 10 days.
+
+May you be a kind and just leader.{{cite|3|2}}
+</blockquote>
+
+=== Second gem ===
+* +3 dex
+
+=== References ===
+2. Dinniman, Matt. The Butcher's Masquerade (Chapter 3)<References />
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+{{DEFAULTSORT:Necklace_of_Haute_Bourgeoisie}}
+[[Category:Jewelry]]

@@ -1,0 +1,150 @@
+{{Character info
+|name=
+|image1=Frank Q by OutFold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|aliases=
+|origin=Earth: Seattle, WA
+|occupation=ICE Agent
+|first_appearance=Book 1, Chapter 20
+|crawler_id=Frank Q
+|crawler_#=324,119
+|species=Human {{!}} [[Elf|Night Elf]]
+|class='''3rd:''' Blood Assassin
+|age=approx. 40
+|height=Tall; slightly shorter than [[Carl]]
+|weight=
+|hair=Presumed bald (Book 1); long and black (Book 3)
+|eyes=
+|level=17 (Book 3, Ch 19)
+|highest_stat=
+|skills=
+*[[Find Crawler Skill|Find Crawler]]
+|spells=
+|weapon=
+*Iron battle axe
+*Throwing knives
+*Pistol
+|gear_head=Seahawks beanie
+|gear_torso=
+*Enchanted shoulder pads
+*Black t-shirt
+*Black jacket
+|gear_hands=
+|gear_legs=Ripped jeans
+|gear_feet=Heavy boots
+|gear=
+|titles=
+|party=
+*[[Maggie My]]
+*[[Yvette]]
+|guild=
+|organizations=Immigration and Customs Enforcement
+|patrons=
+|gods=
+|allies=
+*[[Maggie My]]
+*[[Yvette]]
+|enemies=
+*[[Carl]]
+*[[Donut]]
+|status=Deceased
+|injuries=Severed right hand
+|conditions=[[Player Killer Skull]] x3
+}}
+
+{{Quote|Sure, boss. If you don't mind wearing the clothes of a dead man.|Frank Q{{cite|1|20}}}}
+
+'''Frank Q''' is a [[Crawler]] from Earth who entered the [[Dungeon]] with [[Maggie My]] and their teenage daughter, [[Yvette]].{{cite|1|43}} Bearing three [[Player Killer Skull]]s, he ambushes [[Carl]] and [[Donut]] with Maggie in a [[Safe Rooms|safe room]] on the [[First Floor]].{{cite|1|20}}
+
+==Description==
+Frank is from the Seattle area and tells other crawlers that he is an Immigration and Customs Enforcement agent. In his partnership with [[Maggie My]], he does most of the talking, using an apologetic, cop-like manner and a detailed cover story.{{cite|1|20}}
+
+The family's [[Game Guide]], a [[Mind Horror]], told them that killing other crawlers was the only way to survive. Frank and Maggie joined a larger group by posing as a married couple with their daughter, then opened fire once the others' backs were turned. [[Yvette]] did not take part in the killings.{{cite|1|43}}
+
+{{Spoiler|book=3|spoiler=<p>Frank later describes the killings as an attempt to make Yvette stronger when she would not fight for herself. By the [[Fourth Floor]], he calls himself a coward, says his fighting days are over, and, unlike Maggie, concedes that [[Carl]] acted in self-defense.{{cite|3|19}}</p>}}
+
+==Appearance==
+On the [[First Floor]], Frank is a lean white man of about forty, tall but slightly shorter than [[Carl]], with several days of stubble and a Seahawks beanie over what appears to be a bald head. He wears a black t-shirt, ripped jeans, heavy boots, and spiked, glowing black enchanted shoulder pads, and carries a belt of throwing knives and a single-headed iron battle axe.{{cite|1|20}} By the [[Second Floor]], he is missing his right hand.{{cite|1|43}}
+
+{{Spoiler|book=3|spoiler=<p>After race selection, Frank is a purple-skinned [[Elf|Night Elf]] with fanged incisors, deep rings under his eyes, and long black hair beneath the same beanie. The axe and shoulder pads are gone, replaced by a flowing black jacket.{{cite|3|19}}</p>}}
+
+<gallery>
+Frank Q by OutFold.jpg|Art by u/OutFold, Reddit
+Frankwebtoon.png|Frank in the Webtoon adaptation (Episode 16)
+Safe room Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+</gallery>
+
+==History==
+{{Spoiler|book=3|spoiler=<p>Before the Collapse, Frank worked for Immigration and Customs Enforcement, and [[Maggie My]] was a detective with the Seattle Police Department. The two had separated about five years earlier and were divorced; according to Frank, Maggie used to call him the William Shakespeare of lies.{{cite|3|19}}</p>
+<p>On the night of the Collapse, a runaway [[Yvette]] was picked up by the Pierce County Sheriff, and Maggie's younger brother, a deputy, called Frank and Maggie to come get her. All four were arguing in a parking lot outside the annex when Yvette ran into the [[Dungeon]], and the three adults followed her in while fighting. Frank choked the deputy unconscious, and [[Rat-kin]] killed him. Because the dungeon counted the fight as one against a family member, it awarded Frank a Legendary [[That's the Spirit Box]] containing the [[Enchanted Night Wyrm's Ring of Divine Suffering]].{{cite|3|19}}</p>}}
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] first learn Frank's name from the corpse of [[Rebecca W]], whom he had shot and stripped of nearly everything.{{cite|1|13}}
+
+Frank later appears in the [[Safe Rooms|safe room]] where Carl and Donut slept, claiming that he and his ICE partner, [[Maggie My|Maggie]], had been surveilling human traffickers led by Rebecca and that Maggie died in the resulting firefight. Carl spots several holes in the story, including an [[Experience Cookies|experience cookie]] that gives Frank 9.8 EXP instead of 10, which shows he is partied with a living crawler. When Carl turns his back, Frank fires at Donut while Maggie fires at Carl, and the [[System AI]] freezes both for violating the safe room's ban on violence. As they flee, Carl rigs a [[Rat-kin#Rats|rat corpse]] with a lit [[Goblin Smoke Bomb|smoke bomb]] and [[Goblin Dynamite|goblin dynamite]].{{cite|1|20}}
+
+Frank and Maggie reappear on the [[Second Floor]] as guests on the [[Maestro]]'s show ''[[Death Watch Extreme Dungeon Mayhem]]''. Footage reveals that their player-killer loot boxes gave Frank a [[potion]] granting [[Find Crawler Skill|Find Crawler]], and that [[Yvette]] was hidden under Maggie's stealth field during the ambush. When Frank loots the rat corpse, he drops the lit dynamite; the blast badly injures Yvette, and a dislodged rock severs his right hand. Maggie then strangles Yvette. On stage, Frank stays silent while Maggie vows revenge.{{cite|1|43}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Carl finds Frank, now level 17, drinking alone at the [[Desperado Club]]. Frank explains that he and Maggie split at the end of the Second Floor: he wanted to sell their loot for gear and training, while she wanted revenge. After two groups of crawlers refused to keep him, he got off the train at station 101 and stayed.{{cite|3|19}}</p>
+<p>Frank gives Carl the [[Enchanted Night Wyrm's Ring of Divine Suffering]], describing it as revenge rather than a peace offering. He confirms that Yvette had worn the ring and used its [[Marked For Death Skill|Marked for Death]] skill on Carl before the ambush, which left her unable to heal while Carl lived and explains why Maggie killed her. After Carl puts on the ring, Frank says, "Vengeance is mine."{{cite|3|19}}</p>
+<p>Shortly afterward, [[Sledge|The Sledge]] tells Donut that another crawler, [[Chris Andrews]], killed Frank at the bar.{{cite|3|20}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Carl later recounts the Sledge's fuller report: Chris crushed Frank's head after talking with him at the counter.{{cite|4|10}} Maggie, who had taken the [[Infiltrator]] race, was inhabiting Chris's body at the time.{{cite|4|14}} During their final confrontation on the [[Fifth Floor]], she confirms to Carl that she killed Frank.{{cite|4|34}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], a [[T'Ghee Card|totem card]] called "Leveled-Up Frank," a level 90 [[Elf|Night Elf]] Blood Assassin, adds itself to Donut's deck despite Carl's refusal to keep it.{{cite|6|47}} During the floor's final [[T'Ghee (game)|T'Ghee]] battle, the goddess [[Ysalte]] steals the card and plays it against the party as a level 100 version.{{cite|6|67}}</p>}}
+
+==Progression==
+===First Floor===
+{| class="dccProgTable mw-collapsible"
+!FIELD
+!FIRST MENTION
+!LAST MENTION
+|-
+|Level
+|8{{cite|1|20}}
+|
+|-
+|Identifying Tags
+|[[Player Killer Skull]]s x3{{cite|1|20}}
+|
+|-
+|Skills / Spells / Benefits
+|
+*[[Find Crawler Skill|Find Crawler]]{{cite|1|43}}
+|
+|-
+|Equipped Gear
+|
+*Enchanted shoulder pads{{cite|1|20}}
+*Belt of throwing knives{{cite|1|20}}
+*Iron battle axe{{cite|1|20}}
+*Pistol{{cite|1|20}}
+|
+|}
+
+===Fourth Floor===
+{{Spoiler|book=3|spoiler=<p>Frank is a level 17 [[Elf|Night Elf]] Blood Assassin.{{cite|3|19}}</p>}}
+
+==Trivia==
+*Frank's crawler number, 324,119, is three higher than [[Maggie My]]'s (324,116), and three of the eight kills the pair had made by the time of the [[Safe Rooms|safe room]] ambush were credited to him.{{cite|1|20}}
+*His severed hand does not heal into a stump; the cut stays clean and flat, like a mannequin's.{{cite|1|43}}
+{{Spoiler|book=3|spoiler=<ul><li>A jeweler on the previous floor had offered Frank 300,000 gold for the ring.{{cite|3|19}}</li></ul>}}
+*In Soundbooth's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Frank is voiced by Ryan H. Reid.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]

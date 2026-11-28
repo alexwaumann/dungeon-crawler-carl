@@ -1,0 +1,34 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Festering Ghoul.jpg
+| type = 
+| class = 
+| floors = [[Fourth Floor]]
+| height =
+| weight =
+| bonuses =
+| penalties = Suffering from the [[DTs]]
+}}{{Quote | quote = One of them was speaking with the other. ''Zombies don’t talk.'' {{cite|3|17}}}}
+
+'''{{PAGENAME}}''' are a [[mob]] on the [[Fourth Floor]]. They are created by a mob having the infliction of the [[DTs]] and not surviving the first of three stages. 
+
+==AI Description==
+<blockquote><p>
+'''Festering Ghoul – Level 18'''</p><p>
+One of the unfortunate side effects of the [[Rev-Up Amazing Cure-All Vitamin Immunity Shot]] is the possibility of addiction. If a customer becomes addicted to the vitamin shot, and they do not get their dosage in time, they oftentimes start suffering from withdrawal. The effects of withdrawal ravage the addict’s body, and if they are not treated in time, they begin to suffer from a dreaded condition known as the [[DTs]].</p><p>
+Once the DTs start, there is no cure. All die. Or worse. </p><p>
+At stage one, sufferers are overcome with violent tremors. They are barely able to think, or to move. Their mind starts to rot out from within. Only fifty percent of sufferers survive this stage. Half move onto stage two, which allows for increased mobility. The other half drop dead.</p><p>
+They don’t stay dead long, however. They soon transform into what you see before you now. A Festering Ghoul.</p><p>
+Important note. A Festering Ghoul is not a true Ghoul. It is not undead. It is simply a new lifeform reborn in the shell of the old. As such, anti-undead attacks will not work on them. Still, a double-tap on these guys is not a bad idea.</p><p>
+A Festering Ghoul has two purposes. One, to devour as much organic material as possible, and two, to find more of its kind. These particular ghouls have been born with the knowledge on how to get to this area. All they need now is enough of their kind to arrive before their purpose becomes clear. {{cite|3|17}}
+</p></blockquote>
+
+==Appearance==
+Festering Ghouls take the appearance of whatever race they previously were, but covered in festering sores. {{cite|3|17}} Towards the end of the [[Fourth Floor]], the Festering Ghouls congregate at station 48. Worms come out of them and pull the ghouls together, turning into a frankenmonster Province [[Boss]]. It fills the stairwell room completely. {{cite|3|22}} The last [[Recap Episode]] of the floor shows a group of crawlers take on the monster. It looks like a giant pincher of ghoul body parts. Mouths form on the interior of the claw as it picks up the crawlers, crushing and devouring them. {{cite|3|29}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]
+[[Category:Province Boss]]

@@ -1,0 +1,39 @@
+{{Race_Infobox
+| image1 = Donut Official B01.jpeg
+| caption-image1 = Official Art by Luciano Fleitas, Book 1
+| type = Crawler Race Option
+| class = Quadruped
+| height = Average 18" (46cm) head-to-body length with 12" (30cm) tails.   Average 9.1-9.8" (23-25cm) Height.
+| weight = Average 8.8 - 11 lbs (4-5kg)
+| bonuses = * +1 Charisma
+* +2 Constitution
+* +4 Dexterity
+* [[Cat-like Reflexes]]
+* [[Night Vision]]
+* [[Nine Lives Benefit]]
+* [[Slice Attack Skill]]
+| penalties = -3 Strength
+| natural_enemies = Dogs
+| npcs = {{Spoiler | book = 5 | spoiler = [[Ferdinand]]}}
+}}{{Quote|quote=You can’t ever trust cats. Like, ever. They’re all cute and cuddly, but they’ll eat your corpse in a second. <small>—[[Carl]]<ref>{{ref|5|64}} (p. 572). Kindle Edition.</ref></small>}}
+[[Donut]] is the only fully cat [[crawler]] in the [[Dungeon]]; however, at least one crawler chose the [[Were-Cat]] race, and several chose the [[Cat Girl]] race.{{cite|2|4}}
+
+==Description==
+The '''cat''' (''Felis catus''), or the house cat, is the only domesticated species in the family ''Felidae''. Cats have strong flexible bodies, quick reflexes, retractable claws, sharp teeth, and well-developed night vision and sense of smell. Cats can hear sounds too faint or high-pitched for human ears, and both secrete and perceive pheromones.<ref>[https://en.wikipedia.org/wiki/Cat Cat]. Wikipedia.</ref> 
+
+In the [[Dungeon]], crawlers who choose this [[Crawler#Crawler Races |race]] on the [[Third Floor]] receive a lower-than-average [[Player Stats |stat]] bonus but multiple skills including [[Night Vision]], [[Slice Attack Skill|Slice Attack]], [[Cat-like Reflexes]], and a [[benefit]] called [[9 Lives|Nine Lives]].{{cite|2|2}}  
+
+Donut speculates that she does bonus damage to canine creatures when she fights the [[Danger Dingo]] and [[Kobold]]s on the [[Second Floor]]. A tab called "Racial benefits" pops up but disappears because they are not yet on the [[Third Floor]].{{cite|1|41}}
+
+Quadrupeds (like Cats) generally don't have race specific [[Guilds|guild halls]].{{cite|2|3}}
+
+==Story==
+===Book 2===
+<blockquote><p>“I choose cat. Next.” {{cite|2|1}}</p></blockquote>
+[[Donut]] chooses to stay as a cat on the [[Third Floor]] as her [[race]] selection. {{cite|2|1}} [[Zev]] mentions that Donut was the only crawler to choose the Cat race. {{cite|2|4}}
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Donut]]
+[[Category:Crawler Races]]

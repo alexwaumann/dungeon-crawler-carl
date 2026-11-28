@@ -1,0 +1,32 @@
+{{Race_Infobox
+| type = [[Mobs]]
+| image1 =Bugaboo Art by @frayedfables, Instagram.webp
+| caption-image1 =Art by @frayedfables, Instagram
+| npcs = * [[Mordecai]] (Second Floor)
+| floors = * [[First Floor]]
+* [[Second Floor]]
+* [[Third Floor]]
+| height = approx. 7 ft (2.134m)
+}}{{Quote | quote = “These guys are pretty depraved. They have them on the first and second floors, but the third floor will be filled with them. Don’t wander near alleys at night.” <small>-- [[Mordecai]]<ref>{{ref|1|35}} (p. 303). Dandy House. Kindle Edition.</ref></small>}}
+
+'''Bugaboos''' are a type of [[mobs|mob]] found on the [[First Floor|First]], [[Second Floor|Second]], and [[Third Floor]]s.  [[Mordecai]] is a bugaboo on the second floor.
+
+==AI Description==
+<blockquote>'''You know that creepy, unkempt guy who lives on the corner? He doesn’t seem to have a job. Has a van. Hangs out at the park with a pair of binoculars? Yeah, you get the idea. Solitary monstrosities that never settle in a single place, Bugaboos may be found anywhere on the dungeon’s lower floors, often lying in wait for Crawlers to pass by so they can jump out and… do things to them. They’ll tell you they just want to cuddle. That’s probably a lie.'''<ref>{{ref|1|35}} (pp. 302-303). Dandy House. Kindle Edition.</ref></blockquote>
+
+==Description==
+Approximately 7 ft tall, Bugaboos look both "terrifying and cartoonish."  They take the general shape of a bear with no neck, enormous owl-like eyes, "comically skinny legs," and long but "absurdly thin" arms. They are covered in obsidian-colored hair.{{cite|1|35}} 
+
+===Gallery===
+<gallery>
+Bugaboo Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+
+</gallery> 
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]
+[[Category:Floor 3]]

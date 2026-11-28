@@ -1,0 +1,33 @@
+{{Race Infobox
+| crawlers = [[Daniel Bautista]]
+| image1 =Bautista by Estel.png
+| caption-image1 = Art by u/1Estel1, Reddit
+| type = 
+| class = 
+| floors =
+| height =
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| syndicate =
+| npcs =
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' is an orange, furry humanoid race. [[race]] a [[crawler]] can choose upon entry to the [[Third Floor]]. 
+
+<!--==Description==-->
+==Appearance==
+Tigrans are bipedal humanoid / big cat hybrid, covered in lots of fur. The fur color is a very vibrant orange. Tigrans have a long shaggy tail. {{cite|2|23}}
+<!--==Subraces==-->
+<!--==Dungeon Lore==-->
+==Story==
+===Book 2===
+[[Daniel Bautista]] chooses this as his race on the [[Third Floor]].
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Crawler Races]]

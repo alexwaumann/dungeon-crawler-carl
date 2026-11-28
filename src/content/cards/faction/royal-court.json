@@ -1,0 +1,21 @@
+{
+  "id": "royal-court",
+  "name": "The Royal Court of Princess Donut",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 7 },
+  "tagline": "Donut's grand name for her two-member party with Carl.",
+  "aliases": [{ "text": "Royal Court" }, { "text": "Royal Court of Princess Donut" }, { "text": "Princess Posse", "since": { "book": 5 } }],
+  "images": [{ "src": "royal-court-1.webp" }],
+  "art": "A Persian cat on a big man's shoulder like a throne, the man posed as her bodyguard, under a hand-drawn royal banner. It is a two-member party pretending to be a kingdom.",
+  "chips": [{ "kind": "role", "value": "Crawler party" }],
+  "facts": [
+    { "id": "auto", "text": "Crawlers who enter together are partied automatically." },
+    { "id": "leader", "text": "Donut's stats make her party leader, so she gets to rename it." },
+    { "id": "titles", "text": "She is Grand Champion Best in Dungeon; Carl is promoted to Royal Bodyguard." },
+    { "id": "almost-quit", "text": "Carl starts to leave the party, until Donut apologizes.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "mongo", "text": "Mongo joins as the Royal Steed.", "since": { "book": 1, "chapter": 47 } },
+    { "id": "katia", "text": "Katia Grim joins on the Third Floor.", "since": { "book": 2, "chapter": 21 } }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "ally", "since": { "book": 1, "chapter": 22 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Royal_Court_of_Princess_Donut", "https://dungeon-crawler-carl.fandom.com/wiki/Princess_Posse"]
+}

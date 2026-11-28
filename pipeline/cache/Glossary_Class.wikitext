@@ -1,0 +1,4 @@
+{{Glossary Entry
+| Title = Class
+| Definition = Crawler '''Classes''' define and shape a crawler's skillset as they advance through the Dungeon. Crawlers select classes on the [[Third Floor]], and may have the option to further specialize their classes on the sixth, ninth, and twelfth floors.
+| SeeAlso = [[Class|Class Wiki Article]] (explains class mechanics and selection) • [[:Category:Classes]].}}

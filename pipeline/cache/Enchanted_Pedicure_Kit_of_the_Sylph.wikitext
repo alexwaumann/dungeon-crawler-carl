@@ -1,0 +1,44 @@
+{{Item
+|title=Enchanted Pedicure Kit of the Sylph
+|image=Pedicure @powlohdraws.jpg
+|imagecaption=Art by @powlohdraws, Instagram/Bluesky
+|type=Daily [[Buff]]: 30 Hours, Feet Only.
+|effects=
+* + 15% damage w/ barefoot attacks
+* + 3 [[Smush Skill]] 
+* + [[Unbreakable Buff]]
+* + [[Celestially Nimble and Tidy Buff]]
+|source=Platinum [[Shoe Box]]}}{{Quote | quote = I had no idea what most of those little metal items did. Would I have to use all of them to turn the enhancements on? How long would it take? Beatrice could literally spend hours in the bathroom poking, prodding, and plucking at herself. Donut usually sat on the counter in the bathroom with her, meowing for attention. Which meant Donut had watched her do it a number of times. I was going to have to ask the cat if she knew how to use the items. Shit.<ref>{{Ref|1|30}} (p. 258). Dandy House. Kindle Edition.</ref>}}
+
+The '''Enchanted Pedicure Kit of the Sylph''' is a black, zippered folder containing (12) metal pedicure tools.{{cite|1|30}}  If the crawler makes a show of using some of the tools for ~15 minutes, multiple daily [[Buff | buffs]] will activate, and their feet will glitter.{{cite|1|32}}
+
+==AI Description==
+<blockquote>'''Enchanted Pedicure Kit of the Sylph.''' <br/>'''This kit contains 12 essential items for proper foot care.'''
+<p>'''The magical enhancements of this item may only be imbued within a [[Safe Rooms|Safe]] or [[Personal Space]].'''</p>
+<p>'''Warning: All of these enhancements require you to remain barefoot.'''</p>
+<p>'''Why? Because you know why.'''</p> 
+<p>'''From a pumice stone to a cuticle pusher, this personal hygiene kit will keep your feet both luscious and in perfect fighting shape. Nightly care of your feet and toenails will result in the following bonuses:'''<div class="half-space-list">
+*'''+ 15% Damage to bare-foot attacks for 30 hours.'''
+*'''+ 3 to the [[Smush Skill]] for 30 hours.'''
+*'''+ [[Unbreakable Buff]] (feet only) for 30 hours. This buff keeps your pretty little metatarsals nice and unbroken.'''
+*'''+ [[Celestially Nimble and Tidy Buff]] (feet only) for 30 hours. Not only will your tootsies look nice, bright, and shiny, but any traps set off by footfalls will now prompt an alarm and have a 5-second delay before being triggered.'''<ref>{{ref|1|30}} (pp. 257-258). Dandy House. Kindle Edition.</ref></div></p></blockquote> 
+
+==Story==
+===Book 1===
+[[Carl]] receives this in a Platinum [[Shoe Box]] for the [[This Little Piggy Went to Market!]] Achievement shortly after arriving on the [[Second Floor]].{{cite|1|30}}  He asked [[Donut]] to show him how to use it, and she laughed at him. In the end, [[Imani]] sat down with him and matter-of-factly explained how each tool worked.{{cite|1|32}} 
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+*Due to the time gap between when he enters the [[stairwell]] on the [[Third Floor]] and the start of the [[Fourth Floor]], Carl let the buffs expire. When a [[Drek]] bites his foot, it causes an explosion of pain. {{cite|3|1}}
+</p>}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Utility Items]]
+[[Category:Carl]]
+[[Category:Status Effects]]
+[[Category:Floor 2]]
+{{DEFAULTSORT:Pedicure_Kit_of_the_Sylph}}

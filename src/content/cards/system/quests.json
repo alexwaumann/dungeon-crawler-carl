@@ -1,0 +1,21 @@
+{
+  "id": "quests",
+  "name": "Quests",
+  "type": "system",
+  "firstSeen": { "book": 2, "chapter": 4 },
+  "tagline": "Missions the AI hands out, announced with trumpets and streamers.",
+  "aliases": [{ "text": "quest" }, { "text": "quest box" }, { "text": "quest tab" }, { "text": "The Show Must Go On" }],
+  "images": [{ "src": "quests-1.webp" }],
+  "art": "A title card slamming into midair with a trumpet chime and streamers, announcing an objective in a cheerful font. Beneath it, a crawler already looks tired.",
+  "chips": [{ "kind": "theme", "value": "Missions" }],
+  "facts": [
+    { "id": "tab", "text": "The quest tab unlocks on the Third Floor, with no tutorial at all." },
+    { "id": "first", "text": "First quest: The Show Must Go On, about a deadly traveling circus." },
+    { "id": "box", "text": "Most pay a Quest Box whose tier matches the job's difficulty." },
+    { "id": "mordecai", "text": "Mordecai says skip them unless you're well ahead. They rarely listen.", "since": { "book": 2, "chapter": 7 } },
+    { "id": "upgrade", "text": "Unusual solutions earn achievements that bump the box up a tier.", "since": { "book": 2, "chapter": 13 } },
+    { "id": "pubs", "text": "Desperate locals in pubs hand out quests too, often low-value errands.", "since": { "book": 2, "chapter": 14 } }
+  ],
+  "links": [{ "to": "third-floor", "relation": "see-also" }, { "to": "loot-boxes", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Quest", "https://dungeon-crawler-carl.fandom.com/wiki/Show_Must_Go_On_Quest"]
+}

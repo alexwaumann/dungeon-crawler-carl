@@ -1,0 +1,125 @@
+{{SpoilH|3}}
+{{Character info
+| name = 
+| image1 = Chaco_by_ArtOnHold.webp
+| caption-image1 = Art by Frederick Seeliger @ArtOnHold, Instagram
+| aliases = Chaco the Bard
+| origin = 
+| occupation = Host of [[Prize Carousel|The Prize Carousel]] <br> Prize counter attendant <br> [[Faction Wars (game)|Faction Wars]] field correspondent
+| first_appearance = Book 3, Chapter 7
+| crawler_id = 
+| crawler_# = 
+| species = [[Skyfowl]] {{!}} [[Pterolykos]]
+| class = [[Song Bard Class|Song Bard]]
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 66 (Book 3, Ch 7)
+| highest_stat = 
+| skills = 
+| spells = *Circle of Containment
+*[[Lightning Rod]]
+*[[Wings of the Pixie Spell|Wings of the Pyxie]]
+| weapon = Tar (stringed instrument)
+| gear_head = 
+| gear_torso = 
+| gear_hands = 
+| gear_legs = 
+| gear_feet = 
+| gear = 
+| titles = Grand Master of the [[The Parade in Parade of Horribles|Parade of Horribles]]
+| party = [[Mordecai]], [[Uzzi]], [[Hold Steady]] (former)
+| guild = 
+| organizations = [[Syndicate]] production staff
+| patrons = 
+| gods = [[Dodola]]
+| allies = [[Odette]]
+| enemies = [[Mordecai]]
+| status = Alive
+| injuries = Wings removed
+| conditions = Indentured
+}}
+{{Quote|We have nine excellent prizes on the carousel, and... '''Oh shit, Mordecai!'''|Chaco{{cite|3|7}}}}
+'''Chaco''' is an alien NPC and former [[Crawler]] who works as an on-camera personality for the [[Dungeon Crawler World]] production, best known as host of [[Prize Carousel|The Prize Carousel]]. A [[Pterolykos]] [[Song Bard Class|Song Bard]], he has a violent history with [[Mordecai]], the [[Royal Court of Princess Donut|Royal Court]]'s manager, who attacks him on sight.{{cite|3|7}}
+
+==AI Description==
+<blockquote>'''Here's your host. It's the dungeon darling, giver-of-prizes, slayer of gods, former Crawler champion, it's Chaco the Bard!'''{{cite|3|7}}</blockquote>
+When examined:
+<blockquote><p>'''Chaco. Pterolykos. Song Bard. Level 66.'''</p>
+<p>'''Host of ''The Prize Carousel''.'''{{cite|3|7}}</p></blockquote>
+
+==Description==
+On camera, Chaco is an energetic game show host who enters at a run with loud patter and a wide, sharp-toothed grin. Around [[Mordecai]], he is fearful and apologetic, maintaining that he acted on the orders of Mordecai's manager.{{cite|3|7}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], he tells [[Carl]] that anyone who survives long enough in the [[Dungeon]] will eventually be made to turn on their own party, and that everyone ends up alone and broken by the choices they were forced to make.{{cite|5|69}}</p>}}
+
+==Appearance==
+Chaco is a winged, wolf-headed humanoid roughly as tall as [[Carl]], with muscular arms and sharp teeth. As host of [[Prize Carousel|The Prize Carousel]], he wears a brown and orange checkered leisure suit and carries a microphone.{{cite|3|7}}
+
+{{Spoiler|book=5|spoiler=<p>His wings are bat-like and flap and resettle when he is nervous. At the [[Butcher's Masquerade Ball|Butcher's Masquerade]], he wears form-fitting metallic armor in place of his game show outfit.{{cite|5|69}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], he wears a glittering jacket and carries a long microphone and a lint roller.{{cite|7|42}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>For the [[The Parade in Parade of Horribles|Parade of Horribles]], he wears a black and white tuxedo with a top hat.{{cite|8|92}}</p>}}
+
+===Gallery===
+<gallery>
+Chaco by ArtOnHold.webp|Art by Frederick Seeliger @ArtOnHold, Instagram
+Chaco by Sniffanimal.jpg|Art by @sniffanimal, Tumblr
+Chaco Art by @mabus808.bsky.social.png|Art by @mabus808.bsky.social
+Chaco 2 Art by @mabus808.bsky.social.png|Art by @mabus808.bsky.social
+</gallery>
+
+==History==
+Chaco is a former [[Crawler]]. His falling-out with [[Mordecai]] took place hundreds of cycles before [[Carl]]'s season.{{cite|3|7}}
+
+{{Spoiler|book=5|spoiler=<p>He was born a [[Skyfowl]] and was a member of Mordecai's party. An event near the end of their crawl gave Mordecai reason to want him dead.{{cite|5|69}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>The party consisted of Chaco, Mordecai, Mordecai's brother [[Uzzi]], and [[Hold Steady]], with [[Odette]] as their manager. Chaco took the [[Pterolykos]] race and served as the party's bard, while Uzzi and Hold Steady remained skyfowl.{{cite|6|Prologue}}</p><p>On the [[Tenth Floor]] of their crawl, opening the stairwell required a storm god to strike a completed puzzle disk with god-tier magic. Odette's bribe of [[Huanxin Jinx]], the sponsor driving the storm goddess [[Dodola]], fell through, and with the level collapse minutes away, Mordecai prepared to sacrifice himself. Odette instead urged Chaco to use the [[Bolt of Ophiotaurus|Dart of Ophiotaurus]]; he agreed after she warned that he would not survive the next floor without her help finding an Outreach Guild.{{cite|6|Prologue}}</p><p>Chaco worshipped Dodola, apologized to Uzzi, and threw the dart into his chest. Uzzi accepted it, and the dart summoned the goddess through his body, killing him. Chaco's Circle of Containment trapped Dodola with the puzzle, and she died to the area effect of her own lightning. The kill was credited to Chaco, who gained ten levels at once. Hold Steady accused him of murdering Uzzi, and Mordecai tackled him down the stairwell. Odette's warning had been a lie: Outreach Guilds always appear on the eleventh floor, and she reasoned that his godkiller achievement would earn him a good deal.{{cite|6|Prologue}}</p>}}
+
+==Story==
+===Book 3===
+On the [[Fourth Floor]], [[Carl]]'s platinum [[Fan Box|fan box]] triggers [[Prize Carousel|The Prize Carousel]] inside the [[Royal Court of Princess Donut|Royal Court]]'s personal space. When Chaco teleports in, [[Mordecai]] uses his tongue to hurl a metal chair at his head; the system freezes the chair a quarter inch from Chaco's skull and gives Mordecai a seven-day timeout.{{cite|3|7}}
+
+Chaco finishes the segment, saying he will be in worse trouble if he does not. He says he doesn't think he is allowed to discuss his connection to Mordecai, but tells Carl that he was only doing what Mordecai's manager told him to do, and that refusing would have meant Mordecai's death and the loss of [[Odette]]. He asks Carl to pass along an apology. When Carl selects [[Dungeon Anarchist's Cookbook (Item)|The Dungeon Anarchist's Cookbook]], Chaco calls it a stinker of a prize and vanishes.{{cite|3|7}} [[Clarabelle]] later tells Carl that Mordecai has named Chaco among the scores he wants to settle.{{cite|3|8}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Chaco staffs the prize counter in ballroom A at the [[Butcher's Masquerade Ball|Butcher's Masquerade]] on the [[Sixth Floor]].{{cite|5|66}} The counter trades prizes for hunter scalps and severed hands.{{cite|5|69}}</p><p>Asked again why Mordecai hates him, Chaco says he still isn't allowed to say, but insists that if they had not done it, they would all be dead, Mordecai and his brother included. He identifies his own escape spell as [[Wings of the Pixie Spell|Wings of the Pyxie]], recommends the cheaper [[Skedaddle Spell|Song of Skedaddle]] for [[Donut]], and explains that he teleports out the moment the peace seal breaks.{{cite|5|69}} He disappears along with the three judges when [[Tsarina Signet|Signet]] breaks the seal.{{cite|5|74}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Odette tells Carl she has set aside a large trust for Chaco as well as for Mordecai.{{cite|6|37}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>Chaco is sent to the [[Ninth Floor]] as field correspondent for the [[Faction Wars (game)|Faction Wars]] warlord council after [[Magnificent Troy]] refuses to come down to the surface. He greets [[Ferdinand]] as Gravy Boat and attempts a live audience vote on whether [[Stalwart]] looks stupid in his crown; Stalwart knocks him unconscious with a single punch, and he blinks out of the room.{{cite|7|42}} Odette takes over the broadcast, calling him a very old friend and assuring viewers that he is fine.{{cite|7|43}}</p><p>When Mordecai confronts [[Huanxin Jinx|Huanxin]], he tells her that his brother [[Uzzi]] died because of her, Odette, and Chaco, but mostly because of her.{{cite|7|86}}</p><p>[[Quasar]] tells Carl that the one decent exit deal on offer, a hosting job for Carl and Donut, exists because this is Chaco's last season and the production needs a replacement host.{{cite|7|Epilogue}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>The [[System AI]] assigns Chaco to serve as Grand Master and announcer of the [[The Parade in Parade of Horribles|Parade of Horribles]] on the [[Eleventh Floor]]. After he explains the parade rules over the loudspeaker, the feed lingers long enough for him to be overheard panicking that he is going to die; Mordecai, listening in, replies that he hopes he does, calling him a coward murderer.{{cite|8|88}}</p><p>Chaco arrives riding the subjugated deity [[Lamashtu]]. While reading the AI's narration from a script, he breaks down on air, saying that this was his last season, that he was almost free, and that he is terrified. Both of his wings are ripped off, and the AI possesses the fleshmancer [[Grigori The Placid|Grigori]] to deliver the rest of the narration. The AI forbids anyone from healing Chaco, but Carl heals him with a scroll as the Royal Court passes.{{cite|8|92}}</p><p>Once the AI releases Grigori, Chaco blinks away, and [[Victory]] asks her staff to bring him in for a debrief.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>}}
+
+==Progression==
+The system lists Chaco as an NPC rather than a dungeon admin.{{cite|3|7}}
+
+{{Spoiler|book=6|spoiler=<p>As a crawler, he played a stringed instrument called a tar and used song magic such as [[Lightning Rod]] to pull a god's spells onto a chosen target. His Circle of Containment spell had reached level 15 by the tenth floor of his crawl.{{cite|6|Prologue}}</p>}}
+
+==Trivia==
+*Chaco believes he is the only host [[Prize Carousel|The Prize Carousel]] has ever had, though he admits he does not get out much.{{cite|3|7}}
+
+==Speculation==
+{{Spoiler|book=7|spoiler=<p>After Odette steps in for him at the warlord council, [[Carl]] wonders whether she colluded with Chaco to get herself into the meeting.{{cite|7|43}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Carl guesses that the [[System AI]] possessed [[Grigori The Placid|Grigori]] rather than Chaco because Chaco is a former crawler, while Grigori is dungeon-born.{{cite|8|92}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Aliens]]
+[[Category:Characters]]
+[[Category:Floor 4]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]
+[[Category:Floor 11]]
+[[Category:Former Crawlers]]
+[[Category:NPCs]]

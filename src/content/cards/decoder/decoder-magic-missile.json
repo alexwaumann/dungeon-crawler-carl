@@ -1,0 +1,21 @@
+{
+  "id": "decoder-magic-missile",
+  "name": "Magic Missile",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 7 },
+  "tagline": "The classic starter spell from Dungeons & Dragons. Donut learns it.",
+  "aliases": [{ "text": "Magic Missile" }, { "text": "magic missle" }],
+  "images": [],
+  "art": "A small glowing bolt of force streaking from a cat's paw toward a goblin. It never misses, it just doesn't always matter.",
+  "chips": [{ "kind": "theme", "value": "Tabletop RPGs" }],
+  "facts": [
+    { "id": "dnd", "text": "In D&D it's a first-level wizard spell: glowing darts of force that never miss." },
+    { "id": "catchphrase", "text": "A 1990s comedy sketch made 'I cast Magic Missile!' a gamer catchphrase." },
+    { "id": "eyes", "text": "Donut fires the bolts from her eyes.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "aim", "text": "Unlike the D&D version, hers must be aimed and can miss.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "cost", "text": "Five mana a cast, so early on she gets only a few shots.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "level-five", "text": "At level 5 she can spend 3 to 6 mana per missile to tune the damage.", "since": { "book": 1, "chapter": 23 } }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Magic_Missile", "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons"]
+}

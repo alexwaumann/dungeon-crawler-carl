@@ -1,0 +1,33 @@
+{{Item
+|title=Mana Toast
+|type=Consumable / Food
+|effects=* Restores mana
+|source=Safe Room
+|image=Mana Toast.png
+|imagecaption=Art by Foam Brain Games, FoamBrainGames.com
+}}{{Quote| quote = Well, that was unnecessary
+<br>-- <small>[[Carl]] (Book 1, Chapter 41)</small>}}
+
+'''Mana Toast''' is a burned triangle of toast that restores mana.<ref>{{ref|1|41}}</ref>
+
+==AI Description==
+<blockquote>'''Mana Toast.''' <br>
+'''This is toast.''' <br>
+'''It refills your mana. That’s it. Nothing more. Fuck you.'''<ref>Dinniman, Matt. Dungeon Crawler Carl: A LitRPG/Gamelit Adventure (p. 358). Dandy House. Kindle Edition.</ref></blockquote>
+===Gallery===
+<gallery>
+Mana Toast.png|Art by Foam Brain Games, FoamBrainGames.com
+Mana Toast by @topshelfcookiespnw.jpg|thumb|Fan art (cookie) by @topshelfcookiespnw, Instagram
+</gallery> 
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] each receive one piece of toast from a metallic toaster oven in an unmanned safe room on the [[Second Floor]].  Donut puts both pieces into her [[Inventory | inventory]]. {{cite|1|41}}
+
+==References==
+<references />
+
+[[Category:Items]]
+[[Category:Food]]
+[[Category:Consumable Items]]
+[[Category:Floor 2]]
+{{Navbox Items}}

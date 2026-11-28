@@ -1,0 +1,91 @@
+{{Group
+|name=The Royal Court of Princess Donut
+|image1=Royal Court of Princess Donut by JohnRubio.webp
+|caption-image1=Art by @JohnRubio, Instagram
+|aliases=Royal Court
+|part_of=[[Dungeon]]
+|type=[[Crawler]] [[Party]]
+|industry=
+|base_location=[[Royal Palace of Princess Donut]]; [[Safehome Yolanda]]; the FUPA
+|first=Book 1, Chapter 7
+|status=Active
+|head=[[Donut|Princess Donut]] (Party Leader)
+|members=
+*[[Donut|Princess Donut]] (Grand Champion, Best in Dungeon)
+*[[Carl]] (Royal Bodyguard)
+*[[Mongo]] (Royal Steed)
+*[[Mordecai]] (Manager)
+*[[Samantha]]
+*[[Rend]] (Pet)
+*[[Bomo]], [[Sledge|The Sledge]], [[Very Sullen]], and [[Ferdinand|Sir Ferdinand]] (Minions)
+|former_members=[[Katia Grim]], [[Clay-ton]]
+|sponsored_crawlers='''Carl:''' [[Valtay Corporation|The Valtay Corporation]], [[Open Intellect Pacifist Action Network]]<br>'''Princess Donut:''' [[Apothecary|The Apothecary]], [[D'nadia|Princess D'Nadia]] of the [[Prism Kingdom]] / Long Haul Biological Waste Management Solutions
+}}
+{{Quote|You have been promoted from manservant to bodyguard. Congratulations, Carl.|[[Donut|Princess Donut]]{{cite|1|7}}}}
+'''The Royal Court of Princess Donut''' (or simply the '''Royal Court''') is the [[crawler]] [[party]] led by [[Donut|Princess Donut]] on the current season of ''[[Dungeon Crawler World]]''. Its founding members are Donut and [[Carl]].{{cite|1|7}}
+
+==Description==
+[[Carl]] and [[Donut|Princess Donut]] were partied automatically upon entering the [[Dungeon]], since crawlers who enter at the same time are grouped by default.{{cite|1|4}} The Party Leader is the member with the highest combined stat total and controls the party's name and its members' titles.{{cite|1|7}} Carl serves as Donut's bodyguard in combat{{cite|1|8}} and supplies the party's explosives,{{cite|1|11}} while [[Mongo]], Donut's [[Mongoliensis]] [[Pets & Dungeon Familiars|pet]], joined on the [[Second Floor]] as Royal Steed.{{cite|1|47}} [[Mordecai]], Donut's manager from the [[Third Floor]] onward, teleports to any [[Safe Rooms|saferoom]] she is in, but he is not a party member{{cite|2|1}} and cannot fight mobs directly.{{cite|2|8}}
+
+{{Spoiler|book=3|spoiler=The party's [[Personal Space]] combines the personal-space coupons of Carl, Donut, and [[Katia Grim]] into a single communal space, which Donut renamed the [[Royal Palace of Princess Donut]].{{cite|3|2}} Combining three level-three spaces produced a level-five space, large enough to include a private Manager room for Mordecai.{{cite|3|3}}}}
+
+{{Spoiler|book=7|spoiler=During [[Faction Wars (game)|Faction Wars]] on the [[Ninth Floor]], the Royal Court was headquartered in the FUPA (Fortress of Unyielding Power and Authority), the [[Princess Posse]]'s castle.{{cite|7|13}}}}
+
+==History==
+The party was named on the [[First Floor]] inside [[Mordecai]]'s [[Tutorial Guild Hall|tutorial guild]]. After [[Donut|Princess Donut]] took an [[Enhanced Pet Biscuit]] from [[Carl]] and ate it,{{cite|1|5}} she was reclassified from pet to full [[Crawler]]. The biscuit's stat boost made her Party Leader, and she used the role to name the party, title herself "Grand Champion Best in Dungeon," and promote Carl from "manservant" to "Royal Bodyguard."{{cite|1|7}} Shortly afterward, Carl began to remove himself from the party but stopped when Donut apologized.{{cite|1|8}}
+
+At the start of the [[Third Floor]], acting on [[Odette]]'s advice, Carl encouraged Donut to choose the [[Former Child Actor Class|Former Child Actor]] class, whose Manager benefit bound Mordecai to her for the rest of the crawl.{{cite|2|1}}
+
+==Membership==
+[[Katia Grim]] joined on the [[Third Floor]] at the request of [[Hekla]], so that she could draw shared experience from the Royal Court while closing a ten-level gap.{{cite|2|21}} [[Odette]] later warned [[Carl]] that Hekla intended to recruit [[Donut|Princess Donut]], and with her [[Mordecai]], into [[Brynhild's Daughters]].{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=On the [[Fourth Floor]], Hekla came to the [[Royal Palace of Princess Donut|Royal Palace]] to enlist the party in a rescue mission,{{cite|3|21}} during which Donut caught her attacking Katia.{{cite|3|22}} Katia killed Hekla in the fight that followed, and Carl concluded that Hekla had planned to kill both him and Katia so that Donut and Mordecai would have no choice but to join Brynhild's Daughters.{{cite|3|24}} Afterward, Carl came to regard Katia as a permanent member of the team.{{cite|3|25}}}}
+
+{{Spoiler|book=4|spoiler=On the [[Fifth Floor]], [[Samantha]] joined as hired staff rather than as a partied crawler when Donut hired her through the personal space menu as the Royal Palace's trainer.{{cite|4|28}}}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Carl acquired four mercenary cretins: [[Bomo]], [[Sledge|the Sledge]], [[Clay-ton]], and [[Very Sullen]]. Bomo and the Sledge stayed with Carl and Donut, while Clay-ton and Very Sullen went with Katia and [[Chris Andrews|Chris]].{{cite|5|3}}</p><p>The Royal Court then joined the [[guild]] [[Safehome Yolanda]], led by [[Imani]] of [[Meadow Lark|Team Meadowlark]]. Around the same time, Katia formally left the party, since Donut's quests were duplicating onto her.{{cite|5|21}} [[Ferdinand|Sir Ferdinand]], one of Donut's minions, joined later in the floor.{{cite|5|74}}</p><p>At the end of the floor, [[Prepotente]] joined the party for the descent and took over as Party Leader.{{cite|5|77}} He left once they reached the [[Seventh Floor]], and leadership returned to Donut. Before descending to the [[Eighth Floor]], Carl and Donut formed a two-member squad with Donut as squad leader.{{cite|5|Epilogue}}</p>}}
+
+{{Spoiler|book=6|spoiler=On the Eighth Floor, each squad was required to fill six open slots with captured monsters,{{cite|6|1}} held by the squad leader as [[T'Ghee Card|totems]].{{cite|6|4}} The Royal Court's first recruit was [[Geraldo]] the monk seal,{{cite|6|7}} and by late in the floor Donut's active deck held [[Shi Maria]], [[Jola]], [[Lazarus-A-Bang-Bang|Lazarus A-Bang-Bang]], [[Skylar Spinach]], Geraldo, and [[Raul the Crab|Raul]].{{cite|6|42}}}}
+
+{{Spoiler|book=7|spoiler=<p>Early on the [[Ninth Floor]], Carl bonded with a baby tummy acher as his pet, which [[Louis]] named Sir Rendlegore, or [[Garret|Rend]] for short.{{cite|7|5}}</p><p>Carl briefly became Party Leader when his total base stats passed Donut's, but he kept the party name and existing titles after Donut objected.{{cite|7|27}} Donut regained the role before the end of the floor.{{cite|7|77}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Clay-ton's contract eventually ran out, and the party later found him playing upright bass in the band at the [[Desperado Club]] on the [[Tenth Floor]].{{cite|8|85}}</p><p>As part of his plan for the parade, Carl temporarily left the Royal Court,{{cite|8|69}} which stripped both his title and Donut's.{{cite|8|90}} On the [[Eleventh Floor]], Carl fed an enriched pet biscuit to [[Penelope]], a Yorkshire pig, turning her into a sapient crawler who was automatically partied with him.{{cite|8|94}} At the end of the floor, Carl sent Donut a party request, which she accepted, and then invited their allies until all of them were in a single party. The [[Scolopendra]] also joined after Donut handed Carl the wrong pet biscuit, transforming her into a level 1 crawler rather than a pet.{{cite|8|98}}</p>}}
+
+==Story==
+After [[Carl]] defied [[Maestro|Prince Maestro]] of the [[Skull Empire]] on a live broadcast of his show,{{cite|1|42}} Maestro vowed to face Carl and [[Donut|Princess Donut]] in [[Faction Wars (game)|Faction Wars]] as War Leader of the Skull Clan.{{cite|1|43}}
+
+{{Spoiler|book=5|spoiler=At the end of the [[Sixth Floor]], the [[Princess Posse]], a crowd-funded nonprofit, fielded troops and claimed a place in Faction Wars, with Carl and Donut named its Co-Warlords.{{cite|5|77}}}}
+
+{{Spoiler|book=7|spoiler=Faction Wars took place on the [[Ninth Floor]], where the Royal Court led the Princess Posse, an alliance of crawlers, NPCs, and mercenaries,{{cite|7|32}} to victory.{{cite|7|85}}}}
+
+{{Spoiler|book=8|spoiler=The [[Tenth Floor]] was a seven-heat race in which the Royal Court competed as a team under its party name.{{cite|8|6}} The team won Heat 3{{cite|8|32}} and Heat 4,{{cite|8|51}} and finished the final heat as the only team left in its heat after Team Flamengo was eliminated.{{cite|8|83}}}}
+
+==Pop Culture==
+The Royal Court built its [[Syndicate]] audience early, beginning with an appearance on ''[[Dungeon Crawler After Hours with Odette]]''.{{cite|1|28}} When follower counts went live on the [[Second Floor]], [[Carl]] started at zero,{{cite|1|30}} reached 635 million soon after,{{cite|1|32}} and passed 2 trillion by the end of the floor.{{cite|1|47}}
+
+{{Spoiler|book=5|spoiler=A fan base known as the [[Princess Posse Fan Club|Princess Posse]] runs its own server{{cite|5|24}} and has chapters across the Syndicate that raise donations for causes [[Donut|Princess Donut]] supports.{{cite|5|41}}}}
+
+==Trivia==
+{{Spoiler|book=6|spoiler=<ul><li>The Royal Court's [[Eighth Floor]] squad flag, generated by the [[System AI]],{{cite|6|1}} is a miniature pair of heart-covered boxers with patches reading "The Royal Court of Princess Donut" and a bomb patch matching the one on [[Carl]]'s jacket.{{cite|6|4}}</li></ul>}}
+
+==Art Gallery==
+[[Fan Art of the Royal Court of Princess Donut]]
+<gallery>
+Donutshirley.png
+Royal Court of Princess Donut by JohnRubio.webp|Art by @JohnRubio, Instagram
+RCoPD by TomChuu.jpg|Art by u/TomChuu, Reddit
+Crocheted Royal Court.webp|Art by Amber Vincent, u/MrsMentals, Reddit
+Royal Court by Content Office.jpg|Art by u/Content_Office_2479, Reddit
+Royal Court by Meganomaly.jpg|Art by u/Meganomaly, Reddit
+Carl and crew by dagny brenna.jpg|Art by @dagny_brenna, Instagram
+Royal Court.png|Art by @aliotslayer, Tumblr
+Royal Court by kptheillustrator.jpg|Art by @kptheillustrator, Instagram
+</gallery>
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Dungeon Organizations]]
+[[Category:Parties]]
+[[Category:Floor 1]]

@@ -1,0 +1,164 @@
+<small>''This article is about the item. For the book, see [[Dungeon Anarchist's Cookbook (Book)|Dungeon Anarchist's Cookbook (book)]].''</small>
+{{SpoilH|3}}
+{{Item
+|title=The Dungeon Anarchist's Cookbook
+|image=Cookbook_Accented.png
+|imagecaption=
+|type=Book
+|keywords=[[Unique]], [[Heirloom]]
+|effects=
+* Adds a hidden page to the owner's scratchpad
+|source=
+* [[Prize Carousel]]
+|buy=N/A
+|sell={{Spoiler|book=4|spoiler=Approximately 50,000,000 [[Gold]] when assessed through the Marketplace Interface{{cite|4|3}}}}
+}}
+{{Quote|Together, we will burn it all to the ground.|Hidden welcome message of ''The Dungeon Anarchist's Cookbook''{{cite|3|7}}}}
+
+'''The Dungeon Anarchist's Cookbook''' is a [[Unique]] book item passed in secret from one [[Crawler]] to the next across seasons of ''[[Dungeon Crawler World]]''. Disguised as a recipe book, it is a hidden archive of recipes, strategies, and warnings written by its previous owners.{{cite|3|8}}
+
+==AI Description==
+<blockquote>
+<p>'''Book.  ''The Dungeon Anarchist's Cookbook'' by Anonymous.'''<br>'''This is a [[unique]] item.'''<br>'''Chicken and [[Goblins|Goblin]] recipes galore! But it's more than that, too. Each recipe is accompanied by a hilarious tale by the anonymous author, recounting some of the zany and madcap misadventures they experienced gathering these mouth-watering recipes. Fun for the whole family! This book is a real hoot.'''{{cite|3|7}}</p></blockquote>
+
+==Description==
+The cookbook was first generated into the system during the fifteenth season of ''[[Dungeon Crawler World]]'' and has been generated again in later crawls whenever a set of predetermined conditions is met. Its first recipient, [[Porthus]], received it on the [[Ninth Floor]] disguised as a blank sketchbook.{{cite|3|8}}
+
+The book's public description presents it as a novelty collection of chicken and goblin recipes. Its true contents are hidden: when [[Carl]] opens it, his [[Escape Plan Skill]] activates and reveals a hidden welcome message.{{cite|3|7}} The full title and subtitle advertise potions, explosives, traps, secret societies, and dungeon shortcuts.{{cite|3|8}}
+
+Owning the book adds a second page to the scratchpad in the owner's [[Chat|messaging menu]]. Anything written on that page is included in the next edition, which the book presents as the price of its knowledge. The hidden text cannot be seen by showrunners or viewers, though it is visible to the current [[System AI]]. Owning the book breaks no [[Dungeon]] rule, but if the organization running the season suspects its true nature, or if the owner tells anyone it exists, the hidden text erases and the owner permanently loses access. When the owner dies or retires, the book vanishes from their inventory and later reappears for a new recipient.{{cite|3|8}}
+
+{{Spoiler|book=4|spoiler=<p>The cookbook manifests in different forms for different owners; [[Allister]] (13th Edition) received it as a large deck of [[T'Ghee Card|T'Ghee]] playing cards. The book appears nearly worthless in an owner's normal inventory, but the Marketplace Interface tags it as a unique heirloom worth roughly 50 million gold. [[Batbilge]] (12th Edition) records this valuation with alarm, and Allister advises leaving the book behind before using the marketplace.{{cite|4|3}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>[[Volteeg]] (7th Edition) received the cookbook as a prayer cast projection.{{cite|7|Volteeg}}</p>}}
+
+==Appearance==
+As received by [[Carl]], the cookbook is a thick, dictionary-sized tome with gold-leafed pages and an untitled cover bearing an anarchy symbol (an "A" within a circle). Its first page reads simply "Welcome."{{cite|3|7}}
+
+==Operation==
+Because showrunners and viewers can observe an owner's actions, the cookbook instructs owners to "become an actor": anything learned from the book must be presented as the owner's own discovery, and owners are cautioned against staring at its pages for too long. A note by [[Drakea]] (22nd Edition) recommends reading in saferoom bathroom stalls, which the [[Syndicate]] is reportedly barred from observing, though Drakea admits uncertainty about the rule.{{cite|3|8}} [[Mordecai]] had earlier told [[Carl]] that restrooms are the only place viewer cameras cannot follow a crawler.{{cite|1|4}}
+
+Carl first reads the book after excusing himself to use the bathroom,{{cite|3|8}} and he later slips off to the restroom whenever he needs to consult it. Since the scratchpad does not require the book to be open, he writes much of his material mentally.{{cite|3|27}} He also builds cover stories for cookbook-derived knowledge, such as asking Mordecai questions he already knows the answers to so there is a record of him asking.{{cite|3|32}}
+
+{{Spoiler|book=4|spoiler=<p>A [[Coffee Shop Author Kit]] adds another tab to Carl's scratchpad, moving the cookbook's hidden tab to third position.{{cite|4|13}} Carl routinely presents cookbook strategies as the product of his own experimentation{{cite|4|18}} or as Mordecai's ideas.{{cite|4|17}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Carl learns to split the cookbook's scratchpad tab into separate pages and drafts.{{cite|5|8}} He uses the author kit to share plans with trusted allies out of view, then copies those plans into the cookbook for future readers.{{cite|5|64}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Former owners can often identify a current holder,{{cite|7|Volteeg}} typically from the choices that holder makes.{{cite|7|Dante}} The secrecy rules still apply among allies; Carl cannot discuss the book even in chat.{{cite|7|47}}</p>}}
+
+==Contents==
+The cookbook is organized into chapters, including potions, explosives, monsters and their known weaknesses,{{cite|3|8}} bomb-making,{{cite|3|13}} [[NPCs]] and power supplies,{{cite|3|26}} [[Portal|portals]],{{cite|3|27}} and a miscellaneous chapter that includes notes on deities.{{cite|3|32}} The final and largest section collects notes that fit nowhere else, arranged by edition; some authors wrote extensively, while others left only a few lines.{{cite|3|8}} The book is not exhaustive. Its monster section says little about mimics,{{cite|3|28}} and it contains no record of symbols.{{cite|3|Epilogue}}
+
+{{Spoiler|book=4|spoiler=<p>Further material includes extensive potion recipes,{{cite|4|8}} instructions for killing ghosts,{{cite|4|7}} a chapter on circumventing debuffs,{{cite|4|29}} and maps, including [[Priestly]]'s map of [[Larracos]].{{cite|4|33}} It says very little about temples and clerical matters,{{cite|4|32}} and many listed monsters have no known weaknesses recorded.{{cite|4|34}}</p>}}
+
+==Story==
+===Book 3===
+[[Carl]] obtains the 24th Edition from the [[Prize Carousel]] on the [[Fourth Floor]] after viewers vote for his [[Fan Box|Platinum Fan Box]] to let him choose his own prize. He selects the untitled book believing it may relate to his [[Compensated Anarchist Class|Compensated Anarchist]] class.{{cite|3|7}}
+
+Over the floor, Carl draws on the cookbook for train-derailing landmines,{{cite|3|10}} an equippable backpack that lets [[Katia Grim|Katia]] add mass to her transformations,{{cite|3|13}} [[Herot]]'s "Worn Path Method" for questioning NPCs,{{cite|3|17}} notes on indestructible NPCs and dwarven batteries,{{cite|3|26}} [[Milk]]'s notes on portals,{{cite|3|27}} and notes on deity summoning by [[Coolie]], [[Forkith]], and [[Tin]].{{cite|3|32}} At the end of the floor he writes a 25th Edition entry declaring that NPCs and mobs are as much victims as crawlers and promising to succeed where previous authors failed.{{cite|3|34}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Carl uses Coolie's 19th Edition notes on off-world programs and forcefields to engineer the assassination of the dungeon admin [[Loita]], then dedicates a cookbook entry to Coolie.{{cite|4|18}} During the subsequent investigation, he refuses an offer to name his source, since doing so would erase the book.{{cite|4|19}} The CEO of Carl's sponsor, the [[Open Intellect Pacifist Action Network]],{{cite|4|7}} is Dr. P. Hu,{{cite|4|34}} who is revealed in the epilogue to be [[Porthus]].{{cite|4|Epilogue}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Ahead of the [[Butcher's Masquerade Ball|Butcher's Masquerade]], Carl writes a 25th Edition entry identifying the event as a trap and pledging to document every step of his plans for future readers.{{cite|5|64}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>During an interview on ''Shadow Boxer'', Carl identifies the host, [[Rosetta Thagra]], as the 9th Edition's author.{{cite|6|12}} The two exchange coded references to Milk's entries, and Carl concludes that his sponsor employs at least one, and possibly several, former cookbook owners. The liaison [[Harbinger]] ends the interview.{{cite|6|13}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Carl meets several former authors in person, including Rosetta, [[Tipid]], and Porthus,{{cite|7|11}} as well as [[Justice Light]].{{cite|7|20}} Milk explains that some of her entries faded after she switched to a different ink, and gives Carl a supply of Stayfast Ink.{{cite|7|75}}</p>}}
+
+==Editions==
+The following authors are identified by the end of Book 3. The author of the 23rd Edition is unknown.
+
+{|class="article-table sortable" style="width:100%"
+! scope="col" |Edition
+! scope="col" |Author
+! scope="col" |Notable Topics
+|-
+|1st
+|''Original''
+|Original generated edition{{cite|3|8}}
+|-
+|2nd
+|[[Porthus]]
+|Possession, Final Entry
+|-
+|6th
+|[[Milk]]
+|[[Portal|Portals]]{{cite|3|27}}
+|-
+|9th
+|[[Rosetta Thagra|Rosetta]]
+|Explosives; equippable backpacks{{cite|3|13}}
+|-
+|10th
+|[[York]]
+|Philosophical essays{{cite|3|15}}
+|-
+|13th
+|[[Allister]]
+|Explosives; equippable backpacks{{cite|3|13}}
+|-
+|15th
+|[[Sinjin]]
+|Explosives; healing-potion smoke curtains{{cite|3|8}}
+|-
+|16th
+|[[Herot]]
+|Worn Path Method; [[NPCs]]{{cite|3|17}}
+|-
+|17th
+|[[Azin]]
+|Indestructible [[NPCs]]{{cite|3|26}}
+|-
+|19th
+|[[Coolie]]
+|Deity summoning{{cite|3|32}}
+|-
+|20th
+|[[Forkith]]
+|Explosives{{cite|3|8}}; equippable backpacks{{cite|3|13}}; gods{{cite|3|32}}
+|-
+|21st
+|[[Tin]]
+|Gods as soul armor{{cite|3|32}}
+|-
+|22nd
+|[[Drakea]]
+|Bathroom-stall privacy{{cite|3|8}}; hatred of the [[Naga]] and [[Syndicate]]{{cite|3|13}}
+|-
+|25th
+|[[Carl]]
+|Portal brands{{cite|3|27}}; deity summoning correction{{cite|3|32}}; mission statement{{cite|3|34}}
+|}
+
+Later books identify further authors:
+
+{{Spoiler|book=4|spoiler=<ul><li>2nd Edition: [[Porthus]]{{cite|4|34}}</li><li>8th Edition: [[Justice Light]]{{cite|4|32}}</li><li>12th Edition: [[Batbilge]]{{cite|4|3}}</li><li>14th Edition: [[Priestly]]{{cite|4|32}}</li><li>24th Edition: [[Rickard]]{{cite|4|25}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>5th Edition: [[Everly]]{{cite|5|6}}</li><li>7th Edition: [[Volteeg]]{{cite|5|47}}</li><li>11th Edition: [[Ikicha]]{{cite|5|13}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>4th Edition: [[Tipid]]{{cite|6|16}}</li><li>18th Edition: [[Ossie]]{{cite|6|34}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>3rd Edition: [[Dante]]{{cite|7|Dante}}</li></ul>}}
+
+==Trivia==
+* [[Drakea]] experienced the final [[Naga]]-run season,{{cite|3|13}} and Carl notes that only two other crawlers held the book between Drakea and himself.{{cite|3|8}}
+* [[York]] (10th Edition) wrote that the book finds crawlers who are kindred spirits with its past authors.{{cite|3|15}}
+{{Spoiler
+| book = 4
+| spoiler = <ul><li>[[Porthus]] considered the book's early recipes meager and mostly useless.{{cite|4|34}}</li></ul>
+<ul><li>[[Porthus]] took a deal to exit the dungeon and completed his indentureship after many cycles. He is now CEO and President of Outreach Operations of the [[Open Intellect Pacifist Action Network]], an intergalactic [[NFC]] and one of Carl's Sponsors.{{cite|4|34}}</li></ul>
+}}
+{{Spoiler|book=6|spoiler=<ul><li>[[Ossie]] (18th Edition) refers to the cookbook as scrolls.{{cite|6|34}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Artifacts]]
+[[Category:Floor 4]]

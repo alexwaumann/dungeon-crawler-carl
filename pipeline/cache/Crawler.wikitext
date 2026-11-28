@@ -1,0 +1,106 @@
+{{Group
+|name=
+|image1=Crawlers.webp
+|caption-image1=Image by U/Content_Office_2479, Reddit
+|aliases=
+|part_of=[[Dungeon Crawler World]]
+|type=Indigenous Planetary Species / Contestants
+|industry=
+|base_location=18-Level World Dungeon (Earth)
+|first=Book 1, Chapter 1
+|status=
+|head=None
+|members=[[:Category:Earth Crawlers|Earth Crawlers]]
+|former_members=[[:Category:Former Crawlers|Former Crawlers]]
+|sponsored_crawlers=
+}}
+
+{{Quote|You need to stand out. You can't just kill that shambling acid impaler and walk away. You need to kill it with style, with excitement.|[[Mordecai]]{{cite|1|4}}}}
+
+'''Crawler''' is the term for a contestant in the [[Dungeon|World Dungeon]], the setting of the current season of ''[[Dungeon Crawler World]]''.{{cite|1|4}} Crawlers are those who chose to enter the dungeon rather than remain on the surface after the [[Borant Corporation]] seized their planet, and they must descend its 18 floors to reclaim it.{{cite|1|1}}
+
+== Description ==
+=== Eligibility ===
+Any biological creature above a certain weight that passes through the [[Dungeon Entrance]] and onto the [[First Floor]] is assigned a crawler ID.{{cite|1|4}}
+
+{{Spoiler|book=4|spoiler=<p>Pregnant women appear unable to become crawlers, and biologically female crawlers cannot conceive until the crawl is over.{{cite|4|25}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Children below an age threshold, which varies with species and intelligence, cannot become crawlers and are cared for by [[Youth Assistant|youth assistants]] until the crawl ends.{{cite|5|37}} Pregnant crawlers are likewise not allowed, and ineligible children are teleported to the [[Kinder Facility]] on the planet's surface.{{cite|5|77}}</p>}}
+
+=== Identification ===
+The [[System AI]] assigns each new crawler a '''crawler number''', apparently issued in order of arrival.{{cite|1|2}} Each crawler also receives a '''crawler name''', which appears to combine the crawler's first name with as many letters of the surname as needed to make it unique. If the full name is already taken, a number is appended, as with [[Gustavo 3]], the third surnameless Gustavo to enter,{{cite|1|14}} and [[Bautista|Daniel Bautista]], whose crawler name is "Daniel Bautista 2."{{cite|2|23}}
+
+=== Interface ===
+Each crawler carries [[wetware]]{{cite|3|13}} that provides a limited [[Heads-Up Display (HUD)|heads-up display]] on entry;{{cite|1|2}} the full HUD and its menus are unlocked by a [[Game Guide|game guide]] during the [[tutorial]].{{cite|1|4}} The wetware also lets crawlers understand, read, and speak [[Syndicate Standard]],{{cite|1|3}} and all languages are perceived as the listener's native tongue.{{cite|1|7}} Crawlers can equip one magical item per [[Inventory#Equipped Gear|equipment slot]],{{cite|4|28}} and unlike [[hunters]] and most NPCs, they have bottomless inventories.{{cite|5|14}}
+
+=== Biology ===
+New crawlers are healed of injuries and ailments on arrival,{{cite|1|4}} though age-related decline in memory, cognition, or mobility is not reversed.{{cite|1|22}} A crawler's [[health]] refills completely upon descending a staircase, and there is no respawning.{{cite|1|4}}
+
+== Progression ==
+=== Stats and Experience ===
+An average adult [[human]] enters with 3 to 5 points in each of the five core [[Player Stats|stats]], plus a hidden sixth stat, Wisdom, which cannot be adjusted. A creature with an Intelligence below two is designated a [[Pets & Dungeon Familiars|pet]] rather than a crawler. Crawlers also enter with many [[skills]], most at low levels.{{cite|1|4}}
+
+A crawler's overall level measures relative power, while individual skills and [[Magic & Spells|spells]] level separately with use. Experience is unlocked by the first [[Mobs|mob]] kill, which also earns the [[You've Killed a Mob! Achievement]].{{cite|1|5}} Experience appears to be divided by participation, and [[party]] members receive a nominal share simply for being present.{{cite|1|8}}
+
+Each crawler level grants three stat points, which cannot be spent until race and [[class]] are selected on the [[Third Floor]];{{cite|1|4}} after that, they can be spent only inside a [[Safe Rooms|safe room]].{{cite|2|7}} Before selection, stats rise and fall with the crawler's physical and mental condition and can be adjusted only through items and potions.{{cite|1|4}}
+
+=== Parties and Guilds ===
+Crawlers who enter together are automatically grouped into a party that shares experience and a group chat.{{cite|1|4}} The party is led by the member with the highest combined stats, and members may choose to leave.{{cite|1|7}} Beginning on the [[Sixth Floor]], parties are capped at thirty crawlers,{{cite|5|8}} and a [[Guilds|guild]] system allows multiple parties to organize together.{{cite|4|33}} On the [[Eighth Floor]], parties larger than five are divided into squads.{{cite|5|Epilogue}}
+
+=== Race and Class Selection ===
+On reaching the Third Floor, crawlers return to their [[Tutorial Guild Hall|tutorial guild hall]], where a [[Game Guide|game guide]] helps them choose a race, then a class, and then distribute their stat points. The [[System AI]] narrows the available races to three recommendations, and class options depend on race, stats, and items or memberships held.{{cite|2|1}} Race options are roughly balanced, with stat changes generally netting about ten points. Remaining human grants +2 to all base stats and 2% faster skill progression and unlocks several Earth Classes, and race and class may also confer [[Benefit|benefits]].{{cite|2|2}} About 80% of crawlers keep their original race.{{cite|2|7}} Certain classes can specialize further on the Sixth Floor.{{cite|1|47}}
+
+=== Nameplates and Leaderboard ===
+Each boss kill adds a star to a crawler's nameplate: bronze for a neighborhood boss{{cite|1|12}} and silver for a borough boss.{{cite|1|31}} Skulls tally the number of crawlers killed.{{cite|1|20}} Pets receive neither stars nor skulls.{{cite|1|39}} Beginning on the [[Fourth Floor]], a public leaderboard ranks the top ten crawlers, each carrying a bounty awarded to whoever kills them; a ranked crawler who survives the floor collects a share of their own bounty.{{cite|3|3}}
+
+=== Sponsors ===
+Beginning on the Fourth Floor, crawlers may acquire [[sponsors]], also called patrons.{{cite|1|29}} On ''[[Dungeon Crawler World: Earth]]'', a crawler may have up to three, with each slot auctioned at the start of the Fourth, [[Fifth Floor|Fifth]], and Sixth floors. Higher bids earn the crawler more and better [[Benefactor Box|Benefactor Boxes]], and from the [[Seventh Floor]] on, patrons may transfer their patronage elsewhere.{{cite|1|31}} Early bids may be placed on the Third Floor.{{cite|2|7}} Crawlers may message their sponsors, but sponsors cannot message them directly.{{cite|3|8}}
+
+{{Spoiler|book=3|spoiler=<p>Every crawler on the Fourth Floor received a sponsor, a first for ''Dungeon Crawler World''.{{cite|3|13}}</p>}}
+
+== Rules and Protections ==
+Violence and theft between crawlers are forbidden in [[Safe Rooms|safe rooms]] and enforced by a three-strike system that ends in the loss of all gear and teleportation into a mob nest.{{cite|1|20}} Crawlers who disparage the [[Syndicate]] government or the corporation running the crawl may have their experience "accelerated."{{cite|1|4}} Attacking non-combatant NPCs is not prohibited, though the [[Borant Corporation]] discouraged it on the [[Third Floor]] by removing the experience awarded for killing townsfolk.{{cite|2|7}} Crawlers can be sued,{{cite|4|28}} and the system will not allow showrunners to confiscate items from a crawler's inventory.{{cite|5|1}}
+
+{{Spoiler|book=5|spoiler=<p>A crawler facing liaison action may request a lawyer before reaching the [[Tenth Floor]].{{cite|5|3}}</p>}}
+
+== Leaving the Dungeon ==
+Crawlers who reach the [[Tenth Floor]] are offered deals to exit the [[dungeon]], and the offers improve on deeper floors.{{cite|1|3}} Reaching the Tenth Floor also grants [[Syndicate]] citizenship and an attorney to negotiate on the crawler's behalf.{{cite|5|3}}
+
+{{Spoiler|book=7|spoiler=<p>Exit deals are indentureship contracts measured in seasons. Offers range from fifteen seasons as low-floor undead to a hundred-season term as a [[Game Guide|game guide]], and learning the next floor's description before deciding typically adds a season or two to every offer.{{cite|7|Porthus}} Offer quality varies with circumstances; with a record number of crawlers reaching the Tenth Floor, [[Carl]]'s own offers were mostly poor.{{cite|7|Epilogue}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>By the end of the Tenth Floor, departing crawlers were uniformly offered a single-season indenture as a game guide.{{cite|8|Quasar}} Former crawlers who are not deemed terrorists receive center system citizenship once their indentureship ends.{{cite|8|78}}</p>}}
+
+== History ==
+The [[Syndicate]] seeds compatible worlds and reveals itself once civilization takes hold, which starts a legal clock.{{cite|1|4}} When the clock runs out, a corporation may seize the planet and mine it. On Earth, the [[Borant Corporation]] collapsed the surface infrastructure, built the [[Dungeon|World Dungeon]] from the planet's matter, and offered humanity a choice: enter and beat all 18 levels to reclaim the planet, or remain on the surface and likely die.{{cite|1|1}}
+
+{{Spoiler|book=4|spoiler=<p>During a planetwide collection, the Syndicate sorts every inhabitant into one of three categories: the Collected, caught in the collapse of the planet's infrastructure; the Crawlers, who chose to enter the game; and the Natives, everyone else. Producers sometimes use Collected citizens to add drama to a crawl, but the use of Collected children was banned after a [[Valtay Corporation|Valtay]] season in which a crawler found his own children repurposed as guards for the exit to the [[Twelfth Floor]]. The use of Collected pregnant women was banned at the same time.{{cite|4|Epilogue}}</p>}}
+
+== Story ==
+Just under 13 million humans entered the [[Dungeon|World Dungeon]] before the doors closed.{{cite|1|4}} More than 10 million died on the [[First Floor]], and 1,292,526 reached the [[Second Floor]].{{cite|1|31}} Just over 700,000 reached the [[Third Floor]].{{cite|2|2}}
+
+{{Spoiler|book=3|spoiler=<p>Largely because of failed group quests, only 389,441 crawlers reached the [[Fourth Floor]].{{cite|3|2}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>178,887 crawlers reached the [[Fifth Floor]].{{cite|4|1}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>85,223 crawlers reached the [[Sixth Floor]].{{cite|5|1}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>38,532 crawlers reached the [[Eighth Floor]].{{cite|6|1}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>32,429 crawlers reached the [[Ninth Floor]],{{cite|7|1}} and a record 20,221 reached the [[Tenth Floor]].{{cite|7|85}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Almost 15,000 crawlers took deals on reaching the Tenth Floor, leaving just over 5,500 to continue.{{cite|8|2}} Only 203 reached the [[Eleventh Floor]], and 172 of them took deals immediately.{{cite|8|Quasar}} Just 23 crawlers remained on the battlefield.{{cite|8|88}}</p>}}
+
+== Pop Culture ==
+Each season of the crawl airs across the [[Syndicate]], a network of more than three billion star systems. The [[First Floor]] is closed to live viewers, so a crawler's [[ratings]] remain frozen until they reach the [[Second Floor]].{{cite|1|4}} From then on, crawlers may be pulled into a [[Production Trailer|production trailer]] to appear on Syndicate programs such as ''[[Dungeon Crawler After Hours with Odette|Dungeon Crawler After Hours]]''{{cite|1|28}} and ''[[Danger Zone with Ripper Wonton|Danger Zone]]'',{{cite|2|12}} generally limited to two appearances per floor.{{cite|1|36}}
+
+== Trivia ==
+* Quadrupedal crawlers use a different interface than bipeds, which allows them to equip gear directly from their menus{{cite|1|7}} and to open and close nearby doors by looking at them.{{cite|1|8}}
+
+== References ==
+<references />
+
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Mechanics]]
+[[Category:Crawler Interface]]
+[[Category:Glossary Entries]]
+[[Category:Crawlers]]

@@ -1,0 +1,30 @@
+{
+  "id": "valtay",
+  "name": "The Valtay",
+  "say": "VAL-tay",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 47 },
+  "tagline": "Alien corporation whose high-tech gear turns up in Carl's inventory.",
+  "aliases": [
+    { "text": "Valtay" },
+    { "text": "Valtay Corporation" },
+    { "text": "Val Tay" },
+    { "text": "the brain worms", "since": { "book": 7, "chapter": 29 } }
+  ],
+  "images": [],
+  "art": "A glossy high-tech corporate emblem floating over pulse rifles and androids, very different from goblins and trolls.",
+  "chips": [
+    { "kind": "role", "value": "Corporate government", "since": { "book": 1 } },
+    { "kind": "allegiance", "value": "Syndicate", "since": { "book": 1 } }
+  ],
+  "facts": [
+    { "id": "history", "text": "Carl's inventory history lists a Valtay pulse pistol, personal shield and relay." },
+    { "id": "cart", "text": "The items passed through his hands from Agatha's shopping cart." },
+    { "id": "nation", "text": "A corporate system government: a business and a nation at once.", "since": { "book": 1 } },
+    { "id": "debt", "text": "Their fleet was about to collect the Borant System's debts when the season started early.", "since": { "book": 1 } },
+    { "id": "odette", "text": "Odette tells Carl to be very careful if they ever contact him.", "since": { "book": 1 } },
+    { "id": "hosts", "text": "They can live inside other species' bodies as hosts.", "since": { "book": 2, "chapter": 19 } }
+  ],
+  "links": [{ "to": "borant-corporation", "relation": "see-also", "since": { "book": 1 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Valtay_Corporation"]
+}

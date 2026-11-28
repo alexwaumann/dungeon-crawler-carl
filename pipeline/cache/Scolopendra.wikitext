@@ -1,0 +1,122 @@
+{{Character info
+|name=Scolopendra
+|image1=00886.jpg
+|caption-image1=
+|aliases=Sexy Scolopendra{{cite|8|98}}; "the big bad centipede thing"{{cite|8|Samantha's Book 7 Recap}}
+|origin=Scolopendra's Lair, at the bottom of the [[Dungeon|World Dungeon]]'s volcano{{cite|2|3}}
+|occupation=
+|first_appearance=Book 2, Chapter 3
+|crawler_id=
+|crawler_#=12,953,456{{cite|8|98}}
+|species=Giant Centipede{{cite|4|33}}
+|class=
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=500, Dungeon Boss (Book 8, Ch 94)<br>1, Crawler (Book 8, Ch 98)
+|highest_stat=
+|skills=
+* [[Nine-Tier Attack]]{{cite|2|8}}
+|spells=
+|weapon=
+|gear_head=
+* Red bow (Crawler form){{cite|8|98}}
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Dungeon Boss{{cite|8|94}}
+|party=Carl's party (joined on the [[Eleventh Floor]]){{cite|8|98}}
+|guild=
+|organizations=
+|patrons=
+|gods=
+|allies=[[Carl]], [[Donut|Princess Donut]], [[Mongo]]{{cite|8|98}}
+|enemies=
+|status=Alive
+|injuries=
+|conditions=
+}}
+{{Quote|Scolopendra's poison cloud was a Nine Tier attack. It attacked you in nine different ways. The lucky ones simply died. The others were transformed, all in different ways.|[[Tsarina Signet]]{{cite|2|8}}}}
+'''Scolopendra''' is a monster of [[dungeon]] legend, said to live at the bottom of a massive, dormant volcano and to have breathed out a poison cloud that killed or transformed nearly 90% of the volcano world.{{cite|2|3}} The cloud, a [[Nine-Tier Attack|nine-tier attack]], is remembered as the [[cataclysm]].{{cite|2|8}}
+
+{{Spoiler|book=8|spoiler=She is the dungeon's Level 500 Dungeon Boss.{{cite|8|94}} On the [[Eleventh Floor]], [[Carl]] faces her in the arena and accidentally transforms her into a Level 1 [[Crawler]] named '''Sexy Scolopendra''', who joins his party.{{cite|8|98}}}}
+
+== Description ==
+Scolopendra is the monster at the bottom of the volcano in the dungeon's volcano storyline, which [[Mordecai]] says is based on a children's story that never made it into Earth's culture.{{cite|2|3}}
+
+{{Spoiler|book=3|spoiler=The description of the [[Marked For Death Skill|Marked for Death]] skill refers to floors 3, 6, 9, 12, 15, and 18 as the "Scolopendra Lair levels."{{cite|3|19}}}}
+
+{{Spoiler|book=5|spoiler=<p>Her body acts as a filter for the souls of the dead. When certain types of people die, their souls pass through her, forming the [[Soul Crystals|soul crystals]] that are mined from her lair and used by the elves to power their magic.{{cite|5|69}}</p><p>The [[Eighteenth Floor|eighteenth floor]] is home to Club Scolopendra.{{cite|5|53}}</p>}}
+
+{{Spoiler|book=6|spoiler=She is the final boss of the dungeon.{{cite|6|Recap}} In the third and fourth seasons of the crawl, the final boss was instead a larger version of a multi-headed monster of the kind once called a "Scolopendra Nymph."{{cite|6|46}}}}
+
+{{Spoiler|book=7|spoiler=As the final boss, she is not supposed to wake until someone reaches the eighteenth floor.{{cite|7|43}}}}
+
+{{Spoiler|book=8|spoiler=<p>In the [[Scavanger Myth|Scavenger]] myth, as relayed by [[Rosetta Thagra|Rosetta]], Scolopendra is one of three children of the vulture goddess [[Nekhebit]], alongside a son and a daughter, [[Apito]]. The versions diverge from there: some identify Scolopendra or her brother as the Scavenger, while others treat the three siblings as a single divine trinity.{{cite|8|69}}</p><p>Club Scolopendra is built inside her body.{{cite|8|95}} The [[System AI]] describes her not as vengeful but as a mindless animal reacting to the world around her: "the hurricane, the earthquake, the supernova."{{cite|8|81}}</p><p>Killing her does not win the crawl, since crawlers must still exit through the final door on the eighteenth floor. Instead, it has the same effect as a Crawler Extinction: level timers and floor collapses stop, and the Ascendency battles begin. If she is left alive on a collapsing floor, she is removed from play, but no one can exit the dungeon. In either case, all of her remaining attacks trigger at once.{{cite|8|94}} After her transformation, abandoning her on any floor counts as killing her.{{cite|8|98}}</p>}}
+
+== Appearance ==
+{{Spoiler|book=4|spoiler=Scolopendra is a centipede; the crawler [[Priestly]] refers to the volcano legend as "the fable with the volcano and the centipede at the bottom."{{cite|4|33}}}}
+
+{{Spoiler|book=5|spoiler=<p>A moving ceiling mosaic in the ballroom of the [[High Elf Castle|high elf castle]] depicts her as a black centipede in a glittering black-and-gold cave dotted with crystals, endlessly twisting around a living white-wood [[All-Tree|tree]] that hangs from the ceiling. Its description reads:</p><blockquote>''This is a depiction of Scolopendra. She's dreaming. It's said when she finally awakens, she will destroy everything and free us all.''{{cite|5|66}}}}</blockquote>
+
+{{Spoiler|book=8|spoiler=<p>In her true form, Scolopendra looks exactly like a centipede from Earth: segmented, brown and red, with bright yellow legs,{{cite|8|94}} but the size of an aircraft carrier.{{cite|8|95}}</p><p>After eating "The Paramour" [[Enhanced Pet Biscuit|enriched pet biscuit]],{{cite|8|16}} she becomes a human-sized centipede with a humanlike face, oversized lips, twin yellow antennae (one wearing a red bow), and no arms.{{cite|8|98}}</p>}}
+
+== History ==
+[[File:Volcano_Story_Line.webp|thumb|417x417px|The volcano-world storyline, as shared by Matt Dinniman on Reddit.]]
+In the dungeon's storyline, a magical world once existed entirely inside a massive, dormant volcano, divided into six layers with the [[Third Floor|Over City]] at the top. The descendants of those who survived Scolopendra's attack now live in scattered villages, while the monsters it created roam the ruins.{{cite|2|3}} Among those transformed were the performers of [[Grimaldi's Traveling Circus]]: the ringmaster, [[Grimaldi]], became a [[Pestiferous Vine]],{{cite|2|10}} and Madam Kiki's dancing lions became [[Mold Lion]]s when Scolopendra's spores took root in them.{{cite|2|7}}
+
+{{Spoiler|book=4|spoiler=The crawler [[Priestly]] believes the [[Dwarf|Semeru dwarves]] are to blame: by digging their city of [[Larracos]] ever deeper in an attempt to reach the Celestials below them, they awakened Scolopendra.{{cite|4|33}}}}
+
+{{Spoiler|book=5|spoiler=<p>According to the were-castor [[Clint Smashgrab]], the [[Elf|high elves]] once entered her lair while she slept to collect [[Soul Crystals|soul gems]], and fled as she began to wake, taking with them an item that later protected the elven royal court from her attack. His companion [[Holger]] recalls that the cloud carried spores, a rage spell, and a Transfiguration spell. Holger has also heard that [[Imogen]] once cast Transfiguration on Scolopendra, and that the nine-tier attack was a long-delayed damage reflect, with Scolopendra firing back every spell ever fired at her all at once, though Clint dismisses the idea.{{cite|5|16}}</p><p>The attack devastated the [[Sixth Floor|Hunting Grounds]]{{cite|5|5}} and killed most of the [[naiad]].{{cite|5|26}} Most of the [[Ursine]] also died; those who were transformed became the reptilian beasts that now roam the jungle,{{cite|5|44}} among them the city boss [[Big Tina]] and her mother, [[Kiwi]].{{cite|5|52}}</p>}}
+
+{{Spoiler|book=6|spoiler=[[Allister]], author of the 13th edition of the ''[[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]]'', records dwarven claims that the Semeru goddess [[Ysalte]] is the reason for the attack, and that she is Scolopendra's daughter, sister, or mother. Allister doubts all of these claims.{{cite|6|64}}}}
+
+{{Spoiler|book=7|spoiler=The [[System AI]] states that the Semeru, who dug until they found the roots of the [[All-Tree|All Tree]], are not to blame for the attack, although they suffered the worst of it, falling from millions to fewer than 10,000.{{cite|7|7}}}}
+
+{{Spoiler|book=8|spoiler=<p>The System AI, through [[Grigori The Placid|Grigori]], explains that the nine-tier attack was initiated by the [[Primal]] collective, the first true Macro Aggregate Intelligence, to end a war against a resistance. Believing it had succeeded, the collective evolved into the [[Eulogist]], which now sleeps.{{cite|8|92}}</p><p>Crawl historian [[Sydnee Iglacia]] argues that the attack is a real, recurring event, and that the escaped AI of Earth's system has already launched the first tier of a new one, "Control," by seizing the tunnel network.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>}}
+
+== Story ==
+=== Book 2 ===
+When [[Carl]] and [[Donut]] reach the [[Third Floor]], [[Mordecai]] explains that it spans the crater of a massive volcano, part of a storyline that also includes the [[Sixth Floor]].{{cite|2|3}} Carl first learns Scolopendra's name from the description of a [[Mold Lion]].{{cite|2|7}} After [[Tsarina Signet]] describes the cataclysm's effect on her circus, Carl concludes that Scolopendra is the monster at the bottom of the volcano.{{cite|2|8}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=Carl, Donut, and [[Katia Grim|Katia]] recover the Mysterious Winding Box, a piece of the [[Gate of the Feral Gods]], along with a letter from the [[Larracos]] College of Magecraft. Beneath it, a note from Tish reads: "Scolopendra will never be defeated now. We needed that artifact."{{cite|4|21}}}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>The quest to kill Queen [[Imogen]] includes a rumor that something hidden in the [[High Elf Castle]] protects against Scolopendra's attacks.{{cite|5|28}}</p><p>After Imogen's death at the [[Butcher's Masquerade Ball|Butcher's Masquerade]], Donut reports that [[Prepotente]] wants Imogen's memorial crystal because it protects its holder from Scolopendra's attacks. Prepotente tells Carl that it is a memorial crystal of the goddess [[Apito]].{{cite|5|77}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=In the final moments of the [[Eighth Floor]], Donut realizes that the image on Carl's [[Scavenger's Daughter Upgrade Patch]] is a giant centipede crawling through a field of skulls.{{cite|6|72}}}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>During a [[Faction Wars (game)|Faction Wars]] council meeting, the system warns that "Scolopendra Stirs," which [[Epitome Tagg]] confirms has never happened before.{{cite|7|42}}</p><p>At the end of the [[Ninth Floor]], the crawler [[Justice Light]] triggers a Legendary Trap that drops two other traps into the permanent portal to the [[Nothing]], which had been made from the broken winding box. The Nothing breaks and drains into Scolopendra's Lair, among other places, and the system announces: "Scolopendra has awakened."{{cite|7|87}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>Her awakening traps the guests of Club Scolopendra,{{cite|8|1}} and creatures from the broken Nothing, including [[Kyryap]] and [[Krakaren|Krakaren Prime]], pour into the club and slaughter them.{{cite|8|28}}</p><p>Her first attack strikes during the [[Tenth Floor|tenth-floor]] races: the "Beast of Burden Sin," a temporary level 20 Transformation with a 20% chance of affecting each person.{{cite|8|81}} Carl is turned into a long-haired dachshund until he next passes through a stairwell.{{cite|8|82}}</p><p>In the [[Eleventh Floor]] arena, Carl chooses Scolopendra as his opponent.{{cite|8|93}} The [[System AI]] summons her far ahead of schedule, and she begins preparing her second attack.{{cite|8|94}} Carl phases through her body with Penny to reach Club Scolopendra inside her, and survives the second attack, the "Sin of Consumption," which gives everyone a 30% chance of being devoured by worms.{{cite|8|95}} Before her third attack, he uses his [[xistera]] to throw a banger sphere containing what he believes is the "Nothing Special" [[Enhanced Pet Biscuit|enriched pet biscuit]] into her mouth, and she collapses into a gelatinous puddle.{{cite|8|97}}</p><p>Carl had intended to turn her into a level 1 pet, but Donut had given him the wrong biscuit: "The [[Paramour]]," one of Prepotente's enriched biscuits, which grants crawler status and an upright form and makes the eater fall in love with whoever fed it.{{cite|8|16}} Scolopendra emerges as Sexy Scolopendra, a Level 1 crawler who automatically joins Carl's party.{{cite|8|98}}</p>}}
+
+== Progression ==
+{{Spoiler|book=8|spoiler=<p>'''[[Eleventh Floor]] (Dungeon Boss form):''' Level 500 Dungeon Boss.{{cite|8|94}}</p><p>'''Eleventh Floor (post-transformation):''' Level 1 Crawler, #12,953,456.{{cite|8|98}}</p>}}
+
+== Trivia ==
+<div class="half-space-list">
+* ''Scolopendra'' is a real-world genus of large, venomous tropical centipedes.<ref>Puzzo A, Pari C, Bettinelli G, Raggini F, Paderni S, Belluati A. [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7944685/ An unusual two-stage infection following a scolopendra bite]. Acta Biomed. 2020 Dec 30;91(14-S):e2020009. doi:10.23750/abm.v91i14-S.10783. PMID: 33559643; PMCID: PMC7944685.</ref>
+* In Greek mythology, the Skolopendra is a gigantic sea monster whose name means "centipede" in Ancient Greek. The 2nd-century writer Aelian described it as the largest of all sea monsters, as large as a trireme.
+* In Japanese mythology, the Ōmukade is a giant centipede that dwells in the mountains.<ref>[https://en.wikipedia.org/wiki/%C5%8Cmukade Ōmukade]. Wikipedia. Accessed March 30, 2024.</ref>
+{{Spoiler|book=8|spoiler=<ul><li>According to crawl historian [[Sydnee Iglacia]], the earliest translations of the myth name the first four tiers of the attack: Control, A Parade of Horribles, This Inevitable Ruin, and Bedlam.{{cite|8|Epilogue Interlude: Sydnee Iglacia}} Three of these correspond to titles in the series: ''A Parade of Horribles'' (Book 8), ''This Inevitable Ruin'' (Book 7), and ''The Eye of the Bedlam Bride'' (Book 6).</li></ul>}}
+</div>
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Bosses]]
+[[Category:Dungeon Lore]]
+[[Category:Floor 3]]
+[[Category:Floor 11]]

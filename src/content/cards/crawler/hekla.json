@@ -1,0 +1,47 @@
+{
+  "id": "hekla",
+  "name": "Hekla",
+  "say": "HEK-la",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 39 },
+  "tagline": "Icelandic crossbow ace in a Valkyrie helmet, leading an all-woman party.",
+  "aliases": [
+    { "text": "the Valkyrie" },
+    { "text": "Heckla" },
+    { "text": "Hecla" },
+    { "text": "Brynhild's Daughters" },
+    { "text": "the Daughters" },
+    { "text": "Amazonian", "since": { "book": 2, "chapter": 7 } },
+    { "text": "Shieldmaiden", "since": { "book": 2, "chapter": 7 } }
+  ],
+  "images": [{ "src": "hekla-1.webp" }],
+  "art": "A tall blonde woman in heavy snow gear and a Valkyrie-style helmet, aiming an ornate repeating crossbow that spits fire bolts. She is filmed from a distance as a stranger on the recap, composed and unsmiling.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "species", "value": "Amazonian", "since": { "book": 2, "chapter": 7 } },
+    { "kind": "class", "value": "Shieldmaiden", "since": { "book": 2, "chapter": 7 } },
+    { "kind": "role", "value": "Party leader" },
+    { "kind": "status", "value": "Dead", "since": { "book": 3, "chapter": 23 } },
+    { "kind": "floor", "value": 2 },
+    { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 7 } }
+  ],
+  "facts": [
+    { "id": "crossbow", "text": "Fights with an enchanted repeating crossbow that spits firebolts." },
+    { "id": "daughters", "text": "Her growing party of women warriors calls itself Brynhild's Daughters." },
+    { "id": "fan", "text": "Donut immediately wants to join them." },
+    {
+      "id": "selection",
+      "text": "First crawler shown choosing a race; comes out a foot taller and far broader.",
+      "since": { "book": 2, "chapter": 7 }
+    },
+    { "id": "husband", "text": "Left her husband to fend for himself early on. He didn't survive.", "since": { "book": 2, "chapter": 19 } },
+    { "id": "recruiting", "text": "Odette warns she wants to poach Donut, and Mordecai along with her.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Hekla",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Brynhild%27s_Daughters",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  ]
+}

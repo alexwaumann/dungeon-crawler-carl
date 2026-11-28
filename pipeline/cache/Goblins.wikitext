@@ -1,0 +1,115 @@
+{{Race Infobox
+|title1=Goblins
+|image1=Goblin @frayedfables.webp
+|caption-image1=Art by @frayedfables, Instagram
+|type=Mob; NPC; playable race family via [[Hobgoblin]]
+|class=Engineer; Bomb Bard; Shamanka; Shaman; War Chieftain; Warlord
+|floors=[[First Floor|First]]; [[Third Floor|Third]]; [[Fourth Floor|Fourth]]; [[Sixth Floor|Sixth]]; [[Eighth Floor|Eighth]]; [[Ninth Floor|Ninth]]; [[Tenth Floor|Tenth]]
+|height=Approximately 4 ft / 120 cm
+|weight=Lightweight
+|bonuses=[[Hobgoblin]] trap and explosive bonuses
+|penalties=[[Hobgoblin]] Charisma cap
+|deities=
+|natural_enemies=Fairy-class races, including [[Clurichaun|Clurichauns]], [[Fairy|fairies]], [[Naiad|naiads]], and pixies
+|organizations=Goblin clans; Hobgoblin Interdiction Teams; [[Lemig Sortion]]
+|crawlers=Selectable as [[Hobgoblin]] by qualifying [[Crawler|crawlers]]
+|syndicate=
+|npcs=[[Rory]]; [[Lorelai]]; B.A.; Face; Murdock; [[Pustule]]; [[Tuesday Two For One|Tuesday Two-For-One]]; Luke; Grandma Sticky
+}}
+
+{{Quote|To offer goblins funpowder is like offering water to a piranha.|[[Rory]]{{cite|1|15}}}}
+
+'''Goblins''' are a race of small, green, intelligent [[mobs]] and [[NPCs]] in the [[Dungeon|World Dungeon]], and are among the first enemies [[Carl]] encounters on the [[First Floor|first floor]].{{cite|1|2}} They are known for their mechanical skill, clan loyalty, and fondness for explosives.{{cite|1|15}}
+
+== AI Description ==
+<blockquote>'''Small, green, and smart. What goblins lack in physical strength, they make up for in pure spunk.'''{{cite|1|2}}</blockquote>
+
+== Description ==
+Goblins build steam-powered machines such as the [[Goblin Murder Dozer]]{{cite|1|2}} and [[Goblin Copper Chopper]], which burn coal and draw water from a [[permacube]].{{cite|1|16}} Goblin society is organized into clans led by a War Chieftain or, more rarely, a Goblin Warlord, with magic-using Shamans or Shamankas as second-in-command.{{cite|1|15}} If a [[crawler]] kills one goblin in a group, the survivors return with the rest of the clan, which can mobilize within about an hour.{{cite|1|3}}
+
+Goblins are among the Dungeon's "smart" mobs; on the first floor, they share control of their borough with [[Gnoll|gnolls]], [[rat-kin]], and a few other races.{{cite|1|15}} They speak a guttural language of grunts and squeaks{{cite|1|2}} but also understand and speak [[Syndicate Standard]].{{cite|1|3}}
+
+During the Earth season, first-floor goblins are addicted to meth{{cite|2|3}} and are locked in a territorial war over it with [[Bad Llama|bad llamas]].{{cite|1|16}} They refer to [[gunpowder]] as "funpowder."{{cite|1|16}}
+
+== Appearance ==
+Goblins stand approximately 4 ft (120 cm) tall. They are mostly bald, with pointed ears, angular faces, and sharp teeth. On the [[First Floor|first floor]], they are generally unarmored and dressed in leathery rags, and some wield wooden sticks topped with pineapples.{{cite|1|2}} Low-level goblins weigh almost nothing.{{cite|1|3}} Shamankas can be noticeably larger; [[Rory]] stands about five and a quarter feet tall.{{cite|1|15}}
+
+{{Spoiler|book=4|spoiler=<p>Some first-floor goblins carry bows. A group of car salesmen from Helsinki was decimated on the first floor by bow-wielding goblins; after the six survivors struck back, their loot boxes gave them nothing but bow-themed weapons, and all six became Archers.{{cite|4|3}}</p>}}
+
+=== Gallery ===
+<gallery>
+DCC Goblin.png|Illustration by Erik Wilson{{cite|1|2}}
+Goblins.jpg|Art by u/OutFold, Reddit
+Goblin Chieftan by OutFold.jpg|Art by u/OutFold, Reddit
+Goblin @frayedfables.webp|Art by @frayedfables, Instagram
+Goblin Bomb Bard by Erik Wilson.jpg|Official art by Erik Wilson{{cite|1|15}}
+</gallery>
+
+== Subraces ==
+'''[[Hobgoblin|Hobgoblins]]''' are large, muscular goblinoids with festering sores on their faces; their race description attributes their origin to a troll and a goblin. They specialize in traps and explosives, and are available as an exclusive race to [[Crawler|crawlers]] who reach Level 5 in the [[Explosives Handling Skill|Explosives Handling]] skill by race selection.{{cite|2|2}} The hobgoblin counterpart to the Goblin Bomb Bard is the Hob-Lobbing Lobber, which fights almost exclusively with round "Hob-lobber" bombs.{{cite|2|16}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor|fourth floor]], Hobgoblin Mechanic Interdiction Teams serve as rapid-response repair crews, clearing crashed and broken-down trains from the rails.{{cite|3|13}} Hobgoblins are widely distrusted there: the corporation running the Iron Tangle requires a pair of transit security [[Gnoll|gnolls]] to start an interdiction cart,{{cite|3|26}} and the Downward Dog bar posts a sign barring hobgoblins.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>'''[[Bugbear|Bugbears]]''' share an evolutionary tree with goblins and hobgoblins. They are large and furry, with goblin-like faces. Like hobgoblins, they are associated with explosions, though theirs tend to be accidental; they are engineers who build automatons, vehicles, and other contraptions with varying success.{{cite|5|10}}</p>}}
+
+== Subclasses ==
+=== Goblin Engineer ===
+<blockquote>'''Engineers. The incels of the goblin world. They have a hard time finding a date, which makes them extra angry. If there are any females in your party, they will attack them first.'''{{cite|1|2}}</blockquote>
+
+Goblin Engineers build and operate goblin constructs.{{cite|1|16}} They often wear improvised headgear, such as pots,{{cite|1|2}} hockey helmets, and padded boxing helmets.{{cite|1|15}}
+
+=== Goblin Bomb Bard ===
+<blockquote>'''These bastards are more unhinged and sadistic than those guys who couldn't pass the psych exam to join the military. Bomb Bards are experts with explosives, and they strike with a variety of ranged attacks that'll blow your socks off. If the one you're looking at right now has more than half of his fingers, then he's probably very, very dangerous.'''{{cite|1|15}}</blockquote>
+
+Goblin Bomb Bards are ranged attackers who specialize in explosives, including throwable glass-ball bombs.{{cite|1|15}} In battle, they wear spiked metal helmets that shoot sparks, allowing them to light explosives by raising them overhead. The [[Goblin Copper Chopper]] is their preferred assault transport.{{cite|1|16}}
+
+=== Goblin Shamanka and Goblin Shaman ===
+<blockquote>'''In case you're wondering, Shamanka is just a fancy way of saying female shaman. Goblin Shamans are the leader class of all goblin clans, second only to the War Chieftain or, more rarely, the Goblin Warlord. They are without humor and are said, as part of their training, to have to pick two of the following three actions in order to graduate Shamanka University: they have to fuck, cook, and/or eat their own parents. Most don't pick cook. And if that wasn't messed up enough, they specialize in Anguish Magic, a dark magic school designed to focus and enhance damage from other attacks.'''{{cite|1|15}}</blockquote>
+
+Goblin Shamankas and Goblin Shamans are magic-using clan leaders who specialize in Anguish Magic.{{cite|1|15}} [[Mordecai]] suspects that a shaman enchanted the first Murder Dozer Carl encounters so that its boiler explosion would focus on the nearest non-goblin.{{cite|1|3}}
+
+== Story ==
+Shortly after entering the [[First Floor|first floor]], [[Carl]] and [[Donut]] encounter a Goblin Engineer driving a [[Goblin Murder Dozer]], escorted by two Level 2 goblins. Carl kills one goblin outside [[Mordecai]]'s tutorial guild,{{cite|1|2}} then boards the Murder Dozer and kills the other two before the machine explodes.{{cite|1|3}} The explosion earns Carl the [[Boom! Achievement|Boom!]] achievement and a Silver Goblin Box containing the [[Goblin Pass Tattoo|Goblin Pass]],{{cite|1|5}} which removes goblins' automatic hostility toward him and grants free passage through goblin territory.{{cite|1|6}}
+
+In goblin territory, Donut's high [[Player Stats#Charisma|Charisma]] charms a goblin patrol and two Goblin Shamankas, whom she names [[Rory]] and [[Lorelai]].{{cite|1|15}} Carl trades meth looted from a [[Bad Llama|bad llama]]{{cite|1|8}} for a [[Goblin Copper Chopper]], coal, and goblin explosives. When Donut reveals where the meth came from, the clan leaves its workshop to attack the llamas.{{cite|1|16}} Carl and Donut strip the abandoned workshop and use a cart of black-powder barrels to blow up the War Chieftain's boss room,{{cite|1|17}} killing the chieftain along with the infants, elderly goblins, and pregnant goblins inside.{{cite|1|18}}
+
+On the [[Third Floor|third floor]], goblins staff some of the booths on the [[Silk Road]] market, where Carl and Donut buy [[Goblin Dynamite|goblin dynamite]] and Hob-lobbers from the [[Hobgoblin]] merchant [[Pustule]].{{cite|2|16}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor|eighth floor]], Luke, a goblin representative of the [[Lemig Sortion]], attends a meeting of the [[Faction Wars (game)|Faction Wars]] participants{{cite|6|21}} as the proxy for the Sortion's leader.{{cite|6|35}} During a monster attack on the [[Desperado Club]], Carl finds a crowd sheltering in the [[Penis Parade]] strip club{{cite|6|33}} and meets [[Tuesday Two For One|Tuesday Two-For-One]], a goblin prostitute.{{cite|6|34}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>During the [[Ninth Floor|ninth-floor]] Faction Wars, the Lemig Sortion, whose members are mostly goblins, is led by Commander Stockade.{{cite|7|17}} When Stockade illegally pulls Carl into the Lemig castle, Carl arrives transformed into [[Shi Maria]], who kills many of the Lemig goblins. She slashes off Luke's legs, and he is finished off by a fellow soldier driven mad by her influence.{{cite|7|19}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Goblins also compete in the [[Tenth Floor|tenth-floor]] races.{{cite|8|63}}</p>}}
+
+== Dungeon Lore ==
+The [[Borant Corporation]] resets and alters goblin narratives and culture each season. Whenever a floor is regenerated, the minds of the [[Dungeon]]'s NPCs are rewritten, with false memories implanted and inconvenient ones removed. According to [[Mordecai]], the meth war storyline was created specifically for the Earth season.{{cite|2|3}}
+
+Some goblins nonetheless understand their place in the Dungeon. [[Rory]] explains that when a floor collapses, goblins sleep until the next dungeon opens, and that goblins are told that killing enough crawlers will eventually let them wake on floors so deep that crawlers never reach them. She also reveals that goblins who try to descend the [[Stairwells|stairs]] dissolve halfway down.{{cite|1|15}}
+
+{{Spoiler|book=4|spoiler=<p>In his essay on NPCs in the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], [[Herot]] observes that NPCs have varying degrees of awareness that they are in a dungeon, and warns that those who understand from the start are the most dangerous. Carl recognizes Rory and [[Lorelai]] as an extreme case: fully invested in the meth war storyline, yet entirely aware that they live on the first floor of a dungeon.{{cite|4|10}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Eleventh Floor|eleventh floor]], Carl comes to understand that the Dungeon's sapient NPCs and mobs, from goblins to gods, are an aggregate intelligence drawn from the same source, with their memories and motivations shaped to fit the game.{{cite|8|93}}</p>}}
+
+== Trivia ==
+* [[Carl]]'s first goblin kills earn him several achievements, including [[You've Killed a Mob! Achievement|You've Killed a Mob!]] and [[Podophilia! Achievement|Podophilia]].{{cite|1|5}} Killing the goblin infants earns him [[You Monster! Achievement|You Monster!]] and [[War Criminal Achievement|War Criminal]].{{cite|1|19}}
+* A single Level 2 goblin is worth about 50 experience points.{{cite|1|19}}
+* The [[Goblin Pass Tattoo|Goblin Pass]] causes fairy-class creatures, the natural enemies of goblins, to deal 20% more damage to the tattooed crawler.{{cite|1|6}}
+* [[Mordecai]] speaks the goblin language.{{cite|1|2}}
+* According to [[Pustule]], goblins do not understand the chemistry behind their own [[Goblin Smoke Bomb|smoke bombs]].{{cite|2|16}}
+
+{{Spoiler|book=3|spoiler=<ul><li>The in-game [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] is disguised with a description promising "Chicken and Goblin recipes galore!"{{cite|3|7}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Splash Zone's wife, Snail Trail, and mother-in-law, Grandma Sticky, both dance at Bitches in the [[Desperado Club]]. Splash Zone raves that one of them has a surprisingly impressive pole routine for a goblin, though he never clarifies which.{{cite|7|30}}</li><li>Goblins were a first-floor threat in previous seasons as well; Rosetta's mother was killed by goblins on the first day of their crawl.{{cite|7|Rosetta}}</li></ul>}}
+
+== References ==
+<references />
+
+[[Category:Races]]
+[[Category:Mob Types]]
+[[Category:Floor 1]]
+[[Category:Floor 3]]
+[[Category:Floor 4]]
+[[Category:Floor 6]]
+[[Category:Floor 8]]
+[[Category:Floor 9]]
+[[Category:Floor 10]]

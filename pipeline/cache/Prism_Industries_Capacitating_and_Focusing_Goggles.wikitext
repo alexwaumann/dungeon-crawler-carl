@@ -1,0 +1,59 @@
+{{spoilH|3}}
+{{Item
+ | title         = Prism Industries Capacitating and Focusing Goggles
+ | image         = Donut_by_Luciano_Fleitas.png
+|imagecaption    = Art by Luciano Fleitas
+ | type          = Sunglasses
+ | keywords      = Unique
+ | effects       =
+* Turns Donut's [[Magic Missile]] into a laser. 
+* Allows her to manipulate the power of the spell. 
+* Allows her to split her shots into as many as four beams.
+* Allows her store the energy of one cast and combine it with another.
+ | source        = [[Benefactor Box]]
+}}
+The '''Prism Industries Capacitating and Focusing Goggles''' are sunglasses gifted to [[Donut]] by her sponsor [[Princess D'Nadia]] in a [[Benefactor Box]] on the [[Fourth Floor]].{{cite|3|15}}
+
+== AI Description ==
+<blockquote>
+'''Prism Industries Capacitating and Focusing Goggles. Special High-Fashion Edition. "The Princess Donut." '''
+
+This is a Unique Item.
+
+This one-of-a-kind item was a gift from Princess [[D'nadia|D’Nadia]] of the [[Prism Kingdom]] to Princess Donut of the [[Blood Sultanate]]. It was personally signed by Princess D’Nadia.
+
+Protects the eyes from a variety of environmental hazards, including magic-based attacks that render the user blind. Enhances all dark vision effects. Allows for heat vision and other visible-light viewing options.
+
+In addition, any energy-based spell that originates from the ocular region is caught and focused by these goggles, which allows for multiple combat and targeting options.{{cite|3|15}}
+</blockquote>
+
+== Description ==
+Large round sunglasses without arms that magically affix themselves to Donut's face. They have a movie-star style appearance and look similar to the pair of sunglasses Bea wears. They turn Donut's [[Magic Missile]] into a laser and allow her to manipulate the power of the spell. She can split her shots into as many as four beams, and she can store the energy of one cast and combine it with another.{{cite|3|15}}
+
+== Gallery ==
+<gallery >
+Glasses by Harleyzeke.art.jpg|Art by @Harleyzeke.art, Instagram
+Donut by J eve art.jpg|thumb|Art by @j.eve.art, Instagram
+Donut Rug by Faeneth.jpg|thumb|Art by "The Knotted Realms", Facebook
+Donut v2 Art by j.eve.art.jpg|thumb|Art by @j.eve.art, Instagram
+Glasses Art by @kebirch, Instagram.jpg|thumb|Art by @kebirch, Instagram
+</gallery>
+
+== Story ==
+===Book 3===
+Donut receives these glasses in a [[Benefactor Box]] from her [[sponsor]] Princess [[D'nadia]]. {{cite|3|15}}
+
+The sunglasses play a key role in events with [[Hekla]] and the [[Brynhild's Daughters]]. During the [[Katia Grim|Katia Plow]] incident, the sunglasses allow Donut to see that Hekla purpousfully fired a couple of invisible [[Dirty Little Phased Bolt|bolts]] into Katia's scoop.{{cite|3|22}}
+
+== Upgrades ==
+These were updated with a Benefactor Box from Princess D’Nadia on floor 5 to allow her to see temperature in more detail. In particular it shows her surface and internal temperature of things she looks at, which helped her to identify changelings masquerading as other people.{{cite|4|7}} In theory the glasses can be configured to give alerts when certain temperature conditions are met, which could help her spot mob weaknesses or hidden doors. Donut has little patience for that kind of detail, though, so as of the end of floor 5 Carl and Katia are still working with her to take full advantage of them.
+
+==References==
+<references/>
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Clothing]]
+[[Category:Accessories]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]

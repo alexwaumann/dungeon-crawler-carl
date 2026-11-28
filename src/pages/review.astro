@@ -1,0 +1,10 @@
+---
+import Base from '../layouts/Base.astro';
+import ReviewPage from '../components/ReviewPage';
+// Maintainer tool. Deliberately not linked from the navigation.
+---
+<Base title="Review">
+  <ReviewPage client:only="preact">
+    <div slot="fallback" class="loading">Loading…</div>
+  </ReviewPage>
+</Base>

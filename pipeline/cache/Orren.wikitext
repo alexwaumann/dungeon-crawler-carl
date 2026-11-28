@@ -1,0 +1,134 @@
+{{SpoilH|4}}
+{{Character info
+|name=
+|image1=Orren by Outfold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+|aliases=Manager Orren, Orren the Liaison
+|origin=Knot
+|occupation=[[Liaison|Syndicate Liaison]], [[Desperado Club]] Manager (cover)
+|first_appearance=Book 4, Chapter 19
+|crawler_id=
+|crawler_#=
+|species=[[Gondii]]
+|class=
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=[[Syndicate]], [[Desperado Club]], [[Valtay Corporation]]
+|patrons=
+|gods=
+|allies=[[Astrid]], [[Cascadia]]
+|enemies=[[Harbinger]]
+|status=Alive
+|injuries=
+|conditions=
+}}
+
+{{Quote|Whomever this is that's helping you, they are not doing it for your benefit.|Orren{{cite|4|19}}}}
+
+'''Orren''' is an alien [[Liaison]], an independent fact finder retained by the [[Syndicate]] to investigate incidents in the crawl when the showrunners and the [[System AI]] cannot agree on what happened.{{cite|4|19}}
+
+== Description ==
+Orren is a parasitic worm and a citizen of the [[Valtay Corporation|Valtay]]. As a liaison, he is an independent consultant rather than an employee of [[Borant Corporation|Borant]], and he works with the showrunners, the [[Syndicate]] government, and the controlling [[System AI]]. When the [[Kua-Tin|kua-tin]] and the AI file contradictory or inconclusive reports on an incident, a liaison investigates and recommends a resolution. Crawlers do not normally meet one.{{cite|4|19}}
+
+Originally wanted to be an actor.
+
+{{Spoiler|book=5|spoiler=<p>Orren is a [[gondii]].{{cite|5|1}} He states that liaisons are chosen for a genuine passion for the game's success and, unofficially, for a fundamental disagreement with their own nation's goals. He credits his seniority and his public criticism of his own people with keeping him in the post after the Valtay took control of Borant.{{cite|5|59}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A liaison's second and more vital duty is to negotiate with the System AI if it takes control of the show. Inside the dungeon, Orren's posting is disguised as the management of the [[Desperado Club]], which he runs alongside co-manager [[Astrid]]; the club's NPCs know him as "Manager Orren."{{cite|6|48}} His office is in the employees-only hallway at the back of the club's top floor.{{cite|6|32}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>By the [[Ninth Floor]], Orren answers directly to the Syndicate council and its prime minister, and he tells the prime minister that he does not represent the Valtay government.{{cite|7|36}} He states that his first priority is safety.{{cite|7|37}}</p>}}
+
+== Appearance ==
+Orren is a worm living in a bowl of fluid mounted atop a tall humanoid frame, with the bowl obscured by a dark hood; [[Carl]] likens him to the grim reaper. His hands, normally the only visible part of him, are a purple so dark it reads as black, with elongated, almost elf-like fingers. He is heavier than he looks, and his chair groans whenever he shifts. His voice has a slight distortion, as if coming through a speaker, and Carl notes that he speaks with the authority of a British professor. When amused, he grunts. When his hood slips, the darkness proves to be a face-shaped bowl of liquid engineered to look like shadow, with the worm inside visible only as a glimpse of light.{{cite|4|19}}
+
+{{Spoiler|book=5|spoiler=<p>The glint beneath the hood is glass.{{cite|5|1}} Unlike most of his people, Orren does not ride a host body; [[Quasar]] treats this as a warning sign, saying that a [[Valtay Corporation|Valtay]] who is not wearing someone usually has something wrong with them.{{cite|5|3}} Orren wears gloves over his hands.{{cite|5|59}}</p>}}{{Spoiler
+| book = Book 7
+| spoiler = He has a ball that can remove the effects of an enhancement zone, he originally planned to use it against the System AI but the plan failed. It's is hinted that his chair is also magical somehow.
+}}
+
+=== Gallery ===
+<gallery>
+Orren by Outfold.jpg|Art by u/OutFold, Reddit
+Carl and Quasar by Gozillasaur.jpg|Art by u/Gozillasaur, Reddit
+Orren by anonymous .jpg|Art by anonymous
+Orren Art by @silverbondartistry, Instagram.jpg|Art by @silverbondartistry, Instagram
+Orren by @sealestial-k , Tumblr.webp|Art by @sealestial-k, Tumblr
+Orren Art by @mabus808.bsky.social.png|Art by @mabus808.bsky.social, Bluesky
+Orren 43.webp|Art by @andrewmar.bsky.social, Bluesky
+Orren Art by u-the doodlemancer, Reddit.jpg|Art by u/the_doodlemancer, Reddit
+Orren Ichthyovenator.jpg|Art by u/Ichthyovenator, Reddit
+</gallery>
+
+== History ==
+{{Spoiler|book=7|spoiler=<p>Orren comes from a place he calls the Knot. He left saying he wanted to make a difference, though he actually wanted to be an actor, and he wanted to remain pure rather than rely on someone else's death to make his mark.{{cite|7|39}}</p>}}
+
+== Story ==
+=== Book 4 ===
+Orren first meets [[Carl]] and [[Donut]] while investigating the death of [[Loita]], having them teleported into his office at the [[Desperado Club]] instead of their [[Personal Space|personal space]]. He reconstructs the killing in more elaborate detail than what actually happened and calls it one of the most brilliant assassinations he has seen a crawler carry out. He offers Carl a mostly blank confession to sign, noting that [[Lucia Mar]] signed confessions for her two admin kills and remains in the dungeon, and then offers a Legendary box in exchange for the identity of Carl's outside source and how they communicate. Carl refuses both offers.{{cite|4|19}}
+
+Unable to establish consensus, Orren recommends that the [[Syndicate]] close the matter. As a punitive measure against [[Borant Corporation|Borant]], no crawlers may be teleported away by third parties for the rest of the floor, which cancels Carl and Donut's next appearance on [[Odette]]'s show. Orren tells Carl that the outcome would have been very different had the [[Kua-Tin|kua-tin]] not intervened on his behalf, and that he would have had Carl removed if the council had not overruled him. The meeting consumes five days of crawl time.{{cite|4|19}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>At the start of the [[Sixth Floor]], Orren summons Carl to his office over the [[Gate of the Feral Gods]], before an unseen audience that includes a Borant representative, members of the Syndicate Crawl subcommittee, and a media representative. He lays the gate's three pieces on his desk and offers three options: a floor-wide protection spell removing all portal access, acceleration, or surrender of the winding box in exchange for a receipt redeemable on the [[Ninth Floor]]. Carl leaves the pieces untouched and asks for a lawyer.{{cite|5|1}} His attorney, [[Quasar]], later tells him the meeting was a trap: picking up the pieces while they were under administrative hold would have deleted the artifact. Orren declines to leave his office for the consultation, since the club has entrances in [[Zockau]], where the hunters are.{{cite|5|3}} When Quasar requests an emergency secondary program license for ''[[Vengeance of the Daughter]]'', Orren first calls it impossible, then concedes the obscure rule Quasar cites, provided the program pays Borant an extra twenty percent.{{cite|5|13}}</p>
+<p>Near the end of the floor, Orren has [[Astrid]] bring Carl and Donut to his office. He announces that he will leave when the floor collapses and will not return until the ninth floor, a decision he disagrees with, and warns that some liaisons are so passionate about their duties that they go too far. He tells them that he likes them and is entertained by their habit of breaking things that were never meant to be broken, but that he still considers them dangerous. He also bypasses the freeze on crawl litigation so Quasar can speak with Carl directly, on the condition that he remain in the room.{{cite|5|59}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>Orren's warning about overzealous liaisons makes Carl think of the caprid liaison who helped [[Maggie My]] try to kill him,{{cite|5|59}} later identified as [[Harbinger]], who was sanctioned for it.{{cite|6|12}} Astrid later remarks that she should have followed Orren's advice and banned Carl permanently.{{cite|6|32}}</p>
+<p>When the [[System AI]] seizes control of the crawl from Borant, Orren appears with [[Cascadia]] in a special announcement as the designated negotiator. He explains how the system AIs are built and how Borant lost control, and reports a settlement returning most of the seized controls to Borant in exchange for concessions. The disclosure itself was one of the AI's demands.{{cite|6|48}}</p>
+<p>Orren later pulls Carl out in the middle of a speech by [[Paulie]], a [[Residual]], bringing him to his office in the closed, half-rebuilt club. He says that he pre-negotiated the extraction with the AI and likely saved Carl's life by acting before Harbinger or another colleague could. He describes the speech as a trap set by the [[Open Intellect Pacifist Action Network|Open Intellect Pacifist Network]]: either the liaisons would have to pull Carl out and anger the AI, or the Residual's information would prove dangerous enough for the Syndicate Council to pull the [[failsafe]]. With Quasar present, Orren demands the bin Carl looted, which contains Valtay neural enhancement pills and a communication device, and threatens to have Carl killed if he refuses. Carl trades the bin for a wand recharge scroll, three Cracker Jack scrolls, and the use of four cretin mercenaries through the ninth floor. Orren refuses to release the Gate of the Feral Gods early, since it would let Carl skip the floor's final phase.{{cite|6|51}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>As promised by the receipt Orren issued on the Sixth Floor, the Gate of the Feral Gods is returned to Carl through a dungeon mailbox when the ninth floor opens.{{cite|7|1}}</p>
+<p>After the death of [[King Rust]], Orren pulls Carl into his office again to learn why Carl is confident that Princess [[Formidable]]'s attempt to trigger the failsafe will fail. With the Syndicate council listening, he refuses Carl's request for a lawyer. He reveals that the liaisons traced Carl to his hidden conversation with Paulie, that they know Carl carries an illegal non-Valtay implant but not what it does, and that Harbinger had already ordered Carl killed before the AI intervened. He then uses his ball to generate a zero zone around the office for about ten minutes, mutes the council, and remarks that he has probably lost his job.{{cite|7|36}}</p>
+<p>An avatar of the System AI wearing the body of [[Growler Gary]] interrupts the interrogation.{{cite|7|36}} It reveals that it has always controlled zone enhancement, rebukes Orren for wanting Formidable to succeed in killing it, and says that Harbinger was sent to remove both Carl and Orren, promising severe consequences for anyone who harms either of them outside its game. When the avatar teleports Formidable into the office from her ship, Orren deduces that its control extends to the star and that the failsafe is already disabled.{{cite|7|37}} He asks whether the crawl's other agreements still stand and how the liaisons can assist further.{{cite|7|38}} Afterward, he asks Carl whether he helped break the AI out of containment, and whether he did so deliberately; Carl does not answer. Orren asks him not to repeat the conversation, warning that mass panic would hurt the weak and the innocent first.{{cite|7|39}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>During Carl and Donut's judgment before the leadership of [[Plenty|the Plenty]], Orren messages in alongside Prime Minister [[Victory]] and asks Carl to put a carefully prepared question to the caprids about the integrity of the tunneling system. He explains that a good portion of the unsponsored gods are roaming free, that the AI cannot control them either, and that the liaisons' own ability to control them, a safeguard against an insane AI weaponizing them, has been switched off. Carl asks his own question instead, live on air.{{cite|8|28}} Orren later concedes that the liaisons knew this outcome was possible and proceeded anyway, having no other choice.{{cite|8|29}}</p>
+<p>By the [[Eleventh Floor]], Orren is blocked from messaging crawlers directly and relays his questions through [[Zev]].{{cite|8|88}} He remains locked out after the crawlers descend to the [[Twelfth Floor]]; the AI tells him the restriction is for his own safety, because he is being hunted and because only the AI is permitted to kill him.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>}}
+
+== Trivia ==
+*Orren's office is small and cluttered, with wood slat walls, a paper-covered desk, a pair of old wooden chairs, and a single tapestry resembling a Turkish rug.{{cite|4|19}}
+
+{{Spoiler|book=5|spoiler=<ul><li>Orren keeps a rubber ball. During Carl's consultation with Quasar, he turns his chair to the wall, switches off his auditory receptors, and bounces the ball off the wall.{{cite|5|3}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>The ball is an expensively engineered emergency zone shield device.{{cite|7|37}}</li></ul>}}
+
+== Speculation ==
+When [[Donut]] is attacked on the [[Desperado Club]] dance floor during the [[Fourth Floor]], a tall, shadowy figure emerges from an unmarked door in the far corner of the club, accompanied by [[Astrid]], the club's assistant manager. The figure takes in the scene and disappears into the club's offices while Astrid apologizes to Donut on behalf of management.{{cite|3|9}} The figure is never identified, but the description is consistent with Orren, a tall, hooded figure whose office lies inside the club.{{cite|4|19}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Dungeon Admins]]
+[[Category:Aliens]]
+[[Category:NPCs]]
+[[Category:Syndicate]]
+[[Category:Dungeon Backstage]]
+[[Category:Desperado Club Employees]]
+[[Category:Desperado Club]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]
+[[Category:Floor 8]]
+[[Category:Floor 9]]
+[[Category:Floor 10]]
+[[Category:Floor 11]]

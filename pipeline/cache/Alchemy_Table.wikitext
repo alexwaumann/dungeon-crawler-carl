@@ -1,0 +1,48 @@
+{{Item
+|title=Alchemy Table
+|type=Crafting Table
+|image=Alchemy Table lvl3.png
+|effects= Tranform Dungeon Loot
+|source=
+}}{{Quote| quote = I started pulling everything from my inventory in the alchemy category, which was a lot of stuff, from rat meat to that chest of supplies we’d bought from the drug dealer. By the time I was done, the simple table now looked as if a mad scientist had set up shop at a swap meet.
+<br><small>-- Book 3, Chapter 4</small>
+}}
+
+The '''Alchemy Table''' is a crafting workbench that allows crawlers to transform various Dungeon loot such as organs and skins into potions.  Although the table includes tools and resources, it does not necessarily include recipes.
+
+==Description==
+At Level 1, the table looks like an ordinary crafting table.
+  
+At Level 3, it has expanded to three times its base size and includes a faucet as well as layers of shelves and drawers.{{cite|3|7}}  
+
+At level 9, Mordecai thinks he can fix the error in [[Mordecai's Special Brew]] that prevents crawlers from taking more than two of them before it stops working, but he has never gotten a table that high. {{cite|3|7}}
+
+Alchemy Tables increase one level each time the crawler descends to a new floor.
+
+Alchemy Tables can be specialized. {{cite|3|30}}
+
+==Potions Made==
+*[[Mordecai's Special Brew]] {{cite|3|7}}
+*[[Superb Constitution Buff Potion]] {{cite|3|7}}
+
+
+==Story==
+===Book 1===
+When fighting the [[Krakaren Clone (Second Floor)]], Carl uses a [[Carl's Jug O'Boom]] and hides underneath an [[Alchemy Table]] for protection. After the explosion, the alchemy table is undamaged and cool to the touch. {{cite|1|35}}
+
+===Book 2===
+Part of the reason [[Odette]] recommends Donut make Mordecai her manager is due to his alchemy skills.
+<blockquote><p>“He is an alchemical master. Get him in front of an Alchemist’s table, and he’ll be able to make you potions. Surely you can see the benefit in that.”{{cite|2|1}}</p></blockquote>
+
+===Book 3===
+*[[Mordecai]] used Donut's two [[It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box|table coupons]] on the Alchemy table to bring it to level 3. {{cite|3|7}}
+*Mordecai brews [[Mordecai's Special Brew]], [[Superb Constitution Buff Potion]] {{cite|3|7}}
+
+==References==
+<references />
+
+[[Category:Items]]
+[[Category:Crafting Tables]]
+[[Category:Crafting]]
+
+{{Navbox Items}}

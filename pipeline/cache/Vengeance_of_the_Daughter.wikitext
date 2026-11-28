@@ -1,0 +1,31 @@
+ ''This article is about the show. For the quest, see [[Vengeance of the Daughter Quest]].''
+{{Syndicate_Show
+| format = Drama Series
+| host = * [[Tsarina Signet]]
+* [[Ringmaster Grimaldi]]
+* [[Areson the Wise]]
+| production_company = [[Sensation Entertainment Inc]]
+}}{{Quote | quote = “There are two great cancers in this once-beautiful, once-sacred land,” she said, “and with every breath left in me, I will cut both of them free. The Confederacy and the High Elves.” <small>-- [[Tsarina Signet]]<ref>{{ref|5|14}} (p. 149). Kindle Edition.</ref></small>}}
+'''''The Vengeance of the Daughter''''' is a [[Syndicate]] drama serial set inside the [[Dungeon]].  It is created and produced by [[Sensation Entertainment Inc]], and stars [[Elite | Elites]] including [[Tsarina Signet]].
+
+==Book 2==
+===Season One: The Third Floor ===
+Signet, who would be a tsarina if she were pure-blooded, is the exiled daughter of the High Elf [[King Finian]] and a Naiad queen slain during the Naiad revolution.{{cite|2|8}}  When Signet's half-sister [[Imogen | Princess Imogen]] ordered the execution of King Finian's bastard children, Signet joined [[Grimaldi's Traveling Circus]] and moved to the [[Third Floor | Over City]].  Signet survived [[Scolopendra]]'s Nine-Tier Attack unchanged, but the rest of the circus were transformed into monsters.  Now, she assaults the circus every night in the hopes of reaching [[Ringmaster Grimaldi]] and killing him, which would free the monsters.{{cite|2|8}}
+
+At least, that ''was'' the plan.  She ended up recruiting a somewhat-known [[crawler]] named [[Carl]] to assist with the assault.  Carl poisoned Grimaldi, then cured him, then ate an ice cream cone of parasites, and walked outside so Grimaldi and Signet could discuss their feelings. Grimaldi killed the parasites, setting the circus free, and Signet carried him down to the [[Sixth Floor | Hunting Grounds]].{{cite|5|14}}
+
+==Book 5==
+=== Season Two: The Sixth Floor===
+{{Spoiler
+| book = 5
+| spoiler = <p>Signet assembled a small team of allies before recruiting everyone's favorite guest stars, [[Carl]] and [[Donut]], to help her seek vengeance for her mother's assassination by the [[Naiad Confederacy]].  The small team (including a new addition, [[Samantha]]) conquer [[Fort Freedom]] with relative ease, as the Naiad Confederacy was already crumbling.{{cite|5|15}}{{cite|5|28}}</p>
+
+<p>Now, Signet and co. turn their attention to the High Elves and Queen Imogen in the [[High Elf Castle]].  Signet resolves to infiltrate the [[Butcher's Masquerade]].</p>
+}}
+
+==References==
+<references />
+
+[[Category:Shows]]
+[[Category:Floor 3]]
+[[Category:Floor 6]]

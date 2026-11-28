@@ -1,0 +1,26 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+
+{{Achievement
+|title1= {{PAGENAME}}
+|floor= [[Fourth Floor]]
+|for= Train Derailment
+|reward= Gold [[Engineering Box]]
+|image1=Locomotive Breath.jpg
+}}
+
+The '''{{PAGENAME}}''' is an [[achievement]] awarded to [[Carl]] for engineering a train derailment of the ''Ochre Line''on the [[Fourth Floor]]. 
+
+
+== AI Description ==
+<blockquote>
+'''While it's not exactly a feat of engineering worth of a [https://en.wikipedia.org/wiki/Queen_Elizabeth_Prize_for_Engineering Queen Elizabeth Prize], you finally managed to manufacture a train derailment. Let's hope this doesn't set off some sort of unforeseen domino effect that will ripple through out the rest of the floor, leading to mass confusion and death amongst you and your fellow crawlers. '''
+
+''Reward:'' You've received a Gold [[Engineering Box]]!''' {{cite|3|11}}
+</blockquote>
+
+== References ==
+<references />
+
+[[Category:Achievements]]
+[[Category:Floor 4]]

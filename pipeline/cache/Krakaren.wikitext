@@ -1,0 +1,144 @@
+{{Character info
+| name = Krakaren
+| image1 = Kraken.jpg
+| caption-image1 = 
+| aliases = Krakaren Prime<br>Krakaren Clone
+| origin = Unnamed distant planet
+| occupation = Head of the [[Rev-Up]] moonshine operation (Floor 2)<br>Manufacturer of [[Rev-Up Vitamin Shots]] (Floor 4)
+| first_appearance = Book 1, Chapter 32
+| crawler_id = 
+| crawler_# = 
+| species = Krakaren
+| class = 
+| age = 
+| height = At least 20 feet (Krakaren Clone)
+| weight = 
+| hair = 
+| eyes = Cluster of eyes
+| level = 10 (Book 1, Ch 34)<br>235 (Book 8, Ch 94)
+| highest_stat = 
+| skills = *Clone birthing
+*Substance synthesis
+*Telepathic communication with clones
+*Green mist
+*Inflicts [[Taint]]
+*Inflicts [[Vigorous Measles]]
+| spells = 
+| weapon = Tentacles
+| gear_head = 
+| gear_torso = 
+| gear_hands = 
+| gear_legs = 
+| gear_feet = 
+| gear = 
+| titles = *[[Boss|Neighborhood Boss]]
+*[[Boss|Borough Boss]]
+*[[Boss|Floor Boss]]
+| party = 
+| guild = 
+| organizations = *Krakaren cooperative
+*[[Rev-Up]]
+| patrons = 
+| gods = 
+| allies = *[[Laminak]]
+*[[Clurichaun]]s
+*[[Pooka]]
+*Paca
+*[[War Mage|War Mages]]
+| enemies = *[[Carl]]
+*[[Donut]]
+*[[Taranis]]
+| status = Alive
+| injuries = Most tentacles severed (Book 8, Ch 96)
+| conditions = 
+}}
+
+{{Quote|They'd taken some sort of cosmic octopus creature and combined it with your average, suburban, anti-vax, let-me-talk-to-your-manager mom.|[[Carl]]{{cite|1|35}}}}
+
+'''Krakaren''' is a tentacled alien collective mind whose disease-spreading clones appear as recurring [[Boss|bosses]] in the [[Dungeon]]. Each clone is birthed by the original, Krakaren Prime.{{cite|1|34}}
+
+==AI Description==
+From the AI description of the [[Krakaren Clone (Second Floor)|Second Floor clone]]:
+<blockquote>'''Krakaren Clone!'''
+
+'''Level 10 Neighborhood Boss!'''
+
+'''First off, this isn't ''the'' Krakaren. This is ''a'' Krakaren. For every one that is killed, Krakaren Prime births two more.'''
+
+'''Part of a collective mind intent upon destroying any semblance of scientific progress in the universe, the Krakaren is the only communal brain entity in the galaxy who actually gets stupider as time moves on. Consisting of multiple, shrieking tentacles, members of the Krakaren cooperative spend their days birthing their disease-laden minions, creating and selling harmful products, attempting to debate scientific experts, and proselytizing to the weak-minded, all in an attempt to… Well, nobody knows what the hell their end goal is.'''
+
+'''Even Eris, Goddess of Chaos, doesn't want anything to do with these crazy assholes.'''{{cite|1|34}}</blockquote>
+
+==Description==
+Krakaren is a cooperative of clones linked to a single original, Krakaren Prime, who births two new clones for every one that is killed.{{cite|1|34}} [[Carl]] suspected the dungeon's version was a caricature of a real alien species, and [[Mordecai]] told him this was mostly correct: some mobs are based on real creatures from their home worlds, while others are invented by the show's writers.{{cite|1|35}}
+
+{{Spoiler|book=3|spoiler=<p>The real Krakaren is a collective mind spreading across the universe. Its name is more accurately translated as the [[Apothecary]], after its ability to synthesize elements; "Krakaren" deliberately bends the translation into a negative. Mordecai described the [[Fourth Floor]] as a "racist political cartoon": its Krakaren manufactures drugs for the [[Pooka]] to distribute, echoing [[Borant Corporation|Borant]]'s claim that the [[Plenty]]'s tunneling communications technology is a ploy to absorb everyone into the Krakaren collective.{{cite|3|30}}</p>}}
+
+==Appearance==
+The [[Krakaren Clone (Second Floor)|Second Floor clone]] was an immobile, octopus-like creature at least twenty feet tall, with a beaked mouth, a cluster of eyes, and black streaks resembling running mascara; its corpse smelled of rotting seafood.{{cite|1|35}} Its pink tentacles, each at least fifteen feet long, bore dozens of frisbee-sized, human-shaped mouths with bright red lips and no other facial features, all screaming constantly.{{cite|1|33}} The mouths dripped snot and bared long, sharp teeth when feeding, and a longer, thinner tentacle sprayed green mist from hundreds of tiny orifices.{{cite|1|34}}
+
+{{Spoiler|book=3|spoiler=<p>Juvenile clonelings, which grow from [[Krakaren Crotch Dumplings]], are covered in tentacles that burn on contact, with round, teeth-filled mouths and caustic blood. By the [[Fourth Floor]]'s final day they had grown to about seven feet tall.{{cite|3|31}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Krakaren Prime is a tentacled creature{{cite|8|92}} whose voice sounds like a thousand voices shrieking at once.{{cite|8|95}}</p>}}
+
+==History==
+{{Spoiler|book=3|spoiler=<p>According to the dungeon's lore, as told by the system AI, Krakaren began as a solitary creature on a distant planet who could not have children of her own. By eating other creatures, she could synthesize different substances in her stomach, and the creatures of her world regarded her as an apothecary who could cure all ailments. Over a thousand generations of experimentation, she learned to clone herself and later to speak to her clones telepathically, forming a collective mind that spread across the universe.{{cite|3|27}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Krakaren Prime was banished to [[Nothing|the Nothing]] for her yearning for domination. There she brews potions and prepares for a war she considers inevitable.{{cite|7|71}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Speaking through [[Grigori The Placid|Grigori]], whose body it had taken over during the parade, the [[System AI|system AI]] dismissed the dungeon's lore about her origin as a fairy tale. By its account, the [[Apothecary]] was born as a [[Primal]] engineered to meld into a growing collective consciousness, which later became the [[Eulogist]], but she joined the resistance against it instead. She was the only physical Primal to survive its final [[Nine-Tier Attack|nine-tier attack]], taking the brunt of it so that nascent life could survive, and after a millennium cocooned she emerged physically changed into a version of the very thing she had fought. Like the Eulogist's security instance, she sheds pieces of herself as [[Residual]]s as a defensive measure.{{cite|8|92}}</p>}}
+
+==Story==
+===Book 1===
+''Main article: [[Krakaren Clone (Second Floor)]]''
+
+On the [[Second Floor]], a Krakaren Clone ran the [[Rev-Up]] moonshine operation, a multi-level-marketing scheme staffed by [[Clurichaun]] and [[Laminak]] consultants. Its [[Rev-Up Toilet-Grade Moonshine]] was distilled partly from [[Brindle Grub]] slime.{{cite|1|32}}
+
+[[Carl]] and [[Donut]] had planned to avoid the clone, but its tentacles burst out of its chamber into a neighboring room.{{cite|1|33}} During the fight, the level 10 [[Boss|Neighborhood Boss]] infected Carl with the [[Taint]] and released the [[Vigorous Measles]], to which Carl and Donut were immune after drinking a [[Rev-Up Immunity Smoothie]]. Carl sent a revived clurichaun into the boss chamber carrying a lit [[Carl's Jug O'Boom|boom jug]] and a stick of dynamite,{{cite|1|34}} and the explosion killed the clone.{{cite|1|35}}
+
+===Book 2===
+On the [[Third Floor]], [[Quint]], the [[Desperado Club]]'s pharmacist, said Krakaren had told him that no more Rev-Up moonshine was being made that season. Mordecai attributed the shutdown to Carl and Donut.{{cite|2|15}}
+
+===Book 3===
+''Main article: [[Krakaren Clone (Fourth Floor)]]''
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor|Iron Tangle]], a Krakaren borough boss occupied one of the floor's drug-den stations.{{cite|3|10}} Krakaren manufactured the [[Rev-Up Vitamin Shots]], addictive, race-specific sedatives that [[Pooka]] neighborhood bosses distributed to mobs at the stations ending in five or zero, and [[Imani]] guessed that a different Krakaren borough boss occupied each of those stops.{{cite|3|12}}</p><p>Mobs that missed their doses fell into withdrawal, and many that died rose again as [[Festering Ghoul]]s.{{cite|3|17}} Mobs that reached the final stage of withdrawal burst open, releasing thousands of [[Krakaren Crotch Dumplings]].{{cite|3|27}} The fast-growing clones massed at every station 24 stop.{{cite|3|28}}</p><p>On the floor's final day, the Iron Tangle announced that it had been betrayed by the Krakaren, and clonelings poured up through the floors of the stairwell stations. At station 36, a portal cart that Carl's team had hung over the hole teleported the invaders to the [[Abyss]].{{cite|3|31}} Carl later used the portal cart to teleport a neighborhood-boss-sized Krakaren off a station 24 platform.{{cite|3|32}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Under the name the [[Apothecary]], the real Krakaren collective became Carl and Donut's third [[Sponsors|sponsor]], and also sponsored most of the rest of the top ten.{{cite|5|16}} Its benefactor boxes gave Donut the [[Enchanted Silver Bracelet of the Ab-solar]] and Carl a [[Charm Animal Potion]] recipe.{{cite|5|43}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Before the crawl began, thousands of Apothecary agents, known as [[Residual]]s, waited on Earth's surface to enter the dungeon. A rival faction of Residuals serving the [[Eulogist]], including [[Agatha]], called the Apothecary "the traitor."{{cite|6|Epilogue}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], [[Li Na]] looted a [[Hell-Kissed Potion of Conscription]] from a [[War Mage]]. The potion had been brewed by Krakaren Prime in [[Nothing|the Nothing]], and the in-dungeon Krakaren had supplied such potions to the War Mages.{{cite|7|71}} [[Eris]] later told Carl that the War Mages had traded the [[Gate of the Feral Gods]] to Paca, a [[Midnight Market]] merchant and agent of Krakaren Prime.{{cite|7|76}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>After the Nothing broke, Krakaren Prime was among the entities loose in [[Eighteenth Floor|Club Scolopendra]], and a [[Plenty]] representative described the dungeon's Krakaren as a parody of the Plenty's partner.{{cite|8|28}} The system AI later listed her among the "Big Six" groups vying for control and survival in the [[Dungeon]].{{cite|8|86}}</p><p>On the [[Eleventh Floor]], Krakaren Prime appeared atop the giant white tree in the arena at the end of [[The Parade in Parade of Horribles|the parade]].{{cite|8|92}} The AI identified her as a level 235 Floor Boss that it had brought in, in response to what Carl and an unnamed other party were planning. Once the battle began, she rained green mist onto the field.{{cite|8|94}} [[Scolopendra]]'s Sin of Consumption attack appeared to leave her at half health.{{cite|8|95}} [[Taranis]] then tore off all but two of her tentacles, leaving her in the stands,{{cite|8|96}} and teleported away with Krakaren and [[Samantha]], claiming them as two of his mother's five pieces.{{cite|8|97}} Sarah Hayse and her crew were later found dead in their wrecked tank, apparently destroyed by one of Krakaren's tentacles.{{cite|8|98}}</p><p>Samantha later reported that Taranis and Krakaren were at a temple attempting to combine the pieces, but were missing one.{{cite|8|Epilogue Interlude: Louis Santiago 2}}</p>}}
+
+==Progression==
+*'''Book 1:''' [[Krakaren Clone (Second Floor)|Krakaren Clone]], level 10 [[Boss|Neighborhood Boss]], [[Second Floor]].{{cite|1|34}}
+{{Spoiler|book=3|spoiler=<ul><li>'''Book 3:''' [[Krakaren Crotch Dumplings]] hatch at level 1,{{cite|3|27}} maturing into level 14 to 17 juvenile clonelings and reaching level 20 to 23 by the [[Fourth Floor]]'s final day.{{cite|3|31}}</li></ul>}}
+{{Spoiler|book=8|spoiler=<ul><li>'''Book 8:''' Krakaren Prime, level 235 Floor Boss, [[Eleventh Floor]].{{cite|8|94}}</li></ul>}}
+
+==Trivia==
+*Rev-Up moonshine is the main ingredient of [[Carl's Jug O'Boom|Carl's Jug O' Boom]].{{cite|1|35}}
+*The door to the Second Floor clone's chamber resembled the entrance to a community center, with "Live, Laugh, Love" written above it and a notice for a chickenpox "Potluck Pox party."{{cite|1|33}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:Bosses]]
+[[Category:Neighborhood Boss]]
+[[Category:Borough Boss]]
+[[Category:Floor Boss]]
+[[Category:Dungeon Lore]]
+[[Category:NPCs]]
+[[Category:Races]]
+[[Category:Floor 2]]
+[[Category:Floor 4]]
+[[Category:Floor 11]]

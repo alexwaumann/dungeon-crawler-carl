@@ -1,0 +1,24 @@
+{
+  "id": "decoder-buffs-debuffs",
+  "name": "Buffs and Debuffs",
+  "type": "decoder",
+  "tagline": "Temporary boosts (buffs) and penalties (debuffs) stuck on a character.",
+  "aliases": [{ "text": "buff" }, { "text": "debuff" }, { "text": "status effect" }, { "text": "DoT" }, { "text": "damage over time" }],
+  "images": [],
+  "art": "A character with small glowing icons over their head, some green arrows pointing up and some red arrows pointing down. A timer ticks on each.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "buff", "text": "A buff makes you stronger for a while: hit harder, move faster, shrug off damage." },
+    { "id": "debuff", "text": "A debuff weakens you: poisoned, slowed, stunned, cursed." },
+    { "id": "dot", "text": "DoT (damage over time) keeps hurting you each tick, like poison or bleeding." },
+    { "id": "icons", "text": "Games usually show them as little icons with countdown timers." },
+    { "id": "growth", "text": "Donut's Enhanced Growth buff raises her stats automatically every level.", "since": { "book": 1, "chapter": 7 } },
+    { "id": "buzzed", "text": "A blended-corpse smoothie leaves Carl and Donut Buzzed.", "since": { "book": 1, "chapter": 34 } }
+  ],
+  "links": [{ "to": "enhanced-pet-biscuit", "relation": "see-also", "since": { "book": 1, "chapter": 7 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Glossary_Buff",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Glossary_Debuff",
+    "https://en.wikipedia.org/wiki/Status_effect"
+  ]
+}

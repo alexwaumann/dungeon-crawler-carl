@@ -1,0 +1,53 @@
+{{Race Infobox
+| image1 = Llamas Art by @frayedfables, Instagram.webp
+| caption-image1 = Art by @frayedfables, Instagram
+| type = Mob
+| floors = [[First Floor | first]]
+| height = 5' - 6' (1.52 - 1.83m)<ref name=":1" />
+| weight = 250 - 450 lbs (113.4-204kg)<ref name=":1" />
+| bonuses = Lava spit
+| penalties = its weakness is its throat<ref name=":2" />
+| deities = [[Grull]]
+}}{{Quote
+| quote = Did we really just start a meth war between the [[goblins]] and the llamas?
+<br>-- <small>[[Donut | Princess Donut]] (Book 1, Chapter 16)</small>
+}}
+[[Carl]] encounters low level, lava-spitting, meth-dealing '''bad llamas''' on the [[First Floor|first floor]].<ref name=":0">Dinniman, Matt.  ''Dungeon Crawler Carl'' (chapter 8).</ref> 
+
+==AI Description==
+<blockquote><p>
+'''Bad Llama. Level 3.''' </p><p>
+
+It’s a llama, but it’s bad. If he were human, he’d be covered in prison tattoos and would be hanging out in front of the Circle K hitting on 14-year-old girls. They might be willing to sell you something if you have good stuff to trade. </p><p>
+
+You won’t want to get hit by their spit.'''<ref>Dinniman, Matt. ''Dungeon Crawler Carl'' (pp. 72-73; chapter 8). Dandy House. Kindle Edition. </ref>
+</p></blockquote>
+== Description ==
+With giant yellow buckteeth and tan fur, Bad Llamas are approximately the size of a horse.<ref name=":0" />  According to the Denver Zoo, regular llamas are characterized by a small head, a split upper lip, large ears, and short tails.<ref name=":1">Denver Zoo.  ''Llamas''.  Retrieved from: https://denverzoo.org/animals/llama/</ref>
+
+A pouch in their throats allows them to spit red, baseball-sized gobs of scorching lava-spit from their mouths.  It glows red when they prepare to spit; if the pouch is ruptured during this stage, it will burn the llama's throat and kill it.  The lava spit smells of sulfur and cools from crimson to red.<ref name=":0" /><ref name=":2" />
+
+Beginning on the third floor, Bad Llamas may be worshippers of [[Grull]].<ref name=":2">Dinniman, Matt. ''Dungeon Crawler Carl'' (chapter 25).</ref>
+===Gallery===
+<gallery>
+File:DCC-AIT-S01E01-Thumbnail.jpg|Official art by Sound Booth Theatre
+File:Bad Llama by Erik Wilson.png|Official art by Erik Wilson {{cite|1|8}}
+File:Llamas Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+File:Bad Llama Art by @silverbondartistry, Instagram.jpg|Art by @silverbondartistry, Instagram
+File:Llava-llama-v0-ozwjjowuavgh1.webp|Art by u/Katrearaene
+</gallery>
+
+== Dropped Loot ==
+On the [[First Floor|first floor]], bad llamas may drop:
+* Poor Llama skin
+* [[Uncooked Llama steaks]] X 2
+* [[Baggie of Trailer-Park-Grade Meth|Baggie of trailer park-grade meth]] X 2<ref name=":0" />
+
+== Portrayals ==
+In Soundbooth Theatre's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Bad Llama is portrayed by Ryan Reid.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+== References ==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 1]]

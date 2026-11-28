@@ -1,0 +1,40 @@
+{{Spells|
+|title1= {{PAGENAME}}
+|image1 =
+|target=
+Self
+|effect=
+Chance to Survive Fatal Attack
+|cooldown=
+Once per fight
+|users=
+[[Donut]]
+|associated equipment=
+[[Former Child Actor Class]]
+|cost=
+|casting=
+|duration=
+}}{{Quote | quote = “Basically, it gives a chance to survive a fatal attack...The problem is, the only way to train the skill is by using it.” [[Mordecai]]{{cite|2|2}}}}
+
+'''Cockroach''' is a  [[Skills|skill]] that gives you a chance to survive a free lethal hit once a fight.
+This skill is one of the benefits of Donut's [[Former Child Actor Class]]. {{cite|2|2}}
+
+==Mordecai Description==
+"Basically, it gives a chance to survive a fatal attack. At level five she's guaranteed one free lethal hit a fight, though she'd be near death afterward. At level ten, your health doesn't go down at all after the first fatal strike. The problem is, the only way to train the skill is by using it. Or with potions, or a training guild if you can find one, but that can get expensive."{{cite|2|2}}
+
+==Story==
+===Book 2===
+[[Donut]] gains this skill when she chooses the [[Former Child Actor Class]].{{cite|2|2}}
+
+Donut first has this skill activate when she is attacked by the janitor mob of the [[Third Floor]] the [[Street Urchin]]s while Carl is completing the [[Show Must Go On Quest]] for [[Tsarina Signet]]. {{cite|2|12}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+Donut uses this skill to survive [[Ji-Hoon]]'s attack at the [[Desperado Club]]. {{cite|3|8}}
+</p>}}
+
+==References==
+<references />
+
+[[Category:Skills]]
+[[Category:Donut]]

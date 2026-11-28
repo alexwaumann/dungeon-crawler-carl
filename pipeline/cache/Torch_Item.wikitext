@@ -1,0 +1,26 @@
+:<small>''This article is about the item. For the spell, see [[Torch Spell]].''</small>
+{{Item
+|type=Common, Utility
+|image=Torches by Kid.webp
+|imagecaption=Art by u/Reign-Kid, Reddit
+|effects=Light (30 minutes)
+|source=[[Loot Boxes]]}}{{Quote | quote = "Hsssss" <small>-- [[Donut]]</small>}}
+
+'''Torches''' are single-use utility items frequently and abundantly received in [[Loot Boxes]] on the [[First Floor]]. They look like short, tapered sticks, approximately the diameter of a cork.{{cite|1|11}}{{cite|1|32}}  
+
+When a [[crawler]] removes a torch from [[inventory]], a [[Heads-Up Display (HUD) | tooltip]] appears above the torch asking if the crawler wants to activate it.  If the crawler mentally selects "Yes" or "Activate," the torch lights on its own. Once lit, the end of the stick burns with bright, dancing flames for thirty minutes.{{cite|1|11}}
+
+==Story==
+===Book 1===
+[[Carl]] first lights a torch to see the effects of his [[Goblin Dynamite]] from tossing it into the [[Hoarder]]'s lair. {{cite|1|11}}
+
+[[Donut]] hisses every time she receives torches in a loot box, and only gets worse after she learns the [[Torch Spell]].  By the time the [[Royal Court of Princess Donut]] exits the First Floor, she has (230) torches in her [[inventory]].  [[Odette]] explains that she's only getting them because her reaction is entertaining.{{cite|1|28}}
+
+==References==
+<references />
+
+[[Category:Items]]
+[[Category:Utility Items]]
+[[Category:Floor 1]]
+[[Category:Consumable Items]]
+{{Navbox Items}}

@@ -1,0 +1,26 @@
+{
+  "id": "trollskin-shirt",
+  "name": "Enchanted Trollskin Shirt of Pummeling",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 6 },
+  "tagline": "Plain-looking troll-hide shirt that heals Carl absurdly fast.",
+  "aliases": [{ "text": "Trollskin Shirt" }, { "text": "troll skin shirt" }, { "text": "Shirt of Pummeling" }],
+  "images": [{ "src": "trollskin-shirt-1.webp" }],
+  "art": "A short-sleeved, form-fitting shirt of cool, grey-green troll hide, faintly textured like leather. It looks plain but valuable, the kind of thing you would not want to lose.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "regen", "text": "Adds seven levels of Regeneration: full health in about two minutes." },
+    { "id": "debuffs", "text": "Cancels melee debuffs like stun, knockback, disarm and out-of-breath." },
+    { "id": "pants-box", "text": "Prize from a Gold Apparel Box for entering the dungeon pantsless." },
+    { "id": "mordecai", "text": "Mordecai rates it well above the fancy cloak from the same box." },
+    { "id": "trolls", "text": "Trolls won't mind it. Lady trolls might mind it a little too much." },
+    { "id": "llama-hand", "text": "Mends the hand Carl breaks punching a Bad Llama in about a minute.", "since": { "book": 1, "chapter": 8 } }
+  ],
+  "links": [
+    { "to": "loot-boxes", "relation": "see-also" },
+    { "to": "achievements", "relation": "see-also" },
+    { "to": "toe-ring", "relation": "see-also" },
+    { "to": "bad-llama", "relation": "see-also", "since": { "book": 1, "chapter": 8 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Trollskin_Shirt_of_Pummeling"]
+}

@@ -1,0 +1,31 @@
+{{SpoilH | 2}}
+{{Character_info
+| origin = The Dungeon
+| title1 = {{PAGENAME}}
+| image1 = Trety.jpg
+| caption-image1 = 
+| occupation = Neighborhood Boss
+| first_appearance = 
+| species = 
+| height = 
+| level = 
+| organizations = 
+| status = Deceased
+}}{{Quote | quote = “The neighborhood boss fight could’ve gone south pretty quickly...” {{cite|2|14}}}}
+
+''The Dispenser''' was a [[Boss|Neighborhood Boss]] located outside the [[Medium Skyfowl Settlement]] on the [[Third Floor]].
+
+==Appearance==
+The Dispenser looks like a giant manta ray that can blend into the background buildings. It is large enough to cover almost the entire building. {{cite|2|14}}
+
+==Story==
+===Book 2===
+[[Carl]] mentions that [[Donut]]'s [[Acute Ears Skill]] was instrumental in letting them know the Dispenser's location, and Donut used her [[Second Chance Spell]] on two [[Brain Boiler]]s to attack it. They finished it off with the [[Clockwork Triplicate]] Mongos using dynamite. {{cite|2|14}}
+
+==References==
+<references />
+[[Category:Bosses]]
+[[Category:Neighborhood Boss]]
+[[Category:Floor 3]]
+
+{{Navbox Char}}

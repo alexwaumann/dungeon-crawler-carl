@@ -1,0 +1,49 @@
+{{SpoilH | 3}}
+{{Status Effects
+  | title1 ={{PAGENAME}}
+  | image1 =DTs by OutFold.jpg
+  | caption-image1 =Art by u/OutFold, Reddit
+  | names =
+  | type = [[Buff]] / [[Debuff]] 
+  | causes = Not getting drugs in timely fashion on [[Iron Tangle]]
+  | effect = 
+  | duration = Permanent
+}}{{Quote | quote = Once the DTs start, there is no cure. All die. Or worse. {{cite|3|17}}}}
+
+'''{{PAGENAME}}''' is a [[Buff]] / [[Debuff]]  to [[mobs]] on the [[Fourth Floor]]. 
+
+==AI Description==
+Description pulled from [[Festering Ghoul]], 
+<p>"One of the unfortunate side effects of the [[Rev-Up Amazing Cure-All Vitamin Immunity Shot]] is the possibility of addiction. If a customer becomes addicted to the vitamin shot, and they do not get their dosage in time, they oftentimes start suffering from withdrawal. The effects of withdrawal ravage the addict’s body, and if they are not treated in time, they begin to suffer from a dreaded condition known as the [[DTs]]."{{cite|3|17}}</p>
+
+===Stage 1===
+"At stage one, sufferers are overcome with violent tremors. They are barely able to think, or to move. Their mind starts to rot out from within. Only fifty percent of sufferers survive this stage. Half move onto stage two, which allows for increased mobility. The other half drop dead.
+
+They don’t stay dead long, however. They soon transform into what you see before you now. A [[Festering Ghoul]]." {{cite|3|17}}
+===Stage 2===
+“These monsters were exceptionally strong, and they moved fast, but their speed didn’t translate well into precise movement. This buff, or debuff depending on how you looked at it, was similar to being hopped up on PCP.” {{cite|3|16}}
+
+“Also, there’s another type of ghoul sometimes in the mix called a [[Wrath Ghouls|wrath ghoul]]. I think it might be what happens at the end of stage 2. They are very strong. ” {{cite|3|18}}
+
+===Stage 3===
+During the [[Vermillion Line Rescue]]:
+A group of monsters with red blinking exclamation marks over their heads. The stage 3 DTs transformed the monsters to have tentacles coming from their back, almost like a [[Krakaren Clone (Fourth Floor)|Krakaren]].{{cite|3|24}} It doesn't matter what the original source of the monster was, by the time it goes through the third stage of the DTs, all monsters turn into a "hippo-sized monstrocity with thrashing tentacles on its back." {{cite|3|27}}
+
+From the description of the [[Razor Fox]]:
+In stage three, this mob’s form has changed, and it bears very little resemblance to its original self. Kind of like how all you humans did after you finally got out of quarantine. It is now covered with multiple tentacles. If this monster has recently fed on another living creature, the contents of its stomach may be quite valuable. Or toxic. Or explosive. Or worse. That’s what makes these guys so fun.
+Unfortunately for them, this form is only temporary. The DTs are always fatal.{{cite|3|27}}
+
+When a monster suffering from stage 3 dies, it explodes into a mass of [[Krakaren Crotch Dumplings]]. {{cite|3|27}}
+
+
+==Story==
+===Book 3===
+*The [[Royal Court of Princess Donut]] first sees [[Babababoon]]s suffering from stage 2 DTs on station 283 after the train lines begin to stop from all the crashed trains. {{cite|3|16}}
+*At [[Train yard]] E, the train yard is swarmed with [[Festering Ghoul]]s. {{cite|3|17}}
+*During the [[Vermillion Line Rescue]], Carl sees stage 3 monsters at station 101. {{cite|3|24}}
+
+==References==
+<references /> 
+
+[[Category:Status Effects]]
+[[Category:Floor 4]]

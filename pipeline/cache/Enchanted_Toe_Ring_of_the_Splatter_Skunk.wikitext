@@ -1,0 +1,37 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{Item|effects=
+*+3 Strength
+*+3 [[Powerful Strike Skill]]
+'''UPGRADED EFFECTS'''
+*+10 Strength
+*+5 [[Powerful Strike Skill|Powerful Strike]]
+|source=Gold Shoe Box
+|image=Toe Ring of the Splatter Skunk.jpg}}{{Quote | quote = A toe ring? A goddamned toe ring? I needed shoes, damnit! Not a toe ring!<ref>{{ref|1|5}} (p. 54). Kindle Edition.</ref>}}
+
+The '''Enchanted Toe Ring of the Splatter Skunk''' is an adjustable enchanted toe ring suited for melee combat and monk classes.  It boosts the wearer's [[Player Stats#Strength (STR)|Strength stat]] and [[Powerful Strike Skill]] level.
+
+==AI Description==
+<blockquote><p>'''Enchanted Toe Ring of the Splatter Skunk.'''</p><p>Imbues wearer with +3 Strength and gives +3 to the [[Powerful Strike Skill]]. Also, it’s a toe ring. It’s probably uncomfortable and it makes you look like one of those hippie assholes who sit around in a field juggling and hula-hooping all day.<ref>{{ref|1|6}} (p. 59). Kindle Edition.</ref></p></blockquote>
+
+===AI Description (Upgraded)===
+<blockquote><p>'''Enchanted Toe Ring of the Splatter Skunk. (Upgraded)''' </p><p> The item has been upgraded once.<br>Imbues wearer with +10 Strength and gives +5 to the skill [[Powerful Strike Skill|Powerful Strike]]. Also, it’s a toe ring. It’s probably uncomfortable and it makes you look like one of those hippie assholes who sit around in a field juggling and hula-hooping all day.<ref>{{ref|3|9}} (p. 146). Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+Shortly after entering the [[Dungeon]], [[Carl]] receives the Toe Ring of the Splatter Skunk in a Gold [[Shoe Box]] for the [[Podophilia! Achievement]] after smushing a [[Goblins | goblin]] with his bare foot.{{cite|1|5}}  (Probably because the [[System AI]] feels that toe rings "enhance the beauty of feet."{{cite|2|6}})  He equips it on the index toe of his right foot.{{cite|1|6}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+Carl wins a [[Scroll of Upgrade]] from the [[Desperado Club]] Wheel of Fortune in the [[Casino]] on the [[Fourth Floor]], and receives the upgraded stats. This boosts Carl's Powerful Strike Skill: base 7 + 5 (Toe Ring) + 1 (Gauntlet) = 13.{{cite|3|9}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Jewelry]]
+[[Category:Carl]]
+[[Category:Floor 1]]
+{{DEFAULTSORT:Toe_Ring_of_the_Splatter_Skunk}}

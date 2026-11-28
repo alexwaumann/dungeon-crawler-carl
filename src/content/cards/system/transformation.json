@@ -1,0 +1,29 @@
+{
+  "id": "transformation",
+  "name": "The Transformation",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "The night every roofed structure on Earth was crushed flat.",
+  "aliases": [{ "text": "the Transformation" }, { "text": "the Collapse" }, { "text": "Collapse" }, { "text": "Mrs. Parsons" }],
+  "images": [{ "src": "transformation-1.webp" }],
+  "art": "A city street at 2 a.m. in winter where every building and car has just been crushed flat like a stepped-on tin can. Spotlights stab upward from newly opened stairways.",
+  "chips": [{ "kind": "theme", "value": "Apocalypse" }],
+  "facts": [
+    { "id": "when", "text": "Hits about 2:23 a.m. on January 3, in a bitter winter freeze." },
+    { "id": "crushed", "text": "Buildings, cars, even tents vanish. Anyone under a roof dies instantly." },
+    { "id": "parsons", "text": "Carl's grumpy downstairs neighbor, Mrs. Parsons, dies mid-sentence at her window." },
+    { "id": "mining", "text": "Earth's insides are mined; the leftover matter builds the dungeon." },
+    {
+      "id": "numbers",
+      "text": "About 13 million people enter the dungeon; under 10 million survive to the sealing.",
+      "since": { "book": 1, "chapter": 4 }
+    },
+    { "id": "early", "text": "The season started early, to block a Valtay debt collection.", "since": { "book": 1 } }
+  ],
+  "links": [
+    { "to": "the-dungeon", "relation": "see-also" },
+    { "to": "meadow-lark", "relation": "see-also", "since": { "book": 1, "chapter": 22 } },
+    { "to": "valtay", "relation": "see-also", "since": { "book": 1 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Transformation", "https://dungeon-crawler-carl.fandom.com/wiki/Mrs._Parsons"]
+}

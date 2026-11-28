@@ -1,0 +1,32 @@
+{{Achievement
+|title1= {{PAGENAME}}
+|floor= [[First Floor]]
+|for= Killing babies
+|reward=Bronze [[Asshole's Box]]
+|image1=
+}}{{Quote | quote = “You’re not going to break me,” I said. “You might hurt me, or kill me, but you’re not going to break me.”<ref name="1.19.149">{{ref|1|19}}(p. 149). Dandy House. Kindle Edition.</ref>}}
+
+'''You Monster!''' is an [[achievement]] awarded when a [[crawler]] kills an infant.{{cite|1|19}}
+
+== AI Description ==
+<blockquote><p>'''New achievement! You ''Monster!'''''</p><p>You have killed an infant! An ''infant''!''</p>
+<p>Okay, okay. Unless you’re a complete psychopath, we know you probably didn’t wake up this morning and tell yourself, “Today is the day I’m going to slaughter a child.” Well let us put your mind at ease. All children [[mobs]] who die within this dungeon don’t actually perish. They’re transferred to a holding area where they’re safe and treated nicely and gently until they can be reunited with their loving parents at the end of the season.</p>
+<p>Feel better? Good.</p>
+<p>''Reward'': These past twenty seconds, when your conscience started to ease? That was your reward. It was also a lie. That baby is dead, and it’s dead because of you. You’re totally going to hell.</p>
+<p>You’ve also received a Bronze [[Asshole's Box]].<ref>{{ref|1|18}} (pp. 142-143). Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] receive the [[You Monster! Achievement|You Monster!]] and [[War Criminal Achievement]] on the [[First Floor]] after launching a cart laden with explosives and [[Hobgoblin Pus]] into the [[Goblins|Goblin]] War Chieftan's [[boss]] room... which also happened to contain a lot of babies, pregnant goblins, and elderly goblins.{{cite|1|18}}
+
+Carl thinks about this achievement the first time he says his mantra, "You're not going to break me."<ref name="1.19.149"/>
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+[[Katia Grim]] asks how Carl and Donut got their [[Desperado Pass Tattoo]] and Carl quickly changes the subject. {{cite|3|8}}
+</p>}}
+
+==References==
+<references />
+
+[[Category:Achievements]][[Category:Floor 1]][[Category:Carl]]

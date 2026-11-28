@@ -1,0 +1,28 @@
+{
+  "id": "syndicate",
+  "name": "The Syndicate",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "Galactic government whose rules let Borant seize Earth.",
+  "aliases": [{ "text": "the Syndicate" }, { "text": "Syndicate Council", "since": { "book": 2 } }],
+  "images": [{ "src": "syndicate-1.webp" }],
+  "art": "A vast intergalactic government seal floating over a chamber of countless alien delegates. It is bureaucratic, legalistic and enormous.",
+  "chips": [{ "kind": "role", "value": "Galactic government" }],
+  "facts": [
+    { "id": "seizure", "text": "Earth was seized under its rules for resource extraction." },
+    { "id": "size", "text": "Over three billion star systems and quintillions of citizens.", "since": { "book": 1, "chapter": 4 } },
+    {
+      "id": "seeding",
+      "text": "Seeds worlds with starter species, then returns thousands of years later to claim them.",
+      "since": { "book": 1, "chapter": 4 }
+    },
+    { "id": "show", "text": "Its favorite show is Dungeon Crawler World; the crawl outearns the mining.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "warning", "text": "An oversight committee formally warns Borant about its deadly 'bugs'.", "since": { "book": 1, "chapter": 37 } },
+    { "id": "court", "text": "A Syndicate court overrules Borant's appeal after the Third Floor ends.", "since": { "book": 2 } }
+  ],
+  "links": [
+    { "to": "dungeon-crawler-world-show", "relation": "see-also", "since": { "book": 1, "chapter": 4 } },
+    { "to": "transformation", "relation": "see-also" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Syndicate"]
+}

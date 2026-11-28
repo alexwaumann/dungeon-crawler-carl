@@ -1,0 +1,26 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Achievement
+|title1= {{PAGENAME}}
+|floor= [[Fourth Floor]]
+|for= 500 trillion followers
+|reward= Platinum [[Fan Box]]
+|image1=500 Trillion Followers.jpg
+}}
+
+The '''{{PAGENAME}}''' is an [[achievement]] awarded to [[Carl]] on the [[Fourth Floor]] for gaining 500 trillion followers.
+
+== AI Description ==
+<blockquote>
+'''You are one of the first five crawlers to have achieved 500 trillion followers! People sure love a good train wreck. Wink. 
+
+''Reward:'' You have received a Platinum [[Fan Box]]! 
+
+Note: Voting is now enabled on this box's prize. Box will become available in 30 hours.'''{{cite|3|2}}
+</blockquote>
+
+== References ==
+<references />
+
+[[Category:Achievements]]
+[[Category:Floor 4]]

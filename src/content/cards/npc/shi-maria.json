@@ -1,0 +1,26 @@
+{
+  "id": "shi-maria",
+  "name": "Shi Maria",
+  "say": "shee mah-REE-ah",
+  "type": "npc",
+  "firstSeen": { "book": 6, "chapter": 8 },
+  "tagline": "A name tied to a swamp on the Eighth Floor's southern coast.",
+  "aliases": [{ "text": "The Bedlam Bride", "since": { "book": 6, "chapter": 8 } }, { "text": "MaeMae", "since": { "book": 6, "chapter": 26 } }],
+  "images": [],
+  "art": "Stub: Book 6 character. Her look is described only from Book 6 ch25-26; any portrait needs that position.",
+  "chips": [
+    { "kind": "species", "value": "Reaper Spider Minion", "since": { "book": 6, "chapter": 26 } },
+    { "kind": "level", "value": 140, "since": { "book": 6, "chapter": 26 } },
+    { "kind": "danger", "value": 5, "since": { "book": 6, "chapter": 26 } }
+  ],
+  "facts": [
+    { "id": "swamp", "text": "Lives in a swamp on the Eighth Floor's southern coast." },
+    { "id": "lore", "text": "Legend says she married a god, killed him, and was banished.", "since": { "book": 6, "chapter": 25 } },
+    { "id": "boss", "text": "A demi-god city boss: a giant spider wearing an old woman's face.", "since": { "book": 6, "chapter": 26 } }
+  ],
+  "links": [
+    { "to": "samantha", "relation": "see-also", "since": { "book": 6, "chapter": 26 } },
+    { "to": "carl", "relation": "see-also", "since": { "book": 6 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Shi_Maria"]
+}

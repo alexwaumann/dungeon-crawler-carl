@@ -1,0 +1,89 @@
+{{Quote|They, the sapient ones? They live in constant fear of you guys.|[[Zev]]{{cite|1|36}}}}
+
+'''Mobs''' are the non-[[crawler]] monsters and creatures that populate the [[Dungeon]]. The term comes from MMO games, where it refers to any non-player entity whose primary purpose is to be killed for [[Experience (Mob)|experience]], loot, or [[quest]] progress. Mobs of the same kind share a common descriptive name, such as [[Goblins|Goblin Bomb Bards]].
+
+== Description ==
+On a crawler's [[map]], mobs appear as red dots, as opposed to the blue dots of other [[Crawler|crawlers]] and the white dots of [[NPCs]].{{cite|1|4}} The color indicates hostility rather than mob status: when [[Mongo]] stopped attacking [[Carl]] and [[Donut]], his dot turned from red to white,{{cite|1|47}} and hostile NPCs are likewise shown in red{{cite|4|6}} and referred to as red-tagged.{{cite|6|11}} Neutral mobs do not attack on sight{{cite|6|3}} and only engage once their aggro is triggered.{{cite|6|8}}
+
+Examining a mob displays its name and level (e.g. "Tuskling Knight. Level 4.").{{cite|1|26}} Mob types carry a rarity listing, such as common, and may have uncommon variants.{{cite|5|36}} Some also carry class-based properties: a [[fairy]]-class mob inflicts 20% more damage against the holder of a [[Goblin Pass Tattoo|goblin pass]],{{cite|1|32}} and ghost-class mobs, such as the [[Krasue]], can only be injured with magic or magical items;{{cite|2|16}} the [[Shadow Leaks]] are another example.{{cite|2|21}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], [[hunters]] appear on the map as purple dots, and Carl's targeting rockets could be set to strike "Hunter Class Mobs."{{cite|5|5}}</p>}}
+
+== Origins ==
+Mobs may be modeled on actual alien races, created by the [[System AI]], or designed by the [[Dungeon Crawler World#Storylines & Secondary Productions|production company's]] writers to further a plotline or simply to create something interesting.{{cite|1|35}} The [[Tuskling]]s of the [[Ball of Swine]] are an example of the first kind; the ball was taken directly from a Tuskling High Caucus and transferred into the dungeon.{{cite|1|26}} The drug-dealing [[Bad Llama]]s are an example of the last: according to [[Mordecai]], llamas are unique to Earth, and someone simply thought the combination would be interesting.{{cite|1|35}}
+
+Like many of the dungeon's [[NPCs]], some mobs are biologically printed creatures engineered and owned by the [[Borant Corporation]],{{cite|2|3}} which can alter their minds.{{cite|2|7}} Under [[Syndicate]] rules, printed mobs and NPCs may not exist outside a Syndicate-monitored production, and using them for anything other than sanctioned entertainment is considered a war crime.{{cite|2|3}} Once released into the dungeon, regular mobs act autonomously.{{cite|2|7}} [[Elite]]s, which may be either NPCs or mobs,{{cite|2|6}} are the exception: they are imprinted with memories to act out writer-driven storylines, and can travel freely between the urban floors.{{cite|2|7}}
+
+{{Spoiler|book=6|spoiler=<p>According to the AI, the dungeon rebuilds its mobs each season from the biological excess of nearly everyone on the planet; the [[Sierra|giant vampire pterodactyl]] Carl fought on the [[Sixth Floor]] was built from parts of the President of the United States, a couple of horses from France, and a panda. The AI added that the council running the crawl had ruled that reconstituted loved ones under the age of maturity would no longer be used, and that the rest were to be used "sparingly."{{cite|6|46}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>According to [[Orren]], the AI can take over mobs and NPCs from the current floor to use as avatars.{{cite|7|37}} Some creatures are off-limits; according to [[Cascadia]], the dungeon is banned from using [[Unwashed|the Unwashed]] as a mob.{{cite|7|44}} The AI can also create new monsters within the confines of the game rules, such as the [[Ursensus]], the part-raptor, part-bear offspring of [[Mongo]].{{cite|7|82}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>According to [[Akuma]], the dungeon's stored mobs are part of its framework, the physical shell that is moved from planet to planet and reused every season. Mobs are supposed to be recycled after a few uses to keep them from realizing what they are, but because recycling is expensive and the records are spotty, many are used repeatedly.{{cite|8|38}}</p>
+<p>In the [[Eleventh Floor]] arena, Carl concluded that every sapient mob and NPC, "from the goblins to the gods," came from the same source as the System AI itself: aggregate intelligence placed into different bodies, with memories and motivations molded so the game could be played.{{cite|8|93}}</p>}}
+
+== Sapience ==
+Mobs range from [[sapient]] to non-sapient. According to the [[Goblins|goblin shamanka]] [[Rory]], there are smart mobs and not-so-smart mobs, and the deeper one goes into the [[Dungeon]], the more of them are smart.{{cite|1|15}} When [[Carl]] worried that some mobs were trapped in the dungeon against their will, [[Mordecai]] cautioned him that this would not always be the case, especially on deeper floors.{{cite|1|25}}
+
+{{Spoiler|book=3|spoiler=<p>Intelligence has mechanical effects; the [[Minion Army Spell|Minion Army]] spell, for example, only works on intelligent mobs.{{cite|3|16}} In the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], Carl wrote that the mobs, like the [[NPCs]], are just as much victims of the dungeon as the crawlers.{{cite|3|34}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>In a note in the Cookbook, the crawler [[Drakea]] wrote that from the [[Tenth Floor]] on, some mobs seemed to embrace death, and came to believe the AI was moving into their minds at the moment of defeat to understand what it is like to lose everything.{{cite|6|42}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>After [[Faction Wars (game)|Faction Wars]], [[Akuma]] warned that the dungeon was "full of mobs who know their own nature," an awakening he attributed to the Worn Path Method of the former crawler [[Herot]]. Herot and another former crawler, [[Menerva]], had secretly built the [[Pineapple Cabaret (Location)|Pineapple Cabaret]] as a place where mobs and NPCs could permanently escape the dungeon.{{cite|8|38}} The AI counts "the sapient mobs" among the dungeon's major power groups, noting that they will never work with the NPCs.{{cite|8|86}}</p>}}
+
+== Types of Mobs ==
+=== Janitor Mobs ===
+:''Main article: [[Janitor Mobs]]''
+Every floor has a waste disposal system of janitor mobs that home in on corpses and grow stronger the more bodies they eat; if no corpses are nearby, they hunt [[Crawler|crawlers]] instead. When a corpse is created with no janitor mobs nearby, the system spawns between one and 15 of them.{{cite|1|37}} Janitor mobs differ by floor: [[rats]] filled the role on the [[First Floor]] and [[Brindle Grub]]s on the [[Second Floor]],{{cite|1|30}} while the nocturnal [[Street Urchin]]s of the [[Third Floor|Over City]] remove corpses and refuse and leave alone crawlers who stay out of their way.{{cite|2|12}}
+
+=== Pet-Class Mobs ===
+:''Main article: [[Pets & Dungeon Familiars]]''
+Some mobs are pet-class, such as the [[Mongoliensis]] [[Donut]] found in a pet reward room.{{cite|1|46}} A pet-class mob starts at level one regardless of its usual level in the dungeon and stays there until it bonds with a crawler, after which it levels and matures rapidly.{{cite|1|47}}
+
+{{Spoiler|book=7|spoiler=<p>Not every mob can become a pet; the newborn [[Ursensus]], for example, cannot be used as pets because of their intelligence level.{{cite|7|82}}</p>}}
+
+== Dungeon Rules ==
+=== Population ===
+Each floor of the [[Dungeon]] contains a predetermined number of general mobs, plus janitor mobs created on demand to clean up the game area.{{cite|3|6}} On the first two floors, cleared areas stayed clear,{{cite|1|37}} and mobs did not respawn in a neighborhood once its [[boss]] was killed, though mobs from adjacent neighborhoods gradually moved in.{{cite|1|15}} Unlike worker [[NPCs]], which cannot be replaced once a level is created, new mobs can be added to a floor after it has been generated.{{cite|4|34}}
+
+=== Safe Rooms ===
+A [[Safe Room|safe room]] door will not open while mobs are directly outside,{{cite|1|10}} and the same is true of a guild door.{{cite|1|2}} Mobs can still wander into an open safe room, but a mob is teleported away the moment it attacks a crawler there.{{cite|1|20}} The [[Royal Court of Princess Donut|Royal Court]] used this rule to eject the [[Rage Elemental]] by opening the safe room door on it.{{cite|1|40}}
+
+=== Stairwells ===
+Mobs cannot leave their floor; according to [[Rory]], a mob that climbs down the stairs dissolves halfway down.{{cite|1|15}} [[Carl]] exploited this by luring the Rage Elemental into a [[Stairwells|stairwell]], where the dungeon dissolved it.{{cite|1|40}} After the trick aired on the recap episode, the dungeon announced that non-sapient mobs who wander into a stairwell would no longer be disintegrated.{{cite|1|44}}
+
+=== Loot and Experience ===
+The crawler who kills a mob has first right to loot its corpse for a couple of minutes; if they cancel out of the loot box, the corpse becomes fair game.{{cite|1|20}} Mobs cannot loot a crawler's inventory, though NPCs can in certain circumstances.{{cite|8|21}} Mobs begin dropping [[gold]] on the [[Second Floor]], and from the [[Third Floor]] on, crawlers can trade with friendly mobs.{{cite|1|4}} According to [[Mordecai]], most mobs on the first several floors do not directly drop good loot; worthwhile items come from [[Loot Box|loot boxes]] until crawlers face better-equipped opponents around the [[Sixth Floor]].{{cite|3|6}}
+
+Crawlers only earn [[Experience (Mob)|experience]] for mobs they actually kill; a mob driven off by a spell such as [[Fear Spell|Fear]] yields nothing.{{cite|2|12}} Some mobs must be fully destroyed before they count: a [[Krasue]] does not truly die, and gives no experience, until the rest of her corpse is found and destroyed.{{cite|2|16}} Crawlers also earn experience for mobs killed by an explosion they caused, even indirectly.{{cite|2|Epilogue}}
+
+=== Potions ===
+[[Potions]] work on mobs when thrown at them, without the mob having to drink them. Mobs do not appear to suffer potion sickness, though NPCs do.{{cite|3|7}}
+
+== Balancing ==
+The [[Dungeon]] adjusts mobs mid-season through its announcements. On the [[First Floor]], the [[Blender Fiend]]s were removed for being too difficult, with a promise to reintroduce them on a lower floor, and the strength levels of a few dozen other mobs were adjusted.{{cite|1|20}} On the [[Second Floor]], [[Satan's Lil' Hedgehog]]s were moved to a deeper floor after the [[System AI]] judged their quill attack too strong.{{cite|1|39}} The Brindled Vespas were halved in number and their acid attack weakened, and new [[Brindle Grub]]s were given only a 50% chance of reaching the pupa stage.{{cite|1|44}}
+
+== Floor Variations ==
+Some floors alter how mobs behave or are generated.
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor|Iron Tangle]], an interruption in the floor's drug supply caused mobs to suffer the [[DTs]],{{cite|3|12}} which doubled their strength and stripped intelligent mobs of the ability to speak and reason,{{cite|3|16}} and eventually transformed every sufferer, from ogres to rat-sized mobs, into the same hippo-sized, tentacled monstrosity.{{cite|3|27}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], each squad's starting area was seeded with mobs, bosses, and legendary creatures from the folklore of that region of Earth. Planting a squad flag in a mob below 5% health transformed it into a [[T'Ghee Card|T'Ghee totem]] that joined the squad as a minion.{{cite|6|1}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The [[Ninth Floor]]'s outer forests were filled with mobs recycled from all previous floors and strengthened to be level-appropriate.{{cite|7|15}} The [[War Mage|war mages]] also built a generator to produce zarogoths, generated mobs{{cite|7|69}} made by capturing souls in a soul crystal and running that energy through a corruption spell; zarogoths are not undead and retain none of the personality of the fallen.{{cite|7|70}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>During the [[Tenth Floor]] vehicle races, the AI introduced "special guest creatures," mobs created for other purposes and never used in previous seasons. Killing one let a crawler choose between taking the experience or letting the audience vote to send the creature to an arena on the [[Eleventh Floor]] or bring in a "stand-in" in its place,{{cite|8|23}} apparently someone from outside the dungeon ecosystem.{{cite|8|14}}</p>}}
+
+== Achievements ==
+Mob-related [[Achievement|achievements]] include the four [[Carl]] earned in his first fight in the dungeon,{{cite|1|5}} as well as [[Pacifist Achievement|Pacifist!]], awarded for surviving an entire floor without hurting a single mob.{{cite|6|2}}
+* [[You've Inflicted Damage on a Mob Achievement|You've Inflicted Damage on a Mob]]
+* [[You've Killed a Mob! Achievement|You've Killed a Mob!]]
+* [[You've Killed an Armed Mob with Your Bare Fucking Hands! Achievement|You've Killed an Armed Mob with Your Bare Fucking Hands!]]
+* [[You've Killed a Mob a Higher Level than Yourself! Achievement|You've Killed a Mob a Higher Level than Yourself!]]
+
+== References ==
+<references />
+
+[[Category:Dungeon]]
+[[Category:Dungeon Mechanics]]
+[[Category:Dungeon Backstage]]
+[[Category:Mob Types]]

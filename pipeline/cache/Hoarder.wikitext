@@ -1,0 +1,120 @@
+{{Character info
+|name=
+|image1=Hoarder by John Rubio.jpg
+|caption-image1=Art by @johnrubio, Instagram
+|aliases=
+|origin=Earth
+|occupation=
+|first_appearance=Book 1, Chapter 11
+|crawler_id=
+|crawler_#=
+|species=[[Human]]
+|class=
+|age=approx. 35
+|height=approx. 15' (4.5m)
+|weight=
+|hair=Black
+|eyes=
+|level=7 (Book 1, Ch 11)
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=
+|patrons=
+|gods=
+|allies=
+|enemies=[[Carl]], [[Donut]]
+|status=Deceased
+|injuries=
+|conditions=
+}}
+
+{{Quote|Shit, I think she's a person. Like she was in her house when it happened, and they turned her into this thing. We should help her.|[[Carl]]{{cite|1|11}}}}
+
+The '''Hoarder''' is a [[First Floor]] Neighborhood [[Boss]] and the first boss that Carl and [[Donut]] fight inside the [[Dungeon]].{{cite|1|11}}
+
+==AI Description==
+<blockquote>'''The Hoarder!'''
+
+'''Level 7 Neighborhood Boss!'''
+
+'''Trapped in her pile of rubbish, abandoned by society, the war inside her head has seeped out of her mind and infected both her body and her surroundings. Now nothing more than a garbage troll, the Hoarder is a horrific reminder of what can happen to those who fall out of the light! Protected by her minions, she'll do anything to keep her precious stockpile safe!'''{{cite|1|11}}</blockquote>
+
+==Description==
+The Hoarder is a Neighborhood [[Boss]], the tier [[Mordecai]] describes as the easiest to find and the easiest to kill.{{cite|1|12}} She defends a chamber of transplanted Earth refuse by disgorging [[Scatterer]]s from her mouth, beginning with level 2 bugs and escalating to level 4 brood guardians. She has no direct physical attack and only reaches toward her attackers, pleading, though her mass can crush a minion when she falls. She is durable enough that [[Donut]]'s [[Magic Missile]]s barely reduce her health on direct hits.{{cite|1|11}} According to Mordecai, her intended weakness was her minions: killing one before it fully emerged from her mouth would have trapped the next one behind it and choked her.{{cite|1|25}}
+
+Although the system labels her a garbage troll, the Hoarder retains much of her human lucidity. She pleads in Spanish that she does not know what is happening or where she is, and as she dies she weeps, apologizes, and says she did not want her daughter to fall ill (see [[#Translation|Translation]]). [[Carl]] concludes that she was a woman caught in her own home when the collapse occurred.{{cite|1|11}} Mordecai later confirms that bosses are recycled from previous iterations of the game, and that some, though not most, are built from human stock.{{cite|1|12}}
+
+As a Neighborhood Boss, she drops a [[Neighborhood Map]] as persistent loot that any [[Crawler]] can collect, while the crawlers who kill her receive an achievement, a [[Boss Box|Bronze Boss Box]], and a bronze star beside their names in notifications.{{cite|1|12}} After her death, [[mobs]] stop respawning in her neighborhood, though mobs from adjacent neighborhoods begin to move in.{{cite|1|15}}
+
+===Boss Chamber===
+The chamber sits at the end of a tunnel, behind an old, grimy door that has no marking on the [[Map|minimap]] but bears a weathered Spanish-language notice forbidding entry by order of the health center. The room is round, roughly 1500 ft<sup>2</sup>, and populated by level 1 and level 2 Scatterers.{{cite|1|10}} Its ceiling is nearly as high as the main corridor, and the garbage piles inside reach at least 15 feet, including torn bags of fast food wrappers, empty cans, and soggy Spanish-language magazines. The piles block line of sight, allowing a crawler to circle one and approach the Hoarder from behind. Once crawlers enter, the room cannot be left: the shattered door reforms behind them, three glowing silver bars lock it in place, and three skull-headed torches rise from the rubble.{{cite|1|11}}
+
+Her neighborhood lies in the southeast corner of one of the floor's large grid squares, directly east of the [[Goblins|goblin]] neighborhood where Carl and Donut entered the Dungeon.{{cite|1|15}}
+
+==Appearance==
+The Hoarder is an enormously obese human woman of approximately 35, roughly 15' (4.5m) tall, with matted black hair and open sores and scabs across her skin. She has a single misshapen tooth and wears a filthy, ripped t-shirt and tight blue sweatpants with PINK down the leg; she is barefoot. Her voice is deep and frightened. When she spawns [[Scatterer]]s, she makes a gagging noise and opens her mouth to let them crawl out. By the time she rises from the garbage, half of her face has been burned away by the explosion that killed her minions.{{cite|1|11}}
+
+===Gallery===
+<gallery>
+Hoarder by John Rubio.jpg|Art by @johnrubio, Instagram
+Dungeon-Crawler-Carl-Book-1-Episode-2-Cover-Art.jpg|Official Art by SBT
+Hoarder by OutFold.jpg|Art by u/OutFold, Reddit
+Hoarder Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+</gallery>
+
+==Story==
+===Book 1===
+[[Carl]] opens the chamber door, throws [[Goblin Dynamite]] inside, and runs.{{cite|1|10}} The blast kills roughly three dozen [[Scatterer]]s and earns Carl the [[Boss Babe Achievement]] for damaging a boss. He and [[Donut]] then enter, and the room seals behind them.{{cite|1|11}}
+
+The Hoarder erupts from the garbage and lands in front of them with three-quarters of her health already gone. Donut's [[Magic Missile]]s have little effect. Carl takes a chain-link leash from the remains of a dog in the garbage, climbs the heap behind the Hoarder, loops it around her throat, and pulls until she falls onto her back. After the chain breaks, Carl fights off the brood guardians largely alone while Donut waits on her spell cooldown, then kills the Hoarder with his fists. Her death kills the remaining Scatterers, and the system declares the [[Royal Court of Princess Donut]] the winner.{{cite|1|11}}
+
+Her corpse yields a [[Neighborhood Map]], which both crawlers take and which immediately reveals about a square mile on their minimaps. Donut's [[Boss Box|Bronze Boss Box]] contains a spell book for [[Torch Spell|Torch]], and Carl's contains a [[Wisp Armor Spell|Tome of Wisp Armor]].{{cite|1|12}}
+
+The fight does not appear in the premiere of [[Dungeon Crawler World: Earth]].{{cite|1|14}} Footage of its final moments, showing Donut refusing to help, is later shown to the audience of [[Dungeon Crawler After Hours with Odette]].{{cite|1|28}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>When [[Ferdinand]], a neighbor's cat from Earth whom Donut adores, is brought into the dungeon with his memory altered,{{cite|5|51}} Carl notes that he has expected this since the Hoarder fight showed him that the dungeon reuses everything it collects.{{cite|5|52}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>While fighting the [[Reminiscence Hydra of Malicious Compliance]], whose heads are built from people he knew, Carl contrasts the Hoarder's genuine fear with the heads, which say things the real people never would.{{cite|6|46}}</p>}}
+
+==Translation==
+{| class="dccTable"
+!Line
+!Spanish
+!English
+|-
+|1
+|No entrar, por orden del Centro de Salud.{{cite|1|10}}
+|Do not enter, by order of the Health Center.
+|-
+|2
+|Ayúdame por favor. No se que esta pasando. Me duele el estómago. No se donde estoy. Por favor, tengo miedo.{{cite|1|11}}
+|Please help me. I do not know what is happening. My stomach hurts. I do not know where I am. Please, I am afraid.
+|-
+|3
+|Lo siento si fui una mala persona. No quería que mi hija se enfermara. No quiero estar en el infierno. Por favor. Por favor envíame a Jesús.{{cite|1|11}}
+|I'm sorry if I was a bad person. I didn't want my daughter to get sick. I don't want to be in hell. Please. Please send me to Jesus.
+|}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Bosses]]
+[[Category:Neighborhood Boss]]
+[[Category:Earth Characters]]
+[[Category:Floor 1]]

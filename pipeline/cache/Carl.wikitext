@@ -1,0 +1,281 @@
+{{Character info
+| name = 
+| image1 = <gallery>
+DCC Carl and Donut.jpg|Official
+</gallery>
+| caption-image1 = 
+| aliases = 
+| origin = Earth: [[Seattle]], WA
+| occupation = Marine Technician
+| first_appearance = Book 1, Chapter 1
+| crawler_id = Carl
+| crawler_# = 4,122
+| species = [[Human]] {{!}} [[Primal]]
+| class = '''3rd:''' [[Compensated Anarchist Class]] <br> '''6th:''' [[Agent Provocateur Class]]
+| age = 27
+| height = 6'3" (190.5 cm)
+| weight = 230 lbs. (104.33 kg)
+| hair = Brown, short/practical then long & flowing after Rev-up hair tonic.
+| eyes = 
+| level = 84 (Book 8, Ch 22)
+| highest_stat = Strength
+| skills = *Bare Knuckles
+*[[Escape Plan Skill]]
+*[[Find Crawler Skill]]
+*[[Foot Soldier Skill|Foot Soldier]]
+*[[Iron Punch Skill]]
+*[[Powerful Strike Skill]]
+*[[Pugilism Skill]]
+*[[Regeneration Skill]]: 7 (from [[Enchanted Trollskin Shirt of Pummeling|Shirt]])
+*[[Smush Skill]]
+*[[Talon Strike Skill]]
+*[[Unarmed Combat Skill]]
+*[[Gloom Wraith Phase Skill]]
+*Profane Iron Skill (from [[Dragon Chain Tattoo]])
+*[[Walk on Air Skill]]
+*[[Contingency Skill|Contingency]]
+*[[Extra Steady Balance Skill|Extra Steady Balance]]
+*[[Fursona Skill|Fursona]]
+*[[Physical Balance Skill|Physical Balance]]
+'''IMMUNE TO'''
+*Melee damage debuffs (from [[Enchanted Trollskin Shirt of Pummeling|Shirt]])
+| spells = *[[Bang Bro Spell]]
+*[[Black Nimbus]]
+*[[Entourage Spell]]
+*[[Fear Spell]]
+*[[Heal Spell]]
+*[[Oozy Form Spell|Oozy Form]]
+*[[Ping Spell|Ping]]
+*[[Protective Shell Spell]]
+*[[Run, Little Guenter, Run Spell|Run, Little Günter, Run Spell]]
+*[[Tripper]]
+*[[Wisp Armor Spell]]
+| weapon = *[[Xistera|Carl's Xistera]]
+| gear_head = *[[Drakea's Enchanted Kerchief of Disorder]]
+*[[Extinction Sigil Tattoo (Wall Monitor Race)]]
+| gear_torso = *[[Desperado Pass Tattoo]]
+*[[Enchanted Anarchist's Battle Rattle]]
+*[[Bomb Upgrade Patch]]
+*[[Book Burner Patch]]
+*[[Earth Upgrade Patch]]
+*[[Four-Leaf Clover Patch]]
+*[[Midnight Epicure Upgrade Patch]]
+*[[Peace Upgrade Patch]]
+*[[Reaper Spider Minion Patch]]
+*[[Scavenger's Daughter Upgrade Patch]]
+*[[Skyfowl Upgrade Patch]]
+*[[Enchanted Necklace of Haute Bourgeoisie]]
+*[[Enchanted Nightgaunt Cloak of Stoutness]]
+*[[Enchanted Nipple Ring of the Defiler]]
+*[[Enchanted Trollskin Shirt of Pummeling]]
+*[[Eye of the Bedlam Bride Tattoo]]
+*[[Dragon Chain Tattoo]]
+| gear_hands = *[[Emberus Tattoos]]
+*[[Enchanted Paupers Ring of the Steadfast Emberus|Enchanted Pauper's Ring of the Steadfast Emberus]]
+*[[Enchanted Night Wyrm's Ring of Divine Suffering]]
+*[[Enchanted War Gauntlet of the Exalted Grull]]
+*[[Enemy of the Church Tattoo]] ([[Diwata]])
+*[[Goblin Pass Tattoo]]
+*[[Night Wyrm's Nasty Little Web of Suffering Tattoo|Night Wyrm's Nasty Little Web of Suffering]]
+*[[Rockard's Ring of Sniping]]
+*[[Enchanted Right Back Atcha Personal Shield]]
+| gear_legs = *[[Enchanted BigBoi Boxers]]
+*[[Enchanted Spiked Kneepads of the Shade Gnoll Riot Forces]]
+| gear_feet = *[[Enchanted Toe Ring of the Leprous Bandit]]
+*[[Enchanted Toe Ring of the Splatter Skunk]]
+*[[Enchanted Toe Ring of the Well-Balanced]]
+| gear = 
+| titles = *Royal Bodyguard
+*Warlord
+*Husband of Princess Chandra
+| party = [[Royal Court of Princess Donut]]
+| guild = [[Safehome Yolanda]]
+| organizations = *[[Desperado Club]]
+*[[Naughty Boys Employment Agency]]
+*[[Guild of Suffering]]
+*[[Club Vanquisher]] (Banned)
+| patrons = *[[Valtay Corporation]] (Former)
+*[[Open Intellect Pacifist Action Network]]
+*[[Apothecary]]
+*[[Plenty]]
+| gods = *[[Emberus]] (worshipped)
+*[[Eris]] 
+*[[Scolopendra]]
+| allies = *[[Donut]]
+*[[Katia Grim]]
+*[[Mongo]]
+*[[Mordecai]]
+*[[Samantha]]
+*[[Quasar]]
+*[[Jacobus]]
+| enemies = *[[Maestro]]
+*[[Stalwart]]
+*[[Eva]]
+*[[Harbinger]]
+*[[Vrah]]
+| status = Alive
+| injuries = 
+| conditions = [[Sluggalo|SlugPox]] (Suppressed)
+}}
+{{Quote|You will not break me. You will not fucking break me.|Carl{{cite|1|42}}}}
+'''Carl''' is the protagonist of ''[[Dungeon Crawler Carl (Book)|Dungeon Crawler Carl]]''. A U.S. Coast Guard veteran from [[Seattle]], he is a [[crawler]] on the [[Syndicate]] game show ''[[Dungeon Crawler World: Earth]]'' and the bodyguard of the [[Royal Court of Princess Donut]], a party he shares with his ex-girlfriend's show cat, [[Donut]].
+
+== Description ==
+In the [[Dungeon]], Carl fights mainly with his fists and with explosives, many of which he builds himself. On the [[Third Floor]], he selects the [[Primal]] race and the [[Compensated Anarchist Class]], a rare and exclusive monk/rogue hybrid that the [[System AI]] describes as "a trapmaking, bomb-making, social-media dynamo" that "will happily throw a Molotov through a window one moment and step in front of a camera to plead for the violence to stop the next."{{cite|2|2}} The Primal race lowers each of his base stats by one but allows all higher-tier skills to train to level 20, and the class grants him access to the [[Naughty Boys Employment Agency]].{{cite|2|2}}
+
+{{Spoiler|book=3|spoiler=Carl holds the 24th edition of ''[[Dungeon Anarchist's Cookbook (Item)|The Dungeon Anarchist's Cookbook]]'',{{cite|3|8}} which he won from a Platinum fan box.{{cite|3|7}} Anything he writes on its extra scratchpad page will be included in the 25th edition,{{cite|3|8}} and he counts himself as the twenty-fifth crawler to carry it.{{cite|3|34}} In his first entry, he vows that the people running the crawl will not break him, but that he will break them all.{{cite|3|34}}}}
+[[File:Carl with scoop.png|thumb]]
+{{Spoiler|book=4|spoiler=On the [[Fifth Floor]], he chooses to worship [[Emberus]]{{cite|4|31}} and enters the god's church as an Acolyte. Because he lacks a cleric or paladin class, he cannot rise past the rank of Devotee.{{cite|4|32}}}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], he takes the [[Agent Provocateur Class]] specialization, which focuses on mass-casualty bombs and bomb-making, grants access to the advanced Bomb Maker's Workshop, and adds an extra point of Intelligence on every level-up.{{cite|5|1}}</p><p>After he first uses the [[Marked For Death Skill|Marked for Death skill]] of the [[Enchanted Night Wyrm's Ring of Divine Suffering]],{{cite|5|6}} he begins describing a "river" in his mind, "getting faster and louder by the moment."{{cite|5|8}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Carl is infected with [[Sluggalo|SlugPox]].{{cite|6|15}} Pater Coal, a high cleric of Emberus, suppresses the disease,{{cite|6|18}} and on his advice Carl keeps it suppressed rather than having it cured. A satyr jeweler reforges one of his rings into the [[Enchanted Paupers Ring of the Steadfast Emberus|Enchanted Pauper's Ring of the Steadfast Emberus]], paid for with a 990,000-gold loan from the Temple of Emberus. The ring removes most health-seeping and disease-based debuff effects and numbs others without removing the debuffs themselves.{{cite|6|56}} Combined with the [[Super Spreader Benefit]], which passes his active debuffs to a target without removing them from himself,{{cite|4|2}} the ring allows Carl to carry debuffs such as SlugPox and pass them to others while feeling little of their effects.{{cite|6|56}}{{cite|6|61}}</p><p>After looking directly into the open eye of the [[Shi Maria|Bedlam Bride]] during the battle at his father's burning trailer,{{cite|6|46}} he is promoted to Devotee,{{cite|6|47}} the highest rank available to him.{{cite|4|32}}</p>}}
+
+== Appearance ==
+Carl is a human man standing 6'3" tall and weighing 230 lbs, with "one of those bodies that naturally held muscle well."{{cite|1|3}} Due to the [[Enchanted Pedicure Kit of the Sylph]], which he begins using on the [[Second Floor]], his bare feet are shiny and glittery.{{cite|1|32}}
+
+On the [[First Floor]], Carl wears the [[Enchanted Trollskin Shirt of Pummeling]] under his leather jacket and the [[Enchanted Nightgaunt Cloak of Stoutness]] over it.{{cite|1|6}} He also wears a pair of unenchanted fingerless gloves{{cite|1|5}} until he punches a [[Slime]], which dissolves the right glove and the right arm of his jacket.{{cite|1|15}}
+
+{{Spoiler|book=4|spoiler=He keeps his hair short, and [[Katia Grim]] helps cut it.{{cite|4|22}} On the [[Fifth Floor]], his burned, one-armed leather jacket, the last thing he had from before the [[Dungeon]] other than his Zippo, is replaced by the [[Enchanted Anarchist's Battle Rattle]], a sleeveless patch jacket.{{cite|4|28}} Because his cloak occupies his neck slot, he wears [[Drakea's Enchanted Kerchief of Disorder]] around his head or as a mask on [[Mordecai]]'s advice.{{cite|4|28}}}}
+
+{{Spoiler|book=5|spoiler=On the [[Sixth Floor]], Carl begins sewing upgrade patches onto his jacket, including a [[Skyfowl Upgrade Patch|Skyfowl patch]] and a [[Bomb Upgrade Patch|bomb patch]].{{cite|5|36}}}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], he adds a small, round black [[Peace Upgrade Patch|patch]] with a white, screen-printed peace symbol, his fifth patch, and receives the [[Enchanted Nipple Ring of the Defiler]].{{cite|6|3}} He later adds the [[Book Burner Patch]].{{cite|6|49}}</p><p>His hair burns away in the battle that ends the Eighth Floor,{{cite|6|69}} along with his eyebrows.{{cite|6|72}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Katia regrows his hair, eyebrows, and eyelashes with Rev-Up hair tonic. When Splash Zone's spell to rinse it off fails in the saferoom, the tonic stays on too long and leaves his hair down to his waist. Because it grows back whenever he cuts it until the tonic wears off, he ties it up.{{cite|7|5}} After receiving the [[Enchanted Hairbrush of the Beefmaster]], which only works on a man whose hair averages at least 25 centimeters long, he keeps it long and stops tying it back.{{cite|7|56}}</p>}}
+
+=== Tattoos ===
+*[[Goblin Pass Tattoo]] on left inner forearm{{cite|1|5}}
+*[[Desperado Pass Tattoo]] on neck{{cite|1|19}}
+
+{{Spoiler|book=4|spoiler=<ul><li>[[Extinction Sigil Tattoo (Wall Monitor Race)]] on face, just below his left eye, shaped like a lizard's foot{{cite|4|2}}</li><li>[[Emberus Tattoos]] on the back of each hand, round, tribal-style suns with a faint orange glow{{cite|4|31}}{{cite|4|32}}</li></ul>}}
+
+{{Spoiler|book=5|spoiler=<ul><li>[[Night Wyrm's Nasty Little Web of Suffering Tattoo|Night Wyrm's Nasty Little Web of Suffering]] on left elbow, a faded spiderweb that grants access to the [[Guild of Suffering]]{{cite|5|8}}</li><li>[[Enemy of the Church Tattoo]] on left upper arm, a flaming ball of snakes{{cite|5|36}} received after he destroyed the shrine of an already-desecrated temple of [[Diwata]]{{cite|5|35}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>[[Eye of the Bedlam Bride Tattoo]] on the center of his chest, just above his sternum, tattooed by [[Shi Maria]] herself{{cite|6|71}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>[[Dragon Chain Tattoo]] on right forearm, a chain shaped like a dragon that Katia tattoos at Carl's request;{{cite|7|40}} the system rates it expert quality{{cite|7|41}}</li></ul>}}
+
+=== Gallery ===
+See [[Fan Art for Carl]] for more fan art.
+<gallery>
+Dungeon Crawler Carl.jpeg|Official art by Luciano Fleitas
+DCC Carl and Donut.jpg|Official art for the Dungeon Crawler Carl Tabletop Games by Luciano Fleitas
+Crocheted Carl.webp|Art by Amber Vincent, u/MrsMentals, Reddit
+Donut and Carl by Rancid Z.webp|Art by @/nex-kyit, Tumblr
+You Will Not break Me by John Rubio.webp|Art by by @johnrubio, Instagram
+Desperado drinks.png|Art by u/Mashermello, Reddit
+</gallery>
+
+== History ==
+Carl's [[father]] was covered in tattoos, which is why Carl never associated tattoos with being cool and had none before the [[Dungeon]].{{cite|1|6}} When his father had friends over to smoke and drink, Carl's [[mother]] locked Carl in the basement, sometimes for hours, with only his father's stand-up [[Frogger]] arcade machine for company.{{cite|1|6}}
+
+The last time Carl saw his father, Carl told him that he was a bully, that nobody liked him, and that he was the reason Carl's mother left. His father laughed and replied that he did not need to be liked, but he would be respected.{{cite|1|13}} His father abandoned Carl that day, and by the time the Dungeon opened, Carl had not heard from him in over twelve years.{{cite|1|21}}
+
+{{Spoiler|book=3|spoiler=<p>Carl's father was physically abusive at least once. When Carl slipped on the driveway and knocked over his father's 1965 Harley-Davidson FLH Panhead Electra Glide, his father beat him with a belt until he bled. Carl's mother threatened to take him back to Texas, but they never went.{{cite|3|7}}</p><p>Carl's mother did not simply leave. On Carl's birthday, she attempted to kill his father and then herself, and only half succeeded.{{cite|3|34}}</p>}}
+
+{{Spoiler|book=5|spoiler=Carl was the one who found his mother in the basement, on a day he had expected to be given a bike.{{cite|5|5}}}}
+
+{{Spoiler|book=6|spoiler=<p>It was his fifteenth birthday. She had poisoned his father and left him for dead, then hanged herself from the pipes in the basement. His father had swallowed only part of the poison and was barely injured.{{cite|6|13}}</p><p>A few months later, his father walked out. Carl kept going to school until the power went out and someone noticed he was living alone. The state placed him in a home and then at the Anacortes Boys' Ranch, where he lived until his 18th birthday and received a high school equivalency certificate.{{cite|6|13}} He spent the night after his 18th birthday in a homeless shelter in Seattle.{{cite|6|50}}</p>}}
+
+Carl then joined the U.S. Coast Guard.{{cite|1|1}}{{cite|2|23}} He spent most of his service aboard a cutter as a Machinery Technician (MK) and was never involved face-to-face in real law enforcement, though he trained heavily in hand-to-hand combat{{cite|1|2}} and became proficient with several types of firearms.{{cite|1|4}}
+
+After leaving the Coast Guard, Carl worked as a marine technician, repairing electrical systems on private boats.{{cite|1|1}} He did not enjoy the work; he had started college applications but never finished them, and he would have preferred to work for the forestry service as a forester.{{cite|2|23}} He began dating [[Beatrice]], and the two moved into [[Carl's Apartment|a two-bedroom apartment]] in Seattle with her award-winning show cat, [[Donut|Princess Donut the Queen Anne Chonk]].{{cite|1|1}}
+
+{{Spoiler
+| book = 6
+| spoiler = After leaving Carl, his father moved to a trailer in Iowa{{cite|6|44}} and had a son, Asher,{{cite|6|45}} with a second wife.{{cite|6|46}} Carl did not know he had a half-brother until he found a recreation of the trailer on the Eighth Floor, with his father dying inside.{{cite|6|45}}
+}}
+
+== Story ==
+=== Book 1 ===
+Shortly before the [[Transformation]], Carl broke up with [[Beatrice]] over the phone while she was away on a New Year's trip and agreed to look after her cat, [[Donut]].{{cite|1|1}} At about 2:00 AM on January 3rd, Donut leaped out the window Carl had cracked open to smoke, and he followed her outside wearing a leather jacket, boxers, and a pair of Bea's pink Crocs. Minutes later, the Transformation destroyed every building around him, and the [[System AI]] announced the opening of the [[Dungeon]].{{cite|1|1}}
+
+Inside, Carl was designated Crawler #4,122.{{cite|1|2}} He and Donut took refuge in the tutorial guild of [[Mordecai]],{{cite|1|3}} who urged Carl to feed Donut an [[Enhanced Pet Biscuit]] from his first loot boxes.{{cite|1|5}} Donut emerged able to talk, named their party the [[Royal Court of Princess Donut]], and made Carl her Royal Bodyguard.{{cite|1|7}}
+
+On the [[First Floor]], Carl and Donut killed [[Hoarder|the Hoarder]], a Level 7 [[Boss|Neighborhood Boss]].{{cite|1|11}} Using his [[Goblin Pass Tattoo|Goblin Pass]], Carl obtained a [[Goblin Copper Chopper]] and a bag of explosives from the goblins.{{cite|1|16}} He then rigged a cart of black powder and scrap metal at the door of the goblin war chieftain's lair;{{cite|1|17}} the blast killed the chieftain and the goblin children in the room{{cite|1|18}} and earned Carl the [[You Monster! Achievement|"You Monster!"]] achievement.{{cite|1|19}} When [[Frank Q]] and [[Maggie My]] attacked Carl in a safe room, the room's rules froze them in place,{{cite|1|20}} and Carl left a booby-trapped rat corpse in their path as he fled.{{cite|1|43}} The pair later joined an encampment of survivors from the [[Meadow Lark]] retirement home{{cite|1|22}} and helped kill the [[Ball of Swine]], a Level 15 Borough Boss.{{cite|1|26}}
+
+On the [[Second Floor]], Carl and Donut gave their first interview, on [[Odette]]'s show.{{cite|1|28}} Carl invented [[Carl's Jug O'Boom|Carl's Jug O' Boom]]{{cite|1|32}} and nearly died in the explosion that killed a [[Krakaren Clone (Second Floor)|Krakaren Clone]].{{cite|1|35}} When a Level 93 [[Rage Elemental]] killed [[Yolanda Martinez]], Carl held it back with [[Protective Shell Spell|Protective Shell]]{{cite|1|38}} and lured it onto the stairwell, where the Dungeon's rules dissolved it.{{cite|1|40}}
+
+As guests on [[Maestro|the Maestro]]'s program ''[[Death Watch Extreme Dungeon Mayhem]]'',{{cite|1|41}} Carl called the host "pork boy" on air.{{cite|1|42}} He confronted Maggie My, one of the Maestro's surprise guests, for killing her own injured daughter, and promised to fight the Maestro on the [[Ninth Floor]].{{cite|1|43}} A fan-made video of the exchange, the "Pork Boy Snick," went viral across the Syndicate.{{cite|1|44}} Carl later killed [[Ralph]], a Level 11 neighborhood boss,{{cite|1|45}} and freed a baby Mongoliensis from a kobold menagerie,{{cite|1|46}} which Donut named [[Mongo]].{{cite|1|47}}
+
+=== Book 2 ===
+On the [[Third Floor]], Carl chose the [[Primal]] race and the [[Compensated Anarchist Class]].{{cite|2|2}} In the Over City, he and Donut met [[Tsarina Signet]], an elite{{cite|2|6}} who attacked [[Grimaldi's Traveling Circus]] every night with a summoned army.{{cite|2|7}}{{cite|2|11}} Entering the big top alone, Carl found Ringmaster [[Grimaldi]], a Pestiferous Vine who was both an elite and a Level 85 City Boss.{{cite|2|10}} Protected by [[Wisp Armor Spell|Wisp Armor]], he persuaded Grimaldi and Signet to talk to each other, completing the quest "The Show Must Go On."{{cite|2|11}}
+
+While staying in a medium [[Skyfowl]] settlement, Carl and Donut visited the [[Desperado Club]] for the first time.{{cite|2|15}}{{cite|2|16}} After Carl suggested on ''Danger Zone with [[Ripper Wonton]]'' that the subjects of [[King Rust]] of the orcs should rebel, the yacht of the crown prince, [[Stalwart|Prince Stalwart]], fired on a production trailer, killing the singer [[Manasa]], who had traded trailers with Carl and Donut.{{cite|2|19}} The [[Valtay Corporation|Valtay]] retaliated by destroying the orc royal yacht, with the Maestro believed to be aboard.{{cite|2|20}}
+
+In the settlement, Carl and Donut met [[Katia Grim]], who joined their party.{{cite|2|21}} Carl blew up the magistrate's quarters, killing the settlement's acting magistrate and taking control of the town as its new Magistrate.{{cite|2|22}} When a failed spell threatened an explosion across 45 kilometers,{{cite|2|24}} Carl sealed the overloaded soul crystal{{cite|2|23}} inside a [[Sheol Glass Reaper Case]] rather than abandon Katia and the townspeople,{{cite|2|24}} and the three descended the stairs with seconds to spare as Katia triggered Carl's dynamite.{{cite|2|25}} By the end of the floor, Carl had risen from level 21 to 27.{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>Carl arrived on the [[Fourth Floor]], "The Iron Tangle," a sprawling subway network,{{cite|3|1}} ranked sixth on the leaderboard with a 100,000-gold bounty on his head.{{cite|2|Epilogue}}{{cite|3|1}} He, Donut, and Katia set up a shared personal space, the [[Royal Palace of Princess Donut]].{{cite|3|2}}{{cite|3|3}} From a Platinum fan box, Carl chose an apparently ordinary recipe book{{cite|3|7}} that turned out to be the 24th edition of ''[[Dungeon Anarchist's Cookbook (Item)|The Dungeon Anarchist's Cookbook]]''.{{cite|3|8}} Carl was later sponsored by the Valtay Corporation,{{cite|3|11}} and Donut by [[D'nadia|Princess D'nadia]].{{cite|3|12}}</p><p>Frank Q, now missing a hand, gave Carl the [[Enchanted Night Wyrm's Ring of Divine Suffering]], which granted a 5% bonus to all stats and the [[Marked For Death Skill|Marked for Death Skill]].{{cite|3|19}} Carl took it off after Mordecai warned him that the ring was designed for tourists to farm combatants, not for crawlers.{{cite|3|30}}</p><p>In Trainyard E, Carl faced the Mimic Rex, a Level 90 city boss. He triggered a summoning of the war god [[Grull]] by punching an unconscious mantaur,{{cite|3|32}} only to find Grull under the control of the Maestro, previously thought dead. Grull killed the mimic, and with help from [[Li Na]], [[Li Jun]], and Zhang, Carl sent the Maestro-controlled god into the abyss through a portal.{{cite|3|33}}{{cite|3|34}} By the end of the floor, Carl had reached level 41.{{cite|3|34}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>Carl entered the [[Fifth Floor]], "The Bubbles," ranked third, with all bounties against him permanently doubled to 800,000 gold.{{cite|4|1}} A Platinum Spicy Box gave him the [[Enchanted Toe Ring of the Leprous Bandit]], which granted the [[Sticky Feet Benefit]] and the [[Super Spreader Benefit]].{{cite|4|2}} During a sponsored infomercial, Carl arranged for an exploding robot to kill the Borant administrator Loita.{{cite|4|18}}</p><p>The Royal Court took in [[Samantha]], a minor goddess trapped in the head of a doll,{{cite|4|24}} and later hired her as the party's trainer.{{cite|4|28}} After the party released Orthrus, the puppy of [[Emberus]]'s murdered son,{{cite|4|28}}{{cite|4|29}} from the Nothing, the blind fire god began rampaging through the bubbles in search of him.{{cite|4|28}} While Carl was flying a gnomish biplane,{{cite|4|30}} the crawler [[Quan Ch]] attacked him in midair. Carl chose to worship Emberus and threw a celestial grenade that had been meant to summon a god to kill him; because Carl now worshipped Emberus, it summoned the fire god himself, who found Orthrus and vanished with him.{{cite|4|31}} By the end of the floor, Carl was level 47{{cite|4|28}} and the number one crawler on the leaderboard.{{cite|4|34}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>Carl arrived on the [[Sixth Floor]], "The Hunting Grounds," ranked first on the leaderboard with a 3,000,000-gold bounty. Over Mordecai's objections, he chose the [[Agent Provocateur Class|Agent Provocateur]] subclass.{{cite|5|1}}</p><p>Early on the floor, Carl used the Night Wyrm's ring to mark a hunter.{{cite|5|6}} He gained access to the [[Guild of Suffering]]{{cite|5|8}} and later leveled the ring so that each marked kill gave him two stat points.{{cite|5|23}} When the Valtay Corporation bought 51% ownership of Borant, it was forced to give up its sponsorship of Carl,{{cite|5|19}} and [[Plenty|the Plenty]] won the auction to replace it.{{cite|5|41}}</p><p>The floor culminated in the [[Butcher's Masquerade Ball|Butcher's Masquerade]], a party at Queen Imogen's elven castle{{cite|5|65}}{{cite|5|66}} that Carl and his allies spent days planning for.{{cite|5|63}}{{cite|5|64}} They survived, but many crawlers were killed, including their friends Firas and Gwen.{{cite|5|77}} In the aftermath, Carl received an update from Emberus on the quest "Find Out Who Killed My Son."{{cite|5|77}}</p><p>On the [[Seventh Floor]], "The Great Race," Carl began ranked third with a 1,600,000-gold bounty. As soon as the party entered, it was hit with a string of debuffs, including a peace bond, a freeze, and an Administrative Hold, all of which the System AI negated.{{cite|5|Epilogue}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>After the Seventh Floor abruptly ended, Carl and Donut arrived on the [[Eighth Floor]], "The Ghosts of Earth," a recreation of Earth in the weeks before the collapse.{{cite|6|1}} On a program hosted by Rosetta,{{cite|6|12}} Carl was pressed to recount his mother's suicide, his father's abandonment, and his time at the Anacortes Boys' Ranch, revealing to Donut for the first time that his mother had not simply left.{{cite|6|13}} After Carl contracted [[Sluggalo|SlugPox]],{{cite|6|15}} an Emberus high cleric named Pater Coal suppressed the disease,{{cite|6|18}} arranged a church loan for a ring that would keep it in check instead of a cure,{{cite|6|56}} and charged him with investigating the murder of Emberus's son Geyrun. Carl came to suspect that Pater Coal was the System AI in disguise.{{cite|6|18}}</p><p>In a recreation of his father's trailer,{{cite|6|44}} Carl found a ghost of his father dying in a hospital bed.{{cite|6|45}} He left him there and set the trailer on fire.{{cite|6|45}} In the battle that followed, Carl looked directly into the open eye of the [[Shi Maria|Bedlam Bride]],{{cite|6|46}} a Level 140 city boss and demigod who fought alongside the party as a card,{{cite|6|26}} and he was soon promoted to Devotee of Emberus.{{cite|6|47}}</p><p>Near the end of the floor, after Carl was temporarily combined with Shi Maria's totem, she took control of his body, stabbed out and ate the eye of [[Li Jun]], and tattooed the [[Eye of the Bedlam Bride Tattoo|Eye of the Bedlam Bride]] onto his chest, binding herself to him.{{cite|6|71}} His destruction of a city in the floor's finale raised him to level 73.{{cite|6|72}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>Carl began the [[Ninth Floor]] as the number one crawler with a 6,000,000-gold bounty and was onboarded into [[Faction Wars (game)|Faction Wars]] as a Warlord.{{cite|7|1}} He also began suffering from Soul Poisoning, caused by corrupted souls stored in his [[Scavenger's Daughter Upgrade Patch]].{{cite|7|1}} Soon after, he discovered he had gained the [[Walk on Air Skill]], which the Bedlam Bride had taken from Li Jun along with his eye.{{cite|7|4}}</p><p>Midway through the floor, Carl was pulled before the Syndicate liaison [[Orren]],{{cite|7|36}} who questioned whether he had deliberately helped break the AI from its containment.{{cite|7|39}} Katia then tattooed a dragon-shaped chain onto his right forearm{{cite|7|41}} with ink made from blood [[Li Na]] freely gave,{{cite|7|40}} granting him a weaker version of her once-a-day Profane Iron skill.{{cite|7|55}} To free Donut and Katia from the curse of the Crown of the Sepsis Whore, the Royal Court set out to kill the entire line of succession of the Blood Sultanate.{{cite|7|46}}</p><p>After the Princess Posse won Faction Wars,{{cite|7|85}} [[Emberus]] destroyed the Ninth Floor.{{cite|7|84}}{{cite|7|87}} By then, Carl had reached level 81.{{cite|7|77}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], the level timer was suspended, and the floor was run as a race in heats. Carl and Donut began from their own garage, with Donut once again party leader.{{cite|8|1}} On the course, the party fought Prison Pocket, a Level 170 province boss blocking the racers' path.{{cite|8|20}}{{cite|8|21}} Carl was credited with 95% of the damage and leveled up three times to reach level 84.{{cite|8|22}}</p><p>Only 23 crawlers survived to reach the [[Eleventh Floor]], which had a level timer of just over three hours. Carl entered with a final ranking of second. In a brief meeting, [[Quasar]] showed him the only deal on offer, freedom after a single season, while warning that he would not trust it. Carl told him he would not take any deal.{{cite|8|88}}</p><p>In the final minutes before the floor collapsed, an inventory mix-up by Donut produced the wrong pet biscuit, and [[Scolopendra]] joined the party as a Level 1 crawler.{{cite|8|98}}</p>}}
+
+== Progression ==
+Carl's gear, levels, stats, skills, spells, and passive effects are documented floor by floor on his progression pages, from [[Carl/Floor 1]] through [[Carl/Floor 11]]. The table below summarizes his progress.
+
+{{Carl Floor Nav}}
+
+=== By Floor ===
+{| class="wikitable sortable mw-collapsible mw-collapsed"
+|+ '''Carl's Progress by Floor'''
+! Floor !! Book !! Level at End of Floor !! Class !! Details
+|-
+| [[First Floor]] || 1 || 9 or higher{{cite|1|25}} || None || [[Carl/Floor 1]]
+|-
+| [[Second Floor]] || 1 || 13{{cite|1|47}} || None || [[Carl/Floor 2]]
+|-
+| [[Third Floor]] || 2 || 27{{cite|2|Epilogue}} || [[Compensated Anarchist Class|Compensated Anarchist]] || [[Carl/Floor 3]]
+|-
+| [[Fourth Floor]] || 3 || 41{{cite|3|34}}{{cite|4|2}} || [[Compensated Anarchist Class|Compensated Anarchist]] || [[Carl/Floor 4]]
+|-
+| [[Fifth Floor]] || 4 || 47{{cite|4|28}}{{cite|5|1}} || [[Compensated Anarchist Class|Compensated Anarchist]] || [[Carl/Floor 5]]
+|-
+| [[Sixth Floor]] || 5 || 63{{cite|5|77}} || [[Agent Provocateur Class|Agent Provocateur]] || [[Carl/Floor 6]]
+|-
+| [[Seventh Floor]] || 5 || ? || [[Agent Provocateur Class|Agent Provocateur]] || [[Carl/Floor 7]]
+|-
+| [[Eighth Floor]] || 6 || 73{{cite|6|72}} || [[Agent Provocateur Class|Agent Provocateur]] || [[Carl/Floor 8]]
+|-
+| [[Ninth Floor]] || 7 || 81{{cite|7|77}} || [[Agent Provocateur Class|Agent Provocateur]] || [[Carl/Floor 9]]
+|-
+| [[Tenth Floor]] || 8 || 84 or higher{{cite|8|22}} || [[Agent Provocateur Class|Agent Provocateur]] || [[Carl/Floor 10]]
+|-
+| [[Eleventh Floor]] || 8 || ? || [[Agent Provocateur Class|Agent Provocateur]] || [[Carl/Floor 11]]
+|}
+
+== Trivia ==
+*Matt Dinniman has stated that Carl's last name will never be revealed.<ref>https://www.reddit.com/r/litrpg/s/OX5HI5KTb5</ref>
+*Carl played ''Pathfinder'' and ''Dungeons and Dragons'' while on active duty in the Coast Guard;{{cite|1|1}} the last time he played D&D was aboard the USCGC ''Stratton''.{{cite|1|41}}
+*Carl's high score on his father's [[Frogger]] arcade machine was 879,460.{{cite|1|6}}
+*According to Matt and Jeff, Jeff’s voice for Carl is an [https://www.youtube.com/watch?v=GiGJ-ySE1DY A tier voice].
+
+{{Spoiler|book=5|spoiler=<ul><li>According to the [[System AI]], Carl's right foot is precisely 30.004861 centimeters (about 11.8 inches) long.{{cite|5|36}}</li></ul>}}
+
+== Portrayals ==
+As in the audiobooks, Carl is voiced by Jeff Hays in the Soundbooth Audio Immersion Tunnel adaptation. According to Soundbooth, Hays's performance was originally inspired by the voice of Patrick Warburton.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref> 
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Anarchists]]
+[[Category:Floor 1]]
+[[Category:Carl| {{PAGENAME}}]]

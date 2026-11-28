@@ -1,0 +1,48 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| floors = [[Fourth Floor]]
+| image1 =00543.jpg
+| height = Knee-height
+
+<!--
+| type = 
+| class = 
+| weight =
+| bonuses =
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| crawlers =
+| syndicate =
+| npcs =
+-->
+}}
+
+{{Quote | quote ="Go fuck yourselves, creepy babies." [[Carl]] {{cite|3|2}} }}
+
+'''{{PAGENAME}}''' are [[mobs]] that appear on the [[Fourth Floor]]. They attack the [[Royal Court of Princess Donut]] at the start of the Fourth Floor. {{cite|3|1}}
+
+
+== AI Description ==
+<blockquote>
+'''Drek. Level 6.'''
+
+Everybody loves babies, right? What kind of asshole doesn't love babies? How about demonic, ravenous, berserking babies who travel in packs of at least 50? It's rumored these lil' rascals can devour a full-sized elephant down to the bone in less than five seconds. And you're a lot smaller than an elephant.{{cite|3|1}}
+</blockquote>
+==Appearance==
+A knee-high, fat, wrinkly monster with sharp claws and teeth. They stand on two feet but can climb on all fours. They wear loincloths and cry like babies.
+
+==Story==
+===Book 3===
+The [[Royal Court of Princess Donut]] fight these creatures on the Red Line at the start of the [[Fourth Floor]]. {{cite|3|1}}
+
+<!--==Dungeon Lore==-->
+
+<!--==Trivia==-->
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

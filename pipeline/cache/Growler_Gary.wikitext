@@ -1,0 +1,60 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| image1 = Growler.png
+| caption-image1 = Art by u/mashermello, Reddit
+| origin = [[Dungeon]]
+| occupation = Bartender for The Downward Dog
+| first_appearance = Chapter 25, Book 3
+| species = [[Shade Gnoll]]
+| level = 25
+| enemies = [[Hobgoblin]]s
+| status = Alive
+| conditions = 
+}}{{Quote | quote = “So you need Growler Gary,” he finally said, looking down at his own hand.{{cite|3|26}}}}
+
+'''{{PAGENAME}}'''  is the [[gnoll]] bartender at the Downward Dog, a [[Safe Rooms|safe room]] bar at [[Untangling the Iron Tangle|Station 75]] on the [[Iron Tangle]].
+
+==Description==
+Growler Gary is very concerned with being perceived as a coward. When the ghouls come through the station and kill everyone outside his bar, Gary tries to leave to help but is stopped due to his NPC key-holder status, making him effectively immortal. Everytime he comes back to life he is sober, despite his excessive drinking. 
+
+He is prejudiced against [[Hobgoblin]]s. 
+===Gallery===
+<gallery>
+File:Growler.png|Art by u/mashermello, Reddit
+File:Growler Gary by ReignKid.webp|"When you feel bad for the NPC," Art by u/Reign-Kid, Reddit
+File:Growler Gary by OutFold.jpg|Art by u/OutFold, Reddit
+File:Gary by ThisAmericanKnife.jpg|Art by @ThisAmericanKnife, Instagram
+File:Gary by arienbrain.jpg|Art by @arienbrain, Instagram
+File:Gary Art by @mabus808.bsky.social.png|Art by @mabus808.bsky.social
+File:GG 45.png|Art by Danielle Sylvan
+</gallery> 
+
+==Story==
+===Book 3===
+<p>While exploring Station 75, the [[Royal Court of Princess Donut]] first goes to the [[Safe Rooms|safe room]] in the bar "The Downward Dog". The bartender is passed out drunk on the bar. {{cite|3|25}}
+</p><p>
+When they come out of their [[Royal Palace of Princess Donut|personal space]], Gary is awake and trying to tell the crawlers what happened. The [[Festering Ghoul]]s came and killed everyone. Gary tried to help but couldn't leave the bar. He mentions [[Lucia Mar|that woman came and killed him]], stole his alcohol, but then he came back to life. Carl remembers a cookbook entry by [[Azin]] that mentions some NPCs are indestructible because they have something important on them. [[Drakea]] mentions they ran into a similar NPC but after a [[dungeon]] patch, they couldn't remove the NPC from the building they were in. Gary suggests they check out the [[Interdiction Auxillary Railway Repair Cart]] and the [[Interdiction Rapid-Response Railway Repair Cart]] for the [[End of the Line Rescue]]. {{cite|3|26}}</p><p>
+Carl realizes he can use the [[portal]] on the front of the [[Interdiction Rapid-Response Railway Repair Cart]] to rescue all the crawlers at the [[Abyss Station]] who no longer have [[Train Conductor's Souvenir Hat]]s. However to start the carts, a pair of left [[gnoll]] hands are required. Katia can't make a shape that works and Gary can't leave the bar. Additionally since the carts turn off if the hands are removed, the Royal Court need 14 left hands to start the carts. Since Gary comes back to life, Carl and Donut have Mongo kill Gary to regenerate the left hands. {{cite|3|26}}</p><p>
+The first time Gary wakes up after being killed by Mongo, he's completely sober and doesn't remember who killed him. After that, he tries to fight back a few times, but eventually starts just hiding in a corner, whimpering. Carl apologizes, then explains that Gary deserves to know what they are doing. {{cite|3|26}}
+<blockquote><p>
+'''“And this is to get the people who killed my friends?”'''</p><p>
+'''“Yes.”'''{{cite|3|26}}</p><p>
+</p></blockquote>
+[[File:Growler Gary by ReignKid.webp|thumb|"When you feel bad for the NPC," Art by u/Reign-Kid, Reddit|center|500x500px]]
+Mongo kills him a total of 14 times. {{cite|3|26}} On the last [[Recap Episode]] of the floor, the show uses a highly edited version of the events to make Carl look crazy and monstrous. It doesn't show the [[End of the Line Rescue]] or explain why they need the hands. {{cite|3|29}}
+
+===Book 7===
+{{Spoiler | book = 7 | spoiler =
+The [[System AI]] takes over the form of Growler Gary to talk to [[Orren]] and [[Carl]] in the office of the [[Desperado Club]] when Orren tries to convince Carl to turn the [[Failsafe]] back on. {{cite|7|37}}
+}}
+
+== Portrayals ==
+In Soundbooth's Audio Immersion Tunnel adaptation, Growler Gary is voiced by Gary Furlong<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>. 
+
+==References==
+<references />
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Floor 4]]
+{{Navbox Char}}

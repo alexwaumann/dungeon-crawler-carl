@@ -1,0 +1,4 @@
+{{Glossary Entry
+|Title=Benefit
+|Definition=In the [[Dungeon]], a '''Benefit''' is a perk that, unlike [[Magic & Spells|spells]] and [[skills]], is listed without a level of its own.{{cite|2|1}} Benefits can come from a crawler's race,{{cite|1|41}} a [[Class]], an item,{{cite|2|13}} or other sources. See [[Benefit]] for more.
+|SeeAlso=[[:Category:Benefits|Benefits Category]]}}<noinclude>[[Category:Benefits]][[Category:Dungeon Mechanics]]</noinclude>

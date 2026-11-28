@@ -1,0 +1,28 @@
+{
+  "id": "ball-of-swine",
+  "name": "The Ball of Swine",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 26 },
+  "tagline": "A rolling ball of fused pig-nobles. Level 15 borough boss.",
+  "aliases": [{ "text": "Ball of Swine" }, { "text": "the Ball" }, { "text": "Porkchop Express" }, { "text": "Tusklings" }, { "text": "Bowl of Swine" }],
+  "images": [{ "src": "ball-of-swine-1.webp" }],
+  "art": "A huge rolling sphere made of dozens of fused, bright-pink boar-like aristocrats in finery and armor, tusks and limbs sticking out in all directions. It thunders through a hall like a living wrecking ball.",
+  "chips": [
+    { "kind": "species", "value": "Tuskling" },
+    { "kind": "role", "value": "Borough boss" },
+    { "kind": "level", "value": 15 },
+    { "kind": "floor", "value": 1 },
+    { "kind": "danger", "value": 4 },
+    { "kind": "status", "value": "Dead" }
+  ],
+  "facts": [
+    { "id": "formation", "text": "At least thirty Tuskling nobles fused into one sphere by battle magic." },
+    { "id": "real-species", "text": "Plucked from a real alien species, the ruling class of an orc empire." },
+    { "id": "maze", "text": "Rolls ring-shaped tunnels around a stairwell, faster every lap." },
+    { "id": "rave", "text": "The arena is staged as a rave, lasers and dance music included." },
+    { "id": "speedbump", "text": "Beaten by wedging it under a ramp and stabbing up into it." },
+    { "id": "survivors", "text": "All seven fighters live, and Meadow Lark claims the stairwell.", "since": { "book": 1, "chapter": 27 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "boss-of" }, { "to": "meadow-lark", "relation": "enemy" }, { "to": "agatha", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Ball_of_Swine"]
+}

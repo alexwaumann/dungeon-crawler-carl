@@ -1,0 +1,38 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Shock Chomper by OutFold.jpg
+| caption-image1 = Art by u/OutFold, Reddit
+| class = Naga
+| floors = [[Fourth Floor]]
+| type = 
+| height =
+| weight =
+| bonuses =
+Electrical Attack
+| penalties =
+Attack can be canceled by hitting them
+| natural_enemies =
+}}
+
+'''{{PAGENAME}}''' are a [[Fourth Floor]] [[mobs|mob]] that looks like a lion-headed naga with an electrical attack that can be found on the Yellow Line.{{cite|3|4}}
+==Description==
+No full description is given other than '''"lesser nagas with mommy issues."'''{{cite|3|4}} Given that this whole floor is a political parody, this is most likely in reference to the [[Naga]] and the story of the Sepsis Whore. 
+
+All the Shock Chompers are level 20 with an electrical attack that can be countered by hitting them, canceling the attack. {{cite|3|4}}
+
+They drop gold fangs and about 10 gold per body. {{cite|3|4}}
+
+
+==Story==
+===Book 3===
+The [[Royal Court of Princess Donut]] spends a bit of time at the start of the [[Fourth Floor]] farming the Shock Chompers by shooting them while standing on the platforms, but quickly move on when they realize they couldn't really level up that way. {{cite|3|4}}
+
+
+==Speculation==
+*Given that the entire Iron Tangle is a political parody, these are most likely a jab at the [[Naga]]. 
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

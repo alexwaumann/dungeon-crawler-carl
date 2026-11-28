@@ -1,0 +1,37 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = 
+| caption-image1 = 
+| origin = 
+| occupation = Program Director for [[Danger Zone with Ripper Wonton]]
+| first_appearance = Book 2, Chapter 19
+| species = [[Forsoothed]]
+| age = 
+| height = 6'3"
+| weight = 
+| hair = 
+| eyes = 
+| titles = 
+| organizations = [[Danger Zone with Ripper Wonton]]
+| allies = 
+| enemies = 
+| status = 
+| conditions = 
+}}<!--{{Quote | quote = <small></small>}}-->
+
+'''{{PAGENAME}}'''  is the program's director for the [[Syndicate]] show [[Danger Zone with Ripper Wonton]]. 
+<!--== Description ==--> 
+== Appearance ==
+Evo is a [[Forsoothed]], a very tall, very thin, humanoid race that looks entirely white and faintly glowing. His eyes are large and black. A bony ridge grow from his eyes and up over the back of his head. He wears simple white clothes. His walk is like he's drifting above the ground. He only has three fingers on each hand. {{cite|2|19}}
+==Story==
+===Book 2===
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 3]]
+[[Category:Aliens]]
+[[Category:Characters]]

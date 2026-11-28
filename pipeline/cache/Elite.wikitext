@@ -1,0 +1,75 @@
+{{Race Infobox
+|title1=Elites
+|image1=Elite.png
+|caption-image1=
+|type=Mob, Dungeon NPC
+|class=
+|floors=[[Third Floor]], [[Sixth Floor]], [[Ninth Floor]]
+|height=
+|weight=
+|bonuses=
+|penalties=
+|deities=
+|natural_enemies=
+|organizations=
+|crawlers=
+|syndicate=
+|npcs=[[Tsarina Signet]], [[Ringmaster Grimaldi]], [[Apollon the Mighty]]
+}}
+
+{{Quote|If it comes down to saving the life of a single crawler or blowing an entire drama that's been building for weeks, what do you think is going to happen? I've seen it a dozen times. A hot shit crawler comes across an elite, and instead of trying to solve the quest, he decides to go all murder hobo and kill the NPC. Something always happens. Something bad. Most of these elites have very thick plot armor, and in those stories, ''you're'' the extra. The red shirt... And if they can write in the death of a popular crawler, all the better. It will guarantee their show gets more viewers.|[[Mordecai]]{{cite|2|7}}}}
+
+'''Elites''' are powerful, one-of-a-kind entities that make up the non-boss, non-divine hero class of ''[[Dungeon Crawler World]]'', appearing as either [[NPCs]] or [[mobs]].{{cite|2|6}} They are printed to star in serial dramas set inside the [[Dungeon]],{{cite|2|7}} which are produced by private companies{{cite|2|12}} that own the rights to everything their Elites do.{{cite|2|14}}{{cite|5|24}}
+
+== AI Description ==
+<blockquote>'''Sometimes they're NPCs, sometimes they're mobs, but usually they're just assholes. Elites are powerful, one-of-a-kind entities. These are the non-boss, non-divine hero class of Dungeon Crawler World. If you come across one of these egomaniacs, they will either want to fuck you or kill you. Either way, they will always want to use you. They tend to think this whole production is all about them. Be careful. Where there's one elite, there's usually more.'''<br />'''Reward: Elites will now show on your map as white or red dots with a black cross.'''{{cite|2|6}}</blockquote>
+
+== Description ==
+Elites are not natural dungeon mobs. Each is designed, printed, and imprinted with the memories its storyline requires, which the Elite experiences as absolute reality.{{cite|2|7}} These fabricated backstories tend to be elaborate. [[Tsarina Signet]]'s casts her as the half-Naiad, half-High Elf daughter of the late High Elf King Finian,{{cite|2|6}}{{cite|5|14}} a "mongrel child" hunted by the High Elves who ran away to join the circus,{{cite|2|6}} while [[Ringmaster Grimaldi]] is the dwarf owner of Grimaldi's Traveling Circus in the [[Third Floor|Over City]].{{cite|2|10}}
+
+Thousands of Elites are spread across the urban floors of the [[Dungeon]], and unlike most dungeon NPCs, they can travel freely between them. New storylines launch each season when the Third Floor opens. Important Elites who survive their third-floor stories continue them on the [[Sixth Floor]], and a few long-running stories, all on the [[Ninth Floor]], have spanned multiple seasons.{{cite|2|7}} Each storyline has its own show and team of writers. Elites are neither directly controlled by the AI or the writers nor fully autonomous: the writers constantly nudge them, and can hot patch new instructions directly into an Elite's mind if a story drifts off course.{{cite|2|7}}
+
+The rules that keep the dungeon "fair" for [[Crawler|crawlers]] are much looser around Elites,{{cite|2|7}} and showrunners are permitted to fudge reality to protect their narratives.{{cite|2|9}} [[Mordecai]] advises crawlers to avoid Elites entirely, warning that a crawler who interferes is usually treated as an expendable extra.{{cite|2|7}}
+
+Elites appear on the [[minimap]] as ordinary white or red dots until a crawler meets one, which awards the [[Meet an Elite Achievement]]; afterward, every Elite is marked with a black cross.{{cite|2|6}} Elites are frequently tied to [[Quest|quests]], though not every quest involves one.{{cite|2|7}}
+
+{{Spoiler|book=5|spoiler=<p>Elites do not appear to level up the way crawlers do: Signet is still level 60 when [[Carl]] meets her again on the sixth floor.{{cite|5|13}}</p><p>On the sixth floor, [[hunters]] generally avoid Elites, knowing they won't be allowed to defeat them easily, though some powerful hunters seek them out for equipment and clout. A note from the crawler [[Drakea]] in the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] warns that Elites are more dangerous and far more numerous than hunters.{{cite|5|24}}</p><p>Elites may be accompanied by followers who are not Elites themselves, such as Signet's were-castor guards, Clint and Holger. These regular NPCs follow the Elite's orders, so a showrunner's nudge to the Elite can pass through to them.{{cite|5|16}}</p>}}
+
+== Story ==
+[[Carl]] and [[Donut]] meet their first Elite, [[Tsarina Signet]], on the [[Third Floor]].{{cite|2|6}} Signet is the center of ''[[Vengeance of the Daughter]]'',{{cite|2|9}} a revenge drama.{{cite|2|11}}{{cite|5|15}}
+
+After poisoning the Elite [[Ringmaster Grimaldi]], Carl concludes that the producers intend to let both Grimaldi and Carl die. Through his agent, [[Zev]], he offers the producers a deal: if he and Donut survive to reach the [[Sixth Floor]], he will complete only Elite quests there that are tied to ''Vengeance of the Daughter''. The producers accept, and Carl saves Grimaldi and completes the quest "The Show Must Go On."{{cite|2|11}} Because the scene belongs to the show's production, the recap episode barely shows how Carl escaped.{{cite|2|14}} Elites also frequent the members-only area of the [[Desperado Club]].{{cite|2|15}}
+
+{{Spoiler|book=5|spoiler=<p>Carl's contract with [[Sensation Entertainment Inc|Sensation Entertainment]] remains in effect on the sixth floor. Other programs know to avoid him, but because Elites don't always follow instructions, Carl must make a good-faith effort to extract himself if one approaches.{{cite|5|6}} The contract also causes the system to withhold messages flagged with the keyword "Elite" until the Elite involved is dead, which blocks the crawler [[Miriam Dom]]'s calls for help{{cite|5|44}} while she and [[Prepotente]] are hunted by the Elite vampire hunter Viscount Fog.{{cite|5|47}}</p><p>On the Hunting Grounds, Signet's storyline continues alongside that of a second Elite, [[Areson the Wise]].{{cite|5|13}} Carl eventually concludes the storyline is doomed: its target, High Elf Queen Imogen, is the country boss of the [[Butcher's Masquerade Ball|Butcher's Masquerade]],{{cite|5|24}} and the main showrunners will not let a secondary production hijack the floor's climax.{{cite|5|64}} During the Masquerade, Empress [[D'nadia|D'Nadia]] tells Signet that her mother and fallen friends were never real.{{cite|5|73}} Signet casts her Ink Marauder spell{{cite|5|73}} and dies beside Imogen.{{cite|5|74}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Carl's lawyer, [[Quasar]], warns him that Sensation Entertainment has been bought by a subsidiary of [[Dream|The Dream]], which now demands the third season Quasar negotiated, and advises him to stay away from Elites.{{cite|7|1}} During [[Faction Wars (game)|Faction Wars]], Carl encounters Herman the Fleet, a level 70 Elite ogre strongman serving as a legionnaire for the [[Princess Posse]]. Herman, fighting against orders he has been given, is covered in hidden explosive satchels. The Posse's adjutant, [[Victory|Baroness Victory]], kills him before he can detonate, then files a grievance against the Dream for exerting undue influence on an Elite to affect Faction Wars.{{cite|7|13}}</p>}}
+
+== Dungeon Lore ==
+The serials starring Elites are not made by the dungeon's operators. According to [[Zev]], no one in the [[Kua-Tin]]'s system may run serials while running the game, so the dramas are produced by private groups, as the talk shows are. ''[[Vengeance of the Daughter]]'', for example, is produced by [[Sensation Entertainment Inc|Sensation Entertainment]], Incorporated, an entity from one of the center systems.{{cite|2|12}} Viewers take particular delight when [[Crawler|crawlers]] disrupt these productions.{{cite|2|7}}
+
+{{Spoiler|book=3|spoiler=<p>Secondary programs use [[Control Sigil|control sigils]] to keep crawlers and mobs within a storyline's boundaries. Sigils glow blue while active and can be switched on and off without the dungeon AI, though their use is considered sloppy programming because they are easy to break. [[Carl]] can see them through his [[Escape Plan Skill|Escape Plan]] skill.{{cite|3|6}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>According to [[Mordecai]], the showrunners control the storylines, but the AI picks the specific loot and can adjust a story to fine-tune its difficulty or keep the game "fair."{{cite|4|9}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Everything that happens with an Elite is licensed to the owners of that Elite's program, which is why Carl's third-floor exploits never appeared in recap episodes.{{cite|5|24}} A hard rule bars secondary productions from interfering with the main event: if an Elite enters a scene that belongs to the main production, the courts must decide who owns the rights to what happens next, and the production company can be contractually forced to direct its Elite to act prematurely.{{cite|5|66}}</p><p>Most secondary programs end on the sixth floor. Only a limited number receive licenses to continue after it collapses, granted by AI decision at the end of the floor, or by lottery if several programs qualify. An old rule also lets showrunners running below expected profits grant emergency use to a single program for an extra twenty percent paid to [[Borant Corporation|Borant]]; [[Quasar]] uses it to try to secure ''Vengeance of the Daughter'' the equivalent of a third season.{{cite|5|13}}</p>}}
+
+== Trivia ==
+* Despite the "non-boss" label in the achievement description, an Elite can also be a boss: [[Grimaldi|Ringmaster Grimaldi]] is both an Elite and a level 85 [[Boss|City Boss]].{{cite|2|10}}
+* [[Mordecai]] compares a crawler crashing an Elite's storyline to tossing Jason from a ''Friday the 13th'' movie into a late-season episode of ''Jane the Virgin''.{{cite|2|7}}
+
+== Speculation ==
+{{Spoiler|book=5|spoiler=<p>Seeing how readily the showrunners push [[Tsarina Signet]] to act out of character, [[Carl]] wonders whether Elites could be made self-aware, as regular NPCs can.{{cite|5|16}} The crawler [[Herot]] later claims that Elites can be woken up, but Carl's attempt to warn Signet is unsuccessful.{{cite|5|63}} Signet's final request, that her family be told she acted of her own free will, leaves open whether her last act was scripted or her own.{{cite|5|74}}</p>}}
+
+== References ==
+<references />
+
+[[Category:Races]]
+[[Category:Mob Types]]
+[[Category:NPCs]]
+[[Category:Dungeon Mechanics]]
+[[Category:Dungeon Lore]]
+[[Category:Shows]]
+[[Category:Floor 3]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]
+[[Category:Needs photo]]

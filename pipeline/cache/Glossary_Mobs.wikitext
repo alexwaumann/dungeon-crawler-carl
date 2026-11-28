@@ -1,0 +1,6 @@
+{{Glossary Entry
+| Title = Mobs
+| Definition = <p>In the world of MMOs, a '''mob''' is any non-crawler entity whose primary purpose is to be killed for experience, loot, or to complete quests. These are typically monsters that share a common descriptive name (e.g. Goblin Bomb Bards).</p>
+
+<p>In the [[Dungeon]], mobs may be fashioned after actual alien races (e.g. [[Tuskling]]s), created by the [[System AI]], or designed by a team of the [[Dungeon Crawler World#Storylines & Secondary Productions|production company's]] writers.{{cite|1|35}}</p>
+:<small>Main article: [[Mobs]] | See Also: [[:Category:Mob Types]]</small>}}

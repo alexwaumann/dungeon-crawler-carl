@@ -1,0 +1,74 @@
+{{Spells
+|title1=
+|image1=Magic missile Art by @kebirch, Instagram.jpg
+|caption-image1=Art by @kebirch, Instagram
+|cost=5 mp (levels 1-4) <br> 3-6 mp, caster's choice (level 5 and above)
+|casting=
+|cooldown=
+|target=
+|duration=instant
+|effect=
+*Inflicts magic damage
+*Damage scales with the mana invested in the cast
+*May ignite the target (level 10 and above)
+|associated equipment=
+*[[Tomes|Tome of Magic Missile]]
+*[[Prism Industries Capacitating and Focusing Goggles]]
+|class=
+|users=
+*[[Donut]]
+*[[Laminak]]
+}}
+
+{{Quote|Cats don't shoot lasers from their eyes, either, but here we are, Carl.|[[Donut]]{{cite|2|15}}}}
+
+'''Magic Missile''' is a basic ranged attack [[Magic & Spells|spell]] that fires bolts of energy at a target. It is the signature attack of [[Donut]], who fires the bolts from her eyes.{{cite|1|8}}
+
+==Description==
+Each bolt travels in a straight line until it strikes something. The caster must aim, and bolts can miss.{{cite|1|8}} When [[Laminak]] fairies cast the spell, their hands glow red first.{{cite|1|33}} The blasts are loud, which makes the spell a poor choice when a [[Crawler]] is trying to stay hidden.{{cite|2|5}}
+
+A cast costs five mana at base level,{{cite|1|8}} and damage scales with the mana spent. A solid hit can vaporize a small mob outright,{{cite|1|23}} and a hit to the face can [[Stun Debuff|Stun]] a target long enough for a follow-up attack.{{cite|1|10}} Damage falls off sharply against stronger targets such as bosses.{{cite|1|11}} At low levels, the cost limits a caster to a few shots,{{cite|1|8}} and the cooldown on [[Potion|mana potions]] prevents rapid refills mid-fight.{{cite|1|11}}
+
+{{Spoiler|book=3|spoiler=<p>The [[Prism Industries Capacitating and Focusing Goggles]] focus energy-based spells cast from the eyes, letting the caster split a missile into as many as four bolts or store one shot's energy and add it to the next.{{cite|3|15}} Split missiles lose much of their force; a three-way split takes about a third of a mob's health.{{cite|3|16}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Magic Missile counts as a fire spell for the [[Enchanted Nipple Ring of the Superior Fire Demon’s Hand Maiden|Enchanted Nipple Ring of the Superior Fire Demon's Hand Maiden]], which raises its damage by a percentage equal to the wearer's Intelligence.{{cite|6|2}} A Valtay Perso-Shield classes it as a corporeal magic attack and offers partial protection against it.{{cite|6|52}}</p>}}
+
+==Level Up==
+<div class="half-space-list">
+*'''Level 5.''' The caster chooses how much mana to spend per cast, from three to six points, lowering or raising the damage of each missile accordingly.{{cite|1|23}}
+*'''Level 10.''' Hits may set the target on fire.{{cite|2|6}}</div>
+
+{{Spoiler|book=7|spoiler=<p>At level 15, the spell triples in power.{{cite|7|73}} [[Donut]] takes the [[Brain Trust Skill|Brain Trust]] benefit once her Intelligence passes 100.{{cite|7|77}} Brain Trust runs all of the holder's spells one level higher, so she effectively casts the spell at level 16, at which point a missile reduces its target to atoms.{{cite|7|80}}</p>}}
+
+==Story==
+[[Donut]] receives a [[Tomes|Tome of Magic Missile]] in a Silver [[Adventurer Box]] shortly after entering the [[First Floor]] and learns the spell immediately.{{cite|1|7}} Her first casts blow out a [[Bad Llama]]'s eye and take roughly three quarters of its health. She raises the spell to level 3 on the same floor,{{cite|1|8}} earning a gold box as one of the first 100 crawlers to do so.{{cite|1|9}} Against the [[Hoarder]], the missiles barely affect the boss, and the potion cooldown leaves her unable to cast at a critical moment.{{cite|1|11}} The spell reaches level 5 during a fight with [[Troglodyte]]s.{{cite|1|23}}
+
+On the [[Second Floor]], a [[Laminak]] fairy casts the spell at [[Carl]]; boosted by the extra 20% damage fairy-class mobs deal to anyone holding a [[Goblin Pass Tattoo|Goblin Pass]],{{cite|1|6}} the missile breaks bones in his chest.{{cite|1|33}} The spell is at level 9 when Donut reaches the [[Third Floor]]{{cite|2|2}} and reaches level 10 during the retreat from [[Grimaldi]]'s circus, where her missiles set [[Former Circus Lemur|lemurs]] alight.{{cite|2|6}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], the missiles bounce off [[Gore-Gore]]'s chest.{{cite|3|11}} After [[D'nadia]] sends Donut the [[Prism Industries Capacitating and Focusing Goggles]] in her first [[Benefactor Box]], she practices the four-way split.{{cite|3|15}} Other crawlers also use the spell: a missile from one of [[Hekla]]'s mages takes almost a quarter of Carl's health despite his [[Wisp Armor Spell|Wisp Armor]].{{cite|3|24}} At the end of the floor, Donut stores a full-power shot in her goggles and releases it as part of a double shot at a province boss.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Donut takes the [[Glass Cannon Class|Glass Cannon]] class, which lowers the cost of her spells and speeds up their training.{{cite|4|1}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>The Glass Cannon class lets Donut keep the enhanced version of the spell on the [[Sixth Floor]].{{cite|5|1}} She uses low-powered missiles to strip the invisibility from a pack of [[Night Weasel]]s.{{cite|5|2}} The spell stalls at level 11 despite constant use, and [[Mordecai]] schedules training for her in the Magic Workshop.{{cite|5|4}} By late in the floor it is nearly level 12.{{cite|5|55}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>During [[Faction Wars (game)|Faction Wars]] on the [[Ninth Floor]], the targeting skills of Donut's [[Tiara of a Thousand Lights|tiara]] and her [[Deathbed Hellcat Class|Deathbed Hellcat]] class let her hit anything within line of sight, and she uses the spell to snipe from the top of the Nest tower.{{cite|7|61}} Over several hours, her missiles destroy the towers of [[Larracos]] and the war mages manning them.{{cite|7|73}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], a single missile kills Great Rusty instantly.{{cite|8|43}} In the casino, Donut's missiles repeatedly knock down the shapeshifting mimic Mitch as he tries to re-form; once Carl's [[Eye of the Bedlam Bride Tattoo|Eye of the Bedlam Bride]] freezes him in place, a full-strength missile kills him.{{cite|8|86}}</p>}}
+
+==Trivia==
+*Magic Missile shares its name with a first-level spell from tabletop fantasy roleplaying games.
+*[[Mordecai]] uses the spell to explain the difference between [[tomes]] and [[scrolls]]: a tome teaches a spell permanently, while a scroll casts it only once.{{cite|1|7}}
+
+==Gallery==
+<gallery>
+Magic missile by beth.jpg|Art by Beth Anne Ho, Reddit
+Magic Missile u-AiHeiChu.jpg|Art by u/AiHeiChu, Reddit
+Magic missile Art by @kebirch, Instagram.jpg|Art by @kebirch, Instagram
+</gallery>
+
+==References==
+<references />
+
+[[Category:Spells]]
+[[Category:Donut]]
+[[Category:Floor 1]]

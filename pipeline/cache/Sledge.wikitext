@@ -1,0 +1,120 @@
+{{SpoilH|3}}
+{{Character info
+|name=
+|image1=Sledge.png
+|caption-image1=
+|aliases=Sledgie
+|origin=
+|occupation=Desperado Club Employee / Bodyguard
+|first_appearance=Book 3, Chapter 8
+|crawler_id=
+|crawler_#=
+|species=[[Cretin]]
+|class=
+|age=
+|height=7'0"
+|weight=
+|hair=
+|eyes=
+|level=35 (Book 3, Ch 8)
+|highest_stat=
+|skills=
+|spells=*Magic protection spell
+*[[Zerzura Spell|Zerzura]]
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=[[Royal Court of Princess Donut]]
+|guild=
+|organizations=[[Desperado Club]]<br>[[Princess Posse]]
+|patrons=
+|gods=
+|allies=*[[Bomo]]
+*[[Donut]]
+*[[Carl]]
+*[[Clay-ton]]
+*[[Very Sullen]]
+|enemies=
+|status=Alive
+|injuries=
+|conditions=
+}}
+
+{{Quote|He buy spell with own money. He buy for Princess protect.|[[Bomo]]{{cite|3|14}}}}
+
+'''The Sledge''' is a [[Cretin]] [[NPCs|NPC]] employed as a bodyguard at the [[Desperado Club]]. He is assigned to the [[Royal Court of Princess Donut]] as its regular security, alongside fellow cretin [[Bomo]].
+
+==Description==
+The Sledge is one of the [[Cretin|cretins]] the [[Desperado Club]] rents to patrons as private security. Like the other cretins, he rarely speaks,{{cite|3|9}} and [[Bomo]] generally speaks for the pair. He is protective of [[Donut]], who regularly rides on his shoulder inside the club.{{cite|3|14}}
+
+==Appearance==
+The Sledge is a seven-foot [[cretin]], a rock creature in a tuxedo,{{cite|3|8}} the standard dress of [[Desperado Club]] security.{{cite|3|9}} After touring the club's strip clubs with [[Donut]], he returns wearing a cowboy hat, a pink feather boa, and a large pin advertising the [[Penis Parade]].{{cite|3|19}}
+
+== Gallery ==
+<gallery>
+Sledge.png
+Sledge Art by u-the doodlemancer, Reddit.jpg|Art by u/the_doodlemancer, Reddit
+</gallery>
+
+==Story==
+===Book 3===
+On the [[Fourth Floor]], [[Clarabelle]] offers [[Carl]] and [[Donut]] private security for their visit to the [[Desperado Club]], since both crawlers are on the bounty list. Carl takes a two-guard package, and the club assigns The Sledge and [[Bomo]]. While Donut is dancing on The Sledge's shoulders, both guards are knocked flat during an attack on her.{{cite|3|8}} Assistant manager [[Astrid]] apologizes for the security failure and grants the pair complimentary security; at Carl's request, she assigns The Sledge and Bomo to the party on every visit.{{cite|3|9}}
+
+On a later visit, The Sledge casts a magic protection spell over the party, which he bought with his own money to protect Donut. By now, Donut rides on his shoulder whenever the party enters the club, and he accompanies her to her [[Dodge Skill|Dodge]] guild training session.{{cite|3|14}}
+
+While Carl confronts [[Frank Q]] at the bar, The Sledge escorts Donut on a tour of the club's strip clubs.{{cite|3|19}} Donut teaches him to use the [[chat]], and he relays club gossip to her, including the news that [[Chris Andrews|Chris]] has killed Frank in a fight and been banned from the club.{{cite|3|20}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>The Sledge and Bomo remain the party's guards at the club on the [[Fifth Floor]], later joined by a third cretin, [[Very Sullen]].{{cite|4|7}} According to The Sledge, Chris, now an [[Igneous]], sat down beside Frank at the counter, crushed his head, and walked out.{{cite|4|10}} After [[Mordecai]] explains that certain NPCs can be hired outright, Donut asks whether she can hire The Sledge.{{cite|4|24}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Through a deal [[Quasar]] negotiates over the [[Gate of the Feral Gods]], The Sledge, Bomo, [[Clay-ton]], and Very Sullen become free mercenaries for the sixth, seventh, and eighth floors, regenerating on the following floor if killed. To replace some of the gate's abilities, Bomo receives [[Teleport to Stairwell Spell|Teleport to Stairwell]] and The Sledge receives [[Zerzura Spell|Zerzura]]. Because these spells make the pair too valuable to risk, Carl keeps The Sledge in the [[Personal Space]] for most of the [[Sixth Floor]].{{cite|5|3}}</p>
+<p>When Carl returns to the personal space from [[Zockau]] calling for protection, The Sledge wraps the party in magic shells.{{cite|5|5}} During the fight at Alucarda, Donut casts [[Clockwork Triplicate]] on him; two duplicates trigger [[Lucia Mar]]'s teleport trap and teleport spell while the real Sledge wheels a bomb to the saferoom door.{{cite|5|35}}</p>
+<p>Zerzura transfers an entire town, including its buildings and NPCs, to a lower floor. It can only be cast at the end of a floor and takes about five minutes, during which the caster must be protected. Carl plans to use it to move the [[Changeling|changelings]] off the floor in place of the gate.{{cite|5|56}}</p>
+<p>For the [[Butcher's Masquerade Ball|Butcher's Masquerade]], The Sledge is assigned to lead half of the changelings through a secret underground entrance into [[Imogen|Queen Imogen]]'s castle and seize the sentinel towers so that the airship [[Twister]] can dock.{{cite|5|67}} When mantises swarm the approach, the airship picks up his group to enter from above instead.{{cite|5|70}}</p>
+<p>He operates the Twister's controls under [[Louis]]'s direction. When mantises take the airship, he jumps to the castle roof with [[Bonnie]], Prudence, and her cubs, still holding the controller, and proposes crashing the Twister into the two remaining guard turrets, citing his experience in Grand Theft Auto.{{cite|5|72}} He destroys both, telling Louis that "Surviving is winning," then prepares to defend the children until the mantises surrounding him turn out to be disguised changelings.{{cite|5|73}}</p>
+<p>At Carl's command, he casts Zerzura from inside the castle.{{cite|5|74}} The spell completes,{{cite|5|75}} and the half-destroyed castle is transferred to the [[Ninth Floor]] with its NPCs and changelings aboard.{{cite|5|76}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>The Sledge, Clay-ton, and Very Sullen go to the ninth floor with the castle, leaving Bomo as the party's only bodyguard on the [[Eighth Floor]].{{cite|6|2}} When the goddess [[Yemaya]] offers Bomo a reward for rebuilding her shrine, he asks to be reunited with The Sledge, and she teleports him to The Sledge in [[Larracos]].{{cite|6|17}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the ninth floor, The Sledge, Bomo, and Very Sullen join the party's Personal Guard platoon.{{cite|7|20}} During [[Faction Wars (game)|Faction Wars]], The Sledge and Bomo run the [[Princess Posse]]'s missile support from Shanty Town, using control rooms modified to resemble the oversized game controllers they already know how to use;{{cite|7|60}} Donut calls in strikes to him directly.{{cite|7|62}}</p>
+<p>When the goddess [[Eris]] casts Bring Forth the Witnesses,{{cite|7|65}} The Sledge is swept into her pile of witnesses for the Ceremony of Chaos, conscious but unable to move or use the chat,{{cite|7|66}} which separates him from Bomo.{{cite|7|70}} After Lucia Mar kills Bomo, Carl assures Donut that The Sledge will know Bomo is not truly dead.{{cite|7|75}} The Sledge takes the loss hard regardless. [[Edgar]] examines him but cannot extract Zerzura, as his tattoo tools do not work on a rock monster.{{cite|7|78}}</p>
+<p>When [[Emberus]] arrives to destroy the ninth floor,{{cite|7|84}} Carl has The Sledge cast Zerzura a final time. The Sledge tells Donut that she no longer needs a bodyguard, and with twenty seconds remaining, he asks Carl whether he made a difference; Carl tells him he did. The spell merges Larracos and Shanty Town into a single settlement and sends it to the [[Twelfth Floor]] with the NPCs, changelings, and [[Dwarf|Semeru]] dwarves sheltering there; hired mercenaries such as The Sledge are not expected to make the trip. The transfer also removes the warlords [[Ferdinand]] and [[Juice Box]] from the floor, forfeiting their posts and giving the Princess Posse the victory.{{cite|7|85}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Clay-ton, now playing in the Desperado Club's band, tells Donut that the cretins' contract has run out and that he does not know where The Sledge, Bomo, and Very Sullen ended up.{{cite|8|85}}</p>}}
+
+==Trivia==
+{{Spoiler|book=5|spoiler=<ul><li>The Sledge gravitates to the [[Frogger]] cabinet in the [[Personal Space]],{{cite|5|3}} where he and [[Bomo]] keep a running rivalry.{{cite|5|10}} His only request before casting [[Zerzura Spell|Zerzura]] at the end of the [[Sixth Floor]] is that Bomo not be allowed to beat his score.{{cite|5|74}}</li><li>[[Donut]] makes him her groomer.{{cite|5|17}}</li><li>He favors gangster films{{cite|5|58}} and becomes devoted to Grand Theft Auto, teaching a [[changeling]] child how to steal a car in the game.{{cite|5|63}}</li><li>The cretins' hands are too large for standard game controllers, so [[Carl]] resolves to build them cretin-sized ones.{{cite|5|10}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<p>Carl eventually builds the oversized controllers, which sit beside the personal space television on the [[Eighth Floor]].{{cite|6|20}}</p>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>He proposes the name "Los Santos," taken from Grand Theft Auto, for the [[Princess Posse]] stronghold, but the changelings' choice is locked in instead.{{cite|7|13}}</li><li>On the ninth floor he adopts tough-guy one-liners, such as "What does it look like I'm made of? Pudding?"{{cite|7|56}} and "I kill for a living."{{cite|7|62}}</li></ul>}}
+
+==Speculation==
+{{Spoiler|book=8|spoiler=<p>[[Carl]] speculates that expired dungeon-born mercenaries are stored for future crawls or returned to the mercenary market rather than destroyed.{{cite|7|85}} Other surviving cretins were sent to the mercenary markets after the [[Destruction of the Desperado Club|club's destruction]],{{cite|7|10}} and [[Clay-ton]], whose contract also ran out, reappears working at the club on the [[Tenth Floor]].{{cite|8|85}} Whether The Sledge survived is unconfirmed, as is whether he still carries [[Zerzura Spell|Zerzura]], which was granted through the [[Gate of the Feral Gods]] arrangement{{cite|5|3}} and is not a spell cretins normally have.{{cite|7|78}}</p>}}
+
+== Portrayals ==
+In the ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation by Soundbooth, The Sledge is voiced by Ryan Reid.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Desperado Club]]
+[[Category:Desperado Club Employees]]
+[[Category:Floor 4]]
+[[Category:Floor 5]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]
+[[Category:Faction Wars]]

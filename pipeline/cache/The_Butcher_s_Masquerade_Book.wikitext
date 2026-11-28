@@ -1,0 +1,50 @@
+{{DISPLAYTITLE:The Butcher's Masquerade}}
+{{Book
+ | title         = The Butcher's Masquerade
+ | author        = Matt Dinniman
+ | datePublished = 
+*February 19, 2022 (Kindle)
+* May 26th, 2022 (Audiobook)
+ | publisher     =Matt Dinniman 
+ | previous      = [[The Gate of the Feral Gods (Book) | The Gate of the Feral Gods]] 
+ | next          = [[The Eye of the Bedlam Bride (Book) | The Eye of the Bedlam Bride]] 
+|image=<gallery>
+DCCBook05.jpg|1st
+DCC_Book_Cover_05_vAce_2025.webp|Ace
+</gallery>
+|illustrator='''FIRST EDITION'''
+* ''Cover:'' [https://www.artstation.com/lucianofleitas Luciano Fleitas]
+* ''Interior:'' [http://duvelmandice.blogspot.com Andrew Duvall]
+'''ACE EDITION'''
+*''Cover:'' [https://unusualco.work/about Will Staehle]
+|pages=730 (Paperback Edition)|isbn=979-8418566102}}'''''The Butcher's Masquerade''''' is a fictional LitRPG fantasy adventure novel by Matt Dinniman, and the fifth installment in the ''Dungeon Crawler Carl'' [[:Category:DCC Books|book series]].  It is available in paperback, digital, and audiobook formats.
+
+== Official Summary ==
+'''Attention. Attention. The gates are down. The hunters are loose.'''
+
+'''Run, Run, Run.'''
+
+A lush jungle teeming with danger. Savage dinosaurs seeking blood. A fallen princess intent on vengeance. A mysterious, end-of-floor celebration for the top crawlers, dubbed “The Butcher’s Masquerade.”
+
+The sixth floor. The Hunting Grounds.
+
+As the remaining crawlers battle for their lives, a new, terrible threat looms. Outside tourists are finally allowed to enter the game, and they are here and ready to hunt. Among them is Vrah, a famed and veteran hunter, intent on collecting the biggest trophy of her career.
+
+But their prey is far from harmless, and this season they are fighting back.
+
+Dungeon Crawler Carl and Princess Donut return in book five of the acclaimed LitRPG series.
+
+==Cover Gallery==
+<gallery type="noline" widths="200" position="center">
+File:DCCBook05.jpg|First Edition, art by Luciano Fleitas
+File:DCC_Book_Cover_05_vAce_2025.webp|Ace Edition, art by Will Staehle
+File:Book_5_cover_without_lettering.jpg|First Edition (without lettering), art by Luciano Fleitas
+</gallery>
+==Content==
+For Chapter Summaries, See [[Book 5 Chapter Summaries]]
+
+For List of Pop Culture References, See [[Book 5 Pop Culture References]]
+==References==
+<references />
+[[Category:DCC Books]]
+{{DEFAULTSORT:05 The_Butcher's_Masquerade_(Book)}}

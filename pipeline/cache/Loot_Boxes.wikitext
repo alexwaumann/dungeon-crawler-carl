@@ -1,0 +1,106 @@
+{{Item
+|title=
+|image=
+|imagecaption=
+|type=Dungeon Mechanic / Reward System
+|keywords=
+|effects=
+* Grants items, gear, potions, scrolls, and spells to [[Crawler|crawlers]]
+|source=
+* [[Achievements]]
+* [[Bosses|Boss]] kills
+* [[Quests]]
+* [[Sponsors|Patrons]] and viewers
+|buy=N/A
+|sell=N/A
+}}
+{{Quote|There are dozens of types of boxes, and each type of box has six quality tiers. Bronze, then Silver, then Gold, then Platinum, then Legendary, then Celestial.|[[Mordecai]]{{cite|1|4}}}}
+'''Loot Boxes''' are the primary reward mechanism in ''[[Dungeon Crawler World]]''. [[Crawler|Crawlers]] earn them through achievements,{{cite|1|2}} boss kills,{{cite|1|12}} and quests,{{cite|2|4}} and patrons can buy them on a crawler's behalf.{{cite|1|4}}
+
+== Description ==
+Boxes are awarded for unlocking [[Achievements|achievements]]{{cite|1|2}} and for killing [[Bosses|bosses]] (Boss Boxes).{{cite|1|12}} Completing [[Quests|quests]] earns Quest Boxes,{{cite|2|4}} and [[Sponsors|patrons]] can buy [[Benefactor Box|Benefactor Boxes]] for the [[Crawler|crawlers]] they sponsor.{{cite|1|4}} Certain achievements award Fan Boxes, whose contents are chosen by a vote of the crawler's followers; a Fan Box cannot be opened until thirty hours after it is received, while voting takes place.{{cite|2|13}} Fan Box options are drawn from a system-generated list that often includes nonsensical items. Voting on a Gold Fan Box requires having the crawler favorited, and voting on higher tiers costs a small fee.{{cite|2|17}}
+
+=== Tiers ===
+Every box type comes in the same six quality tiers, from lowest to highest:{{cite|1|4}}
+# Bronze
+# Silver
+# Gold
+# Platinum
+# Legendary
+# Celestial
+Bronze boxes generally hold low-value items, while higher tiers usually contain something useful. Most patrons send Silver or Gold boxes, and wealthier patrons may send Platinum.{{cite|1|4}} Boss Boxes scale with the rank of the boss killed: Bronze for a Neighborhood Boss, Silver for a Borough Boss, and so on.{{cite|1|12}} The first three floors are designed to supply crawlers with large amounts of low-tier loot; from the [[Fourth Floor]] onward, achievements become harder to earn.{{cite|1|12}}
+
+According to [[Odette]], Legendary boxes are relatively common, while Celestial boxes are an order of magnitude better; a single Celestial box can make a weak crawler nearly unbeatable until the tenth floor. The host company pays the [[Syndicate]] a tax on every non-sponsored box it awards and receives a few free Celestial boxes each season, but each additional Celestial costs more than the last. The premium exists because freely awarded Celestials would keep more crawlers alive into the deeper floors, allowing a host to extend a season for profit.{{cite|2|Epilogue}}
+
+Some achievements upgrade a box after it is awarded. The Hadji achievement, granted for completing a quest in an unusual way, raises a Quest Box by one tier, and a second achievement raises it by two;{{cite|2|13}} during the current season, this second achievement was called Bandit.{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<p>The [[System AI]] may award certain superfluous achievements and boxes up to the Platinum tier on its own authority.{{cite|3|2}} The top ten crawlers on the [[Leaderboard|leaderboard]] carry bounties,{{cite|2|Epilogue}} and from the Fourth Floor onward, a crawler who kills one of them receives the bounty in a loot box.{{cite|3|3}}</p>}}
+
+=== Loot Selection ===
+Loot is not random. According to Odette, the rules allow the System AI to make a crawler's loot more convenient when keeping that crawler alive is profitable, or less convenient when that would make the show more interesting.{{cite|1|29}} The AI generally chooses the prizes, while the show's writers set up the circumstances in which boxes are earned.{{cite|2|Epilogue}} Drops are keyed to a crawler's race rather than their class, so a human barbarian may receive a necromancer's staff.{{cite|1|7}}
+
+=== Benefactor Boxes ===
+No standard box will produce off-world technology such as a pulse rifle or automated power armor. Benefactor Boxes, which only patrons can send, are the exception: they hold the rarest items in the game and may contain gear from the patron's homeworld, including technology. Even a Bronze Benefactor Box outclasses a Gold [[Adventurer Box]].{{cite|1|4}}
+
+Beginning with the current season, each crawler may have up to three patrons, with the slots auctioned at the start of the fourth, fifth, and sixth floors. A patron who bids above the standard patronage fee receives a discount on boxes for that crawler, while one who underpays is charged extra.{{cite|1|31}}
+
+{{Spoiler|book=3|spoiler=<p>Benefactor Boxes are prohibitively expensive even at Bronze, and according to [[Mordecai]], a Bronze Benefactor Box generally holds better loot than a regular Platinum box.{{cite|3|13}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>A sponsor cannot choose the tier of the box its gift arrives in; the item's origin, value, rarity, and other factors determine the required box type.{{cite|4|8}} Because sending an exceptional item is extremely costly, benefactors commonly send an item on one floor and upgrades for it on later floors, since several Bronze and Silver upgrade boxes cost a fraction of a single Legendary. Sponsors may send more than one box per floor, at even greater expense.{{cite|4|9}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Benefactor items are commonly restricted to their recipient, which prevents other players from killing the crawler for the gear; only a rare scroll called Cracker Jack can remove the restriction.{{cite|5|60}} Sponsors may also include notes in boxes. Notes are expensive, and the rules require them to be vague; a note that is too explicit is "translated" into code by the AI.{{cite|5|55}}</p>}}
+
+== Appearance ==
+A box's appearance varies with its type and tier. A Bronze Pet Box is about half the size of a military footlocker, with a hedgehog-like animal stenciled on the lid, while a Silver Goblin Box appears assembled from scraps of silver-colored metal and bears an etched goblin skull. Higher-tier boxes are larger and more elaborate: the Legendary Pet Box that [[Carl]] opened during the [[tutorial]] was three times the size of its Bronze counterpart, carved with silver-and-gold patterns, with clockwork gears that ratcheted as it opened.{{cite|1|5}}
+
+{{Spoiler|book=6|spoiler=<p>Some boxes are elaborately themed. The Gold Gobble Box is shaped like a turkey,{{cite|6|49}} and the Celestial Predator Box appears as a glowing, spinning demon skull that bursts into a cloud of fireflies when it opens.{{cite|6|3}}</p>}}
+
+== Operation ==
+A crawler cannot access boxes until their [[inventory]] is activated during [[tutorial]] training;{{cite|1|4}} until then, unopened boxes wait in the "Awards and Boxes" tab of the inventory menu.{{cite|1|2}} Boxes can only be opened in a safe area.{{cite|1|2}} Every guildhall qualifies, including the [[Tutorial Guild Hall]], but not every [[Safe Room|safe room]] is a guildhall.{{cite|1|5}}
+
+Crawlers may hold unopened boxes indefinitely, but opening them is all-or-nothing: once a crawler chooses to open, every accumulated box opens in sequence. The boxes float out of the inventory in single file, ordered from lowest to highest tier, and open one at a time. Each box vanishes in a puff of smoke, and its contents drop to the ground before transferring automatically to the crawler's inventory. Unopened boxes cannot be sold or transferred to other crawlers.{{cite|1|5}}
+
+A box will never drop cursed loot, but it can drop unstable or damaged items, so crawlers are advised to read every item description before using or equipping anything. As [[Mordecai]] puts it: "Always, always. No exceptions."{{cite|1|5}}
+
+== Story ==
+=== Book 1 ===
+Loot boxes are the main source of gear, potions, and spells for [[Carl]] and [[Donut]].{{cite|1|12}} In the [[Tutorial Guild Hall]], Carl's Legendary Pet Box produced an [[Enhanced Pet Biscuit]], which Donut took before he could decide what to do with it.{{cite|1|5}} The biscuit gave her the ability to speak{{cite|1|6}} and reclassified her from a pet to a crawler.{{cite|1|7}}
+
+The [[System AI]] also awards boxes for unusual or taboo feats. On the [[First Floor]], Carl and Donut each received a Bronze Asshole's Box for killing an infant and a Gold Asshole's Box for killing more than 20 non-combatants in a single attack.{{cite|1|19}}
+
+=== Book 2 ===
+On the [[Third Floor]], every crawler in the initial blast zone of the [[Remex|Remex the Grand]] event quest had been promised a Platinum Quest Box. Because the [[Royal Court of Princess Donut|Royal Court]] resolved the quest in an unexpected way, the Bandit achievement upgraded 83 of those boxes to Celestial. [[Borant Corporation|Borant]] appealed to a [[Syndicate]] court and lost, then used its single per-season veto to cancel every prize from the quest, leaving Carl, Donut, and [[Katia]] with nothing. The only exception was [[Quan Ch]], who had already opened his box. Borant removed the Hadji and Bandit achievements that same night.{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Carl, Donut, and Katia each received a Platinum box from the AI containing coupons for a free level-three [[Personal Space]], along with environmental upgrades, crafting tables, and table upgrades. [[Mordecai]] believed every crawler affected by Borant's veto had received the same prize, and attributed it to the AI acting out after its decision was overruled.{{cite|3|2}}</p><p>This was the first season of ''[[Dungeon Crawler World]]'' in which every crawler was assigned a sponsor, and the volume of requests delayed [[Benefactor Box]] deliveries.{{cite|3|13}} Katia became the first crawler to collect a bounty, receiving 500,000 gold in a Legendary bounty box.{{cite|3|25}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Carl received a Silver Benefactor Box from the anti-crawl group [[Open Intellect Pacifist Action Network]] (OIPAN), containing a [[Toraline|Toraline Root Vegetable]].{{cite|4|8}} At the floor's climax, OIPAN sent Carl an Emergency Platinum Benefactor Box, which Mordecai believed was likely the most expensive box in the game's history. It held an Enchanted Xistera Extension Slot, an attachment for Carl's [[Xistera|xistera]].{{cite|4|34}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Carl gained [[Plenty|the Plenty]] as a sponsor.{{cite|5|41}} Gold boxes from the Plenty and [[Apothecary|the Apothecary]] gave Carl and Donut items with identical effects, leading Mordecai to conclude that the two sponsors were coordinating.{{cite|5|43}} OIPAN's next box held a [[Pawna's Cries]] potion and a note reading "Save the toraline," which carried a hidden instruction for Carl to secretly give the potion to Donut.{{cite|5|55}} Further items intended for Donut arrived in other crawlers' boxes.{{cite|5|57}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>Celestial boxes became more common on the [[Eighth Floor]]. Carl earned his first through the Apex Predator achievement,{{cite|6|2}} and his Celestial Predator Box held [[Scavenger's Daughter Upgrade Patch|The Scavenger's Daughter]], a back patch for his jacket.{{cite|6|3}} Donut received her first Celestial box as a Benefactor Box{{cite|6|72}} from her new sponsor, [[Long Haul Biological Waste Management Solutions]].{{cite|6|29}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], the attack on [[Club Vanquisher]] resulted in seven Celestial boxes, after which the [[Valtay Corporation|Valtay]] and Borant went to court arguing that the AI's recent "takeover" released them from paying for awarded loot.{{cite|7|56}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>Donut's War Crime spell earned her two Celestial boxes,{{cite|8|8}} awarded on the Ninth Floor{{cite|8|9}} and opened on the [[Tenth Floor]].{{cite|8|8}} One held the [[Crupper of the Benevolent Champion]];{{cite|8|8}} the other granted a celestial boon that permanently enhanced the claws on one of her paws.{{cite|8|9}}</p>}}
+
+== Trivia ==
+* Across the history of ''[[Dungeon Crawler World]]'', only 2,145 Celestial boxes have ever been awarded. [[Odette]] received three of them, one short of the single-crawler record of four.{{cite|2|Epilogue}}
+* Before the current season, the most Celestial boxes awarded in a single season was 18, during a [[Naga]] season. The Blood Sultanate of the Naga ran the first crawl ever to lose money and has not hosted a season since.{{cite|2|Epilogue}}
+{{Spoiler|book=3|spoiler=<p>The [[System AI]] sometimes gives boxes long, taunting names. The first followed Borant's veto: the Platinum It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box.{{cite|3|2}}</p>}}
+{{Spoiler|book=7|spoiler=<p>Another example is the Platinum [[Have You Goddamned Figured Out How To Use This In Conjunction With the Fucking Voodoo Book Yet? Jesus Christ I Can Only Help You So Much box|Have You Goddamned Figured Out How To Use This In Conjunction With the Fucking Voodoo Book Yet? Jesus Christ I Can Only Help You So Much Box]], awarded to Carl for killing an opponent with a borrowed skill or spell.{{cite|7|57}}</p>}}
+
+== References ==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Loot Boxes]]
+[[Category:Dungeon Mechanics]]
+[[Category:Floor 1]]

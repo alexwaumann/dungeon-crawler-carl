@@ -1,0 +1,30 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Cave Mudge Bonker by OutFold.jpeg
+| caption-image1 = Art by u/OutFold, Reddit
+| class = Orc
+| floors = [[Fourth Floor]]
+| height = 4' 6" (1.37m)
+}}'''Cave Mudge Bonkers''' (or "Bonkers") are a [[Fourth Floor]] [[mobs|mob]] that can be found on the Yellow Line.{{cite|3|4}}
+
+==AI Description==
+<blockquote>'''Cave Mudge Bonker. Level 19.''' <br>In the hierarchy of Cave Mudge society, the Bonker is about as high on the list as a commoner can get. These odd, war-like creatures are said to have once been a star-faring nation, but something happened to cause them to regress back to the stone age. Probably too much reality TV. Don’t let those skinny legs fool you. When these guys get to bonkin’, they can be pretty darn quick.<ref>{{ref|3|4}} (p. 64). Dandy House. Kindle Edition.</ref></blockquote>
+
+==Description==
+Bonkers are gray-skinned, pig-like, corpulent monsters wobbling on thin legs.  Their heads are topped with wisps of oily black hair, and feature black beady eyes and shark-like mouths.  They have no necks and stand at approximately 4' 6" (1.37m) tall.  They are armed with wooden clubs studded with nails.{{cite|3|4}}
+
+When killed, they drop their clubs, a few [[gold]] coins, and occasionally a liver (labeled as an alchemical supply).{{cite|3|4}}
+
+==Story==
+===Book 3===
+The [[Royal Court of Princess Donut]] spends a bit of time at the start of the [[Fourth Floor]] farming the Cave Mudge Bonkers by shooting them while standing on the platforms, but quickly move on when they realize they couldn't really level up that way. {{cite|3|4}}
+
+
+==Speculation==
+*Given that the entire Iron Tangle is a political parody, these are most likely a jab at the [[Tuskling]] or [[Skull Empire]].
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

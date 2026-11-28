@@ -1,0 +1,38 @@
+{{Item
+|image=Fae Crupper by Kat.monedero.jpg
+|imagecaption=Art by @Kat.monedero, Instagram
+|type=Clothing (Waist or Back Slot?)
+|keywords=[[Fairy]]
+|effects=* +2 DEX
+|source=[[Loot Boxes]]
+}}{{Quote | quote = “What? Are you scared of my butt or something? I’ll have you know it is glorious.” She waggled it at the elves, jingling the crupper that hung like a skirt across her backside. “This is an award-winning derriere!”<ref>{{ref|2|20}} (p. 263). Dandy House. Kindle Edition.</ref>}}
+The '''Enchanted Fae Scale Quadruped Crupper of the Fleet''' is a piece of silver, skirt-like armor that covers the rear half of a quadruped's body (but not their stomach), with a special slot for the tail, and hangs about halfway to the floor.{{cite|1|19}} It boosts the wearer's [[Player Stats#Dexterity (DEX)|Dexterity]], but jingles a little when the wearer moves and "poofs" out like a skirt when they fall.{{cite|1|19}}{{cite|1|23}}{{cite|1|33}}
+
+==AI Description==
+<blockquote><p>'''Enchanted Fae Scale Quadruped Crupper of the Fleet.''' <br />'''Boy is that a fucking mouthful. By the gods.''' <br />'''+2 to Dexterity.'''</p>
+<p>'''Light and flexible, this scale armor is made from [[Fae Steel]]. While not as strong as Elven mail or even good Orcish steel, it’s the strongest alloy that [[fairy|fairy folk]] can wear. It’s not the best protection, but it’ll make your ass look oh so pretty.<ref>{{ref|1|19}} (p. 147). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+===Gallery===
+<gallery>
+Fae Crupper by Kat.monedero.jpg|Art by @Kat.monedero, Instagram
+Fae Crupper by Saphadoo.jpg|thumb|Art by u/Saphadoo, Reddit, Art Station
+Donut by Smellophone.jpg|thumb|Art by @smellophone, Tumblr
+Crupper.png|thumb|Art by u/grafikat, Reddit
+Crupper @lachlanm 24.jpg|thumb|Art by @lachlanm_24, Instagram
+Donut Art by @KatCoreStudios, Reddit.jpg|thumb|Art by @KatCoreStudios, Reddit
+</gallery> 
+
+==Story==
+===Book 1===
+[[Donut]] receives the Fae Scale Crupper in a Bronze [[Boss Box]] on the [[First Floor]], after she and [[Carl]] kill the [[Goblins|Goblin Chieftain]].{{cite|1|19}}  
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Clothing]]
+[[Category:Floor 1]]
+[[Category:Donut]]
+{{DEFAULTSORT:Fae_Scale_Quadruped_Crupper_of_the_Fleet}}

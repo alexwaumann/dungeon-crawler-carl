@@ -1,0 +1,47 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{Item|title=|type=Permanent|effects=Various|source=[[Benefactor Box]]|image=Valti 23.jpg}}'''Valtay Corporation Neural Enhancers''' are pills that cause permanent changes in the brain.  
+
+==System Description==
+<blockquote>
+<p>This item is compatible with your Morphology and Interface.</p><p>
+Warning: This pill will cause a permanent change to your brain. This item cannot be unequipped or undone once installed.</p><p>
+Warning: You do not have a Valtay Corporation Neural Interface installed. While your current wetware system is compatible with this Neural Enhancer, it is recommended you visit a Valtay Corporate Outreach Center to discuss upgrade options. Payment and Legacy plans available. Keeping the Best of You alive.</p><p>
+Current wetware: Syndicate Crawl Version 47.002.Human.{{cite|3|13}}</p></blockquote>
+
+==Description==
+Neural Enhancers are available in [[Syndicate]] space, or can be delivered to [[Crawler |crawlers]] in [[Benefactor Box |Benefactor Boxes]] from their [[Sponsors]]. Once consumed, the Neural Enhancer grants specific abilities; these abilities work both inside and outside of [[Enhancement Zones]], and cannot be unequipped or uninstalled.{{cite|3|13}}
+
+Even if your current [[Wetware]] is compatible with the pill, [[Valtay]] recommends visiting a Valtay Corporate Outreach Center to discuss upgrading your current wetware with a Valtay Corporation Neural Interface. Payment and legacy plans are available.{{cite|3|13}}
+
+==Types==
+===Valtay Corporation Neural Enhancer #275. Variant 35.j===
+<blockquote>'''Taking this pill will install the following upgrade to your interface: Current elevation and airspeed.'''<ref>Dinniman, Matt. The Gate of the Feral Gods: Dungeon Crawler Carl Book 4 (p. 123). Dandy House. Kindle Edition.</ref></blockquote>
+
+===Valtay Corporation Neural Enhancer #544. Variant 32.c===
+<blockquote>'''Taking this pill will install the following upgrade to your interface: Identify and Analyze Subspace Portals.'''<ref>Dinniman, Matt. The Dungeon Anarchist's Cookbook: Dungeon Crawler Carl Book 3 (p. 202). Dandy House. Kindle Edition.</ref></blockquote>
+
+Example Interface:
+<blockquote>
+'''Standard Subspace Portal'''.<p>
+'''Analyze? Yes/No'''.</p><p>
+'''Type: Two-way portal. Gated to user.'''</p><p>
+'''Can you pass this portal? Yes.'''</p><p>
+'''Environment on other side of portal: Compatible.'''</p><p>
+'''Visual Analysis? Yes/No.'''</p>
+</blockquote>
+Visual Analysis gives the user a still image of the other side of a portal.{{cite|3|13}}
+
+==Third Party Upgrades Tab==
+If a crawler receives and ingests a Neural Enhancer, they can view it in their [[Heads-Up Display (HUD)]] under the "'''Third-Party Upgrades'''" tab. The tab includes a warning:{{cite|3|13}} <blockquote>''Warning: All communication-based upgrades will be disabled while you are within the dungeon. Any attempts to circumvent dungeon security will result in immediate disqualification.''<ref>Dinniman, Matt. ''The Dungeon Anarchist's Cookbook.'' (p. 203). Dandy House. Kindle Edition. </ref></blockquote>
+
+Upgrades recorded in this tab do not include much information aside from the model number and status, e.g.: "''This upgrade is working properly''."{{cite|3|13}} 
+
+==References==
+<references />
+
+[[Category:Pharmaceuticals]]
+{{Navbox Items}}
+[[Category:Technology]]
+[[Category:Crawler Interface]]
+[[Category:Items]]

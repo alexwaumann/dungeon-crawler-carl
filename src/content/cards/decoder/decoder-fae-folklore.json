@@ -1,0 +1,30 @@
+{
+  "id": "decoder-fae-folklore",
+  "name": "Clurichauns and Laminaks",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 33 },
+  "tagline": "The real folklore behind two Second Floor fairy mobs.",
+  "aliases": [{ "text": "clurichaun" }, { "text": "cluricaune" }, { "text": "laminak" }, { "text": "lamiak" }, { "text": "leprechaun" }],
+  "images": [],
+  "art": "A drunken little fairy-cellar guardian clutching a jug, beside a Basque water spirit with webbed feet. Both look like they've stepped out of an old folk tale into a dungeon.",
+  "chips": [{ "kind": "theme", "value": "Folklore" }],
+  "facts": [
+    { "id": "clurichaun", "text": "Clurichauns are Irish fairies, cousins of the leprechaun, who haunt wine cellars." },
+    { "id": "drunk", "text": "In legend they are always drunk and guard the cellar jealously." },
+    { "id": "laminak", "text": "Laminaks (lamiak) are Basque water spirits, often pictured with duck feet." },
+    { "id": "builders", "text": "Basque tales say they built bridges overnight, vanishing before the rooster crowed." },
+    { "id": "rev-up", "text": "Here both are 'consultants' in Rev-Up, a moonshine sales empire." },
+    { "id": "magic-missile", "text": "These Laminaks even cast Magic Missile." }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "see-also" },
+    { "to": "jug-o-boom", "relation": "see-also" },
+    { "to": "decoder-magic-missile", "relation": "see-also" }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Clurichaun",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Laminak",
+    "https://en.wikipedia.org/wiki/Clurichaun",
+    "https://en.wikipedia.org/wiki/Lamiak"
+  ]
+}

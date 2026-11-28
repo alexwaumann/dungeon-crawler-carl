@@ -1,0 +1,39 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Literal Fire Ants V2.jpg
+| class = 
+| floors = [[Fourth Floor]]
+| type = Trap Monster
+| height =
+| weight =
+| bonuses =
+On Fire
+| penalties =
+| natural_enemies =
+}}{{Quote | quote = "Just like regular ants, but on fire." {{cite|3|5}}}}
+
+'''{{PAGENAME}}''' are a [[Fourth Floor]] [[mobs|mob]] that is part of a trap in the luggage of the [[Reward Room]] of the Yellow Line train car on the [[Iron Tangle]]. {{cite|3|5}}
+
+==AI Description==
+<blockquote>
+'''Literal Fire Ants. Level 1.'''
+
+'''This is a trap monster.'''
+
+'''Like regular fire ants, but with more enthusiasm. Plus they hate you and want you to die. They’re pretty good at making that happen.'''
+</blockquote>
+
+==Story==
+===Book 3===
+[[Donut]] chooses bag number 8 from the porter [[Pierre]] in the Reward Room. Carl goes to unzip the bag when the are in the Employee Break Room with [[Katia Grim]] and the conductor [[Vernon]] after the bag that he choose had a [[Potion of Invisibility]] in it. {{cite|3|5}}
+
+When Carl first tries to open the bag, his [[Find Trap Skill]] activates, but it is too late and the ants are unleashed into the room. {{cite|3|5}}
+
+The fire ants sweep over [[Vernon]], killing him as the [[Royal Court of Princess Donut]] escapes the train. {{cite|3|5}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 4]]

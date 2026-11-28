@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import CardPage from '../../components/CardPage';
+import { loadContent } from '../../lib/content-node';
+
+export function getStaticPaths() {
+  return loadContent().cards.map((c) => ({ params: { id: c.id } }));
+}
+const { id } = Astro.params;
+// The title is deliberately generic: the card may be a spoiler at the reader's position.
+---
+<Base title="Card">
+  <CardPage client:only="preact" id={id}>
+    <div slot="fallback" class="loading">Loading card…</div>
+  </CardPage>
+</Base>

@@ -1,0 +1,34 @@
+{{SpoilH | 3}}
+{{Item
+|effects=
+|source=[[I'm on a train Achievement]]
+|type=Clothing (Chest)
+|title={{PAGENAME}}
+|image=Iron Tangle by BB.png
+|imagecaption=Art by @becca.bird_artwork, Instagram
+|keywords=
+|sell= 5000 gold {{cite|3|15}}
+}}{{Quote | quote = "I briefly examined the stupid train hat we’d received, and it was junk." [[Carl]] {{cite|3|1}}}}
+
+All [[crawlers]] receive the {{PAGENAME}} upon entry to the [[Fourth Floor]] from the [[I'm on a train Achievement]]. {{cite|3|1}}
+
+<!--== AI Description ==
+<blockquote></blockquote>-->
+
+==Appearance==
+A simple, non-magical, blue and white hat with the words “I rode the Iron Tangle” embroidered on it.” {{cite|3|1}}
+
+==Story==
+===Book 3===
+All [[crawlers]] receive the {{PAGENAME}} upon entry to the [[Fourth Floor]] from the [[I'm on a train Achievement]]. {{cite|3|1}}
+
+When trying to figure out how to get back to the higher level stations, [[Carl]] checks out the [[Abyss Station]] #436. The station is a dumping ground for trains at the end of the line, but also includes a portal to the [[Trainyard]] at station #10. Using his [[Neural Enhancers|neural enhancer]] from the [[Valtay Corporation]], he gets a notification that to travel through the portal one needs to equip either an Engineer's Key or the [[Train Conductor's Souvenir Hat]]. He spreads this knowledge through the chat function, only to hear that several crawlers had already sold theirs because of the high gold value. {{cite|3|15}}
+
+
+==References==
+<references />
+
+[[Category:Clothing]]
+[[Category:Items]]
+[[Category:Floor 4]]
+{{Navbox Items}}

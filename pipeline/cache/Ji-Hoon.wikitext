@@ -1,0 +1,36 @@
+{{SpoilH | 3}}
+{{Character_info
+| age = ~25
+| class = [[Knife Sharpener Class]]
+| species = Human
+| origin = Earth: Korea
+| first_appearance = Book 3, Chapter 9
+| status = Deceased
+| level = 21
+| weapon = Enchanted Daggers
+}}{{Quote | quote = “You come for Donut or Carl, you come for all of us. I will freeze the blood in your veins and make your genitals shatter like glass!” <small>-- [[Elle McGibbons]]<ref name="ref|3|p.137">{{ref|3|p.137}}</ref></small>}}
+
+'''Ji-Hoon''' is a deceased [[Crawler]], and the source of [[Donut|Princess Donut]]'s first [[Player Killer Skull]].<ref name="ref|3|9">{{ref|3|9}}</ref>
+
+==Description==
+Ji-Hoon was an approximately 25 year-old Asian man (presumably Korean) partied with an unidentified female spellcaster.  He had a lot of stat-boosting armor, a dozen enchanted daggers, and [[Desperado Club]] access.<ref name="ref|3|9" />
+
+==Story==
+===Book 3===
+Ji-Hoon and his partner attempt to assassinate [[Donut]] in the [[Desperado Club]] on the [[Fourth Floor]] to collect her [[Leaderboard]] bounty. His partner casts a spell to knock down Donut's guards, [[Sledge]] and [[Bomo]], before Ji-Hoon sneaks up behind Donut and attempts to stab the cat with a dagger that deals 100% additional damage when stabbed in someone's back. Donut's [[Cockroach Skill]] activates, saving her life, and she slashes his carotid artery in retaliation, killing him and earning her first Player-Killer Skull. [[Elle McGibbons]] kills Ji-Hoon's partner with an icicle to the eye, earning her first player-killer skull as well.<ref name="ref|3|9" />
+
+Afterwards, Donut laments, "I didn’t want to kill anybody... Maybe those stupid dogs. But not a person. Not a real person."<ref name="ref|3|p.137">{{ref|3|p.137}}</ref>
+
+==Gear==
+[[Katia Grim]] receives most of Ji-Hoon's stat-boosting armor.<ref name="ref|3|9" />
+
+[[Donut]] keeps his dozen enchanted daggers.
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+
+{{Navbox Char}}

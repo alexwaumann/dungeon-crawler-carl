@@ -1,0 +1,36 @@
+{
+  "id": "player-stats",
+  "name": "Stats, Levels, Skills and Spells",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Five numbers that define a crawler, plus levels, skills and spells.",
+  "aliases": [
+    { "text": "Strength" },
+    { "text": "Constitution" },
+    { "text": "Dexterity" },
+    { "text": "Intelligence" },
+    { "text": "Charisma" },
+    { "text": "mana" }
+  ],
+  "images": [{ "src": "player-stats-1.webp" }],
+  "art": "A character sheet hovering in the air with five stats, a level counter and skill bars filling up. Strength is suspiciously higher than Intelligence.",
+  "chips": [{ "kind": "theme", "value": "Character sheet" }],
+  "facts": [
+    { "id": "five", "text": "Strength, Intelligence, Constitution, Dexterity, Charisma. Most adults start at 3 to 5." },
+    { "id": "carl-start", "text": "Carl starts at Strength 6, Intelligence 3, Constitution 5, Dexterity 5, Charisma 4." },
+    { "id": "locked", "text": "Points earned each level can't be spent until race and class on Floor 3." },
+    { "id": "mana", "text": "Mana roughly equals Intelligence, so Carl begins with three points of it." },
+    { "id": "wisdom", "text": "Wisdom was dropped from the list after tweaking it changed people's personalities." },
+    {
+      "id": "cooldown",
+      "text": "Constitution sets potion cooldown: about 15 seconds for Carl, two minutes for Donut.",
+      "since": { "book": 1, "chapter": 25 }
+    }
+  ],
+  "links": [{ "to": "races-and-classes", "relation": "see-also" }, { "to": "decoder-grinding", "relation": "see-also", "since": { "book": 1, "chapter": 4 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Player_Stats",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Skills",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Magic_Spells"
+  ]
+}

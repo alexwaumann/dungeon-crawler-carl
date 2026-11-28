@@ -1,0 +1,35 @@
+{{Race_Infobox
+| image1 =Mind Horror ZeeraTheRogue.webp
+| caption-image1 = Art by u/ZeeraTheRogue, Reddit
+| type = Dungeon Mob
+| floors = [[Second Floor]]
+| bonuses = * Floating
+* Psionic attacks
+| penalties = * Slow moving
+* Weak
+}}'''Mind Horrors''' are a level 4 [[Second Floor]] [[mob]]. They use mostly psionic attacks and look like jellyfish with brains. 
+
+They are related to the [[Third Floor]] mob, [[Brain Boiler]]. {{cite|2|14}}
+
+==Description==
+Mind Horrors are jellyfish-like floating brains with dangling tentacles.  They are physically weak and move slowly, and their bodies have the "consistency of a jam-filled kickball"; sometimes they bounce when they hit the ground, sometimes they splatter.{{cite|1|30}}
+
+They have a psionic attack that does not seem to affect [[crawler]]s with high [[Player Stats#Intelligence (INT)|Intelligence]], but causes a nearly debilitating [[health]]-sapping headache in other creatures. A [[crawler]] with an Intelligence of (3) can feel the headache before seeing the monster.{{cite|1|30}}
+===Gallery===
+<gallery>
+Mind Horror by Erik Wilson.png|Official art by Erik Wilson {{cite|1|30}}
+Mind Horror ZeeraTheRogue.webp|Art by u/ZeeraTheRogue, Reddit
+</gallery> 
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] encounter a group of Mind Horrors shortly after entering the [[Second Floor]] as they try to find a [[Safe Room]]. {{cite|1|30}}
+
+[[Frank Q]] and [[Maggie My]] have a Mind Horror as their game guide who tells them that the only way to survive is to kill other crawlers. {{cite|1|43}} When they talk, they have a deep, rumbly voice. 
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Mob Types]]
+[[Category:Floor 2]]

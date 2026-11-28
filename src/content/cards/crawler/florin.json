@@ -1,0 +1,24 @@
+{
+  "id": "florin",
+  "name": "Florin",
+  "type": "crawler",
+  "firstSeen": { "book": 2 },
+  "tagline": "Crocodile-headed gunman on the recaps with a shotgun that never runs dry.",
+  "aliases": [{ "text": "Floran" }, { "text": "the crocodile guy" }, { "text": "Crocodilian" }],
+  "images": [{ "src": "florin-1.webp" }],
+  "art": "A big crocodile-headed man in a T-shirt stretched over an enormous head, holding a pump shotgun that never seems to run out. He looks gruff and quietly decent.",
+  "chips": [
+    { "kind": "species", "value": "Crocodilian" },
+    { "kind": "class", "value": "Shotgun Messenger", "since": { "book": 2 } },
+    { "kind": "level", "value": 24, "since": { "book": 2 } },
+    { "kind": "floor", "value": 3 }
+  ],
+  "facts": [
+    { "id": "shotgun", "text": "His Mossberg shotgun seems to have unlimited ammo." },
+    { "id": "t-shirt", "text": "Donut wonders how he gets a T-shirt over that enormous head." },
+    { "id": "partner", "text": "Teams up with a healer named Ifechi.", "since": { "book": 3, "chapter": 3 } },
+    { "id": "leaderboard", "text": "Fourth on Odette's first top-ten leaderboard.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "dungeon-crawler-world-show", "relation": "see-also" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Florin", "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"]
+}

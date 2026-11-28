@@ -1,0 +1,28 @@
+{
+  "id": "ralph",
+  "name": "Ralph the Frenzied Gerbil",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 45 },
+  "tagline": "Adorable gerbil, kobold pit-fighting champion, and furious neighborhood boss.",
+  "aliases": [{ "text": "Ralph" }, { "text": "frenzied gerbil" }, { "text": "Ralf" }],
+  "images": [{ "src": "ralph-1.webp" }],
+  "art": "An absurdly cute ordinary gerbil carried into battle by kobolds, until it opens its mouth impossibly wide in a scream that hides its whole body. Cute and horrifying in the same frame.",
+  "chips": [
+    { "kind": "species", "value": "Frenzied Gerbil" },
+    { "kind": "role", "value": "Neighborhood boss" },
+    { "kind": "level", "value": 11 },
+    { "kind": "floor", "value": 2 },
+    { "kind": "danger", "value": 2 },
+    { "kind": "status", "value": "Dead", "since": { "book": 1, "chapter": 46 } }
+  ],
+  "facts": [
+    { "id": "scream", "text": "When he screams, his mouth opens wider than his whole body." },
+    { "id": "plague", "text": "His intro blames gerbils, not rats, for the Black Death." },
+    { "id": "dingoes", "text": "Carl feeds the caged dingoes biscuits, turning them on the kobolds." },
+    { "id": "swallowed", "text": "A dingo swallows him whole. He bursts back out." },
+    { "id": "stomp", "text": "Carl finishes him with a bare foot, as Donut predicted.", "since": { "book": 1, "chapter": 46 } },
+    { "id": "reward-room", "text": "Past his arena lies the pet reward room where Mongo waits.", "since": { "book": 1, "chapter": 46 } }
+  ],
+  "links": [{ "to": "second-floor", "relation": "boss-of" }, { "to": "mongo", "relation": "see-also", "since": { "book": 1, "chapter": 46 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Ralph", "https://dungeon-crawler-carl.fandom.com/wiki/Second_Floor"]
+}

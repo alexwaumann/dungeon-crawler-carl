@@ -1,0 +1,4 @@
+{{Glossary Entry
+|Title = Buff
+|Definition = In RPGs, '''Buffs''' are temporary status effects that boost a character's [[Player Stats|stats]], [[skills]], or [[Magic & Spells|spells]], or provide some other positive benefit.<ref name="Wiki">[https://en.wikipedia.org/wiki/Status_effect Status Effect]. Wikipedia. Accessed Mar 25, 2024.</ref> In the [[Dungeon]], buffs come from items and consumables, and not all of them are temporary. A [[Crawler]] can review their active buffs in their health menu.{{cite|1|7}} Some item-based buffs last 30 hours and must be renewed every night.{{cite|1|30}}
+:<small>See Also: [[Buff|Buffs]], [[:Category:Status Effects]]</small>}}

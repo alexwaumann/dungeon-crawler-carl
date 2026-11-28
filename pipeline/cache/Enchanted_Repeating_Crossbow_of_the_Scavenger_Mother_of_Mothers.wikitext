@@ -1,0 +1,83 @@
+{{SpoilH | 3,4,5,6,7,8}}
+{{Item
+|title=
+|image=Katia Art by @exaggeratedrealit, Instagram.jpg
+|imagecaption=Art by @exaggeratedrealit, Instagram
+|type=[[Enchanted]] Weapon
+|effects= Repeating Crossbow
+|source=
+*Legendary [[Grrl Power Box]]
+}}{{Quote | quote = When fired at full auto, I remembered thinking this thing was like a ranged chainsaw. {{cite|3|24}}}}
+
+'''{{PAGENAME}}''' is a magical crossbow.
+
+== AI Description ==
+<blockquote><p>
+'''Warning: You have a dick.'''</p><p>
+'''Enchanted Repeating Crossbow of the Scavenger Mother of Mothers'''</p><p>
+This is a [[Unique]] item.</p><p>
+This is a repeating, ranged weapon. It has the buffet enchantment, meaning it will not run out of basic ammunition. You may load and fire additional ammunition types to use with this weapon, though any special bonuses will only apply to the stock ammunition.</p><p>
+It is said that the long-forgotten goddess [[Nekhebit]] is both jealous and terrible. When the elf mothers chose to abandon Nekhebit and instead worship [[Apito]], the Oak Goddess, it is written Nekhebit grew enraged. The mighty vulture goddess blamed the male-dominated high elf court for causing her worshippers to stray. As a result, she cursed their seed, thus creating what is today known as the Fae Diaspora. There are dozens of elf and fairy breeds, all of whom may trace their lineage back to the early high elf court, whose cursed offspring sowed the universe.</p><p>
+This crossbow is rumored to have been given to Nekhebit’s last warrior guardian as a gift for remaining true to her faith.
+* This item may only be wielded by a female.
+* For every female in your party, up to thirty, this item’s damage and firing speed is increased by 25 percent.
+* Your strength+level increases base damage 1.5X more than a standard crossbow.
+* +15 Dexterity when wielded
+* +10 Strength when wielded
+* Casts Birth Defect on monster types who generate or birth additional monsters.{{cite|3|24}} 
+</p></blockquote>
+
+==Description & Appearance==
+The crossbow appears to be made of gold, but feels almost plastic. It has an inlay carving of a vulture. {{cite|3|24}}
+
+With two females in a party, the crossbow fires twice a second, auto-loading, cocking, and firing. The base ammo is a magical razor-tipped bolt, about 20 inches long. The bolts disappear after about a minute. {{cite|3|27}}
+
+==Story==
+[[Hekla]] acquires this item quite early in the dungeon, most likely after killing a [[mob]] using a rib from husband's corpse on the [[First Floor]]. She is seen using the crossbow in the [[Dungeon Crawler World: Earth|Recap Episodes]], but it is not named or seen in person until the [[Fourth Floor]].
+
+===Book 2===
+[[Carl]] recalls seeing [[Brynhild's Daughters]] on a recap episode defeat an Owlbear [[Boss|Borough boss]]. Hekla's crossbow “was like a ranged chainsaw.” {{cite|2|19}}
+===Book 3===
+<p>Hekla sometimes does a ninja kick before she shoots an enemy with her crossbow. Donut asks Katia to ask her what the name of the move is and Hekla calls it the 'Donut Kick'. {{cite|3|5}}</p>After Hekla's death, [[Katia Grim|Katia]] loots the crossbow from her corpse. Carl examines its properties and attributes Hekla's decision to surround herself with women to the weapon's party-based bonuses.<ref>{{ref|3|24}}</ref>
+
+A recap episode shows Hekla receiving a [[Grrl Power Box|Legendary Grrl Power Box]] for being the first woman in the dungeon to kill a mob using the corpse of a human male. Carl assumes that this box contained the crossbow.<ref>{{ref|3|25}}</ref> 
+
+Katia subsequently uses it against a Stage 3 DTs Razor Fox while reshaped into a three-legged form with a shield and mounted crossbow.<ref>{{ref|3|27}}</ref>
+
+==== Book 7 ====
+Katia passes the crossbow to Donut, who equips it using a quadruped weapon mount called "The scorpion's bite", received from the [[Apothecary]] in a [[Benefactor Box|Gold Benefactor Box]]. The mount allows ranged weapons to be loaded and fired through inventory actions.<ref>{{ref|7|86}}</ref>
+
+During the confrontation with Huanxin Jinx, [[Donut]] notes that the crossbow is not as powerful as it could be because she has no women in her party. Mordecai loads it with a non-magical bolt containing some of his mother's ashes, which Donut uses to kill Huanxin.<ref>{{ref|7|86}}</ref>
+
+== Ammunition ==
+
+=== Stock Bolts ===
+The crossbow's Buffet enchantment provides unlimited basic ammunition. It can also fire other ammunition types, although its special bonuses apply only to the stock ammunition.<ref>{{ref|3|24}}</ref>
+
+The stock ammunition consists of magical, razor-tipped bolts approximately twenty inches long. They disappear about a minute after being fired.<ref>{{ref|3|27}}</ref>
+
+While Hekla wielded the crossbow, its bolts were fire-tipped and sometimes electrically charged. These effects were lost when Carl's group lost access to the rest of her equipment.<ref>{{ref|3|27}}</ref>
+
+=== [[Dirty Little Phased Bolt]] ===
+Hekla shoots Katia with two Dirty Little Phased Bolts. These invisible bolts conceal their entry wounds and apply Temporary Amnesia and Suffering Bleed. One reduces the victim's health to 10%; a second reduces it to 1%. Their description states that victims who subsequently die are recorded as dying from another source, denying the shooter credit, experience but protecting them from a player-killer skull.<ref>{{ref|3|22}}</ref>
+
+=== [[Bolt of Ophiotaurus]] ===
+Katia receives a Bolt of Ophiotaurus from [[Formidable|Princess Formidable]] in a [[Benefactor Box|Silver Benefactor Box]]. It behaves like a regular crossbow bolt unless it strikes a deity directly in the eye, in which case it suspends the deity's invulnerability for fifteen seconds.<ref>{{ref|3|29}}</ref>
+
+=== Mordecai's ash-tipped bolt ===
+Mordecai loads the crossbow with an unnamed, non-magical bolt containing some of his mother's ashes in its tip. Donut uses it to kill Huanxin.<ref>{{ref|7|86}}</ref>
+
+=== [[Danforth|The Danforth]] ===
+The Danforth is an enchanted crossbow bolt that deals no physical damage. Instead, it anchors the struck part of the target's body in place for two seconds multiplied by the wielder's Crossbow skill level. Its description warns that striking a moving target can have additional consequences because of the physics involved.<ref>{{ref|8|8}}</ref>
+
+Donut fires a Danforth into [[Emberus|Emberus']]<nowiki/>s other eye immediately after striking him with the Bolt of Ophiotaurus, holding him in place while his invulnerability is suspended.<ref>{{ref|8|96}}</ref>
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Weapons]]
+[[Category:Floor 4]]
+{{DEFAULTSORT:Repeating_Crossbow_of_the_Scavenger_Mother_of_Mothers}}

@@ -1,0 +1,23 @@
+[[Category:Needs photo]]
+{{Item
+|type=Low Explosive
+|image=Hob Smoke.jpg
+|effects=covers area in dense white fog
+|source=[[Silk Road|Hobgobs and Boom Sticks]] }}
+
+'''Hobgoblin Smoke Curtains''' are round smoke bombs with fuses, which are relatively inexpensive and generally better than the limited [[Goblin Smoke Bomb|Goblin Smoke Bombs]].{{cite|2|21}}{{cite|2|16}}  When detonated, they coat the entire area in a dense white fog.{{cite|2|21}}{{cite|2|22}}
+
+==Story==
+===Book 2===
+The first time he is in the [[Desperado Club]] and visits the [[Silk Road]] on the [[Third Floor]], [[Pustule]] tells [[Carl]] about how [[Hobgoblin Smoke Curtain]]s are much better then [[Goblin Smoke Bomb]]s. She doesn't have any in stock at the moment, but tells him to come back. {{cite|2|16}}
+
+Before they go back to investigate the administrative building in the [[Medium Skyfowl Settlement]] at night, Carl stops in again and purchases impact-detonated Hob-Lobbers and [[Hobgoblin Smoke Curtain]]s. {{cite|2|21}}
+
+==Trivia==
+* Smoke and fog do not affect ''most'' noncorporeal ghost [[mobs]], but do affect those with a physical presence.{{cite|2|21}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]][[Category:Consumable Items]][[Category:Explosives]][[Category:Floor 3]]

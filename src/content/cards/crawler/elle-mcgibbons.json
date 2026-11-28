@@ -1,0 +1,43 @@
+{
+  "id": "elle-mcgibbons",
+  "name": "Elle McGibbons",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 31 },
+  "tagline": "Elderly Meadow Lark resident Carl wheels to safety as the floor collapses.",
+  "aliases": [
+    { "text": "Elle" },
+    { "text": "Mrs. McGibbons" },
+    { "text": "Elle McGibbon" },
+    { "text": "Ellie" },
+    { "text": "Elle McGib", "since": { "book": 1, "chapter": 37 } },
+    { "text": "Frost Maiden", "since": { "book": 3, "chapter": 8 } }
+  ],
+  "images": [{ "src": "elle-mcgibbons-1.webp" }],
+  "art": "A tiny, very elderly woman with white hair and a streak of brown, sitting in a wheelchair with a blanket over her knees and a wicked, flirtatious grin. She looks frail and entirely unimpressed by the end of the world.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "species", "value": "Frost Maiden", "since": { "book": 3, "chapter": 8 } },
+    { "kind": "class", "value": "Blizzardmancer", "since": { "book": 3, "chapter": 8 } },
+    { "kind": "role", "value": "Resident" },
+    { "kind": "level", "value": 13, "since": { "book": 2 } },
+    { "kind": "floor", "value": 2 },
+    { "kind": "floor", "value": 3, "since": { "book": 1, "chapter": 41 } }
+  ],
+  "facts": [
+    { "id": "wheelchair", "text": "Carl pushes her wheelchair into a storm shelter as the First Floor collapses." },
+    { "id": "age", "text": "Ninety-nine, widowed, and openly flirting with Carl.", "since": { "book": 1, "chapter": 37 } },
+    {
+      "id": "ceiling",
+      "text": "The Rage Elemental's reversed gravity pins her to the ceiling; Carl carries her out.",
+      "since": { "book": 1, "chapter": 38 }
+    },
+    { "id": "barry", "text": "Sometimes mistakes Carl for her late husband, Barry.", "since": { "book": 1, "chapter": 41 } },
+    { "id": "leaderboard", "text": "Lands tenth on Odette's first top-ten leaderboard.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "member-of" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Elle_McGibbons",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Meadow_Lark",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"
+  ]
+}

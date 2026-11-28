@@ -1,0 +1,50 @@
+{{SpoilH|3}}
+{{Item
+ | title         = Enchanted Wrestling Belt of the Great Gorgo
+ | image         = Wrestling Belt by Nullicat.jpg
+| imagecaption=Art by nulli.cat, Reddit
+ | type          = Belt
+ | keywords      = Enchanted
+ | effects       = 
+* +5% [[Strength]]
+* +5% [[Constitution]]
+* The [[Avalanche Benefit]]
+ | source        = Platinum [[Slam Master Box]]{{cite|3|25}}
+ | buy           = 
+ | sell          = 
+}}{{Quote| quote = Man,we need to stick you to the front of another train<br>-- <small>[[Carl]]</small>{{cite|3|25}}}}
+
+The '''Enchanted Wrestling Belt of the Great Gorgo''' is an item belonging to [[Katia Grim]].
+
+==Appearance==
+A gold wrestling belt, like any regular heavyweight champion belt they'd give to a WWE star.{{cite|3|25}}
+
+==AI Description==
+<blockquote><p>
+'''Enchanted Wrestling Belt of the Great Gorgo'''</p><p>
+While you’ll never be as amazing as the greatest, most beautiful wrestler of all time—[https://en.wikipedia.org/wiki/King_Kong_Bundy Christopher Alan Pallies]—you will look pretty snazzy when you wrap this bad boy around your waist.</p><p>
+This enchanted belt offers the following benefits:
+* +5% [[Strength]]
+* +5% [[Constitution]]
+* +The [[Avalanche Benefit]].
+</p></blockquote>
+
+===[[Avalanche Benefit]]===
+<blockquote><p>
+'''Avalanche'''</p><p>
+This benefit is straightforward. If you hit a living creature with your body while you are moving, the force exerted upon that body will be as if they were hit by twice the mass.</p><p>
+Your entire body must be moving for this benefit to activate. This benefit’s power will not translate to weapons.</p><p>
+You might want to take this off if you plan on getting busy with someone. Especially if you’re the top.
+</p></blockquote>
+
+==Trivia==
+Christopher Alan Pallies (November 7, 1955 – March 4, 2019) was an American professional wrestler, stand-up comedian and actor better known by his wrestling gimmick and ring name, '''King Kong Bundy'''.<ref>https://en.wikipedia.org/wiki/King_Kong_Bundy</ref>
+
+==References==
+<References/>
+{{Navbox Items}}
+[[Category:Floor 4]]
+[[Category:Equipped Items]]
+[[Category:Clothing]]
+[[Category:Accessories]]
+{{DEFAULTSORT:Wrestling_Belt_of_the_Great_Gorgo}}

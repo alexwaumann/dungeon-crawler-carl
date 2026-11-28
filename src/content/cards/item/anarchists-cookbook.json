@@ -1,0 +1,25 @@
+{
+  "id": "anarchists-cookbook",
+  "name": "The Dungeon Anarchist's Cookbook",
+  "type": "item",
+  "firstSeen": { "book": 3, "chapter": 8 },
+  "tagline": "Innocent-looking recipe book hiding secret notes from past crawlers.",
+  "aliases": [{ "text": "the Cookbook" }, { "text": "Dungeon Anarchist's Cookbook" }, { "text": "anarchy book" }],
+  "images": [{ "src": "anarchists-cookbook-1.webp" }],
+  "art": "An ordinary-looking hardback marked with an anarchy symbol, sitting on a prize carousel. When opened, hidden handwritten text appears in the margins.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "rarity", "value": "Unique" }],
+  "facts": [
+    { "id": "carousel", "text": "A Prize Carousel pick; Carl gambles the anarchy symbol fits his class." },
+    { "id": "cover-story", "text": "Officially: chicken and goblin recipes with zany stories. Fun for the whole family!" },
+    { "id": "hidden", "text": "Its real text is invisible to showrunners and viewers." },
+    { "id": "secret", "text": "Tell anyone it exists and the hidden text erases for good." },
+    { "id": "scratchpad", "text": "Owners write notes on a secret scratchpad page for the next edition." },
+    { "id": "bathroom", "text": "Carl reads it in bathroom stalls, where the cameras can't follow." }
+  ],
+  "links": [
+    { "to": "compensated-anarchist", "relation": "see-also" },
+    { "to": "fourth-floor", "relation": "see-also" },
+    { "to": "safe-rooms", "relation": "see-also" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_%28Item%29"]
+}

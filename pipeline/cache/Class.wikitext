@@ -1,0 +1,74 @@
+[[File:Class Selection.jpg|thumb|Class selection on the [[Third Floor]].]]
+{{Quote|You all have made some wondrous and unique choices. Of the just under 700,000 crawlers who've made a decision, we have seen almost 40,000 different class choices. Can you believe that? That is a record, and we are very proud to see such diversity.|System announcement{{cite|2|7}}}}
+
+'''Class''' is the role that shapes a [[Crawler|crawler's]] skills, spells, and tactics in the [[Dungeon]]. Crawlers choose a class on the [[Third Floor]],{{cite|1|2}} and some classes can specialize further on the [[Sixth Floor|Sixth]],{{cite|1|47}} [[Ninth Floor|Ninth]], and [[Twelfth Floor|Twelfth]] floors.{{cite|5|8}}
+
+== Third Floor Class Selection ==
+Crawlers cannot choose a class until they reach the [[Third Floor]].{{cite|1|2}} According to [[Mordecai]], transfiguring a crawler takes a great deal of energy, and the Dungeon only spends it on crawlers who survive that long. Until then, crawlers gain three [[Player Stats|stat points]] per level but cannot distribute them.{{cite|1|4}} The early floors provide low-tier loot, achievements, and beginner skills, so crawlers have a sense of what works for them by the time they choose.{{cite|1|12}} After the [[Second Floor]] passes its halfway point, [[Game Guide|game guides]] may explain race and class selection,{{cite|1|44}} but they cannot overtly steer a crawler's choice{{cite|1|29}} and may give only limited advice.{{cite|1|47}}
+
+On the Third Floor, crawlers return to their game guide's [[Tutorial Guild Hall]], where they choose a race, then a class, then distribute their stat points. Stats automatically fill up to the race and class minimums, and the crawler assigns the rest. Afterward, the game guide shares information on the class's guild, if it has one.{{cite|1|47}} Some classes have strict stat minimums; the [[Compensated Anarchist Class|Compensated Anarchist]], for example, requires at least 25 Charisma.{{cite|2|2}}
+
+=== Class Options ===
+Available classes change every season{{cite|1|29}} and depend on the crawler's [[Crawler#Crawler Races|race]].{{cite|1|47}} Each crawler's list is also shaped by their stats, by certain gear such as the [[Enchanted Crown of the Sepsis Whore|Crown of the Sepsis Whore]], and by whether they hold a [[Desperado Club|Desperado]] Pass,{{cite|2|1}} which rules out several classes, including cleric, paladin, and some monk classes.{{cite|2|2}} List sizes vary widely: [[Donut]] had 34 options, the shortest list Mordecai had ever seen,{{cite|2|1}} while [[Carl]] had over 650.{{cite|2|2}}
+
+The [[System AI]], not [[Borant Corporation|Borant]], recommends classes to each crawler,{{cite|1|47}} narrowing the list to three suggestions.{{cite|2|1}} These recommendations are based on the crawler's existing skills and do not account for how a choice might affect ratings or social standing.{{cite|1|47}}
+
+Base classes, which are always available, include Fighter, Mage, Rogue, Bard, and Cleric,{{cite|1|47}} as well as Magic User and Barbarian. More specialized classes, such as Necromancer, [[Warlock]], and Wind Mage, are grouped beneath the base classes, and hybrid classes can fall under more than one; the [[NecroBard Class|NecroBard]], for instance, is listed under both Bard and Necromancer.{{cite|2|1}} Some classes combine three base classes, such as [[Lucia Mar]]'s Black Inquisitor General, a cleric, magic-user, and warrior triple class.{{cite|2|7}}
+
+Many classes are exclusive, requiring a minimum skill level, a specific achievement, or a view-count threshold reached by the Third Floor.{{cite|2|1}} According to Mordecai, classes with view-count minimums are usually strong, since they are designed to give popular crawlers a boost.{{cite|2|2}}
+
+Class perks may include new [[skills]] and spells, skill-progression or mana-cost buffs and debuffs, immunity to specific effects, club memberships, store discounts, and [[Benefit|benefits]].{{cite|2|1}} Classes can also grant stat bonuses or penalties,{{cite|2|2}} the ability to train specific skills or spells beyond level 15,{{cite|1|43}} or the ability to keep more than one [[Pets & Dungeon Familiars|pet]].{{cite|1|47}}
+
+=== Earth Classes ===
+'''Earth Classes''' are classes based on the culture of the current season's home planet. Each season offers planet-specific classes alongside the base classes, and crawlers are given an incentive to choose them because doing so is good for ratings. Previous seasons offered their own, such as the [[Skyfowl|skyfowl]] class Storm Commander.{{cite|1|47}}
+
+Crawlers who choose an Earth Class receive a Silver [[Earth Box]].{{cite|2|1}} Along with a couple of random Earth-culture items, each box contains an [[Earth Hobby Potion]], a non-transferable potion that grants a random level-three skill in an Earth hobby; Syndicate law requires it to be awarded to every crawler who chooses a domestic class.{{cite|2|5}} Several races, including Human and [[Primal]], unlock exclusive Earth Classes.{{cite|2|2}}
+
+== Class Specialization ==
+Certain classes can specialize further on the [[Sixth Floor]],{{cite|1|47}} and class descriptions note when subclasses will become available.{{cite|2|1}} For most crawlers, specialization is optional and works much like Third Floor selection.{{cite|4|33}} A few classes, such as the [[Compensated Anarchist Class|Compensated Anarchist]], require the crawler to choose a subclass, which [[Mordecai]] describes as rare.{{cite|2|2}} Mordecai's own Arcanist class let him explore several schools of magic before he took the fire path on the Sixth Floor; he ended up a few levels behind crawlers who went straight into fire magic but could still use other magic without a large penalty.{{cite|1|47}}
+
+After arriving on the Sixth Floor, every crawler waits in a Staging Area, where inventories cannot be used, and then enters a small private booth without [[chat]], even if their class cannot specialize. The crawler has ten minutes to choose, or a random choice is applied. A crawler whose class can specialize chooses one of three subclasses, and the class name changes accordingly. The choice is permanent, and the crawler keeps all previous class upgrades. Some crawlers are instead offered a choice of three endorsements, which do not change the class name.{{cite|5|1}}
+
+Some classes can specialize again on the [[Ninth Floor|Ninth]] and [[Twelfth Floor|Twelfth]] floors. Specializing on every one of these floors completes a "four seasons build," which requires surviving to the Twelfth Floor and strictly controlling stat distribution. Many crawlers have reached three classes, but none has ever completed all four.{{cite|5|8}}
+
+{{Spoiler|book=5|spoiler=<p>[[Katia Grim|Katia]] kept her Monster Truck Driver class name but took the HAZMAT endorsement.{{cite|5|1}} [[Louis]]'s Pest Exterminator class became Extermination Professional, while [[Firas]]'s Hammersmith class could not specialize at all. [[Elle McGibbons|Elle]] went from Blizzardmancer to Tundra Princess, putting her on track for a four seasons build.{{cite|5|8}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the Ninth Floor, Elle was one of only a few crawlers to go through class selection again, and went from Tundra Princess to Hailstorm Queen.{{cite|7|1}}</p>}}
+
+== Story ==
+On the [[Third Floor]], the [[System AI]] recommended [[Artist Alley Mogul Class|Artist Alley Mogul]], [[NecroBard Class|NecroBard]], and [[Former Child Actor Class|Former Child Actor]] to [[Donut]]. Following [[Odette]]'s advice to take the [[Manager Benefit|Manager]] benefit if it was offered, Donut chose Former Child Actor, a rare Earth class reserved for crawlers with the "Cut!" achievement and at least one trillion views. The Manager benefit permanently bound [[Mordecai]] to the party. The class also granted the [[Character Actor Skill|Character Actor]] skill, which requires her to choose a new, temporary specialty class on every floor; her Third Floor specialty was Artist Alley Mogul.{{cite|2|1}}
+
+[[Carl]] chose the [[Primal]] race, which opened up over 650 classes. All three of the AI's recommendations were Earth classes: [[Bomb Squad Tech Class|Bomb Squad Tech]], [[Prizefighter Class|Prizefighter]], and [[Compensated Anarchist Class|Compensated Anarchist]]. He chose Compensated Anarchist, a rare Monk/Rogue hybrid reserved for crawlers with level-five Explosives Handling and at least 500 billion views, which boosts trapmaking, bomb-making, and unarmed combat. Its Charisma minimum forced him to spend 17 of his 36 stat points on Charisma.{{cite|2|2}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Mordecai discovered that Donut keeps any temporary class skill she levels at least once, though she loses the class's stat bonuses; he suspected this was a bug.{{cite|3|1}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], Carl's Compensated Anarchist class was required to specialize. Offered [[Revolutionary Class|Revolutionary]] (melee), [[Guerilla Class|Guerilla]] (traps), and [[Agent Provocateur Class|Agent Provocateur]] (explosives), he chose Agent Provocateur against Mordecai's advice, mainly to gain access to the Advanced Bomb Maker's Workshop. Donut was offered the chance to permanently keep any class she had previously held, but declined.{{cite|5|1}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>After Donut committed three Atrocities, the system granted her an additional class, [[Oak Fell Class|The Oak Fell]], and named her Champion of [[Nekhebit]].{{cite|7|76}} The new class came on top of her existing class, and she kept her Former Child Actor benefits.{{cite|7|77}} Mordecai and [[Rosetta Thagra|Rosetta]] had never seen a class awarded this way, and Rosetta suspected Nekhebit had set it in motion with a spell.{{cite|7|79}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], a new tab offered Donut classes tied to her deity titles, and she chose [[Assassin of Sekhmet Class|Assassin of Sekhmet]] from it.{{cite|8|1}}</p>}}
+
+== Trivia ==
+* Loot boxes award items usable by a crawler's race, but not necessarily by their class; [[Mordecai]]'s example is a human barbarian receiving a necromancer staff.{{cite|1|7}}
+* The word "class" is also used for categories of mobs, such as fairy-class creatures{{cite|1|6}} and pet-class mobs.{{cite|1|46}} These are unrelated to crawler classes.
+{{Spoiler|book=3|spoiler=<ul><li>Not every crawler has a class. On the [[Fourth Floor]], [[Agatha]] was a level 8 Human who had still not chosen one.{{cite|3|34}}</li></ul>}}
+{{Spoiler|book=4|spoiler=<ul><li>Cleric and paladin classes must pick a [[Gods|deity]] during class selection, and only crawlers with one of those classes can rise past the rank of Devotee in a god's church.{{cite|4|32}}</li></ul>}}
+{{Spoiler|book=6|spoiler=<ul><li>Many bard classes use a patron system similar to the deity system for clerics and paladins.{{cite|6|52}}</li><li>A few god and bard classes grant access to both the [[Desperado Club]] and [[Club Vanquisher]], which most crawlers cannot enter together.{{cite|6|18}}</li></ul>}}
+{{Spoiler|book=8|spoiler=<ul><li>After earning the "Weaseler" achievement for disguising himself in an enemy's corpse, [[Carl]] unlocked temporary classes tied to corpse suits, which grant that suit's benefits and buffs only while it is worn.{{cite|8|25}}</li><li>[[Pets & Dungeon Familiars|Pets]] that become crawlers partway through the Dungeon must still choose a class. [[Enriched Pet Biscuit|"The Paramour"]] gives a dungeon-born pet a crawler number and, if eaten after the [[Third Floor]] begins, requires it to find a [[Safe Room]] and choose a class.{{cite|8|16}}</li></ul>}}
+
+== See Also ==
+* [[List of Classes]]
+* [[:Category:Classes]]
+
+== References ==
+<references />
+
+[[Category:Classes]]
+[[Category:Crawler Mechanics]]
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Interface]]
+[[Category:Floor 3]]
+[[Category:Floor 6]]
+[[Category:Floor 9]]
+[[Category:Floor 12]]
+[[Category:Needs photo]]

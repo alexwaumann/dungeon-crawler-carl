@@ -1,0 +1,43 @@
+{
+  "id": "lucia-mar",
+  "name": "Lucia Mar",
+  "say": "loo-SEE-ah MAR",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 14 },
+  "tagline": "Young girl with two huge rottweilers, star of the very first recap.",
+  "aliases": [
+    { "text": "Lucia" },
+    { "text": "Lucía Mar" },
+    { "text": "Lucia Mars" },
+    { "text": "Lajabless", "since": { "book": 2, "chapter": 7 } },
+    { "text": "Lucia Prime", "since": { "book": 8, "chapter": 49 } }
+  ],
+  "images": [{ "src": "lucia-mar-1.webp" }],
+  "art": "A girl of about thirteen in an oversized yellow soccer jersey with a thick blue stripe, flanked by two enormous rottweilers. She looks small next to them and completely unafraid.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "species", "value": "Lajabless", "since": { "book": 2, "chapter": 7 } },
+    { "kind": "class", "value": "Black Inquisitor General", "since": { "book": 2, "chapter": 7 } },
+    { "kind": "danger", "value": 3 },
+    { "kind": "danger", "value": 5, "since": { "book": 2, "chapter": 21 } },
+    { "kind": "floor", "value": 1 }
+  ],
+  "facts": [
+    { "id": "dogs", "text": "Her rottweilers, Cici and Gustavo, tear apart a cow-sized spider on air." },
+    { "id": "look", "text": "About thirteen, in a big yellow soccer jersey over glowing silver armor." },
+    { "id": "producer", "text": "One of her dogs attacks a producer on Odette's show.", "since": { "book": 1, "chapter": 31 } },
+    { "id": "strongest", "text": "Mordecai suspects she's the most powerful crawler in the game.", "since": { "book": 2, "chapter": 7 } },
+    { "id": "club-ban", "text": "Banned from the Desperado Club after her dogs kill staff there.", "since": { "book": 2, "chapter": 15 } },
+    { "id": "vow", "text": "Publicly vows to kill Donut, then Carl, after Donut insults her dogs.", "since": { "book": 2, "chapter": 21 } }
+  ],
+  "links": [
+    { "to": "donut", "relation": "enemy", "since": { "book": 2, "chapter": 21 } },
+    { "to": "carl", "relation": "enemy", "since": { "book": 2, "chapter": 21 } },
+    { "to": "desperado-club", "relation": "see-also", "since": { "book": 2, "chapter": 15 } }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Lucia_Mar",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"
+  ]
+}

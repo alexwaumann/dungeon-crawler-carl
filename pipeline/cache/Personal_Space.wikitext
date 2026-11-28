@@ -1,0 +1,133 @@
+{{SpoilH|3}}
+{{Location
+|title=
+|image=Personal Space.jpg
+|imagecaption=
+|map=
+|mapcaption=
+|type=Upgradable Safe Area
+|system=
+|planet=
+|location=Accessed via [[Safe Rooms]]
+|species=
+|organization=
+|characters=
+|first=Book 1, Chapter 9
+}}
+{{Quote|You're a homeowner now. That is the reward. That and taxes and having to deal with Kenneth the megalomaniac HOA president.|[[System AI]]{{cite|3|2}}}}
+
+A '''Personal Space''' is a customizable, upgradable safe area that a [[crawler]] can purchase or acquire starting on the [[Fourth Floor|fourth floor]] of the [[Dungeon|World Dungeon]].{{cite|1|9}} It gives crawlers a private place to rest, store their belongings, and install upgrades.{{cite|3|2}}
+
+==AI Description==
+<blockquote>'''You have bought a home! It's every man's dream to someday own a place where he can fap in peace. No more filthy roommates not doing the dishes or making up excuses as to why they can't pay the rent. No more landlord who shows up without notice and conceals hidden cameras in the smoke detectors. It's all smooth sailing from now on.'''{{cite|3|2}}</blockquote>
+
+==Description==
+Personal spaces are modular bases attached to [[Safe Room|safe rooms]], and standard safe-room rules apply inside: any mob that attacks is instantly teleported away, and violence or theft between [[Crawler|crawlers]] is forbidden.{{cite|1|20}} Every safe room has a blank, locked doorway leading to an inaccessible room on the map.{{cite|1|9}} Once a crawler acquires a space, that doorway opens into it, the crawler earns the [[Welcome to the Neighborhood! Achievement|Welcome to the Neighborhood!]] achievement, and a Personal Spaces tab appears in their interface.{{cite|3|2}}
+
+A space carries over from floor to floor and from one safe room to the next. Some furnishings grow stronger only when the space descends to a new floor, so a [[Crafting Tables|crafting table]] bought late will never be as powerful as one bought early.{{cite|1|10}} Tables placed in the space level up each time a floor collapses.{{cite|3|2}}
+
+A new space is an empty, industrial room resembling the interior of an airplane hangar. Each crawler places the entrance to their own room, while the party leader places common areas such as the kitchen, living area, and crafting studio. Crawlers can furnish their own rooms with simple free decorations such as carpet, wallpaper, and basic furniture.{{cite|3|3}}
+
+{{Spoiler|book=4|spoiler=<p>Through the personal space menu, a party can hire certain kinds of NPCs as staff, such as a trainer or a cook.{{cite|4|24}} A crawler's religious obligations can also extend into the space. After [[Carl]] becomes an adherent of [[Emberus]], a sun shrine appears there, where he must make his daily blood offering if he cannot find an Emberus temple.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Partway through the [[Sixth Floor|sixth floor]], the AI places all safe areas, personal spaces included, under "tenth floor and below" rules for the rest of the floor. A "blood bar" counts down while a crawler is inside a safe area; a full bar allows ten hours, and it refills only by killing enemies. A crawler whose bar empties is teleported to a random location outside, and a crawler with an empty bar cannot enter any safe area.{{cite|5|52}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>When a crawler leaves their party, their personal space is separated from the communal hall. When Carl leaves the [[Royal Court of Princess Donut|Royal Court]], his space shrinks to a single room with a bathroom and his food boxes, while his crafting tables stay on the party's side.{{cite|8|90}}</p>}}
+
+==Acquisition==
+Personal spaces are sold by [[Bopca]] proprietors in [[Safe Rooms|safe rooms]]. On the [[Fourth Floor|fourth floor]], the asking price is 50,000 gold, up from the usual starting price of around 40,000. Prices are officially fixed by location managers, but there is usually about 25% room for negotiation, and the system will not allow a sale below that limit. A space can also be claimed for free with a Personal Space Coupon. Conjoining separate spaces carries a fee of 5,000 gold per union.{{cite|3|2}}
+
+==Levels==
+A space begins at level 1 and can be raised by paying to upgrade it or by conjoining it with other spaces. Every participating crawler must be in the same [[party]] and own a space, and at least one space must be level 3.{{cite|3|3}} The resulting level depends on the combination: three level-three spaces make a level-five hall, and withdrawing one of them drops it to level 4.{{cite|3|2}} Most crawlers never go beyond level 3 or 4.{{cite|3|3}}
+* '''Level 1:''' Roughly a quarter the size of a level-five space. It is a single open room with a bathroom, a couch and viewing screens, a couple of cots, and a small crafting studio that holds up to five basic [[Crafting Tables|crafting tables]]. It is too small for larger upgrades such as a [[Training Room]].{{cite|3|3}}
+* '''Level 2:''' A larger room that unlocks kitchen upgrades.{{cite|3|3}}
+* '''Level 3:''' Large enough for a training module,{{cite|3|3}} with a separate room for each crawler.{{cite|3|2}} It can be combined with other spaces into a communal hall, in which the individual rooms shrink but everyone shares the upgrades.{{cite|3|3}}
+* '''Level 4:''' The only known difference from level 5 is the lack of a dedicated manager's room.{{cite|3|3}}
+* '''Level 5:''' Adds a private room for a [[Manager Benefit|manager]] or other hired helper, who no longer teleports away when the crawlers move to a new safe room.{{cite|3|3}}
+
+==Access==
+A personal space is private by default; other [[Crawler|crawlers]] can enter only if a space owner whitelists them. Whitelisting entire groups requires a large enough communal hall, so a hall combining only two spaces cannot whitelist anyone until a third is added. Once a crawler has access to more than one unconnected space, the exit leads to a small, situationally generated vestibule with a separate portal door for each space.{{cite|3|21}}
+
+Entrances can also appear in establishments that are not true safe rooms, such as a tavern at an [[Fourth Floor|Iron Tangle]] station. These offer no protection from mobs, and loot boxes cannot be opened inside them.{{cite|3|25}}
+
+{{Spoiler|book=4|spoiler=<p>The space keeps its safe-room protections even when the establishment around its entrance is not a true safe room,{{cite|4|4}} and an entrance can survive the destruction of the bar that houses it.{{cite|4|13}} [[NPCs]] may enter as guests but cannot enter specialized rooms such as the bathrooms, training room, or crafting room without a crawler escort.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>When several crawlers' spaces open off the same safe room, the door leads into a situationally generated hallway lined with each space's entrance.{{cite|5|5}} Spaces belonging to a [[Guilds|guild]] gain a second door to the guild's common area.{{cite|5|21}} A crawler can also grant an outsider a one-time pass through their door.{{cite|5|38}}</p>}}
+
+==Upgrades==
+Personal spaces can be customized with purchased environmental upgrades. In a combined space, an upgrade is shared among all the rooms but stays tied to the crawler who bought it, and it travels with that crawler if they leave or join another party.{{cite|3|2}} If a crawler disengages their space, their upgrades return to their library; if a party member dies, their upgrades are lost.{{cite|3|3}}
+
+'''Tier-one upgrades''' are organized into categories at the [[Bopca]]'s upgrade menu:{{cite|3|2}}
+* '''Joining fee''' = 5000 gold to join two spaces. (10k to join 3 spaces together.)
+* '''Manager’s Room''' is added automatically at Tier 5 per Carl, Donut, and Katia's joining their level 3 personal spaces due to coupons.
+** Mordecai explains most teams can't typically afford this level.
+* '''Bathroom:''' such as an [[Upgraded Shower|automatic shower]], which adds a 10% stat bonus and lowers the user's Detectability= 250k
+* '''Bed:''' from a single cot up to the [[Ultra-Stabilized Size-Adjustable Race-Adjustable Alleviating Sleep Apparatus|Ultra-Stabilized Sleep Apparatus-250k]], which grants full rest after two hours of sleep + 10% skill training and experience.
+* '''Crafting:''' including the [[Enhanced Crafting Studio]] (The first time you use a crafting table earn New Achievement!= "Martha Stewart" Reward= screwdriver, tape measure, and gallon of pink glitter.
+** [[Enhanced Crafting Studio]]- 255k- 1/4 size of main room.  Holds up to 5 specialized areas. Add Crafting Tables, tools, and materials to this space.
+*** Armorer's Workbench
+*** Alchemy Table
+*** Engineering Table
+*** Sapper Table
+**** Mordecai mentions this can be upgraded to Bomber's Studio available at Tier 2. Cost Unkown.
+* '''Kitchen:''' food that imparts buffs (unlocked at level 2)
+* '''Kennel and Stable:''' buffs for pets and mounts
+* '''Magic:''' Train Spells or purchase magic enhancing items
+* '''Social Upgrades'''
+** [[Social Media Board|Social Screen]]- 50k allows interaction with Fans + View counter.
+** Quests Screen- 90K
+** Dungeon Jobs for Hire Screen- 100k
+** [[Naughty Boys Employment Agency]]- invite only + 500k
+* '''Store Access:''' listed as empty
+* '''Training:''' a [[Training Room]],-255k gold where a crawler can train any non-magical skill for one hour a day as if using it in real combat
+
+Another upgrade is a [[Cleaner Bot]],(25k gold?) a flying robot that magically scrubs the space clean.{{cite|3|30}} Tier-two upgrades become available on the [[Sixth Floor|sixth floor]].{{cite|3|2}}
+
+{{Spoiler|book=4|spoiler=<p>One kitchen upgrade is a set of three food synthesizer cabinets, one per meal, each usable once a day; a meal grants an all-day "You are full!" buff. The Store Access slot can be filled by a marketplace interface that works as a virtual general store until the market fully opens on the sixth floor, and it applies the account holder's Charisma bonus to its prices.{{cite|4|3}} Crawlers can also use it to list items for private sale to one another.{{cite|4|10}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Upgrades available on the sixth floor include a Magic Workshop, which trains spells the way the training room trains skills,{{cite|5|4}} the Instacot 60 bed, which fully refreshes a crawler after sixty seconds of sleep,{{cite|5|21}} and a Mercenary upgrade that allows crawlers to employ bodyguards.{{cite|5|3}}</p><p>The [[Guilds|guild system]] also goes live on the sixth floor. A guild can be started by any party member,{{cite|5|11}} who must buy a charter from a Bopca, starting at 500,000 gold. Every participating party needs at least one member who owns a personal space. Each member's space gains a shared common area, and guilds can buy guild-only upgrades or license existing upgrades for all members.{{cite|5|8}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A guild's common area can be fitted with a barracks for hired mercenaries and an attached training arena called the Mercenary Arcade.{{cite|6|35}} Only mercenaries housed in the barracks can train and level up in the Arcade.{{cite|6|52}} A rare tier-three [[Doggie Door]] upgrade turns the space's entrance into a fast-travel system, letting the owner exit through any door they have previously used on the current floor.{{cite|6|63}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The tier-three Airship Portal guild upgrade lets a guild designate up to three personal spaces with open air above them as airports, where a guild airship can dock and be stored in a dimensional hangar. The portal adds a physical trap door to the safe room's roof; unlike the safe room itself, the door can be damaged, and the ship is unavailable until it is repaired.{{cite|7|6}}</p>}}
+
+==Story==
+===Book 1===
+In his first [[Safe Room|safe room]] on the [[First Floor|first floor]], [[Carl]] sees a sign announcing that personal spaces will go on sale on the [[Fourth Floor|fourth floor]], along with a locked door on his minimap.{{cite|1|9}} On the [[Second Floor|second floor]], he collects an [[Engineer's Table]] and an [[Alchemy Table|alchemy table]], both designed to be placed inside a personal space.{{cite|1|35}}
+
+===Book 3===
+At the first safe room on the fourth floor, Carl, [[Donut]], and [[Katia Grim|Katia]] each receive coupons for a free level-three personal space, two tier-one environmental upgrades, two crafting tables, and two table upgrades. They conjoin their spaces into a level-five communal hall, paying 15,000 gold in total, and spend their upgrade coupons on the bed, the shower, the [[Enhanced Crafting Studio]], and a [[Training Room]].{{cite|3|2}} Donut renames the space the [[Royal Palace of Princess Donut]], and [[Mordecai]] moves into the manager's room.{{cite|3|3}} Katia later whitelists [[Hekla]] and the [[Brynhild's Daughters]] to visit.{{cite|3|21}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor|fifth floor]], Carl shelters children in the space during an aerial bombardment of [[Hump Town]].{{cite|4|10}} At Mordecai's suggestion, the team keeps [[Samantha]] by hiring her as the space's trainer, so that she can live in the training room.{{cite|4|24}} Donut completes the hire soon after.{{cite|4|28}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor|sixth floor]], Carl receives a Mercenary upgrade and four cretin bodyguards as part of a liaison settlement.{{cite|5|3}} After Katia leaves the party, the Royal Court joins the guild [[Safehome Yolanda]], led by [[Imani]] of [[Meadow Lark|Team Meadowlark]]. A Guild Common Area door appears in the space, and the team's beds are automatically upgraded to Instacot 60s.{{cite|5|21}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor|eighth floor]], Imani buys a barracks and Mercenary Arcade for the guild.{{cite|6|35}} Before descending, [[Lucia Mar]] gives the guild five [[Doggie Door]] modules.{{cite|6|63}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor|ninth floor]], [[Louis]] wins an Airship Portal, and the guild designates the safe room at the college of [[Larracos]] as an airport.{{cite|7|6}} During the fighting, a Reaver team opens a door from its own personal space into the base's safe-room hallway and sends automatons through.{{cite|7|30}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor|tenth floor]], the team uses a [[Cleaner Bot|cleaner bot]] to smuggle [[Li Na]] off the playing field,{{cite|8|61}} and over two hundred more crawlers later escape the same way.{{cite|8|73}} On the [[Eleventh Floor|eleventh floor]], before the parade, Carl leaves the [[Royal Court of Princess Donut|Royal Court]] so that Donut will not lose everything if he dies, and Imani joins his newly separated room directly to the guild.{{cite|8|90}}</p>}}
+
+==Trivia==
+* On the [[First Floor|first floor]], a system patch note reminds [[Crawler|crawlers]] that hallway bathrooms are also considered personal spaces and cannot be shared.{{cite|1|14}}
+* The doorway into a personal space is a magical portal, which is why [[Carl]]'s ability to see through thresholds works on it.{{cite|3|14}}
+* After the third-floor quest [[Fools Who Broke the Glass Quest|The Fools Who Broke the Glass]],{{cite|2|24}} [[Borant Corporation|Borant]] used its single veto of the season to cancel every prize from it.{{cite|2|Epilogue}} The coupons that Carl, [[Donut]], and [[Katia Grim|Katia]] used to claim their space were the AI's response to having its decision overturned. According to [[Mordecai]], production normally takes a cut of dungeon purchases, and sponsors traditionally make crawlers buy their own spaces.{{cite|3|2}}
+{{Spoiler|book=4|spoiler=<ul><li>Because NPCs cannot enter the bathroom without an escort, Carl and Katia use the stall to trade secret messages.{{cite|4|32}}</li></ul>}}
+
+==Speculation==
+Because the ceiling of a level-five space is so high, [[Mordecai]] has theorized that crawlers might be able to build a second floor onto their base if they run out of room for new upgrades.{{cite|3|3}}
+
+==References==
+<references />
+
+[[Category:Locations]]
+[[Category:Dungeon Locations]]
+[[Category:Personal Spaces]]
+[[Category:Dungeon Mechanics]]
+[[Category:Floor 1]]
+[[Category:Floor 4]]

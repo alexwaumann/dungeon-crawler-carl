@@ -1,0 +1,39 @@
+{
+  "id": "bosses",
+  "name": "Bosses",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Extra-tough mobs that stand between crawlers and the way forward.",
+  "aliases": [
+    { "text": "boss" },
+    { "text": "neighborhood boss" },
+    { "text": "borough boss" },
+    { "text": "city boss" },
+    { "text": "boss battle" },
+    { "text": "boss room" }
+  ],
+  "images": [{ "src": "bosses-1.webp" }],
+  "art": "A massive arched boss-room door with a glowing title card above it. Something huge is breathing on the other side.",
+  "chips": [{ "kind": "theme", "value": "Dungeon bosses" }],
+  "facts": [
+    { "id": "stairs", "text": "From Floor 4 on, stairways down stop being free: bosses or challenges guard them." },
+    { "id": "first", "text": "Carl and Donut's first boss is the Hoarder, a neighborhood boss.", "since": { "book": 1, "chapter": 11 } },
+    { "id": "tiers", "text": "Tiers climb: Neighborhood, Borough, City, Province, Country, Floor.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "box-and-star", "text": "Each kill pays a Boss Box and adds a star beside the killer's name.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "leave", "text": "They are not always confined to their rooms, as Carl learns the hard way.", "since": { "book": 1, "chapter": 33 } },
+    { "id": "origins", "text": "Some are AI-made, some writer-made, some real aliens taken from home.", "since": { "book": 1, "chapter": 35 } }
+  ],
+  "links": [
+    { "to": "hoarder", "relation": "see-also", "since": { "book": 1, "chapter": 11 } },
+    { "to": "juicer", "relation": "see-also", "since": { "book": 1, "chapter": 24 } },
+    { "to": "ball-of-swine", "relation": "see-also", "since": { "book": 1, "chapter": 26 } },
+    { "to": "krakaren-clone", "relation": "see-also", "since": { "book": 1, "chapter": 34 } },
+    { "to": "ralph", "relation": "see-also", "since": { "book": 1, "chapter": 45 } },
+    { "to": "loot-boxes", "relation": "see-also", "since": { "book": 1, "chapter": 12 } }
+  ],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Boss",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://chapter-summaries.com/books/dungeon-crawler-carl/chapters/"
+  ]
+}

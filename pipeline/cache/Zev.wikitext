@@ -1,0 +1,139 @@
+{{Character info
+|name=Zev
+|image1=Zev by BlueBubbleBoy.jpg
+|caption-image1=Art by BlueBubbleBoy
+|aliases=Fish Sticks{{cite|6|12}}
+|origin=[[Borant System]]{{cite|1|2}}
+|occupation=[[Borant Corporation]] Assistant Communications Representative{{cite|1|36}}, Dungeon Admin{{cite|1|36}}, PR Agent{{cite|1|36}} / Outreach Associate{{cite|1|41}}, Social Media Manager{{cite|3|Epilogue}}
+|first_appearance=Book 1, Chapter 35
+|crawler_id=
+|crawler_#=
+|species=[[Kua-Tin]]{{cite|1|35}}
+|class=
+|age="Young" generation{{cite|4|18}}
+|height=2' (61 cm){{cite|1|36}}
+|weight=
+|hair=
+|eyes=
+|level=
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=Round glass helmet filled with water{{cite|1|36}} / Rebreather{{cite|5|17}}
+|gear_torso=White mesh spacesuit{{cite|1|36}}
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Administrator{{cite|1|41}}
+|party=
+|guild=
+|organizations=[[Borant Corporation]]{{cite|1|36}}
+|patrons=
+|gods=
+|allies=[[Carl]], [[Donut|Princess Donut]]{{cite|1|36}}, [[Mordecai]]{{cite|3|25}}
+|enemies=[[Loita]]{{cite|3|25}}
+|status=Alive{{cite|8|88}}
+|injuries=
+|conditions=
+}}
+
+{{Quote|It's not fair. You know it. I know it. The cat knows it. But believe it or not, I am on your side.|Zev{{cite|1|36}}}}
+
+'''Zev''' is a [[Kua-Tin]] employee of the [[Borant Corporation]] Communications Department who serves as the PR agent,{{cite|1|36}} or "Outreach Associate,"{{cite|1|41}} for the [[Royal Court of Princess Donut]].
+
+== AI Description ==
+<blockquote>'''Zev - Borant Corporation Assistant Communications Representative.'''<br>'''This is a Dungeon Admin.'''{{cite|1|36}}</blockquote>
+
+== Description ==
+Zev is a low-ranking Dungeon Admin in the [[Borant Corporation]] Communications Department who acts as a liaison between the company and the privately produced shows that feature [[crawler]]s. Because Borant prefers a "fins-on" approach, she visits her clients in person rather than by holo. [[Mordecai]] describes her as about as low-level as an Admin can be. Her duties include coordinating appearances,{{cite|1|36}} relaying focus-group reactions,{{cite|1|37}} and signing official documents on her clients' behalf.{{cite|2|11}}
+
+Zev is not a member of the [[Bloom]], the [[Borant System]]'s ruling political party, and answers to a superior who is. She states that a single wrong word could get her family killed, and that she is on her crawlers' side because their success benefits her.{{cite|1|36}}
+
+{{Spoiler|book=3|spoiler=<p>Her position outside the Bloom leaves her job insecure: party members receive better treatment, and a Bloom rival can claim her account on political standing alone.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Zev's superior is [[Cascadia]], the "kill, kill, kill" announcer, an older kua-tin with long, droopy whiskers that Zev lacks.{{cite|6|21}}</p>}}
+
+Zev and [[Donut]] bond over scripted Earth television{{cite|1|36}} and [[chat]] frequently,{{cite|1|39}} and plan to co-write an intergalactic version of ''Gossip Girl'' after the crawl.{{cite|2|23}}
+
+== Appearance ==
+Zev enters the Dungeon with a ''pop'' and a small splash of water. On her first visit she wears full-body protective gear resembling an astronaut from a 1950s science-fiction comic: a round glass helmet of bubbling water fed from a bulky backpack, worn over a white mesh "spacesuit." She wears no party badge. [[Mordecai]] notes that most kua-tin use a simple rebreather worn around the neck instead.{{cite|1|36}} She keeps the suit on for the first three floors, where staff receive no [[protections]].{{cite|2|15}}
+
+{{Spoiler|book=3|spoiler=<p>Zev still wears the suit on the [[Fourth Floor]] because the system protections were never activated for that floor.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Zev later appears out of the suit, wearing a rebreather around her throat, which reveals a thin frame.{{cite|5|17}}</p>}}
+
+===Gallery===
+See also [[Fan Art for Zev]]
+<gallery>
+Zev art by @kebirch.jpg|thumb|Art by @kebirch, Instagram
+Zev Art by @Designer Plenty 2478, Reddit.jpg|Art by @Designer_Plenty_2478, Reddit
+Zev by BlueBubbleBoy.jpg|Art by u/BlueBubbleBoy, Reddit
+Zev by caughtdrawing.png|Art by @caught_drawing, Instagram
+Zev by @Katiecandraw.jpg|Art by @Katiecandraw, Instagram
+Zev by EZalmighty.png|Art by @EZalmighty, Instagram
+Zev Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+Zev Art by u-rcquintino, Reddit.webp|Art by u/rcquintino, Reddit
+</gallery>
+[[File:Zev booking an interview.png|thumb]]
+
+== History ==
+Zev and her team spent 15 solars stationed at Earth with only Earth programming for entertainment, during which she became a fan of ''Gossip Girl'' and ''Riverdale''.{{cite|1|36}} She once wrote ''Gossip Girl'' fan fiction.{{cite|1|44}}
+
+{{Spoiler|book=4|spoiler=<p>According to [[Loita]], Zev belongs to a younger generation of kua-tin that distrusts the [[Bloom]]'s ideology, and the party did "unspeakable things" to her mother and aunts before she accepted the party badge.{{cite|4|18}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Zev states that her family was killed after she refused to wear a pin. With the kua-tin home system gone dark, she and the other remaining staff do not know whether they will be welcomed home or executed as traitors when the crawl ends.{{cite|5|32}}</p>}}
+
+== Story ==
+=== Book 1 ===
+Zev first appears on the [[Second Floor]], preceded by a system warning that any attempted violence against an Admin will result in immediate execution.{{cite|1|35}} She informs [[Carl]], [[Donut]], and [[Mordecai]] that interview demand has enrolled them in the Crawler Assisted Outreach Program, with Zev as their PR agent. All appearance requests go through her, with [[Odette]] holding first right of refusal on each floor.{{cite|1|36}}
+
+After Zev warns Carl and Donut to reach a [[Safe Room]] ahead of the [[Rage Elemental]],{{cite|1|37}} she is suspended, and the substitute admin [[Mukta]] books the team onto ''[[Death Watch Extreme Dungeon Mayhem]]''.{{cite|1|41}} The [[System AI]] had ruled her warning cheating; the suspension is later overturned on appeal.{{cite|1|44}}
+
+=== Book 2 ===
+On the [[Third Floor]], Zev relays viewer reactions and takes on extra staff to handle interview requests.{{cite|2|4}} During the circus crisis, Carl asks her to approach the producers of ''[[Vengeance of the Daughter]]'';{{cite|2|8}} she messages the producer and, at her boss's direction, runs the request past the Syndicate AI referee.{{cite|2|9}} After Carl poisons [[Grimaldi]], she signs the resulting deal on the team's behalf.{{cite|2|11}} She also books the team onto ''[[Danger Zone with Ripper Wonton]]''.{{cite|2|12}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Zev advises the team on audience reception{{cite|3|6}} and books them onto ''[[Planet Beautiful]]''.{{cite|3|13}} During an in-person visit, she warns that [[Loita]], [[Katia Grim]]'s former representative and a [[Bloom]] member, is seeking to take over the account.{{cite|3|25}}</p>
+<p>At the end of the floor, Loita replaces Zev as the team's contact.{{cite|3|34}} Loita explains that Zev, after a "personal tragedy" at home, has been sent to a "temporary reeducation retreat" and will return only as the team's social media manager.{{cite|3|Epilogue}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>Zev returns as the team's social media manager, speaking in a flat, scripted manner and signing off with "kill, kill, kill!"{{cite|4|12}} The role becomes redundant when Donut purchases the [[Social Media Board]], and Zev stays on behind the scenes as Loita's assistant.{{cite|4|17}} After Loita's death,{{cite|4|18}} Zev is reassigned as the team's temporary PR agent.{{cite|4|19}} She maintains her scripted persona, but she and Donut appear to be communicating covertly.{{cite|4|24}}</p>
+<p>When the [[Gate of the Feral Gods]] floods [[Larracos]], Zev passes strategic information to the team disguised as outraged messages.{{cite|4|34}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>Zev and Donut continue communicating in secret, apparently through the Social Media Board.{{cite|5|12}} Zev tells Carl that Odette is using his ex-girlfriend [[Beatrice]] to secure a larger revenue share from [[Borant Corporation|Borant]].{{cite|5|18}} When the [[Valtay Corporation]] seizes 51% of Borant, Donut indicates that she and Zev were involved,{{cite|5|19}} later revealing that she smuggled Valtay agents to Zev and the [[Borant Emancipation Front]].{{cite|5|20}}</p>
+<p>When a fan box sends Carl to [[CrawlCon]], Zev sends him his event schedule.{{cite|5|21}} Before his first event, she urges the team to reach a saferoom and cuts herself off mid-message rather than warn them outright about [[Lucia Mar]]'s ambush in Alucarda.{{cite|5|29}} She then guides Carl through the convention.{{cite|5|30}} She is promoted during the floor and begins supervising the [[Popov Brothers (Maxim & Dmitri)|Popov Brothers]]' outreach associate.{{cite|5|40}} Ahead of the [[Butcher's Masquerade Ball]], she objects to Carl's plans for [[Signet]]{{cite|5|63}} and repeatedly warns him not to bring her to the party.{{cite|5|66}} After the final battle, she mutes Carl's broadcast when he uses the [[Faction Wars (game)|Faction Wars]] sponsorship reveal to campaign against the rival teams.{{cite|5|77}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Zev books the team onto ''[[Shadow Boxer]]''.{{cite|6|7}} At the taping, the attorney [[Quasar]] nicknames her "Fish Sticks."{{cite|6|12}}</p>
+<p>Before the Faction Wars preproduction meeting, Zev explains the role of [[adjutant]] and advises the team not to choose Odette, out of concern that Mordecai would attack her and jeopardize his contract.{{cite|6|21}} When Carl leaves the team to follow a tip, Zev covers for him and links recent events to the [[Residual|Residuals]], though she states she is forbidden from explaining what they are.{{cite|6|50}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>During Faction Wars, Zev relays a [[Syndicate Council]] warning from Prime Minister [[Glory]] ordering Carl not to interact with the residual [[Agatha]].{{cite|7|28}} She also keeps the team informed of events outside the dungeon, reporting that when the orcs triggered the system failsafe, nothing happened in the Borant system, but the [[Battle for Planet Aryl|Aryl]] system went dark at that same instant,{{cite|7|41}} and later that warships in orbit have begun firing on one another.{{cite|7|81}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Zev takes over the floor's introduction after [[Cascadia]] breaks down mid-announcement.{{cite|8|2}} The System AI later makes her read its scripted announcements verbatim, including introducing herself as "mudskipper Zev."{{cite|8|23}} With most surviving Borant staff barely functioning, she runs much of the production herself, assisted by [[Lexis]].{{cite|8|27}} When an unknown goddess manifests inside the headquarters, Zev is placed on lockdown and announcements pass to [[Damien]].{{cite|8|78}}</p>
+<p>Ahead of the [[Eleventh Floor]] parade, she relays a message from [[Orren]].{{cite|8|88}}</p>}}
+
+== Trivia ==
+* According to Matt and Jeff, Jeff's voice for Zev is a [https://www.youtube.com/watch?v=GiGJ-ySE1DY B-tier voice].
+* When the AI first displayed Zev's information, it gave only her title and a note that she is a Dungeon Admin, without its usual flavor text.{{cite|1|36}}
+* The dungeon's cameras cut out whenever a [[Kua-Tin]] is present,{{cite|1|35}} which allows [[Carl]] to speak candidly with [[Mordecai]] during Zev's in-person visits.{{cite|1|36}} The blackout is not absolute; when Zev reached a [[Safe Room]] ahead of the team on the [[Third Floor]], their HUD stayed on.{{cite|2|20}}
+* Crawlers may not wield weapons in an Admin's presence,{{cite|1|35}} and Zev must leave a room before her crawlers can.{{cite|1|36}}
+* Zev is the one who first tells [[Donut]] that cat girls exist.{{cite|2|4}}
+* In Soundbooth's Audio Immersion Tunnel adaptation, Zev is voiced by Dorrie Sacks ([https://soundbooth.app/dungeon-crawler-carl?tab=cast Soundbooth cast list]).
+
+{{Spoiler|book=7|spoiler=<p>Zev's chat messages carry a faint bubbling sound, which Carl later recognizes in [[Cascadia]]'s announcements over the dungeon loudspeaker.{{cite|7|1}}</p>}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Aliens]]
+[[Category:NPCs]]
+[[Category:Dungeon Admins]]
+[[Category:Floor 2]]

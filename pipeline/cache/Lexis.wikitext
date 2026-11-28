@@ -1,0 +1,47 @@
+[[Category:Needs photo]]
+{{Character_info
+| name = Lexis
+| race = Syndicate Human
+| image1 = 00900.jpg
+| occupation = Associate Producer of [[Dungeon Crawler After Hours with Odette]]
+| first_appearance = Book 1, Chapter 27
+| species = Human
+| height = ~ 5'5" (165.1cm)
+| hair = blonde
+| organizations = [[Titan Conglomerate]]
+| allies = [[Odette]]
+| status = Alive
+}}{{Quote | quote = I'd call him brave, but he's crying like a little girl. <small>-- Lexis<ref name=":1">{{ref|4|epilogue}}</ref></small>}}
+'''Lexis''' is [[Odette]]'s assistant and an associate producer of ''[[Dungeon Crawler After Hours with Odette]].''<ref name=":0">{{ref|1|27}}</ref>
+
+==Description==
+Lexis is extremely matter-of-fact and efficient in the studio and in combat.  She is the first Syndicate Human that [[Carl]] and [[Donut]] meet, and she explains the tunnelling and recording process clearly and concisely. 
+
+She smokes the same vape pens as Quasar; the smoke refracts light and smells like burnt candy.<ref name=":2">{{ref|5|20}}</ref> 
+
+==Appearance ==
+Lexis is approximately 5' 5" (165.1&nbsp;cm) and willowy; as a Syndicate Human, she is only about 3/4 as wide as an Earth Human.  Appearing to be in her late 20s, she has Asian features and long blonde hair held back in a tight bun.  When her clothing is described, she's wearing a simple black dress.<ref name=":0" />
+
+Her voice is "light and musical. Almost cartoonish."<ref name=":0" />
+
+==Story==
+===Book 4===
+{{Spoiler
+| book = 4
+| spoiler = Armed with a flechette gun and a skintight black bodysuit with a translation module, Lexis locates [[Beatrice]] on Earth when Bea's bounty is the highest on the [[Walk-On List]].  In the process, Lexis kills [[Gennrik]], captures [[Sadir]], and -- efficient as ever -- suggests wiping out the entire settlement of [[New Queen Anne]] before Odette proposes a more humane option.<ref name=":1"/>
+}}
+===Book 5===
+{{Spoiler| book = 5| spoiler = During the hand-off between [[Valtay]] and [[Borant Corporation]] on the [[Sixth Floor]], Lexis - at Odette's behest - warns Carl and Donut about the upcoming Butcher's Masquerade and country boss [[Imogen|Queen Imogen]]. She encourages them to go down the stairs early.  Donut reveals to both Carl and Lexis that she had helped smuggle Valtay agents to [[Zev]] shortly before Donut and Carl are teleported back to the [[Dungeon]].<ref name=":2"/>
+}}
+===Book 6===
+{{Spoiler| book = 6| spoiler = The first time Carl sees Lexis after Donut's big reveal, Lexis and Zev are whispering to each other.<ref>{{ref|6|35}}</ref>  Lexis sits beside Carl while Odette explains her motivations for participating in the [[Twelfth Floor]] Ascendency Games, and her only reaction is a sharp breath when Odette states that she expects to die.<ref>{{ref|6|37}}</ref>}}
+
+==Speculation==
+*Odette calls Lexis "Plexis" exactly one time during the series.<ref>{{ref|1|29}}</ref>  Is it a typo, or is it Lexis's full name?
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:Aliens]]
+{{Navbox Char}}

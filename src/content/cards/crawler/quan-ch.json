@@ -1,0 +1,23 @@
+{
+  "id": "quan-ch",
+  "name": "Quan Ch",
+  "type": "crawler",
+  "firstSeen": { "book": 2, "chapter": 24 },
+  "tagline": "Crawler stuck in a quest's blast zone who curses Carl and Donut.",
+  "aliases": [{ "text": "Quan" }, { "text": "Kwan" }, { "text": "Quan Chi" }],
+  "images": [{ "src": "quan-ch-1.webp" }],
+  "art": "An angry young crawler shouting into a group chat window, ringed by a quest's blast radius. He is clearly a rival, not a friend.",
+  "chips": [
+    { "kind": "species", "value": "Half-Elf", "since": { "book": 2 } },
+    { "kind": "level", "value": 15, "since": { "book": 2 } },
+    { "kind": "floor", "value": 3 }
+  ],
+  "facts": [
+    { "id": "blame", "text": "Blames Carl and Donut, loudly and profanely, in the group quest chat." },
+    { "id": "blocked", "text": "Donut blocks him from the chat.", "since": { "book": 2 } },
+    { "id": "box", "text": "Survives the blast and opens a Celestial box before Borant can claw it back.", "since": { "book": 2 } },
+    { "id": "robe", "text": "The box holds a glowing robe that lets him float and fly.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "carl", "relation": "enemy" }, { "to": "donut", "relation": "enemy" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Quan_Ch", "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries"]
+}

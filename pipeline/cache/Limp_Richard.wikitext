@@ -1,0 +1,44 @@
+{{SpoilH | 3}}
+{{Character info
+| name = Limp Richard
+| image1 =Limp Richard.JPEG
+|caption-image1=Art by u/OutFold, Reddit
+| species = Mole Man
+| occupation = Proprietor of the general store “Limp Richard’s Sundries.”
+| first_appearance = Book 3, Chapter 2
+| level = 36
+| status = Alive
+}}{{Quote | quote = “If I learned anything from my time in the coast guard, it’s the value of entertainment to a bored man who has run out of books to read.” [[Carl]] {{cite|3|4}}}}
+
+'''Limp Richard''' is a [[Mole Man]] [[NPCs|NPC]] who operates a general store ''"Limp Richard's Sundries"'' at station 83 in the [[Fourth Floor|Iron Tangle]].   
+
+==AI Description==
+<blockquote><p>
+'''Limp Richard – Mole Man. Level 36.'''</p><p>
+This is a Non-Combatant NPC. </p><p>
+Mole men and mole women actually just call themselves “Men” and “Women,” and quite frankly, it’s exhausting. </p><p>
+These losers spend most of their days and nights reading. What a bunch of nerds.{{cite|3|2}}
+</p></blockquote>
+
+==Appearance==
+Described as a short, squat anthropomorphized mole, complete with reading glasses. He sits in the doorway to his shop reading a book. {{cite|3|2}} He runs a general store, but most of the products are not very noteworthy. {{cite|3|4}}
+
+===Gallery===
+<gallery >
+Limp Richard.JPEG|Art by u/OutFold, Reddit
+Limp Richard by Court patient.jpg|thumb|Art by u/Court_Patient, Reddit
+</gallery>
+
+==Story==
+===Book 3===
+*[[Carl]] and [[Donut]] met Limp Richard at station #83 soon after arriving on the fourth floor.{{cite|3|2}} Before they set out onto the tracks for the first time to explore, they stop by his general store. With no access to entertainment he was very happy to trade Carl for his [https://louislamour.com/ Louis L'Amour] books.{{cite|3|4}} 
+*Later, Carl returns to the store and trades his remaining books, and a jug of [[Rev-Up Toilet-Grade Moonshine|Moonshine]], for Richard's [[Dwarven Battery Fabricator]].{{cite|3|26}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Floor 4]]
+
+{{Navbox Char}}

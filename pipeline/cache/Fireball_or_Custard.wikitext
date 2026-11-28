@@ -1,0 +1,70 @@
+{{Item
+|title=Fireball or Custard?
+|image=Fireball or Custard by FoamBrainGames.png
+|imagecaption=Art by Foam Brain Games, FoamBrainGames.com
+|type=Ticket, Consumable
+|effects=50% chance of hitting hostile [[mobs]] with either:
+* Healing Custard
+* Level 15 [[Fireball Spell]]
+|source=[[Lucky Bastard Box]]
+|sell=high value}}
+
+'''Fireball or Custard?''' is a small cardboard scratch-off lottery ticket with five scratch spots.  The ticket is red on one side and pink on the other, and a cartoon dragon sits in the corner, holding a spoon and licking its lips.{{cite|1|39}}
+
+== AI Description ==
+<blockquote>'''Scratch off a spot in the midst of battle, and this zany ticket casts a spell at the closest red-tagged mob! Each spot has a 50/50 chance. Will it cast a level-15 Fireball? Will it cast a glob of delicious, healing Strawberry Custard? Who knows! Either way, the results will be a hoot! Thirty minute cooldown between scratches.'''<ref>{{ref|1|39}} (pp. 336-337). Dandy House. Kindle Edition.</ref></blockquote>
+
+==Description==
+The user may scratch off one spot of this relatively high-value ticket{{cite|1|41}} every thirty (30) minutes.{{cite|1|39}}  The spot reveals a tiny icon, which flashes back and forth from a red fireball to a pink glob for several seconds before settling on the result.{{cite|2|9}}
+===Custard===
+<blockquote>'''Custard. Yummy!'''<ref>{{ref|2|9}} (p. 108). Dandy House. Kindle Edition.</ref></blockquote>
+The booming announcement is delivered in a deep, bass-heavy voice like the announcer in the ''Candy Crush'' mobile game. A beachball-sized ball of custard splatters into the red-tagged [[mob]], healing it.{{cite|2|9}}
+===Fire===
+<blockquote>'''Fireball. Spicy!'''<ref>{{ref|2|22}} (p. 298). Dandy House. Kindle Edition.</ref></blockquote>
+The user casts a Level 15 [[Fireball Spell]] from their hand. 
+===Gallery===
+<gallery>
+Fireball or Custard by FoamBrainGames.png|Art by Foam Brain Games, FoamBrainGames.com
+Fireball or Custard by mistyfigs.jpg|thumb|Art by u/mistyfigs, Reddit
+Fireball or Custard by Erik Wilson.png|Official art by Erik Wilson {{cite|1|39}}
+</gallery>
+
+==Story==
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+All uses through Book 7
+!Book
+!Situation
+!Result
+|-
+|Book 2
+|Fighting [[Heather the Bear]]
+|Custard
+|-
+|Book 2
+|Fighting [[Krasue]] in the Administrative Building Basement {{cite|2|22}}
+|Fireball
+|-
+|
+|
+|
+|}
+===Book 1===
+After fighting the [[Rage Elemental]] on the [[Second Floor]], [[Carl]] received the Fireball or Custard? scratch-off ticket in a Platinum [[Lucky Bastard Box]] awarded for the [[Like a Moth to the Flame Achievement]].{{cite|1|39}}  
+
+===Book 2===
+While fighting [[Heather the Bear]], Carl uses the scratch off ticket and gets the custard option. {{cite|2|9}}
+
+When investigating [[Magistrate Featherfall]]'s corpse Carl uses it again and gets Fireball. {{cite|2|22}}
+
+===Book 3===
+He scratched off two spots on the [[Third Floor]], and briefly moved the ticket to his hot list on the [[Fourth Floor]], but still has three (3) spots remaining.{{cite|3|1}} 
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Consumable Items]]
+[[Category:Utility Items]]
+[[Category:Floor 2]]
+[[Category:Carl]]

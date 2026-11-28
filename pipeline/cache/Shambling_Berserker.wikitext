@@ -1,0 +1,38 @@
+{{Race Infobox
+| image1 =Shambling Berserker @doodlemastah.jpg
+| caption-image1 = Art by @doodlemastah, Instagram
+| type = 
+| class = 
+| floors = [[Third Floor]]
+| height = 13 feet tall
+| weight =
+| bonuses = 4 times stronger in the dark
+| penalties =
+| deities =
+| natural_enemies =
+| organizations =
+| crawlers =
+| syndicate =
+| npcs =
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' are tall piles of body parts, all sewn together and acting like a typical zombie. The can be found on the [[Third Floor]] outside the [[Medium Skyfowl Settlement]].
+
+== AI Description ==
+<blockquote><p>
+'''Shambling Berserker – Level 12'''</p><p>
+If you weren’t fortunate enough to face one of these neighborhood boss monsters on the first level of the dungeon, fret not! Now’s your chance to get in on the fun!</p><p>
+You know how you sometimes buy something from IKEA, and after you’re done putting it all together, you have a few parts left over? It happens to the best of us. What you see here is a Shambling Berserker, the smallest iteration of this creature. Also known as the Mini Grinder or the Shrilling, this creature consists of extra parts we found after creating the World Dungeon. Waste not, want not.</p><p>
+This undead abomination is oftentimes found in groups, summoned as a slow, but very tenacious assassin. Once you’re targeted by these guys, they don’t stop. The good news is, they’re mostly harmless. Unless, of course, you face one in the dark. Their power is quadrupled in the dark. And once they go berserk, there’s no putting them down. They ain’t so slow after that.</p><p>
+So, yeah, actually, you’re probably fucked. {{cite|2|18}}
+</p></blockquote>
+<!--==Description==-->
+==Appearance==
+The Shambling Berserker looks like a 13 foot tall pile of haphazardly sewn together human body parts. The Bersekers shamble along slowly until they get close to a target, then fling themselves at the target. {{cite|2|18}}
+<!--==Story==-->
+<!--==Trivia==-->
+
+==References==
+<references />
+[[Category: Floor 3]]
+[[Category:Mob Types]]

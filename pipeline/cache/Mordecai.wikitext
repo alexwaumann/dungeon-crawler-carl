@@ -1,0 +1,210 @@
+{{Character info
+|name=Mordecai
+|image1=<gallery>
+Mordecai.JPEG|Floors 1-8
+</gallery>
+|caption-image1=
+|aliases=Morty, Uncle Morty, Uncle Mordecai
+|origin=Skyfowl Planet
+|occupation=Guildmaster, [[Game Guide]],<br>[[Manager Benefit|Manager]]
+|first_appearance=Book 1, Chapter 2
+|crawler_id=
+|crawler_#=
+|species=[[Skyfowl]] {{!}} [[Changeling]]
+|class='''3rd:''' Arcanist <br> '''6th:''' Fire Mage
+|age=
+|height=Varies by form
+|weight=
+|hair=
+|eyes=
+|level=50 (Book 1, Ch 3)
+|highest_stat=
+|skills=*[[Alchemy Skill|Alchemy]]
+*Final Blow
+|spells=*[[Protective Shell Spell|Protective Shell]]
+*Climate Refuge
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Manager of [[Donut|Princess Donut]]
+|party=[[Royal Court of Princess Donut]] (Manager)
+|guild=[[Tutorial Guild Hall|Tutorial Guild]]
+|organizations=[[Desperado Club]],<br>[[Borant Corporation]]
+|patrons=
+|gods=
+|allies=*[[Donut]]
+*[[Carl]]
+*[[Katia Grim]]
+*[[Mongo]]
+*[[Mistress Tiatha]]
+*[[Ruby]]
+*[[Uzzi]]
+*[[Hold Steady]]
+|enemies=*[[Odette]]
+*[[Huanxin Jinx]]
+*[[Chaco]]
+|status=Alive
+|injuries=
+|conditions=Indentured Non-Combatant NPC
+}}
+
+{{Quote|What's the point of having me as a manager if you two suicidal idiots don't listen to my advice?|Mordecai{{cite|2|7}}}}
+
+'''Mordecai''' is a former [[crawler]] and Level 50 non-combatant NPC who serves as the [[Manager Benefit|Manager]] of [[Donut|Princess Donut]] and adviser to [[Carl]]. Originally the party's [[Game Guide]] in the [[Tutorial Guild Hall|Tutorial Guild]], he is working off the final tour of an indentureship.
+
+==Description==
+Mordecai is an indentured employee of [[Borant Corporation]] and the [[Royal Court of Princess Donut|Royal Court]]'s main source of [[Dungeon]] lore, tactical advice, and alchemy. As a [[Game Guide]], he runs a Tutorial Guild for the first three floors, after which his room is normally moved to a deeper level, where he runs a magic guild.{{cite|1|3}} On the advice of [[Odette]], [[Carl]] and [[Donut]] arranged for him to become Donut's [[Manager Benefit|Manager]] during [[Class#3rd Floor Class Selection|class selection]] on the [[Third Floor]], taking care that it looked accidental.{{cite|2|1}}
+[[File:Mordecai on 3rd floor.png|thumb]]
+As a guide, Mordecai is bound by rules limiting what he may volunteer, and viewers without press credentials cannot see or hear him.{{cite|1|35}} The manager role removes most of those limits, since his advice then comes from his own memory rather than the codex,{{cite|2|1}} but it bars him from fighting mobs directly.{{cite|2|2}}{{cite|2|8}} His advice centers on long-term survival: stay ahead of the difficulty curve, never trust an elite,{{cite|2|7}} and accept that not everyone can be saved.{{cite|2|14}}
+
+{{Spoiler|book=3|spoiler=<p>He avoids gods and the ninth-floor faction wars,{{cite|3|Epilogue}} advising crawlers to ride the faction wars out "like it's a tornado passing by overhead"{{cite|3|30}} and to flee from any summoned god.{{cite|3|32}}</p>}}
+
+He is a master alchemist,{{cite|2|1}} and the [[Potion|potions]] he brews are a steady resource for the party. Before his crawl he was a mycologist,{{cite|2|13}} and he retains a strong interest in plant-based monsters.{{cite|2|7}} He drinks heavily{{cite|1|12}} and, when drunk, speaks bitterly about his family.{{cite|2|4}}
+
+==Appearance==
+Mordecai's natural form is golden and eagle-like, with angel-like wings{{cite|1|3}} and large talons that serve as hands.{{cite|2|12}} As a [[Changeling]] crawler he could take the form of any race he had physically touched, but he lost control of his shape on becoming a guide.{{cite|2|21}} Instead, he is assigned a new form each time his room is moved, always a type of [[Mobs|mob]] found on the current floor.{{cite|1|3}}{{cite|1|35}}
+
+{{Spoiler|book=4|spoiler=<p>His true form is specifically a centurion, with darker feathers, a larger wingspan, and bigger talons than the rock edge skyfowl body the dungeon later assigns him.{{cite|4|1}}</p>
+<p>Crawlers who become changelings can normally shift only once every ten minutes, and changelings gain some abilities of the races they mimic; Mordecai describes himself as operating at half power even by those standards.{{cite|4|5}}</p>}}
+
+{|class="mw-collapsible mw-collapsed dccTable" style="width:100%"
+|+'''Text Description of Appearance by Floor and Race'''
+!Floor
+!Race
+!Description
+|-
+!1
+|[[Rat-kin]]
+|A bearded, rat-like creature about a head shorter than Carl, who is reminded of Master Splinter from ''Teenage Mutant Ninja Turtles''.{{cite|1|2}} He wears a black vest, blue pants, and well-worn sandals. The AI identifies him as a "Rat Hooligan," the smartest, fastest, and ugliest variety of Rat-Kin, physically strong with a decent grasp of magic.{{cite|1|3}}
+|-
+!2
+|[[Bugaboo]]
+|A 7' (2.13 m) tall, hairy, obsidian creature "like a bear with no neck," with enormous owlish eyes and absurdly thin arms and legs.{{cite|1|35}}
+|-
+!3
+|[[Incubus]]
+|A "well-built, young and disgustingly handsome" man of roughly 6' 3" (190.5 cm), with dusky gray skin, long gray-black hair in a ponytail, smoldering eyes, short devil horns, a barbed tail, and black bat-like wings. He wears a tuxedo but sheds the jacket and tie at every opportunity.{{cite|2|1}} Alcohol is the incubus's weakness.{{cite|2|4}}{{cite|2|7}}
+|-
+!4
+|[[Grulke]]
+|Identified as "Grulke Infantry," a 5' (152.4 cm) mud-colored, warty, slimy toad with hanging jowls and an inflatable throat pouch beneath a wide face. He warns that a real Grulke should never be called a frog: "They're toads."{{cite|3|2}}
+|-
+!5
+|[[Skyfowl]]
+|A rock edge skyfowl: a large light brown and beige eagle, close to his natural form, but in the body of a cleric, with clipped wings that let him fly only short distances.{{cite|4|1}}
+|-
+!6
+|[[Pocket Kuma]]
+|A knee-height, chubby, bipedal brown and white bear with elf ears, a monkey tail, oversized eyes, and buckteeth.{{cite|5|2}}
+|-
+!7
+|[[Slime]]
+|Armless, and held only for the ten minutes the Seventh Floor exists.{{cite|6|2}}
+|-
+!8
+|[[Hills Cyclops]]
+|Large in height and width, with bright pink skin and a white shirt stretched across a wide belly. His cone-shaped head is bald, with a thick unibrow over a single brown eye, and his voice sounds like Patrick from ''Spongebob Squarepants''.{{cite|6|2}}
+|-
+!9
+|[[Human]]
+|A Canadian human in a raccoon hat, snowsuit, and glasses, with a stereotypical Canadian accent.{{cite|7|2}}
+|-
+!10
+|Shadow Mimic/[[Moon Reaper]]
+|A towering, long-armed grim reaper with desiccated hands, in dark canvas robes, who floats above the floor; instead of a skull, his hood hides a massive, flaming eyeball. Because a shadow mimic's shape conflicts with his changeling race, this form occasionally "glitches," briefly flashing back to his Canadian form or into a scraggly cat, an otter, or a slug.{{cite|8|7}}
+|-
+!11
+|Animistic Spirit
+|A non-corporeal form that occupies physical objects.{{cite|8|88}} He can communicate via chat but cannot speak aloud unless moved into something with a mouth. He occupies the table in the [[Royal Palace of Princess Donut]] on this floor.{{cite|8|89}}
+|}
+<br>
+See Also: [[Fan Art for Mordecai]]
+<gallery>
+File:Mordecai by Erik Wilson.png|Official art by Erik Wilson{{cite|1|4}}
+File:Mordecai.JPEG|Art by OutFold
+File:Canadian Mordecai by OutFold.jpg|Canadian Mordecai by u/OutFold, Reddit
+File:Mordecai Floor 2 by ATH3NAC4T.jpg|Art by @Ath3naC4t, Instagram
+File:FacesofMordecai1-9.png|Art by @loaf-of-cheese, Tumblr
+</gallery>
+
+==History==
+===Crawl History===
+Mordecai's world was displaced by the [[Syndicate]] many solars ago, and he entered the resulting dungeon as a [[crawler]].{{cite|1|3}} He chose the [[Changeling]] race on the third floor{{cite|1|3}} along with the Arcanist class, later specializing as a Fire Mage on the sixth floor; his brother took the Storm Commander class that [[Odette]] had talked Mordecai out of.{{cite|1|47}} He reached the eleventh floor{{cite|1|3}} before deciding the twelfth was not worth attempting,{{cite|1|4}} and credits his survival to his followers and four [[Sponsors|patrons]]{{cite|1|4}} and to the [[Protective Shell Spell]].{{cite|1|35}}
+
+{{Spoiler|book=3|spoiler=<p>Mordecai and his brother [[Uzzi]] entered the dungeon hundreds of [[cycles]] ago.{{cite|3|7}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Odette was his manager during his crawl. She was later put on trial for her conduct in that role, and Mordecai testified against her.{{cite|5|43}}</p>
+<p>[[Chaco]], a member of Mordecai's party, was involved in an event near the end of their crawl that Mordecai has never forgiven. Chaco maintains that without it the entire party would have died.{{cite|5|69}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>On the tenth floor, the party consisted of Mordecai, Uzzi, the skyfowl [[Hold Steady]], and Chaco.{{cite|6|Prologue}} Opening the floor's stairwell required a storm god to strike a puzzle, so Mordecai summoned the storm gods Dodola and Adad. Odette, whose own freedom depended on Mordecai reaching the eleventh floor,{{cite|6|Prologue}} had brokered an illegal deal with [[Huanxin Jinx]], who was driving Dodola, then reneged on it.{{cite|6|37}}</p>
+<p>When Mordecai offered to sacrifice himself to open the stairwell, Odette instead persuaded Chaco to throw the [[Bolt of Ophiotaurus|Dart of Ophiotaurus]] into Uzzi, forcing Dodola to manifest and be killed by her own lightning. The stairwell opened and Uzzi died, and Mordecai vowed to kill Odette once he was free.{{cite|6|Prologue}} He took his exit deal at the end of the eleventh floor. Odette later confessed to the scheme.{{cite|6|37}}</p>}}
+
+===Indentureship===
+Crawlers who reach the tenth floor are offered several options to exit the dungeon.{{cite|1|3}} Mordecai took an [[Exit Deal]] to serve as a guildmaster for a set number of seasons of ''[[Dungeon Crawler World]]''. As part of the arrangement his home was recreated as his personal space, and he kept a few possessions, including his mother's ashes and a framed photo of his brother.{{cite|1|3}} He entered the preparation phase for Earth's season in 1964. His employer, [[Borant Corporation|Borant]], is chosen to run a season only about one time in fifteen. This is his last tour, after which he will become a full Syndicate citizen with a moderate stipend.{{cite|1|4}} According to Odette, a season counts toward his indentureship only if one of his crawlers reaches the fourth floor.{{cite|1|29}}
+
+As Donut's manager, his obligation is complete once she reaches the fourth floor, and he collects a larger bonus the longer she survives. From the fourth floor on, he is also covered by the system protection extended to staff and managers.{{cite|2|15}}
+
+{{Spoiler|book=6|spoiler=<p>A rule change a few seasons into his indentureship extended his contract by restricting him to seasons hosted by Borant,{{cite|6|37}} only about one season in fifteen.{{cite|1|4}} He has drunk heavily ever since to cope with the trauma of the Dungeon. Odette has set aside a large trust to ease his transition to freedom.{{cite|6|37}}</p>}}
+
+==Story==
+===Book 1===
+Mordecai first meets [[Carl]] in a Tutorial Guild on the [[First Floor]], having slept through the announcement that the [[Dungeon]] had opened. He lets Carl in only after [[Donut]] slips through the door.{{cite|1|2}} He explains the crawler interface, warning against disparaging [[Borant Corporation|Borant]] or the [[Syndicate]] on camera,{{cite|1|4}} and walks Carl through his first loot boxes.{{cite|1|5}} After Donut gains the ability to speak, he reclassifies her as a full crawler and advises the two to stay together.{{cite|1|7}} He also warns them that no exit deal is worth taking before the twelfth floor.{{cite|1|8}}
+
+On a later visit he teaches Carl that most bosses have a weakness,{{cite|1|25}} a lesson Carl puts to use in later boss fights.{{cite|1|26}}{{cite|1|45}} On the [[Second Floor]], he reacts angrily{{cite|1|35}} to [[Odette]]'s request that he seek her out after the crawl.{{cite|1|29}} Before the descent, he briefs the pair on race and class selection and on bonding [[Mongo]].{{cite|1|47}}
+
+===Book 2===
+On the [[Third Floor]], Donut selects a class with a hidden Manager benefit, binding Mordecai to the [[Royal Court of Princess Donut]] full-time and costing him his planned transfer, his tunnel access, and the information codex.{{cite|2|1}} The arrangement starts badly because of his drinking,{{cite|2|4}} but he soon works the team's quests from the outside, finding the cure for a naiad's curse,{{cite|2|9}} identifying the Pestiferous Vine,{{cite|2|10}} and talking Carl through an emergency heal for Mongo.{{cite|2|12}} He trades with his old friend Quint at the [[Desperado Club]] for alchemical supplies{{cite|2|15}} and helps [[Katia Grim|Katia]] shape a more natural face.{{cite|2|21}} Donut's arrival on the [[Fourth Floor]]{{cite|2|25}} fulfills his obligation as manager.{{cite|2|15}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>Mordecai coaches Donut through her class selection over chat.{{cite|3|1}} Now a Grulke, he has the team combine their personal spaces{{cite|3|2}} so that his room can attach to it.{{cite|3|3}} He spends Donut's table upgrade coupons on his alchemy table, which lets him brew [[Mordecai's Special Brew]].{{cite|3|7}}</p>
+<p>When [[Chaco]] appears to host Carl's fan box Prize Carousel, Mordecai attacks him, and the system removes Mordecai from the dungeon for seven days.{{cite|3|7}} On his return near the end of the floor,{{cite|3|29}} he warns Carl that the Ring of Divine Suffering makes him a target and explains that the Iron Tangle's rail lines trace a map of the galaxy.{{cite|3|30}} During the floor's final battle, he explains over chat how long an involuntarily summoned god lasts.{{cite|3|32}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>Reassigned as a rock edge skyfowl on the [[Fifth Floor]], Mordecai coaches Donut into the Glass Cannon class.{{cite|4|1}} He reverse-engineers the chemical drive from a dromedarian missile{{cite|4|4}} and supplies an improved propellant for Carl's two-stage missiles.{{cite|4|9}} He also shelters about forty dromedarian and changeling children in the personal space.{{cite|4|10}} A Syndicate liaison hold removes him from the game for five days.{{cite|4|19}}</p>
+<p>He hires the head of the minor deity Samantha as a trainer in order to learn from her potion knowledge,{{cite|4|24}} which later helps him work out the toraline yam.{{cite|4|32}} When Carl prepares to use the Gate of the Feral Gods against the ninth-floor faction armies, Mordecai warns him that he cannot win such a war.{{cite|4|34}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], the dungeon turns Mordecai into a Pocket Kuma.{{cite|5|2}} He adds a Magic Workshop to the personal space for his higher-level potions,{{cite|5|3}} and obtains a Charm Animal potion recipe he had pursued for fifty cycles.{{cite|5|43}} During the [[Odious Creepers|Odious Creeper]] event, he develops an anti-undead weedkiller to counter the creepers.{{cite|5|50}} At the Butcher's Masquerade, he coaches Carl through the hunter-hand prize counter run by Chaco and questions Chaco about its top prize, a memorial crystal.{{cite|5|69}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Mordecai spends the ten minutes the [[Seventh Floor]] exists as a slime before arriving on the [[Eighth Floor]] as a Hills Cyclops.{{cite|6|2}} He tells the team that [[Huanxin Jinx]] is a wealthy, long-time player of the Ascendency game whose actions led to his brother's death.{{cite|6|19}}</p>
+<p>The team discovers that he has secretly hired [[Ruby]] and five other changeling orphans as room attendants to keep them out of the fighting, paying their wages from the team's supply money.{{cite|6|20}} He oversees Katia's treatment for addiction while privately urging Carl to consider letting her self-destruct, since only one of Katia and Donut can leave the ninth floor.{{cite|6|30}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>Reshaped into a Canadian human, Mordecai uses his upgraded alchemy table to learn recipes by examining potions, including the Revitalize Pet potion{{cite|7|2}} he uses to regrow Mongo's wing.{{cite|7|3}} He designs the treatment intended to free Carl from [[Shi Maria]] and Katia from her addiction,{{cite|7|16}} and advises the team over chat throughout the [[Faction Wars (game)|Faction Wars]].{{cite|7|60}} In the final hours, he performs emergency surgery on Louis under the non-combatant code.{{cite|7|84}}</p>
+<p>Near the end of the Faction Wars, with Huanxin trapped in a containment circle, Mordecai loads a crossbow bolt tipped with his mother's ashes, a funeral rite in his culture, into the mount on Donut's back and leaves the tent before Donut fires.{{cite|7|86}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], his assigned form is a shadow mimic in the shape of a [[Moon Reaper]]. The conflict between the form and his changeling race makes it glitch, and it compels him to deliver vague prophecies to each new person he meets.{{cite|8|7}} With [[Prepotente]], he devises an exploit to smuggle crawlers out to the Pineapple Cabaret,{{cite|8|39}} which he demonstrates by sending out Li Na.{{cite|8|61}}</p>
+<p>On the [[Eleventh Floor]], he becomes an animistic spirit{{cite|8|88}} and spends the floor inhabiting the personal space's table.{{cite|8|89}} As Carl's former game guide, he is due to be assigned as the temporary guide to Penny, the pig Carl raises to sapience.{{cite|8|94}}</p>}}
+
+==Progression==
+*Mordecai is Level 50 in every form he takes, a value attached to his role rather than earned.{{cite|1|3}}{{cite|1|35}}
+{{Spoiler|book=3|spoiler=<ul><li>His progression centers on the [[Alchemy Table]]. He spends Donut's two table upgrade coupons to bring the station to level 3, which lets him brew normally unobtainable elixirs.{{cite|3|7}} He later buys a second alchemy table so that he can specialize one of them.{{cite|3|30}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>At its highest levels, the Alchemy Table lets Mordecai reverse-engineer recipes that were previously beyond him{{cite|7|2}} and examine a celestial-tier potion without ruining it.{{cite|7|4}}</li></ul>}}
+
+==Trivia==
+*Guildmasters once received a newsletter every few cycles. It stopped, which is why nobody told Mordecai the dungeon had opened.{{cite|1|2}}
+*On the [[First Floor]], every Tutorial Guild on the map holds a Mordecai.{{cite|1|12}}
+*While preparing for the Earth crawl, he briefly shape-shifted into a human and stole James Bond tapes from a Blockbuster Video. He is also a fan of ''Survivor''.{{cite|1|4}}
+*[[Carl]] calls him "Morty," which he dislikes.{{cite|1|3}}
+*He has no inventory of his own, so anything he picks up must be carried by Carl.{{cite|2|8}}
+*In the Soundbooth Audio Immersion Tunnel, Mordecai is portrayed by Jeff Hays, the original narrator of the series ([https://soundbooth.app/dungeon-crawler-carl?tab=cast Soundbooth cast list]).
+{{Spoiler|book=3|spoiler=<ul><li>The system's description of [[Mordecai's Special Brew]] calls its creator "a shifty Changeling who has a tendency to kill those who count on him the most."{{cite|3|7}}</li></ul>}}
+{{Spoiler|book=5|spoiler=<ul><li>He once appeared at [[CrawlCon]] as a special guest, signing three items at an autograph session.{{cite|5|21}}</li></ul>}}
+{{Spoiler|book=6|spoiler=<ul><li>Previous assigned forms have included a kua-tin, which confined him to a glass pitcher for an entire floor, and a skreich ghast, which teleported him against his will.{{cite|6|2}}</li></ul>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Former Crawlers]]
+[[Category:Aliens]]
+[[Category:Floor 1]]

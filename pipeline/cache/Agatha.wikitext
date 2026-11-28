@@ -1,0 +1,141 @@
+{{Character info
+|name=
+|image1=Agatha Art by @frayedfables, Instagram.webp
+|caption-image1=Art by @frayedfables, Instagram
+|aliases=Agent 22
+|origin=Earth: Wenatchee, WA
+|occupation=None
+|first_appearance=Book 1, Chapter 22
+|crawler_id=Agatha
+|crawler_#=7,450
+|species=Human
+|class=None
+|age=approx. 70
+|height=
+|weight=
+|hair=
+|eyes=Black
+|level=23 (Book 7, Ch 28)
+|highest_stat=
+|skills=
+*Invisibility
+*Intangibility
+|spells=
+|weapon=
+|gear_head=Red checkered trapper hat
+|gear_torso=Scarves
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Co-Warlord of the [[War Mage Rebellion]] (removed)
+|party=None
+|guild=
+|organizations=
+|patrons=
+|gods=
+|allies=[[Alexandro]]
+|enemies=
+|status=Alive
+|injuries=
+|conditions=
+}}
+{{Quote|Them critters already know I'm here. They just don't know what to do about it.|Agatha{{cite|1|47}}}}
+
+'''Agatha''' is a [[Crawler]] from Earth who appears to be an elderly homeless woman pushing a shopping cart through the [[Dungeon]]. She enters the Dungeon alongside the residents and staff of the [[Meadow Lark Elder Care Facility]] in Wenatchee, Washington.{{cite|1|22}}
+
+==Description==
+Agatha keeps to herself, staying near the [[Meadow Lark]] staff without joining their party.{{cite|1|26}} Because she has not completed the [[Tutorial]], she has no [[Inventory]] and carries her belongings in a shopping cart.{{cite|1|27}} She cackles, mutters, and tags dungeon walls with smiley faces in metallic silver spray paint,{{cite|1|22}} and she refers to herself in the third person.{{cite|1|26}} She is highly possessive of her cart, screaming "Thief!" when [[Carl]] stores it in his inventory during a boss fight,{{cite|1|26}} and still calling him a "cart thief" a floor later.{{cite|1|47}}
+
+Several irregularities surround her. She is edited out of the [[Dungeon Crawler World: Earth/Episodes|recap footage]] of the [[Ball of Swine]] fight,{{cite|1|31}} the broadcast feed briefly cuts out during her encounter with Carl at the [[Second Floor]] stairwell, and her level remains at four for the rest of that floor.{{cite|1|47}}
+
+==Appearance==
+Agatha is approximately 70 years old, with deeply wrinkled skin, black eyes, and blackened fingernails, and she wears layers of scarves and a red-checkered trapper hat with ear flaps.{{cite|1|22}} Her eyes are bulbous{{cite|1|26}} and rheumy.{{cite|1|47}} Her cart holds blankets, cans of spray paint, an IKEA bag, and a plastic pink flamingo with an arrow stuck in its head,{{cite|1|22}} along with clothes and more IKEA bags. One wheel squeaks, and she refuses to let anyone fix it.{{cite|1|47}}
+
+===Gallery===
+<gallery>
+Agatha.png
+Agatha by MrsMentals.webp|Art by Amber Vincent, u/MrsMentals, Reddit
+Agatha Art by Mstang Thompson, Facebook.jpg|Art by Mstang Thompson, Facebook
+Agatha Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+</gallery>
+
+==History==
+Shortly before the [[Transformation]], a barrel fire in the alley where Agatha camps beside the [[Meadow Lark Elder Care Facility]] spreads to the building; [[Brandon Andrews|Brandon]] blames her for it. The night staff evacuate all 250 residents into the street, where a [[Dungeon Entrance]] opens after the collapse. Agatha is the first to descend voluntarily, and the stairs become a ramp for her cart.{{cite|1|22}} [[Carl]] later notes that by bringing everyone outside, the fire temporarily saved hundreds of people.{{cite|1|47}}
+
+{{Spoiler|book=6|spoiler=<p>Agatha is a [[Residual]], a member of a rare and ancient species biologically similar to, but distinct from, the [[Valtay Corporation|Valtay]]. Designated '''Agent 22''', she separated from her people's collective mind and arrived on Earth roughly ten years before the season, at the same time as [[Alexandro|Agent 21]]. She established herself by killing one of the [[Apothecary]]'s residual agents on the planet and taking over its body, gaining its information feed and equipment.{{cite|6|Epilogue}}</p>
+<p>Her faction and the Apothecary compete to recruit the season's [[System AI]]. Her people hope the enslaved [[Primal]] will learn what it is, escape, and free the [[Eulogist]], which would then return to its slumber. Agatha's own goal goes further: blaming past half-measures for allowing the "traitor" to survive, she wants all biological life in the universe eliminated.{{cite|6|Epilogue}}</p>
+<p>When she learns the season is starting early, on a freezing night when no one would be outdoors to draw an entrance, she sets the barrel fire deliberately. Just beforehand, she receives a message from Agent 21, who has taken over a [[Borant Corporation|Borant]]-employed human at the Mumbai site under the name Alexandro. The two part with their traditional farewell, "May the Eulogist ever sleep."{{cite|6|Epilogue}}</p>}}
+
+==Story==
+===Book 1===
+On the [[First Floor]], Agatha, already level two, lingers near the [[Meadow Lark]] encampment outside the [[Ball of Swine]]'s maze.{{cite|1|22}} She follows the [[Royal Court of Princess Donut]] and the Meadow Lark staff into the maze over [[Yolanda Martinez|Yolanda]]'s objections. [[Carl]] stores her cart in his [[Inventory]] for the duration of the fight, and she screams about it throughout.{{cite|1|26}} Carl returns the cart after the boss falls. Agatha, who does not fight, reaches level four from the boss experience and descends to the [[Second Floor]] alone.{{cite|1|27}}
+
+On the Second Floor, her only trace is a [[Brindle Grub]] corpse credited to her kill.{{cite|1|30}} She is absent from the next [[Recap Episode|recap]], and [[Chris Andrews|Chris]] notes that she was also edited out of the boss fight footage.{{cite|1|31}}
+
+At the [[Stairwell|stairwell]] to the [[Third Floor]], Carl finds three [[Valtay Corporation|Valtay]] items in his inventory History tab that could only have come from her cart: an inter-tunnel communications relay flagged as illegal to operate, a personal shield, and a pulse pistol. When Agatha arrives and Carl mentions the cart, she gives him a warning look, then descends early despite his warning that she will lose six hours. [[Zev]] reports a brief feed outage during the encounter.{{cite|1|47}} After [[Odette]] explains that the Valtay are a parasitic lifeform that sometimes uses human bodies, Carl wonders whether Agatha might be one and resolves to stay away from her.{{cite|1|Epilogue}}
+
+===Book 2===
+Agatha does not appear on the Third Floor. Carl considers telling [[Brandon Andrews|Brandon]] about her but decides against putting it in writing.{{cite|2|8}}
+
+===Book 3===
+{{Spoiler|book=3|spoiler=<p>At the end of the [[Fourth Floor]], Agatha, now level 8 and still classless, arrives at the station 36 stairwell as Carl prepares to descend. She pushes her cart past the group and descends; Carl stops [[Imani]] from intercepting her.{{cite|3|34}}</p>}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], [[Orren]] tells Carl that his outside information did not come from Agatha or any of her helpers, none of whom are in his bubble.{{cite|4|19}} Near the end of the floor, [[Li Jun]] reports that Agatha, now level 12, has appeared at their stairwell. She speaks to no one and descends before the six-hour mark. Carl advises ignoring her.{{cite|4|33}}</p>}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>At the start of the [[Seventh Floor]], [[Donut]] spots what may be Agatha's shopping cart in a glass room at the far edge of the [[Seventh Floor Pole Position|pole position]] spiral.{{cite|5|Epilogue}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], after the [[Paulie]] incident, Orren confirms that Agatha is a [[Residual]], though of a different kind. He explains that the [[System AI]] is removing its [[Protections]] from the remaining residuals, all of whom will be dead before the floor collapses. Asked whether that means the end of Agatha, he says only that he wouldn't go that far.{{cite|6|51}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>During the Ramp-Up phase of [[Faction Wars (game)|Faction Wars]] on the [[Ninth Floor]], Li Jun tells Carl that Agatha, now level 23 and still classless, came looking for him. The system would not allow her to be recruited, and after failing to enter [[Larracos]], she settled in the same bar as [[Lucia Mar]]. [[Zev]] then relays an order from Prime Minister [[Glory]] of the [[Syndicate Council]] that Carl is not to interact with her. Residuals appear every season and have always been harmless, but with the AI's protections removed, every other residual is more or less dead, and the AI seems to have a soft spot for her.{{cite|7|28}} Later, when the AI describes a woman it has been talking to, Orren remarks that she looks like Agatha.{{cite|7|38}}</p>
+<p>At the start of the Peeling Phase, after a quorum ruling gives the [[War Mage Rebellion]] standing, Agatha, as its warlord, proposes three emergency action items, all of which are granted: full warlord system access and the right to claim thrones; full access to the [[Conscription Spell|Conscription spell]]; and a return to the original Faction Wars rules, under which every affiliated soldier and warlord still on the battlefield dies the moment their team is defeated.{{cite|7|68}} [[Victory]] explains that she was appointed co-warlord alongside [[Akuma]], an appointment apparently unanticipated even by the war mages.{{cite|7|69}}</p>
+<p>[[Rosetta Thagra|Rosetta]] identifies her as the rarer kind of residual, aligned with the [[Nebular]]s who worship the [[Eulogist]] and therefore an enemy of the [[Apothecary]].{{cite|7|Rosetta}} The [[Dream]] adjutant Fopsy suspects that Agatha intends to eliminate the crawlers and end the [[Celestial Ascendency|Ascendency]] quickly, since a completed Ascendency with no crawlers remaining automatically triggers the system's shutdown and hibernation sequence.{{cite|7|69}}</p>
+<p>Agatha is then deemed to have abandoned her post, and Akuma becomes sole warlord.{{cite|7|73}} Akuma asks Carl to kill her. He explains that she was forced on the war mages as the condition for gaining system access, that she seeks to kill "everybody and everything," and that she can jump to the Waiting Room and reappear outside an open stairwell, so Carl will likely have to find her on the [[Tenth Floor]].{{cite|7|78}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>Agatha remains one of Carl's worries as the Tenth Floor begins.{{cite|8|3}} Under interrogation, Akuma warns that the war mages' former refuge, the [[Pineapple Cabaret (Location)|Pineapple Cabaret]], is now infested with old monsters and "remnants of things we don't want to wake," which Agatha will wake once she learns they exist.{{cite|8|38}} She never turns up on the floor, and her disappearance leaves Carl deeply uneasy.{{cite|8|73}}</p>
+<p>During the Parade of Horribles broadcast after the crawlers leave for the [[Twelfth Floor]], the AI names "Agatha the Residual" among the new players vying for the Ascendency throne.{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p>}}
+
+==Progression==
+Agatha has not selected a race or a class, so she has no listed benefits, skills, or spells, and no inventory.{{cite|1|27}}
+
+*Level 2 when [[Carl]] first examines her on the [[First Floor]].{{cite|1|22}}
+*Level 4 after the [[Ball of Swine]] boss battle, without having fought.{{cite|1|27}}
+*Still level 4 at the [[Second Floor]] stairwell.{{cite|1|47}}
+
+{{Spoiler|book=3|spoiler=<ul><li>Level 8 at the [[Fourth Floor]] stairwell, still listed as human with no class.{{cite|3|34}}</li></ul>}}
+
+{{Spoiler|book=4|spoiler=<ul><li>Level 12 at the [[Fifth Floor]] stairwell.{{cite|4|33}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Level 23 on the [[Ninth Floor]], still without a class,{{cite|7|28}} and briefly co-warlord of the [[War Mage Rebellion]].{{cite|7|69}}</li></ul>}}
+
+==Trivia==
+*According to Matt and Jeff, Jeff's voice for Agatha is a [https://www.youtube.com/watch?v=GiGJ-ySE1DY C tier voice].
+*Her crawler number, 7,450, is orders of magnitude lower than those of the crawlers around her; [[Brandon Andrews]] is crawler number 12,330,671.{{cite|1|22}}
+*[[Carl]] uses some of her spray paint to label the [[Mother of All Bombs (MOAB)|Mother of All Bombs]].{{cite|1|40}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Residuals of her kind rarely survive past the fourth or fifth floor, and almost never past a seventh-floor obstacle their skills and equipment cannot circumvent.{{cite|6|Epilogue}}</li><li>Although she enters the Dungeon without an [[Inventory]],{{cite|1|27}} before the collapse she draws supplies from a "dimensional space" and takes her lighter from her inventory.{{cite|6|Epilogue}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>The showrunners have repeatedly tried to erase her from the broadcast feed, but she has gained a substantial following regardless.{{cite|7|Rosetta}}</li></ul>}}
+
+==Speculation==
+{{Spoiler|book=7|spoiler=<ul><li>In a metaphor the [[System AI]] uses in [[Orren]]'s office, the woman it is seeing (whom Orren says looks like Agatha) has an ex-boyfriend who is imprisoned rather than dead, and the AI wonders whether she is using it to fight him. A second, older ex of the same man wants him dead and has been coaching the AI on getting stronger. The two women hate each other, but the AI suspects they want the same thing.{{cite|7|38}} One interpretation identifies the imprisoned man as the [[Eulogist]], whom Agatha's faction wishes to keep asleep, and the older ex as a rival faction, possibly the [[Apothecary]].{{cite|6|Epilogue}}</li></ul>}}
+
+==Portrayals==
+In Soundbooth Theatre's ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation, Agatha is portrayed by Andrea Parsneau ([https://soundbooth.app/dungeon-crawler-carl?tab=cast cast list]).
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Aliens]]
+[[Category:Floor 1]]

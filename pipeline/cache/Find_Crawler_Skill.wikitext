@@ -1,0 +1,35 @@
+{{Spells
+|title1= {{PAGENAME}}
+|effect=
+Puts the name of all nearby crawlers on the map and allows users to sort and find them via a list.
+|associated equipment=
+[[Skill Potion]]
+|users=
+*[[Maggie My]]
+*[[Katia Grim]]
+*[[Carl]]
+| image1= Find Crawler Skill.jpg
+|cost=
+|casting=
+|cooldown=
+|target=
+|duration=
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}'''  is a [[Skills| skill]] the puts the name of all nearby crawlers on the map and allows users to sort and find them via a list. {{cite|1|43}}
+
+<!--==Description==-->
+==Story==
+===Book 1===
+[[Frank Q]] gets a Find Crawler Skill [[potion]] from a [[Savage Box|loot box]] he received for killing other crawlers. [[Maggie My]] gets a potion of Find Crawler from the [[Maestro]]'s show [[Death Watch Extreme Dungeon Mayhem]]. 
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+[[Katia Grim]] gets a [[potion]] of the [[Find Crawler Skill]] with her gold [[Savage Box]]. {{cite|3|25}}
+</p>}}
+
+==References==
+
+<references />
+
+[[Category:Skills]]

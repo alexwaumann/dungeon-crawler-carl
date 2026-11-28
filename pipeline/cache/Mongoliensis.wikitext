@@ -1,0 +1,59 @@
+{{Race Infobox
+| image1 =Mongo by Apatharas.jpg
+| caption-image1 = Art by u/Apatharas, Reddit
+| type = Dungeon Pet, Dungeon Mob
+| class = Pet Class / Dinosaur
+| floors = [[Sixth Floor]]
+| height =
+| weight =
+| bonuses =
+Enemies with the [[Extinction Sigil Tattoo (Wall Monitor Race)|Extinction Sigil]]
+| penalties =
+| deities =
+| natural_enemies =
+| npcs =
+*[[Mongo]]
+*[[Kiwi]]
+}}{{Quote | quote = If any sort of enemy came anywhere near us, the crazy chicken went absolutely apeshit. He screamed and snapped and tried to kill himself in an attempt to get to the creature. He was like a goddamned psychotic wolverine hopped up on bath salts.<ref>Dinniman, Matt. Dungeon Crawler Carl: A LitRPG/Gamelit Adventure (pp. 418-419). Dandy House. Kindle Edition.</ref>}}
+A '''Mongoliensis''' is basically a velociraptor.<ref>{{ref|1|epilogue}}</ref> In the [[Dungeon]], they may be encountered as dangerous floor [[mobs]] or acquired as level one [[Pets & Dungeon Familiars|pet-class mobs]].<ref name=":0"/>
+
+==AI Description==
+
+=== Book 1: Description of [[Mongo]] ===
+<blockquote>The stubborn and hot-headed Mongoliensis is not the type of pet to ever be “tamed.” The best one can hope for is mutual respect. And even then they still might try to eat you if the fancy strikes them. While especially powerful, fast, and vicious when they are fully grown at level 15, getting them to level 15 is about as likely as a cheerleader from West Virginia reaching her 18th birthday as a virgin.
+
+They will immediately attack any mobs they see. They will fight to the death.{{cite|1|46}}</blockquote>
+
+=== Book 5: Description of [[Kiwi]] ===
+<blockquote><p>
+They say an asteroid is what wiped out the dinosaurs on this planet.</p><p>
+I don't think that's true. If Kiwi and her pack of voracious, slightly-insane velociraptors are even remotely like what you had roaming around way back in the late Cretaceous period, I'm pretty sure what happened is that these ladies simply killed everyone and everything.</p><p>
+
+This is Kiwi. The head bitch in charge of the jungle's fastest, most vicious, most clever predators: the Mongoliensis. Take a gang of women convicts from a 1970's prison movie. Combine them with a coalition of cheetahs and a shoal of hungry piranhas, and you have a vague notion of just how screwed you are.</p><p>
+
+This particular pack if comprised of only females. In fact, it appears all the dinosaurs in the area are female. That's pretty odd. Almost interesting.</p><p>
+
+And here's an even more interesting, seemingly random, but probably important fact. Dinosaur-class monsters didn't exist in the area before [[Scolopendra|Scolopendra's]] nine-tier attack. Yet here they are. Where did they come from? If you weren't about to die screaming, it would be something you might want to look into.{{cite|5|11}}
+</p></blockquote>
+
+==Description==
+Mongolienses are pack hunters and voracious carnivores.{{cite|1|47}}
+
+==Appearance==
+'''Level One.''' Bipedal and approximately 7" (17.78 cm) tall, the baby mongoliensis has tiny forearms and a long serpentine tail, but otherwise looks "like a raw piece of chicken with a few random pink-hued feathers attached to it." Its beaked mouth contains sharp, tiny teeth.<ref name=":0"/> It has beady reptilian eyes, and it cries and squawks.{{cite|1|47}}
+
+'''Level Six.''' About the size of an actual turkey with a longer tail that sprouts feathers at the back.{{cite|2|7}} 
+===Gallery===
+<gallery>
+Mongo baby.png|Adolescent Mongolienses
+</gallery> 
+
+==Story==
+===Book 1===
+[[Donut]] selects a [[Mongoliensis]] from the [[Reward Room]] on the [[Second Floor]] as a [[Pets & Dungeon Familiars|pet]] and names it [[Mongo]].{{cite|1|47}} After filming their between floor episode for [[Dungeon Crawler After Hours with Odette]] episode, [[Odette]] mentions that the name Mongolensis was based off the scientific name; the more common term for it was [https://en.wikipedia.org/wiki/Velociraptor velociraptor].{{cite|1|epilogue}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Races]]

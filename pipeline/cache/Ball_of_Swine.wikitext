@@ -1,0 +1,100 @@
+{{Race Infobox
+|title1=Ball of Swine
+|image1=Ball of Swine Official KS.jpg
+|caption-image1=Official art from the Kickstarter edition by Luciano Fleitas
+|type=Boss, Mob
+|class=
+|floors=[[First Floor]]
+|height=Ball: about 15 feet (4.5 m), filling its tunnel floor to ceiling <br> Individual [[Tuskling]]: about 4 feet 6 inches
+|weight=
+|bonuses=
+*Fused sphere of at least thirty individuals
+*Gains speed as the fight goes on and loses almost no speed on right-angle turns
+*Fills its tunnel from floor to ceiling
+*Cannot be attacked from outside the sealed arena
+|penalties=
+*Bound to the arena's grooved tracks and shifting wall paths
+*Will not enter the entry courtyard
+*Can be wedged between an angled obstacle and the ceiling
+*Breaks apart once it takes enough damage
+*Individual knights and courtesans are low-level and unarmed
+|deities=
+|natural_enemies=
+|organizations=[[Orcish Supremacy]]
+|crawlers=
+|syndicate=
+|npcs=
+}}
+
+{{Quote|I'm feeling really ignored right now. Why is it always human this, human that? Why can't it be 'blood squeezed out of their human and feline bodies?'|[[Donut]]{{cite|1|26}}}}
+
+'''Ball of Swine''', also known as the Porkchop Express, is a level 15 [[Boss|Borough Boss]] on the [[First Floor]] of the [[Dungeon]]. It is a battle formation of [[Tuskling]] aristocrats fused into a single rolling sphere, which crushes [[Crawler|crawlers]] as it travels through a maze of ring-shaped tunnels.{{cite|1|26}}
+
+==AI Description==
+<blockquote>'''The'''
+
+'''Ball'''
+
+'''of'''
+
+'''Swine!'''
+
+'''Level 15 Borough Boss!'''
+
+'''Also known as the Porkchop Express, the Ball of Swine is one of the rarest, most deadly battle formations of the [[Tuskling]]. Encompassing at least 30 Tuskling knights and their lady loves, a Ball formation requires a specific set of circumstances to create. Combine a gathering of Tuskling aristocracy, add an alcohol-fueled, sexually-charged orgy of war lust, and sometimes, just sometimes, the wild, ancient battle magic that permeates their war-torn world casts the spell, forming the ball. The Tusklings, the ruling class of the Orcish Supremacy, shape into an inseparable sphere that rolls onto the countryside. The ball of pork won't stop its night of terror until it has crushed the poor, the weak, and the lesser citizens under its unstoppable weight.'''
+
+'''Plucked directly from a Tuskling High Caucus moments after it formed, this particular ball has been transferred here to this dungeon for ''your'' entertainment, ladies and gentlemen. The magic of the ball won't allow them to stop until every last drop of Crawler blood is squeezed right out of their human bodies!'''{{cite|1|26}}</blockquote>
+
+==Description==
+The Ball of Swine is a battle formation of the [[Tuskling|tusklings]], the aristocratic ruling class of the [[Orcish Supremacy]]. A ball forms by accident: at gatherings of Tuskling aristocracy, alcohol-fueled and sexually charged war lust can trigger the ancient battle magic of their homeworld, which fuses at least thirty knights and courtesans into a single sphere. According to the system, the knights and courtesans are only worthy adversaries once they form a ball. This ball was taken from a Tuskling High Caucus moments after it formed and placed in the [[Dungeon]] as a [[Boss|Borough Boss]], where the same magic keeps it rolling until every [[crawler]] in its arena is dead.{{cite|1|26}}
+
+==Boss Chamber==
+The lair is a round maze of concentric, ring-shaped tunnels surrounding the [[Stairwells|stairwell]] to the [[Second Floor]].{{cite|1|21}} Its only entrance is a drawbridge and gate opening onto a round courtyard, which the ball does not enter; the other doorways along the outer corridor are magically sealed portcullises. Once the gate closes, crawlers outside lose all sight, sound, and party chat with those inside.{{cite|1|22}}
+
+Each tunnel is about the width of a freeway lane and roughly 15 feet (4.5 m) tall. When the battle begins, the gate closes and the courtyard walls sink into the floor, opening the courtyard onto the ball's track. After the boss is destroyed, every internal wall retracts, leaving a single domed arena with the stairwell at its center behind a red forcefield,{{cite|1|26}} which drops once the boss is dead.{{cite|1|27}}
+
+==Appearance==
+Seen through a portcullis, the Ball of Swine is a pink, fleshy sphere the size of the hallway that grunts as it passes and leaves a smell of sewage behind.{{cite|1|21}} Up close, it fills its tunnel from floor to ceiling, squeals like an angry pig, and smells of rotten meat. Its surface is covered in eyes, stray hairs, tusks, and faces, with scraps of the nobles' formal wear embedded in the flesh.{{cite|1|26}}
+
+When the ball breaks apart, it releases the individual [[Tuskling|tusklings]] that formed it. They stand about four and a half feet tall, with bulky torsos, short legs, and wide warthog heads set low on their shoulders, each bearing two pairs of tusks.{{cite|1|26}} This formation contained three types:
+*'''Tuskling Knight (male):''' Level 4. Wears a tuxedo.{{cite|1|26}}
+*'''Tuskling Courtesan (female):''' Level 5. Wears a glittering red gown. One wore leather straps over her gown,{{cite|1|26}} which the system identified as a Pig Harness when looted.{{cite|1|27}}
+*'''Tuskling Dominatrix (female):''' Level 8. The highest-level member of the formation and the carrier of the boss drop.{{cite|1|27}}
+
+==Combat Mechanics==
+The Ball of Swine's only known attack is rolling over its targets. Although the formation is rated level 15, its individual members are low-level, unarmed, and untrained for combat. The ball travels along circular tracks, gains speed as the fight continues, and rebounds off walls at ninety-degree turns with almost no loss of speed. The arena's dance music masks the vibration of its approach, and at speed it can return to the same position in a minute or less.{{cite|1|26}}
+
+When the fight begins, concentric grooves appear in the floor, leading toward the center. Lines crossing the grooves mark where walls will rise and sink to redirect the ball, and ungrooved squares act as track switches where it can change paths; the closer crawlers get to the center, the faster the ball circles back. Because the ball fills its corridor, a low, angled ramp can pin it between the obstacle and the ceiling, exposing it to attacks from below. After taking enough damage, the sphere bursts and releases the individual [[Tuskling|tusklings]], who are dazed, unarmed, and apparently have no memory of their time in the formation.{{cite|1|26}}
+
+{{Spoiler|book=7|spoiler=<p>According to [[Mordecai]], rolling battle formations function like splitters: the creatures inside are immune to all damage while the ball holds together, so the ball must be broken before its contents can be fought. Once it breaks, the individuals remain dazed for a few moments.{{cite|7|15}}</p>}}
+
+==Story==
+[[Carl]] and [[Donut]] found the lair about three days into the [[First Floor]].{{cite|1|21}} At the drawbridge, they met a group of [[Crawler|crawlers]], mostly elderly residents of the [[Meadow Lark Elder Care Facility]], along with the homeless [[Agatha]]. Police officers and firefighters from the group had already entered the maze and had not returned. Carl agreed to fight the boss alongside the group's four staff members able to fight: [[Brandon Andrews]], [[Chris Andrews]], [[Yolanda Martinez]], and [[Imani]].{{cite|1|22}}
+
+Carl, Brandon, and Chris spent almost five hours building spike strips and the Speedbump, a modular, four-foot-high redoubt with [[Enchanted Shuriken of Bloodlust]] embedded in its front ramp. Agatha followed the party into the arena. The shifting walls forced the party deeper into the rings, where they assembled the Speedbump on a track switch. The ball wedged itself between the ramp and the ceiling, pressing the roof lower while Imani and Carl stabbed up into it. It burst just as the roof collapsed, and the party killed the disoriented tusklings.{{cite|1|26}}
+
+Brandon killed the Dominatrix, the last tuskling standing, and she dropped a [[Borough Field Guide]]. All seven crawlers survived the fight.{{cite|1|27}} Carl received the [[Borough Boss! Achievement|Borough Boss]] and [[Battlefield Construction Achievement|Battlefield Construction]] achievements.{{cite|1|30}}
+
+==Other Rolling Battle Formations==
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], during [[Faction Wars (game)|Faction Wars]], [[Carl]]'s party encountered a level 70 Rolling Battle Formation Ball made up of Skank Skunk Warriors. It was not classified as a boss.{{cite|7|15}}</p><p>[[Donut]] later looted the [[Rolling Battle Formation Spell|Rolling Battle Formation]] spell and cast it during the Peeling of [[Larracos]], rolling crawlers and mercenaries{{cite|7|68}} along with the gods [[Meatus]] and [[Eris]] into a single ball. [[Mordecai]] remarked that she had "made a ball of swine, but out of everyone."{{cite|7|66}}</p>}}
+
+==Trivia==
+*The name Porkchop Express references the Pork-Chop Express, Jack Burton's truck in the 1986 film ''Big Trouble in Little China''.{{cite|1|26}}
+*The boss arena is staged as a rave, with an EDM soundtrack and blacklight, neon, and lasers timed to the beat. After the fight, the open dome resembles a 1980s-themed roller rink.{{cite|1|26}}
+*The fourth episode of the first season of the Soundbooth Theater Immersion Tunnel adaptation, released in November 2023, covers the fight and is titled "The Porkchop Express."
+
+==Gallery==
+<gallery>
+Ball of Swine Official KS.jpg|Official art from the Kickstarter edition by Luciano Fleitas
+DCC-AIT-S01E04-Cover-1.jpg|Official art from the cover of Soundbooth Theater Immersion Tunnel, Season 1, Episode 4: The Porkchop Express
+Ball of swine Art by @frayedfables, Instagram.webp|Art by @frayedfables, Instagram
+</gallery>
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Mob Types]]
+[[Category:Bosses]]
+[[Category:Borough Boss]]
+[[Category:Floor 1]]

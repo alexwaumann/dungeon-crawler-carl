@@ -1,0 +1,103 @@
+{{Group
+|name=Party
+|image1=
+|caption-image1=
+|aliases=Team
+|part_of=[[Dungeon]]
+|type=Party
+|industry=
+|base_location=
+|first=Book 1, Chapter 4
+|status=
+|head=Party Leader
+|members=[[Crawler|Crawlers]], [[Pets & Dungeon Familiars|Pets]], Minions
+|former_members=
+|sponsored_crawlers=
+}}
+{{Quote|She has the highest combined stat total, so she's the designated party leader. ... You can always leave the party. That [[Enchanted Crown of the Sepsis Whore|crown]] is on her head, not yours.|[[Mordecai]]{{cite|1|7}}}}
+
+A '''Party''' is a game mechanic in [[Dungeon Crawler World]] that groups [[Crawler|crawlers]] into teams. Party members share [[Experience (Mob)|experience]] and communicate privately,{{cite|1|4}} and they can view one another's stats, health, and equipped gear.{{cite|1|7}}
+:<small>''Not to be confused with "the Party," the common name for [[Bloom|the Bloom]], the ultranationalist political party that controls the kua-tin government.''</small>{{cite|1|36}}
+
+== Formation and Membership ==
+Crawlers who enter the [[Dungeon]] at the same time are automatically grouped into a single party.{{cite|1|4}} Crawlers can also add others to their party manually,{{cite|2|21}} by sending a party request through their interface that the recipient must accept.{{cite|8|98}}
+
+Pets can be party members. [[Donut]] was in [[Carl]]'s party from the start,{{cite|1|4}} while the system still classified her as a pet,{{cite|1|7}} and when Donut later acquired a pet of her own, the system announced that [[Mongo]] had joined the party.{{cite|1|47}} Crawlers may leave a party at any time.{{cite|1|7}}
+
+{{Spoiler|book=5|spoiler=<p>Minions can be assigned either to the party as a whole or to an individual crawler, which affects what actions can be taken with them, such as creating clockwork copies.{{cite|5|9}} Minions can also join the party directly, as Donut's minion Sir [[Ferdinand]] did.{{cite|5|74}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>A creature fed a Party Companion [[Enhanced Pet Biscuit|Enriched Pet Biscuit]] gains sapience and crawler status{{cite|8|16}} and is automatically partied with whoever fed it.{{cite|8|94}}</p><p>Leaving a party separates the departing crawler's [[Personal Space|personal space]] from the communal area, and a crawler who belongs to a [[Guilds|guild]] is prompted to rejoin it. Leaving also removes party titles, including those of the remaining members; when Carl left the [[Royal Court of Princess Donut]], Donut lost her title and could not assign a new one.{{cite|8|90}} A crawler who is disqualified from the crawl automatically leaves their party.{{cite|8|61}}</p>}}
+
+== Party Leader ==
+The member with the highest combined base stat total is designated the '''Party Leader'''. The leader controls the party menu, including naming the party and assigning titles to its members; according to [[Mordecai]], the titles have no effect.{{cite|1|7}}
+
+{{Spoiler|book=3|spoiler=<p>If the Party Leader dies, the system designates a new leader from among the remaining members.{{cite|3|24}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Leadership is not permanent. If another member's base stats surpass the current leader's, the system automatically transfers the designation to that crawler.{{cite|5|61}} The leader also makes certain decisions on the party's behalf; before the [[Eighth Floor]], each squad's leader selected its starting location.{{cite|5|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>When leadership transfers, the system notifies the new leader, and a new tab becomes available in their interface.{{cite|7|27}} Ahead of the [[Tenth Floor]], the floor's preview said that each crawler and their party leader would be given the option to choose a means of conveyance for the floor's races.{{cite|7|Epilogue}}</p>}}
+
+== Party Menu ==
+The '''Party Menu''' is part of the crawler's [[Heads-Up Display (HUD)|HUD]] and is unlocked during the [[Tutorial]].{{cite|1|4}} Through it, members can manage the party and use a private chat,{{cite|1|4}} and they can view one another's stats, health, and equipped gear, but not one another's [[Inventory|inventories]].{{cite|1|7}} The menu also shows when a member dies.{{cite|1|22}} Crawlers outside the party cannot examine a crawler's gear.{{cite|1|13}}
+
+=== Party Chat ===
+The party chat is opened by clicking the party's name in the party menu. Crawlers can type on a virtual keyboard or simply focus on the chat window and think their message; [[Donut]], as a quadruped, has a different interface.{{cite|1|15}} Members locked inside a [[boss]] arena are cut off from the chat.{{cite|1|22}} According to [[Carl]], the chat is hidden from the crawl's viewers.{{cite|1|45}} After becoming the pair's [[Manager Benefit|manager]], [[Mordecai]] could also use the chat despite not being a party member.{{cite|2|1}}
+
+Crawlers can also message crawlers outside their party once both have performed an in-person "chat handshake," such as a fist bump,{{cite|2|21}} and group chats can link separate parties.{{cite|1|27}}
+
+{{Spoiler|book=3|spoiler=<p>The crawler's [[Chat|messaging menu]] also includes a scratchpad where crawlers can jot down notes.{{cite|3|8}} Crawlers can create group chatrooms outside the party, but only if every member is connected to every other member.{{cite|3|14}}</p><p>Carl's belief that viewers could not see the chat did not last. [[Zev]] warned that crawlers' chats would be made available to paying viewers,{{cite|3|25}} and ahead of the [[Fifth Floor]], the AI announced that viewers could pay to subscribe to crawlers' private messages.{{cite|3|29}}</p>}}
+
+== Shared Personal Space ==
+{{Spoiler|book=3|spoiler=<p>A basic [[Personal Space|personal space]] belongs to the crawler who bought it, but its owner can share it with party members. Once one member has a level-three space and another has a space of their own, the two can be combined into a communal hall that shares all of its upgrades. If a member dies, the party loses that member's upgrades.{{cite|3|3}} A member who leaves the party withdraws their space from the collective and lowers its level, though their own purchases carry over to any party they join next.{{cite|3|2}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Upgrades remain tied to the account that purchased them. Because [[Donut]] redeemed the coupon for the party's marketplace interface, [[Carl]] would lose access to it if she died or if the two ended up in separate parties.{{cite|4|3}}</p>}}
+
+== Experience Sharing ==
+Party members share [[Experience (Mob)|experience]].{{cite|1|4}} Distribution is partly based on each member's participation in a fight, including support roles such as tanking and healing, but any member present for a battle receives a nominal amount.{{cite|1|8}} Distance also matters: according to [[Hekla]], party members receive less shared experience the farther away they are, and [[Katia Grim]] received none from her party's boss fight because she was too far away.{{cite|2|21}} A crawler cannot earn experience at all until they receive the [[You've Killed a Mob! Achievement]].{{cite|1|5}}
+
+On the [[First Floor]], [[Donut]] received 9.8 experience from a 10-experience [[Experience Cookies|Experience Cookie]], with the remaining 0.2 going to [[Carl]], her only party member.{{cite|1|19}} [[Frank Q]] also received 9.8 from an identical cookie, which led Carl to deduce that Frank was partied with another living crawler.{{cite|1|20}}
+
+{{Spoiler|book=3|spoiler=<p>By the [[Fourth Floor]], Hekla had reached level 33, while the roughly thirty members of [[Brynhild's Daughters]] averaged around level 25, as the limited experience of the early floors had been spread across many members.{{cite|3|21}}</p>}}
+
+== Other Effects ==
+A crawler asleep in a [[Safe Room|safe room]] turns translucent to anyone outside their party, and a hand passes through them; according to [[Frank Q]], this does not apply to party members.{{cite|1|20}}
+
+Penalties can extend to the whole party. When the AI banned human-born crawlers from relieving themselves outside designated bathrooms, the stated penalty was a [[Rage Elemental]] that would kill the offender and everyone in their party.{{cite|1|31}}
+
+{{Spoiler|book=3|spoiler=<p>A party member who earns a player-killer skull by killing another crawler can receive a [[Savage Box]] containing a [[PVP Coupon]] book, with one coupon naming each member of their party. [[Imani]], who received one, concluded that only the first member of a party to earn a skull receives the book, since [[Elle McGibbons|Elle]] received no coupons for her own skull.{{cite|3|18}}</p><p>Ahead of the [[Fifth Floor]], the AI announced that crawlers would be scattered across the floor, and that only parties formed before the announcement would travel together.{{cite|3|29}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Discoveries can be shared with the party. When [[Carl]] found the plans to the Necropolis of Anser's catacombs, the system added them to the [[map]] of everyone in his party.{{cite|4|6}} Party membership also determines who arrives together on a new floor; because crawlers in different parties would be separated on the [[Sixth Floor]],{{cite|4|14}} Carl added [[Chris Andrews|Chris]] to his party before descending.{{cite|4|34}}</p>}}
+
+== Size Limits and Guilds ==
+{{Spoiler|book=3|spoiler=<p>The [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]] mentions a [[Guilds|guild]] system for linking separate parties, switched on from the [[Sixth Floor]]. The system appears only in the cookbook's 22nd edition, and the dungeon sometimes tests new features for a crawl or two before deciding whether to keep them.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>At the end of the [[Fifth Floor]], the AI confirmed that the guild system would launch on the Sixth Floor, letting crawlers organize parties and share personal space upgrades without having to join the same party.{{cite|4|33}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>When the guild system launched, the AI summarized the benefits of a party: members share certain quests and experience, share all personal space upgrades, and may examine one another's properties. Beginning on the Sixth Floor, [[Borant Corporation]] capped party size at 30 crawlers, automatically breaking up larger groups. A guild charter, bought from a [[Bopca]] starting at 500,000 gold, joins up to five parties or individual crawlers, a limit that grows as the guild levels up. Unlike party members, guild members do not share experience by default, though they can opt to do so for a fee.{{cite|5|8}} Any party member can start a guild and become its guildmaster.{{cite|5|11}}</p><p>On the [[Eighth Floor]], parties were divided into fixed squads of five or fewer members, though the members technically remained in the same overall party.{{cite|5|Epilogue}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Each squad chose its starting location separately, so members of the same party could be split across the floor. Every squad also received six open slots beyond its crawlers, to be filled with captured monster [[T'Ghee Card|totems]].{{cite|6|1}}</p>}}
+
+== Story ==
+The primary party followed in the series is the [[Royal Court of Princess Donut]], formed automatically when [[Carl]] and [[Donut]] entered the [[Dungeon]] together.{{cite|1|4}} Because a pet biscuit had given Donut far higher base stats, she was designated Party Leader; she named the party and gave Carl the title "Royal Bodyguard."{{cite|1|7}}
+
+On the [[Third Floor]], the Royal Court added [[Katia Grim]] to their party at [[Hekla]]'s request{{cite|2|21}} after Katia was separated from [[Brynhild's Daughters]] and left too far away to share in their experience.{{cite|2|19}}
+
+{{Spoiler|book=5|spoiler=<p>Katia remained in the Royal Court on the [[Sixth Floor]] until the guild system was sorted out.{{cite|5|3}} Once the Royal Court joined the guild [[Safehome Yolanda]], which then counted six parties and 63 crawlers, Katia left the party.{{cite|5|21}}</p><p>At the end of the Sixth Floor, [[Prepotente]] asked to join the Royal Court. Carl initially refused, noting that at level 70 Prepotente would lead any party he joined,{{cite|5|67}} but later agreed to let him lead the party briefly in exchange for the last charge of his wand.{{cite|5|75}} Prepotente led the party down to the [[Seventh Floor]],{{cite|5|77}} then left it shortly before shattering the floor's maze, and Donut became leader once again.{{cite|5|Epilogue}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Carl's upgrades pushed his total base stats past Donut's, and the system designated him the new Party Leader of the Royal Court. Donut threatened to leave if he changed the party's name, so Carl agreed to keep the name and titles.{{cite|7|27}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>At the start of the [[Tenth Floor]], Donut was again the Royal Court's party leader and chose between a mechanical and a biological vehicle for the floor's races.{{cite|8|1}}</p><p>Before an especially dangerous plan on the [[Eleventh Floor]], Carl temporarily left the Royal Court to keep Donut from being hurt,{{cite|8|69}} over her objections.{{cite|8|70}} At the end of the floor, he sent party requests to Donut and the rest of his allies until all of them were in a single party. Moments later, the transformed floor boss [[Scolopendra]] emerged as a level-1 crawler, and the system announced that she had joined their party.{{cite|8|98}}</p>}}
+
+== Trivia ==
+* When a boss battle opens, its introduction sorts the participating crawlers' mugshots by party; before the borough boss fight alongside [[Meadow Lark]], the seven crawlers appeared in three groups: the [[Royal Court of Princess Donut]], Meadow Lark, and the unaffiliated "Crawler Agatha."{{cite|1|26}}
+* When the Royal Court set off [[Fools Who Broke the Glass Quest|The Fools Who Broke the Glass]], the system designated the entire party as the group quest's Host, which barred them from opting out.{{cite|2|24}}
+{{Spoiler|book=5|spoiler=<ul><li>In the [[Seventh Floor]] maze, each path closed for a time once 10 crawlers or a single party had passed through it.{{cite|5|Epilogue}}</li></ul>}}
+
+== References ==
+<references />
+
+[[Category:Parties]]
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Mechanics]]
+[[Category:Crawler Interface]]
+[[Category:Floor 1]]

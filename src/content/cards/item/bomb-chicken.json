@@ -1,0 +1,25 @@
+{
+  "id": "bomb-chicken",
+  "name": "Mother of All Bombs (MOAB)",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 40 },
+  "tagline": "Carl's rolling bomb-launching ramp, towed behind the chopper.",
+  "aliases": [{ "text": "Bomb Chicken" }, { "text": "MOAB" }, { "text": "Mother of All Bombs" }],
+  "images": [{ "src": "bomb-chicken-1.webp" }],
+  "art": "A tall, ramshackle ski-jump ramp on a squeaky trailer of looted wood and goblin wheels, 'MOTHER OF ALL BOMBS' spray-painted in red on its side. Rolling bombs queue at the top of half-pipe channels.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "build", "text": "Built with Brandon, Chris and Imani in about five hours." },
+    { "id": "ramp", "text": "A ski-jump ramp on a squeaky trailer, MOTHER OF ALL BOMBS sprayed in red." },
+    { "id": "donut-seat", "text": "Donut rides beside it, pulling bombs from inventory straight onto the ramp." },
+    { "id": "babies", "text": "Its bombs are 'babies': Baby Uno, Boom Babies, Oh Shit Babies, Shredders." },
+    { "id": "lure", "text": "Built to drag the Rage Elemental away from Meadow Lark." },
+    { "id": "acronym", "text": "Brandon points out MOAB really means Massive Ordnance Air Blast. Nobody cares." }
+  ],
+  "links": [
+    { "to": "goblin-copper-chopper", "relation": "see-also" },
+    { "to": "jug-o-boom", "relation": "see-also" },
+    { "to": "andrews-brothers", "relation": "see-also" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Mother_of_All_Bombs_%28MOAB%29"]
+}

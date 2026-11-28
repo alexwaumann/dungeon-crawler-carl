@@ -1,0 +1,43 @@
+{{Race Infobox
+| image1 = Mold_Lion_by_arukii.png
+| caption-image1 = Art by @aru.kii, Instagram
+| type = Mob
+| floors = [[Third Floor|Floor 3]]
+| organizations = Grimaldi's Traveling Circus
+}}{{Quote
+| quote = “Carl. What a strong name. Be a dear, Sir Carl. You seem like a strapping lad. Please keep those Mold Lions off of me while I organize my battle squad. I usually have this part done before I have to face them. Your presence distracted me, so it’s only fair. Besides, if you run, they will take you down.” <small>--[[Tsarina Signet]] (Book 2, Chapter 7)</small>
+}}
+'''Mold Lions''' were once an attraction at [[Grimaldi's Traveling Circus]] on the [[Third Floor]] but were transformed by [[Scolopendra]]'s curse.
+
+==AI Description==
+<blockquote><p>
+'''Mold Lion – Level 15''' <br>
+
+Mean, green, and it gonna eat yo spleen!<br>
+
+Madam Kiki’s Dancing Lions were an integral part of [[Grimaldi's Traveling Circus]]. Crowds would roar in approval as the diminutive lion trainer stood in the middle of the ring, cracked her whip, and the dozen male lions took to their hindlegs and twirled like ballerinas. What a sight it was!<br>
+
+On the day of the great cataclysm, the gentle and tame lions were some of the first to transform. The spores of Scolopendra took quick root within the lions, turning them into the fiends you see today. Further transformations occurred as a result of the vine. <br>
+
+As with all early victims of the cataclysm, these creatures are filled with rage. They will stop at nothing until your innards wet the floorboards of the [[Third Floor|Over City]]. {{cite|2|7}}
+</p></blockquote>
+== Description ==
+Regular-sized male lions, their manes are made of waving pink and green finger-like worms.  At least one eye glows emerald.  Half of their matted bodies are splattered in a pulsating green, lumpy, glowing fungus.  When the lion is killed, the worms die and mold turns black before oozing off of the corpse; if a single microscopic spore of the mold returns to Grimaldi, the lion will regrow by the next day.<ref>Dinniman, Matt. ''Carl's Doomsday Scenario'' (chapter 7).</ref>
+The lions attack by pouncing, and slashing with claws and teeth.
+===Gallery===
+<gallery>
+File:Mold Lion by arukii.png|Art by @aru.kii, Instagram
+File:SBT Official Signet by Dave Law.jpg|Official SBT Signet Art, Art by Dave Law
+File:Mold lion by crowleybites.jpg|Art by @crowleybites, Instagram
+File:Mold Lion.png|u/mashermello
+</gallery>
+
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] face off against some Mold Lions when talking to [[Tsarina Signet]]. Carl casts his [[Protective Shell Spell]], wedging the lion between the spell and a nearby wall. While the lion is trapped, he punches it, killing it. Donut casts her [[Second Chance Spell]] on the corpse and sets it to attack its friends. {{cite|2|7}}
+
+== References ==
+<references />
+[[Category:Mob Types]]
+[[Category:Floor 3]]

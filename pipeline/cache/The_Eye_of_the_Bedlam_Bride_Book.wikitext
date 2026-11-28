@@ -1,0 +1,53 @@
+{{DISPLAYTITLE:The Eye of the Bedlam Bride}}
+:<small>''This article is about the book.  For the tattoo, see [[Eye of the Bedlam Bride Tattoo]].''</small>
+{{Book
+ | title         = The Eye of the Bedlam Bride
+ | author        = Matt Dinniman
+ | datePublished = 
+*July 2, 2023 (Kindle)
+* September 1, 2023 (Audiobook)
+ | publisher     = Dandy House (Matt Dinniman)
+ | previous      = [[The Butcher's Masquerade (Book) | The Butcher's Masquerade]] 
+ | next          = [[This Inevitable Ruin (Book) | This Inevitable Ruin]]
+|image=<gallery>
+DCCBook06.jpg|1st
+DCC_Book_Cover_06_vAce_2025.webp|Ace
+</gallery>
+|illustrator='''FIRST EDITION'''
+* ''Cover:'' [https://www.artstation.com/lucianofleitas Luciano Fleitas]
+'''ACE EDITION'''
+*''Cover:'' [https://unusualco.work/about Will Staehle]
+|pages=692 (Paperback Edition)|isbn=979-8396866379}}'''''The Eye of the Bedlam Bride''''' is a fictional LitRPG fantasy adventure novel by Matt Dinniman, and the sixth installment in the ''Dungeon Crawler Carl'' [[:Category:DCC Books|book series]].  It is available in paperback, digital, and audiobook formats.
+
+== Official Summary ==
+A pantheon of forgotten gods. An old grudge between a talk show host, an heiress, and the man they shattered along the way. A rapidly deteriorating AI system. An inconvenient tiara upon the head of a friend.
+
+==== It is bedlam on the eighth floor. ====
+As management reels from the unexpected conclusion of the seventh level, the surviving crawlers stumble onto the eighth and find themselves scattered. It’s a map based on Earth’s final days before the collapse, where ethereal, intangible ghosts of humanity go about their lives, oblivious of the impending doom. Living amongst these ghosts are monsters based in Earth lore. “Legendary” creatures tied to the geographical location they inhabit.
+
+Each team of crawlers is given a task: find and capture six of these beasts. The captured monsters will be turned into cards. Cards that can be summoned into battle again and again. The stronger, the deadlier, the better.
+
+At the end of the floor, the bad guys will also have decks, and they will have some of the most powerful cards available. So it’s crucial to assemble the toughest squad possible.
+
+But, like always, there is a catch. There’s always a catch.
+
+As Carl and Donut know all too well, just because someone is captured, it doesn’t mean they have been tamed.
+
+Her name is Shi Maria. She’s easily the most powerful monster in their area. If they want to survive, they must capture her. But she is no ordinary beast. She’s intelligent. She was once married to a god, a god who is now missing. Her special attack is known to drive one insane. They call her the Bedlam Bride.
+
+''<small>“Beware, beware. Beware the Eye of the Bedlam Bride”</small>''
+
+==Cover Gallery==
+<gallery type="noline" widths="200" position="center">
+File:DCCBook06.jpg|First Edition, art by Luciano Fleitas
+File:DCC_Book_Cover_06_vAce_2025.webp|Ace Edition, art by Will Staehle
+File:Book_6_cover_without_lettering.jpg|First Edition (without lettering), art by Luciano Fleitas
+</gallery>
+==Content==
+For Chapter Summaries, See [[Book 6 Chapter Summaries]]
+
+For List of Pop Culture References, See [[Book 6 Pop Culture References]]
+==References==
+<references />
+[[Category:DCC Books]]
+{{DEFAULTSORT:06 The_Eye_of_the_Bedlam_Bride_(Book)}}

@@ -1,0 +1,40 @@
+{{Character_info
+| image1 = Rory by OutFold.jpg
+|caption-image1=Art by u/OutFold, Reddit
+| origin = [[Dungeon]]
+| first_appearance = Book 1, Chapter 15
+| species = [[Goblins]]
+| class = Goblin Shamanka
+| height = 5' 3"
+| level = 7
+| status = Inactive
+}}{{Quote | quote = “Oh, honey, can we discuss what’s going on here? Is it like some sort of performance art? Do you wear all that metal because they made you eat your parents? ... I mean, I guess I can see what you were going for. You have exquisite cheekbones. But your face looks like an overenthusiastic brillo pad." <small>-- [[Donut]]<ref>{{ref|1|15}} (pp. 127-128). Dandy House. Kindle Edition.</ref></small>}}
+'''Rory''' is a Level 7 [[Goblins#Goblin Shamanka & Goblin Shaman|Goblin Shamanka]] [[NPCs|NPC]] who appears on the [[First Floor]]. Her name was assigned by [[Donut]]. She is also the protagonist of the first part of [[Backstage at the Pineapple Cabaret]].
+
+==Description ==
+As a Shamanka, Rory specializes in Anguish Magic, which focuses and enhances attack damage. She and [[Lorelai]] are second only to the Goblin Chieftan, and are keenly aware that they are [[mobs]] inside a construct.  When the floor collapses, they "go to sleep until the next [[Dungeon]] opens."  They believe that if they kill enough [[crawler|crawlers]], they will be moved to a lower level.  Their goal is to descend far enough to "have peace and a place to live and breed and have our little ones run free and not worry about killing for survival."<ref>{{ref|1|15}} (p. 130). Kindle Edition.</ref>
+
+In the meantime, she enjoys meth.
+
+==Appearance==
+Rory is approximately 5' 3" (160 cm) tall and muscular, with "exquisite cheekbones," sharpened teeth, and a pierced forked tongue.  Her face is covered in fifty-ish metal piercings, and jingles when she moves. She wears a jet-black robe and carries a wooden staff with a pineapple carved into the top.{{cite|1|15}}
+===Gallery===
+<gallery>
+Rory by OutFold.jpg|thumb|Art by u/OutFold, Reddit
+Rory 500px.png|Official art by Erik Wilson{{cite|1|16}}
+Rory by Anonsage.jpg|thumb|Art by @Anonsage, Bluesky
+Rory by @lausaturni.jpg|thumb|Art by @lausaturni, Instagram
+</gallery> 
+
+==Story==
+===Book 1===
+With three days remaining until level collapse and no [[stairwells]] in sight, [[Carl]] and [[Donut]] take advantage of Carl's new [[Goblin Pass Tattoo]] to ask the [[Goblins]] for a vehicles. Rory is initially hostile to Carl, but Donut quickly charms the shamanka; soon, the shamanka is blubbering about daddy issues while Donut purrs in her lap.{{cite|1|15}}  
+
+Rory explains that she cannot provide a [[Goblin Murder Dozer]], but can manufacture a human-sized [[Goblin Copper Chopper]] and sidecar in exchange for two [[Baggie of Trailer-Park-Grade Meth|baggies of meth]] and directions on where to find more.  Donut invites Rory to accompany the [[Royal Court of Princess Donut]], but Rory declines.{{cite|1|15}}  Later, she gives Carl a bag brimming with [[Goblin Dynamite]], small bombs, and grenades, before riding out to start a meth war against the [[Bad Llama]]s.{{cite|1|16}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Floor 1]]

@@ -1,0 +1,112 @@
+{{DISPLAYTITLE:Main Page}}
+__NOTOC__ 
+{{IfDesktop | {{MainTop}} | {{MainTopMobile}}}}
+
+<mainpage-leftcolumn-start />
+<br/>
+{{HeadingM | Dungeon Crawler Carl}}
+''Dungeon Crawler Carl'' is [https://www.patreon.com/dinniman Matt Dinniman's] ongoing LitRPG adventure series about a man, his ex-girlfriend's cat, and a sadistic alien gameshow at the end of the world. With [[:Category:DCC Books | eight published installments]], a cinematic audio adaptation by Soundbooth Theater, and more to come, the DCC universe only continues to expand.<br/>
+
+{{HeadingM | The Codex}}
+{{:MediaWiki:Wiki-description-site-meta}}  Our ultimate goal is to be a spoiler-optional reference for readers, artists, fanfic writers, and aspiring tabletop RPG designers.
+
+{{HeadingM | Spoilers & Patreon Content}}
+Books [[Dungeon Crawler Carl (Book)|one]] and [[Carl's Doomsday Scenario (Book)|two]] are freely referenced throughout the Wiki. Plot-relevant content from Books [[Dungeon Anarchist's Cookbook (Book)|3]]+ should be clearly labelled, but you may find unmarked spoilers as you browse. Patreon content is '''''not''''' permitted. See our full [[Spoiler Policy]] for details and a breakdown of the tools.
+
+{{HeadingM | Featured Articles}}
+<gallery type="slider" position=center navigation="true">
+File:Site-background-light | [[Dungeon|The World Dungeon]] |link=[[Dungeon]]
+File:Dungeon Crawler Carl.jpeg | [[Carl]] |link=[[Carl]]
+File:Donut by Luciano Fleitas.png | [[Donut|Princess Donut]] |link=[[Donut]]
+File:Katia later.png | [[Katia Grim]] |link=[[Katia Grim]]
+</gallery> 
+
+{{HeadingM | Character Categories}}
+<gallery widths=180 columns=4 bordersize=small spacing=small align=center navigation=true>
+File:Nav-EarthCrawlers.png|link=:Category:Earth Crawlers
+File:Nav-EarthCharacters.png|link=:Category:Earth Characters
+File:Nav-Aliens.png|link=:Category:Aliens
+File:Nav-FormerCrawlers.png|link=:Category:Former Crawlers
+File:Nav-NPCs.png|link=:Category:NPCs
+File:Nav-Pets.png|link=:Category:Pets
+File:Nav-Deities.png|link=:Category:Deities
+File:Nav-Bosses.png|link=:Category:Bosses
+</gallery>
+
+{{HeadingM | Browse Categories}}
+We are in the process of consolidating, recategorizing, and reorganizing.  Please be patient as we shuffle pages around. (A snazzier, image-heavy main page will follow soon.)
+
+*'''[[:Category:DCC Media | ''Dungeon Crawler Carl'']]'''
+**[[:Category:DCC Books | The Book Series]]
+
+*'''[[:Category:Characters|All Characters]]'''
+**'''Crawlers'''
+***[[:Category:Earth Crawlers | Earth Crawlers]]
+***[[:Category:Former Crawlers | Crawlers from Previous Seasons]]
+***[[:Category:Anarchists | Anarchists]]
+**'''[[:Category:Aliens | Aliens]]'''
+**'''[[:Category:Earth Characters | Earth Characters]]'''
+**'''Dungeon Characters'''
+***[[:Category:Deities | Deities]]
+***[[:Category:Dungeon Admins | Dungeon Administrators]]
+***[[:Category:NPCs | NPCs]]
+***[[:Category:Pets | Pets]]
+
+*'''[[Dungeon | The Dungeon]]'''
+**[[Glossary of Dungeon Terms]]
+**[[:Category:Dungeon Backstage | Behind the Scenes]]
+**[[:Category:Dungeon Floors | Dungeon Floors]]
+**[[:Category:Dungeon Organizations | Dungeon Organizations]]
+***[[:Category:Guilds | Guilds]]
+***[[:Category:Parties | Parties]]
+***[[:Category:Factions | Factions]]
+**[[:Category:Dungeon Lore | Dungeon Lore]]
+**[[:Category:Dungeon Mechanics | Dungeon Mechanics]]
+***[[:Category:Crawler Interface | Crawler Menus & HUD]]
+***[[:Category:Achievements | Achievements]]
+***[[:Category:Classes | Crawler Classes]]
+***[[:Category:Loot Boxes | Loot Boxes]]
+***[[:Category:Skills | Skills]]
+***[[:Category:Spells | Spells]]
+
+*'''[[:Category:Syndicate | The Syndicate]]'''
+**[[Glossary of Syndicate Terms]]
+**[[:Category:Corporations | Corporations]]
+**[[:Category:Governments | Governments]]
+**[[:Category:Syndicate History | History]]
+**[[:Category:Syndicate Races | Syndicate Races]]
+**[[:Category:Shows | Shows & Programs]]
+
+*'''[[:Category:Items | All Items & Tattoos]]'''
+**[[:Category:Consumable Items | Consumable Items]]
+**[[:Category:Crafting | Crafting]]
+**[[:Category:Equipped Items | Equipped Items]]
+
+<mainpage-endcolumn />
+
+<mainpage-rightcolumn-start />
+{{HeadingM | Contribute}}
+We are a community resource that anyone can add to or edit.    Before getting started, check out our '''newly updated''' manuals:
+* [[Dungeon Crawler Carl Wiki:Manual of Style | Manual of Style]]. How to name and format articles.
+* [[Spoiler Policy]]. How to use our custom spoiler templates.
+* [[Dungeon Crawler Carl Wiki:Wiki rules | Rules of conduct]].  How ''not'' to be the reason Daddy drinks.
+
+Now get out there and kill, kill, ''kill.''
+
+{{IfDesktop | {{HeadingM | New Achievement!}}
+'''Tin-Foil Hat: Join the Wiki Discord!'''
+<br>Pitch ideas, ask questions about the series or the wiki, coordinate and join projects, request images or articles, and share wild fan theories (and/or cat pictures). 
+<br>'''''Warning:''''' We freely discuss all <u>published</u> books.  
+{{DiscordIntegrator
+|id     = 1211350950841815080
+|width  = 300px
+|height = 500px}} | }}
+
+{{HeadingM | Statistics}}
+{{Statistics}}
+
+<mainpage-endcolumn />
+
+__NOTOC__
+__NOEDITSECTION__
+[[Category:Wiki Main Page]]

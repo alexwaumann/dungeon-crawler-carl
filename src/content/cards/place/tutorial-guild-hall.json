@@ -1,0 +1,27 @@
+{
+  "id": "tutorial-guild-hall",
+  "name": "The Tutorial Guild Hall",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 2 },
+  "tagline": "Training hall where a guildmaster teaches new crawlers. Find one first.",
+  "aliases": [
+    { "text": "Tutorial Guild" },
+    { "text": "guild hall" },
+    { "text": "guildhall" },
+    { "text": "Da Tutorial Guild" },
+    { "text": "Mordecai's room", "since": { "book": 1, "chapter": 3 } }
+  ],
+  "images": [{ "src": "tutorial-guild-hall-1.webp" }],
+  "art": "A small, heavily reinforced safe room behind a chained door, crammed with a guide's belongings, a desk, shelves and an urn on a pedestal. It feels like a cramped dorm room inside a bunker.",
+  "chips": [{ "kind": "role", "value": "Safe zone" }, { "kind": "danger", "value": 1 }],
+  "facts": [
+    { "id": "fake-sign", "text": "A neon \"Da Tutorial Guild\" sign is a goblin trap." },
+    { "id": "door", "text": "The guildmaster won't open up while mobs are right outside." },
+    { "id": "home", "text": "It's the guide's own home rebuilt, his mother's urn included.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "unlocks", "text": "Finishing the tutorial switches on your HUD, menus and inventory.", "since": { "book": 1, "chapter": 5 } },
+    { "id": "portal", "text": "After that, every guild door leads to your own guide's room.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "ends", "text": "Guide access normally ends once you reach the Fourth Floor.", "since": { "book": 1, "chapter": 8 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "located-in" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Tutorial_Guild_Hall", "https://dungeon-crawler-carl.fandom.com/wiki/Tutorial"]
+}

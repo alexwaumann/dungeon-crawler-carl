@@ -1,0 +1,29 @@
+{
+  "id": "achievements",
+  "name": "Achievements",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 2 },
+  "tagline": "The AI's running commentary on your choices, usually with a prize attached.",
+  "aliases": [{ "text": "achievement" }, { "text": "cheevo" }],
+  "images": [{ "src": "achievements-1.webp" }],
+  "art": "A floating notification banner bursting into view with a fanfare, a snarky title and a loot-box reward icon. Behind it, a crawler winces at what they just did.",
+  "chips": [{ "kind": "theme", "value": "Snark with prizes" }],
+  "facts": [
+    { "id": "first-batch", "text": "Carl earns a pile on entry: arriving early, bringing a cat, no pants." },
+    { "id": "prizes", "text": "Most pay out a loot box. Some pay out only an insult." },
+    { "id": "xp", "text": "Killing his first mob is what lets Carl earn experience at all.", "since": { "book": 1, "chapter": 12 } },
+    {
+      "id": "tutorial-flood",
+      "text": "The first three floors drown crawlers in easy ones; from Floor 4 they dry up.",
+      "since": { "book": 1, "chapter": 12 }
+    },
+    { "id": "judgments", "text": "Some are moral verdicts, like You Monster and War Criminal.", "since": { "book": 1, "chapter": 19 } },
+    { "id": "warnings", "text": "Some are warnings, like learning that bosses can leave their rooms.", "since": { "book": 1, "chapter": 33 } }
+  ],
+  "links": [{ "to": "loot-boxes", "relation": "see-also" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Achievement",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+    "https://chapter-summaries.com/books/dungeon-crawler-carl/chapters/"
+  ]
+}

@@ -1,0 +1,40 @@
+{{Group
+|aliases=spellbook-of-the-floor club
+|part_of=[[Dungeon]]
+|type=Benefit
+|base_location=Safe Rooms
+|first=Book 1, Chapter 30
+|status=Active
+|members=
+* [[Donut]]
+* [[Chris Andrews]]
+* [[Prepotente]]}}{{Quote | quote = “Ew,” she said after a moment. “What an awful spell. We really need to save these book things instead of wasting them.”<ref>{{ref|1|30}} (p. 259). Dandy House. Kindle Edition.</ref>}}
+
+The '''Dungeon Book of the Floor Club''' is a [[Dungeon]] Benefit which delivers one new [[Tomes|Tome]] to members on each floor.{{cite|1|30}}   
+
+==Description==
+[[Crawler]]s may gain "membership" to the Dungeon Book of the Floor Club from Silver [[Boss Box]]es.{{cite|1|30}}
+
+The [[tomes]] are delivered to [[Safe Rooms | Safe Room]] mailboxes at the beginning of each floor, beginning (at earliest) on the [[Second Floor]].{{cite|1|30}}  The mailboxes typically take the form of standard suburban mailboxes with the red indicator flag up, standing on poles near the ever-present three screens. While the mailboxes are visible to everyone, only crawlers who participate in the Dungeon Book of the Floor Club or similar subscription services can open the boxes. Other crawlers who attempt to open the mailboxes receive the error message, '''Why would someone send you mail?'''<ref>{{ref|1|30}} (p. 254). Dandy House. Kindle Edition.</ref> 
+
+If a crawler is unable to pick up their book before a floor collapses, the book is destroyed in the collapse.  They do ''not'' receive two books on the next floor.{{cite|6|2}}
+
+==Story==
+===Book 1===
+[[Donut]] and [[Chris Andrews]] both gain membership to the Dungeon Book of the Floor Club in Silver Boss Boxes after defeating the [[Ball of Swine]] on the [[First Floor]].  They receive their first tomes on the [[Second Floor]].{{cite|1|30}}
+
+==Sample Tomes==
+Tomes received from the Dungeon Book of the Floor Club may include but are not limited to (in order obtained):
+*[[Second Chance Spell]]{{cite|1|30}}
+*[[Clockwork Triplicate]] 
+*[[Hole Spell]] {{cite|3|2}}
+*[[Astral Paw Spell]] {{cite|4|2}}
+*[[Laundry Day Spell]] {{cite|5|4}}
+*[[Mute Spell]]{{cite|6|2}}
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Dungeon Organizations]]
+[[Category:Benefits]]

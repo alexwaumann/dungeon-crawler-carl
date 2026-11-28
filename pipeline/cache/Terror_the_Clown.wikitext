@@ -1,0 +1,53 @@
+{{Race Infobox
+| title1 = Stilt Clowns
+| image1 = Terror by LordBinah.jpg
+| caption-image1 = Art by u/lordbinah, Reddit
+| type = Mob
+| class = "scary-ass mobs"
+| floors = [[Third Floor|Floor 3]]
+| height = 11' + (3.35m)
+| bonuses = * immune to [[Fear Spell]].
+| organizations = Grimaldi's Traveling Circus
+}}{{Quote
+| quote = "Come on Donut,” I said. “Let’s go clown hunting."
+<br><small>-- [[Carl]] (Book 2, Chapter 5)</small>
+}}
+
+Once clowns-on-stilts performing at Grimaldi's Traveling Circus on the [[Third Floor|third floor]], [[Scolopendra]]'s curse transformed the '''stilt clowns''' into long-limbed monsters likened to "Slender Man dressed as a clown."
+  
+==AI Description==
+<blockquote><p>
+'''Terror the Clown – Level 10''' </p><p>
+
+It’s okay if you just pissed yourself. You wouldn’t be the first.</p><p>
+
+Standing just over 11 feet tall, the clown-on-stilts was always a favorite amongst the snot-nosed kiddos visiting Grimaldi’s three-ring circus. Now, ravaged by time and the curse of the Over City, the once-affable stilt-clowns have been transformed into tall, blood-thirsty monstrosities who want nothing more than to make balloon animals out of your intestines.<ref>Dinniman, Matt. ''Carl's Doomsday Scenario'' (p. 44; chapter 4). Dandy House. Kindle Edition.</ref>
+</p></blockquote>
+==Description==
+Humanoid but roughly as tall as a short one-story house, the stilt clowns' stilts have merged into their long legs and their spindly arms hang almost to the ground.  Their bone-white skin is splotchy, they do not have eyes or noses, and their too-large, red, tooth-filled mouth holds a long forked tongue.  
+
+The first stilt clown Carl encounters is armed with a butcher's knife and dressed in tattered, blood-stained clown clothes, with a curly-haired red wig and a little hat decorated with a flower on its head.<ref name=":0">Dinniman, Matt. ''Carl's Doomsday Scenario'' (chapter 4).</ref>
+
+Attempting to cast [[Fear Spell|Fear]] on a stilt clown will trigger a system message: '''Warning: scary-ass mobs are immune to Fear effects.'''<ref name=":0" />
+
+At Grimaldi's Traveling Circus, the stilt clowns patrol the surrounding area and - before nightfall - erect defenses around the circus.<ref>Dinniman, Matt. ''Carl's Doomsday Scenario'' (chapter 6).</ref>  [[Heather the Bear]] drags her victims back to the circus and feeds them to the clowns.<ref>Dinniman, Matt. ''Carl's Doomsday Scenario'' (chapter 9).</ref>
+
+==Dropped Loot==
+*Clown Meat
+*[[Big Top Ticket]]
+*35 Gold
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] first come across the clown when fighting the [[Former Circus Lemur]]s. Carl attempts to cast his [[Fear Spell]] but it is rejected with the following message. 
+<blockquote><p>'''Warning: scary-ass mobs are immune to Fear effects.''' {{cite|2|4}}</p></blockquote>
+Donut shoots the clown with a [[Magic Missile]], aiming for below the knee to knock it over. Carl jumps on top of it with [[Mongo]], and he begins punching it until its dead. {{cite|2|4}}
+
+== Portrayals ==
+In the ''Dungeon Crawler Carl: Audio Immersion Tunnel'' adaptation by Soundbooth, Terror the Clown is voiced by Ryan Reid.<ref>https://soundbooth.app/dungeon-crawler-carl?tab=cast</ref>
+
+==References==
+[[Category:Mob Types]]
+[[Category:Floor 3]]
+
+<references />

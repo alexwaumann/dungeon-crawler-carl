@@ -1,0 +1,6 @@
+{{Glossary Entry
+| Title = Guilds
+| Definition = Guilds are a Dungeon mechanic introduced on the [[Sixth Floor]] that allow separate parties or individuals to team up and share upgrades.<ref>{{ref|5|8}}</ref>
+
+* '''[[Guilds]] Wiki Page.'''  Explains starting, managing, and upgrading guilds.
+* '''[[:Category:Guilds | Guilds Category]].''' All known guilds.}}

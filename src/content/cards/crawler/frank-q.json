@@ -1,0 +1,34 @@
+{
+  "id": "frank-q",
+  "name": "Frank Q",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 13 },
+  "tagline": "Crawler who shot Rebecca W and stripped her corpse almost bare.",
+  "aliases": [{ "text": "Frank" }, { "text": "Frank Queue" }, { "text": "Night Elf", "since": { "book": 3, "chapter": 19 } }],
+  "images": [{ "src": "frank-q-1.webp", "since": { "book": 1, "chapter": 20 } }],
+  "art": "A tall, apologetic-seeming man with an apparently bald head and the calm, cop-like manner of someone used to giving orders. He wears whatever practical dungeon gear he has scavenged and carries himself like a polite stranger you should not trust.",
+  "chips": [
+    { "kind": "species", "value": "Human", "since": { "book": 1, "chapter": 20 } },
+    { "kind": "species", "value": "Night Elf", "since": { "book": 3, "chapter": 19 } },
+    { "kind": "role", "value": "Player killer" },
+    { "kind": "level", "value": 8, "since": { "book": 1, "chapter": 20 } },
+    { "kind": "danger", "value": 3 },
+    { "kind": "status", "value": "Dead", "since": { "book": 3, "chapter": 20 } },
+    { "kind": "floor", "value": 1 },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 43 } },
+    { "kind": "floor", "value": 4, "since": { "book": 3, "chapter": 19 } }
+  ],
+  "facts": [
+    { "id": "first-victim", "text": "Rebecca W's corpse credits him with the kill. She was shot, then looted." },
+    { "id": "cover-story", "text": "Turns up in a safe room claiming to be an ICE agent whose partner died.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "cookie", "text": "An experience cookie gives him 9.8 EXP, not 10: he's secretly partied.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "ambush", "text": "Fires at Donut; the safe room's no-violence rule freezes him first.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "family", "text": "Travels with Maggie My and their teenage daughter, Yvette.", "since": { "book": 1, "chapter": 43 } },
+    { "id": "hand", "text": "Loses his right hand when Carl's booby-trapped rat corpse goes off.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [
+    { "to": "carl", "relation": "enemy", "since": { "book": 1, "chapter": 20 } },
+    { "to": "maggie-my", "relation": "party", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Frank_Q", "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries"]
+}

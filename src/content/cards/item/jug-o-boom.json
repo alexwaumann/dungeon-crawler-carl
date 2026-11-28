@@ -1,0 +1,25 @@
+{
+  "id": "jug-o-boom",
+  "name": "Carl's Jug O'Boom",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 32 },
+  "tagline": "Carl's homemade firebomb: moonshine jug, goblin oil, torch for a cork.",
+  "aliases": [{ "text": "Jug O'Boom" }, { "text": "jug of boom" }, { "text": "moonshine bomb" }],
+  "images": [{ "src": "jug-o-boom-1.webp" }],
+  "art": "A clay moonshine jug with a lit torch for a cork, mid-flight down a corridor. On impact it splashes angry, glowing blue flames like water.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "blue-fire", "text": "Splashes glowing blue fire that burns longer as his incendiary skill grows." },
+    { "id": "named", "text": "The system names it after him. Donut is delighted." },
+    { "id": "no-loot", "text": "Anything it burns to a husk can't be looted." },
+    { "id": "codex", "text": "Earns the Dungeonpreneur achievement and a Dungeon Codex entry.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "elemental", "text": "One jug knocks almost a quarter off the Rage Elemental's health.", "since": { "book": 1, "chapter": 39 } },
+    { "id": "royalty", "text": "Pays Carl one gold per kill whenever other crawlers use his recipe.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [
+    { "to": "goblin-dynamite", "relation": "see-also" },
+    { "to": "achievements", "relation": "see-also", "since": { "book": 1, "chapter": 35 } },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Jug_O%27Boom"]
+}

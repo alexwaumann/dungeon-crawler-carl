@@ -1,0 +1,41 @@
+{{SpoilH | 3}}
+
+{{Item
+|title={{PAGENAME}}
+|type=Crafting Table
+|image=Makeup Table.png
+|effects=Refines shaping of shapeshifter races
+|source= *Marketplace
+}}
+
+
+{{Quote | quote = "It looks a lot better than 65% to me...It had me fooled." [[Carl]] to [[Katia Grim]] {{cite|3|10}}}}
+
+
+
+The '''{{PAGENAME}}''' is a crafting workbench that allows crawlers with shapeshifting abilities to better see while forming into shapes. [[Katia Grim]] uses this bench to work on her [[Doppelgänger]] race to work on her [[Walk in Their Shoes Skill]]. {{cite|3|10}}
+
+==Katia's Description==
+<blockquote>
+“It’s called a Makeup Table, and at level three, I can superimpose the face of any monster or crawler or NPC I’ve met on the glass, which makes sculpting much easier. Plus it doesn’t hurt when I sit at the table, and now I can save three designs and call them up on demand. Once I get it to level five, it supposedly comes with a full-sized mirror so I can do the rest of the body just as easily.” {{cite|3|10}}</blockquote>
+
+==Story==
+===Book 3===
+[[Katia Grim]] buys this table on [[Mordecai]]'s suggestion. She uses her table [[Upgrade Coupon]] on the table to get it to level 3, much to [[Carl]]'s horror. He was sure Mordecai was going to try to convince her to use it on his [[Alchemy Table]]. {{cite|3|10}}
+
+
+==References==
+
+<references />
+
+
+
+[[Category:Items]]
+
+[[Category:Crafting Tables]]
+
+[[Category:Crafting]]
+
+
+
+{{Navbox Items}}

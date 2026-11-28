@@ -1,0 +1,21 @@
+{
+  "id": "juice-box",
+  "name": "Juice Box",
+  "type": "npc",
+  "firstSeen": { "book": 4, "chapter": 1 },
+  "tagline": "Hump Town local from an inn called the Toe. Sells information.",
+  "aliases": [{ "text": "Juicebox" }],
+  "images": [],
+  "art": "A young woman lounging in the doorway of a dingy desert-town inn, chewing gum and sizing up newcomers with a dealer's eye.",
+  "chips": [
+    { "kind": "species", "value": "Changeling", "since": { "book": 4, "chapter": 5 } },
+    { "kind": "floor", "value": 5, "since": { "book": 4, "chapter": 1 } }
+  ],
+  "facts": [
+    { "id": "toe", "text": "Works at the Toe, an inn in Hump Town on the Fifth Floor." },
+    { "id": "informant", "text": "Reports non-local crawlers to Carl for a gold coin apiece.", "since": { "book": 4, "chapter": 5 } },
+    { "id": "juice-boxes", "text": "Hands out kiwi-strawberry juice boxes to the town's kids.", "since": { "book": 4, "chapter": 10 } }
+  ],
+  "links": [{ "to": "fifth-floor", "relation": "located-in" }, { "to": "mordecai", "relation": "see-also", "since": { "book": 4, "chapter": 5 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Juice_Box"]
+}

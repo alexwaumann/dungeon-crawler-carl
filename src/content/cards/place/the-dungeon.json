@@ -1,0 +1,25 @@
+{
+  "id": "the-dungeon",
+  "name": "The World Dungeon",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "Eighteen-floor maze built beneath Earth. Finish it to win the planet back.",
+  "aliases": [{ "text": "World Dungeon" }, { "text": "the dungeon" }, { "text": "the crawl" }, { "text": "18 floors" }],
+  "images": [{ "src": "the-dungeon-1.webp" }],
+  "art": "An endless torch-lit stone tunnel lined with carved doors and glowing signs, stretching under a ruined city. Above ground, ornate wrought-iron staircases lead down into it.",
+  "chips": [{ "kind": "owner", "value": "Borant" }, { "kind": "danger", "value": 5 }],
+  "facts": [
+    { "id": "timer", "text": "Every floor runs on a timer; when it ends, the floor collapses with everyone on it." },
+    { "id": "halving", "text": "Each floor has half as many stairwells down as the one above." },
+    { "id": "show", "text": "It is the set of a galaxy-wide TV show, Dungeon Crawler World.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "record", "text": "Only one crawler ever reached the 13th floor. He lasted half an hour.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "mobs-stairs", "text": "Mobs that try the stairs dissolve halfway down.", "since": { "book": 1, "chapter": 15 } },
+    { "id": "linked", "text": "Floors 3, 6, 9, 12, 15 and 18 share one storyline.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [{ "to": "dungeon-crawler-world-show", "relation": "see-also", "since": { "book": 1, "chapter": 4 } }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Entrance",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Stairwells"
+  ]
+}

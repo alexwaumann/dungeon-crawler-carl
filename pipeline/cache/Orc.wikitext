@@ -1,0 +1,43 @@
+[[Category: needs photo]]
+{{Race Infobox
+| image1 = Green_orc_dungeon.jpg
+| caption-image1 = 
+| type = Race
+| class = 
+| floors = [[Third Floor]]
+| height = 
+| weight = 
+| bonuses = 
+| penalties = 
+| deities = 
+| natural_enemies = 
+| organizations = [[Skull Empire]]
+| crawlers = 
+| syndicate = Part of the [[Skull Empire]]
+* [[Maestro|The Maestro]]
+* [[Stalwart|Prince Stalwart]]
+* [[Formidable|Princess Formidable]]
+* [[King Rust]]
+* [[Queen Consort Ugloo]]
+* [[Victory]]
+Hunters
+* [[Future Huntress]]
+| npcs = * [[GumGum]] [[Third Floor]]
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' are a [[race]] both in the [[Dungeon]] and in the [[Syndicate]]. Within the Syndicate, the [[Skull Empire]] is a part of the [[Syndicate Council]]. 
+
+<!--== AI Description ==
+<blockquote><p>
+</p></blockquote>
+<!--==Description==--><!--==Appearance==--><!--==Subraces==--><!--==Dungeon Lore==-->
+==Story==
+===Book 2===
+One of the citizen types of the [[Third Floor|Overcity]] are orcs.{{cite|2|3}} [[GumGum]] is an orc [[NPCs|NPC]], but doesn't have the same skin color as [[Maestro]].{{cite|2|14}}
+<!--==Trivia==-->
+
+==References==
+<references />
+[[Category:Races]]
+[[Category:Syndicate Races]]
+[[Category:Mob Types]]

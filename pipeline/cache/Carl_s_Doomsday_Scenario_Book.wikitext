@@ -1,0 +1,47 @@
+{{DISPLAYTITLE:Carl's Doomsday Scenario}}
+{{Book
+| title = Carl's Doomsday Scenario 
+| author = Matt Dinniman 
+| datePublished = 
+*January 2, 2021 (Book)
+*April 22, 2021 (Audiobook)
+| previous = [[Dungeon Crawler Carl (Book) | Dungeon Crawler Carl]] 
+| next =[[Dungeon Anarchist's Cookbook (Book) | The Dungeon Anarchist's Cookbook]] 
+| image=<gallery>
+DCC Book Cover 02 v1.jpg|1st
+DCC Book Cover 02 vAce 2024.jpg|Ace
+</gallery>
+|illustrator='''FIRST EDITION'''
+* ''Cover:'' [https://www.artstation.com/lucianofleitas Luciano Fleitas] 
+* ''Interior:'' [http://www.erikwilsonartgallery.com/ Erik Wilson]
+'''ACE EDITION'''
+*''Cover:'' [https://unusualco.work/about Will Staehle]
+|publisher=Dandy House (Matt Dinniman)
+|pages=362 (Paperback Edition)
+|isbn=979-8588333764}}'''''Carl's Doomsday Scenario''''' is a fictional LitRPG fantasy adventure novel by Matt Dinniman, and the second installment in the ''Dungeon Crawler Carl'' [[:Category:DCC Books|book series]].  The book was published in paperback and digital formats in January 2021, followed by an audiobook release on April 22, 2021. It is available in paperback, digital, and audiobook formats. 
+
+As of April 2024, Matt Dinniman sold print rights ''only'' for the first three books to Ace, an imprint of Penguin Random House. This publishing is separate from and does not affect the digital editions, audiobooks, or any future adaptations. Ace's hardcover edition will include a new cover and the second part of an exclusive three-part short story called ''[[Backstage at the Pineapple Cabaret]]'', and will be released in bookstores and Amazon around September 24, 2024<ref>[https://www.amazon.com/Carls-Doomsday-Scenario-Dungeon-Crawler/dp/0593820266/ Carl's Doomsday Scenario]. Amazon. Retrieved July 7, 2024.</ref>. It is currently available for pre-order on Amazon and Barnes & Noble. The title refers to the bomb item, called Carl's Doomsday Scenario
+
+==Official Summary==
+<blockquote>'''"The training levels have concluded. Now the games may truly begin."'''
+<p>The ratings and views are off the chart. The fans just can't get enough. The dungeon gets more dangerous each day. But in a grinder designed to chew up and spit out crawlers by the millions, Carl and Princess Donut must work harder than ever just to survive.</p>
+<p>They call it the Over City. A sprawling, once-thriving metropolis devastated by a mysterious calamity. But these streets are far from abandoned. An undead circus trawls the ruins. Murdered prostitutes rain from the sky. An ancient spell is finally ready to reveal its dark purpose.</p>
+<p>Carl still has no pants.</p>
+<p>They call it [[Dungeon Crawler World]]. For Carl and Donut, it's anything but a game.</p></blockquote>
+
+==Cover Gallery==
+<gallery type="noline" widths="200" position="center">
+File:DCC Book Cover 02 v1.jpg|First Edition, art by Luciano Fleitas
+File:DCC Book Cover 02 vAce 2024.jpg|Ace Edition, art by Will Staehle
+File:Book_2_cover_without_lettering.png|First Edition (without lettering), art by Luciano Fleitas
+B2 Czech Edition Ondřej Hrdina.jpg|thumb|Czech Edition, Art by Ondřej Hrdina
+</gallery>
+==Content==
+For Chapter Summaries, See [[Book 2 Chapter Summaries]]
+
+For List of Pop Culture References, See [[Book 2 Pop Culture References]]
+==References==
+<references />
+
+[[Category:DCC Books]]
+{{DEFAULTSORT:02 Carl's_Doomsday_Scenario_(Book)}}

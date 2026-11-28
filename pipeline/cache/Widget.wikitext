@@ -1,0 +1,49 @@
+[[Category:Needs photo]]
+{{SpoilH | 3}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 =[[File:Widget on the Nightmare Express.png|thumb]]
+| aliases =
+| origin = [[Dungeon]]
+| first_appearance =
+| species = [[Grease Gremlin]]
+| level = 19
+| skills =
+| spells =
+| weapon = Large Wrench
+| occupation = Iron Tangle Steam Engine Train Technician
+| allies =
+| enemies =
+| status = Deceased
+}}{{Quote | quote = }}
+
+'''{{PAGENAME}}''' is an Steam Engine Train Technician on the [[Iron Tangle]] who works in [[Trainyard]] E. {{cite|3|17}}
+
+== AI Description ==
+<blockquote><p>
+'''Widget – Grease Gremlin – Level 19'''</p><p>
+Iron Tangle Steam Engine Train Technician.</p><p>
+Not all gremlins are bad or evil. Not all of them glory in the tearing of flesh and the rending of bone. Some prefer more quiet activities, such as boiler repair and heavy engineering. Then there are Grease Gremlins, who could go either way. The only thing keeping this guy from attacking you is that "Sensitivity Training" class human resources made him take in order to secure this job. As long as you don't abuse him or his beloved trains, you'll probably be fine.{{cite|3|17}}
+</p></blockquote>
+
+==Description==
+[[Carl]] describes his accent as "Creole guy poorly attempting a cockney accent." Widget is very accommodating and friendly, though that might be due to [[Donut]]'s high [[Charisma]]. {{cite|3|17}}
+
+Additionally [[Carl]] describes his appearance "He was goblin-shaped and proportioned, though instead of clothes, he was covered in black, bristly hair. He was much smaller than a regular goblin, 
+about the same height as Zev. He wore a little railroad cap and a toolbelt that dragged a wrench three times his length. It clanged and dragged against the metal of the train as he approached.
+When he jumped, the wrench didn’t appear to impede him at all."{{cite|3|17}}
+
+==Story==
+===Book 3===
+<p>Widget attaches to the roof of the [[Nightmare Express]] after Carl, Donut, and Katia drive the train to [[Trainyard]] E. He ziplines down the to car and states that the station is closed before realizing they are [[Crawlers]]. He asks how the engineer of the train and [[Fire Brandy]] are doing, to which Carl replies that Brandy is fine but everything else is dead. </p><p>
+Widget quickly explains that the ''Escape Velocity'' line runs backwards and can be used to get up to a [[Stairwells|stairwell]] station. A [[Festering Ghoul]] climbs onto the train and Widget waves his wrench at the creature. Donut hits it with a [[Magic Missile]]. Instead of dying, it simply goes [[Unconscious]]. </p><p>
+Carl asks why the ghouls are here and Widget explains that the system broke down. When Donut fires off another Magic Missile, Widget offers her some fish after he gets off his shift. He has Katia release some steam off the engine around the train to push back the encroaching ghouls, but right at that moment the fence around the ghouls falls over and a mass of them come into the yard. </p><p>
+Widget quickly unhooks the extra cargo platforms and goes to crawl up the chain to get back into his tower to use the turn table to switch the line they are on. Just then, the ghoul Donut had knocked Unconscious wakes up and rips his head off. 
+
+==References==
+<references />
+[[Category:Floor 4]]
+[[Category:Characters]]
+[[Category:NPCs]]
+
+{{Navbox Char}}

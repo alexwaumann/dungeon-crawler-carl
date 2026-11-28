@@ -1,0 +1,26 @@
+{{Group
+|part_of=[[Dungeon]]
+|type=[[Party]]
+|first=Book 1, Chapter 26
+|status=Inactive
+|former_members=* [[Ifechi]]}}{{Quote | quote = "There was one guy on the outside of where they were locked in, and now he’s all alone. Everyone died except him. They showed him sitting on the ground just crying for like a minute straight." <small>-- [[Donut]]</small><ref>{{ref|1|44}} (p. 389). Dandy House. Kindle Edition.</ref>}}
+
+'''Le Mouvement''' was a crawler [[party]] comprised of (150) African soldiers armed with AK-47s and at least one Red Cross worker.  They were featured on the third episode of ''[[Dungeon Crawler World: Earth]]'' and descended to the [[Second Floor]] when the countdown timer struck 6 hours.{{cite|1|26}}
+
+==Story==
+===Book 1===
+At some point in the 30 hours before the [[First Floor]] collapsed, "internal strife" fractured the party.  Their numbers were slashed to (80), and several members gained Player-Killer Skulls.  They were down to a mere (500) rounds of ammunition.{{cite|1|31}}
+
+Less than three days later, Le Mouvement took on a [[Boss|City Boss]] that looked like a house-sized blob of Jell-O and resided in a series of sewer-like tubes.  Struggling to move around and unable to figure out how to hurt to the boss, Le Mouvement was completely wiped out except for [[Ifechi]], who was locked outside of the arena.{{cite|1|44}} The party was officially dissolved.
+
+==Trivia==
+* ''Le Mouvement des libérateurs centrafricains pour la justice'' was a rebel group in the Central African Republic involved in the Central African Bush War.  Around the time that Matt began writing in December 2019, Le Mouvement had been in the news as they fought the Popular Front for the Rebirth of Central African Republic for control of the town of Am Dafok.  The group was dissolved in 2022.<ref>[https://en.wikipedia.org/wiki/Movement_of_Central_African_Liberators_for_Justice Movement of Central African Liberators for Justice]. Wikipedia. Retrieved June 6, 2024.</ref><ref>[https://www.reddit.com/r/DungeonCrawlerCarl/comments/190ec7a/comment/kgnw5t8/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button When Matt started writing]. Reddit comment by Matt Dinniman (as u/hepafilter)</ref>
+
+==References==
+<references />
+
+[[Category:Groups]]
+[[Category:Dungeon Organizations]]
+[[Category:Parties]]
+[[Category:Floor 1]]
+[[Category:Floor 2]]

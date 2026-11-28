@@ -1,0 +1,3 @@
+{{Glossary Entry
+|Title = Feral
+|Definition = '''Feral''' is a keyword and status condition that indicates something has been touched by the [[Nothing]].<ref>{{ref|4|20}}</ref>}}<noinclude>[[Category:Keywords]][[Category:Status Effects]]</noinclude>

@@ -1,0 +1,53 @@
+{{SpoilH | 2}}
+{{Character_info
+| origin = The Dungeon
+| title1 = {{PAGENAME}}
+| image1 = Heather by rcquintino.png
+|caption-image1=Art by u/rcquintino, Reddit
+| occupation = Neighborhood Boss
+| species = black bear
+| height = 8' (243.8 cm)
+| level = 19
+| organizations = [[Grimaldi's Traveling Circus]]
+[[Vengeance of the Daughter]]
+| status = Deceased
+}}{{Quote | quote = Now, if you’ve never had a flaming, skull-faced bear on roller skates barreling at you full speed, you don’t know what you’re missing.{{cite|2|9}}}}
+
+Once an attraction at [[Grimaldi's Traveling Circus]] on the [[Third Floor]], '''Heather the Bear''' was transformed into a monstrous [[Boss|Neighborhood Boss]] by [[Scolopendra]]'s curse.{{cite|2|8}}   
+==AI Description==
+===Admin Notice===
+<blockquote>'''Admin Note: Boss Battles that arise concurrently with secondary productions or as parts of a [[Quest]] may present themselves differently. You will still receive awards commensurate with the boss’s proper rank. If you survive, of course.'''<ref>{{ref|2|8}} (p. 103). Dandy House. Kindle Edition. </ref></blockquote>
+===Description===
+<blockquote><p>'''Heather the Bear!'''<br>'''Level 19 Neighborhood Boss!'''</p>
+<p>Performing since she was a cub, Heather the Roller-Skating Bear was one of the longest-running attractions at [[Grimaldi's Traveling Circus|Grimaldi’s Traveling Circus]]. Her retirement had been only weeks away when the [[Cataclysm]] hit. Now the tired, old bear has been transformed into a monstrosity, barely recognizable from her former self. She lives out her days as a hunter for the circus, seeking out juicy mobs and unsuspecting crawlers. She finds and incapacitates her prey using her overwhelming speed and strength. Then she drags her quarry back to the circus so the clowns may feed.</p>
+<p>Somewhere in there, deep, deep down, there is a spark of the old Heather. The beloved bear has moments of lucidity as she runs down her terrified prey. In those brief moments, she thinks: ''Good. I’ve always hated all you assholes, anyway.''<ref>{{ref|2|9}} (pp. 104-105). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Appearance==
+An exceptionally large former-black bear, Heather's skinless face is nothing but exposed skull and round red eyes, fused to a tattered pink clown hat that sits cockeyed on her skull and a pleated clown ruff around her neck.  Her two front paws have been replaced by dozens undulating white worms, which glow and extend.  She wears a pink tutu on her waist and well-oiled roller skates on her two back feet.{{cite|2|8}}
+
+When the worms come in contact with prey, they begin to burrow into flesh and immediately begin talking in their prey's mind.{{cite|2|9}}
+===Gallery===
+<gallery>
+File:Heather by rcquintino.png|Art by u/rcquintino, Reddit
+File:SBT Heather Cover by Art by Dave Law.jpg|Official SBT Heather Cover, Art by Dave Law
+File:Heather by Betaway.jpg|Art by u/bedatway, Reddit
+File:Heather - Dungeon Crawler Carl.png
+File:Bear45.png|Art by Luciano Fleitas
+</gallery> 
+
+==Story==
+===Book 2===
+[[Tsarina Signet]] of ''[[Vengeance of the Daughter|The Vengeance of the Daughter]]'' sacrificed countless victims to Heather over the years before asking [[Carl]] to kill Heather, claiming Heather's blood will be some of the most potent blood she's used for her summons.{{cite|2|8}}
+
+Carl ultimately defeats Heather by healing her with a [[Fireball or Custard?|Fireball or Custard? scratch-off ticket]].  The custard kills the worms and restores her to a mostly-normal female black bear (which, according to [[Mordecai]]'s not-so-helpful advice, is smarter than a male black bear).
+<blockquote><p>“''End it'', those bitter eyes said. ''I should never have lived this long.'' She made a quick, pained whimper, and her eyes closed.”{{cite|2|9}}</p></blockquote>
+
+
+==References==
+<references />
+[[Category:Bosses]]
+[[Category:Neighborhood Boss]]
+[[Category:Floor 3]]
+[[Category:Characters]]
+
+{{Navbox Char}}

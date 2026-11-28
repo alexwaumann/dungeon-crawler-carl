@@ -1,0 +1,55 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+
+{{Race Infobox
+| floors = [[Fourth Floor]]
+| image1 = Jikiniki by Outfold.jpg
+| height = 7 feet tall
+| class = Janitor Mobs
+| type = [[Ghouls]]
+| weight = 
+| bonuses = 
+| penalties = 
+| deities = 
+| natural_enemies = 
+| organizations = 
+| crawlers = 
+| syndicate = 
+| npcs = 
+}}<!--{{Quote | quote = }}-->
+
+'''{{PAGENAME}}''' are [[mobs]] that appear on the [[Fourth Floor]]. They attack the [[Royal Court of Princess Donut]] at the start of the Fourth Floor. {{cite|3|1}}
+
+== AI Description ==
+<blockquote>
+'''Jikininki. Level 17.'''
+
+Of all the types of ghouls one may find in the [[Fourth Floor|Iron Tangle Rail System]], the Jikininki is the most common, the most well-behaved, and the most insatiable. Their voracious appetite for flesh makes them the perfect janitors. They'll generally leave you alone as long as you're not bleeding, as long as you don't litter, and as long as you don't trespass into their personal space. It's rude. {{cite|3|1}}
+</blockquote>
+
+==Appearance==
+Hunched, thin monsters appearing to be grown-up cousins of Drek babies. White emaciated creatures about 7 feet tall with arms that drag to the ground with serrated black fingernails that clink like porcelain. Their faces are all sharp teeth and white bulging eyes. Mouths/teeth start chattering up and down like a wind-up toy, making the sound of an industrial shredder when excited. Usually wearing tattered and threadbare double-breasted suits with golden buttons over white blood-spattered dress shirts, sometimes with a bowtie. Usually wearing a conductor hat as well. {{cite|3|1}}
+
+
+===Gallery===
+<gallery type="noline" navigation="true" widths="200" position="center">
+File:Jikiniki by Outfold.jpg|Art by u/OutFold, Reddit
+</gallery>
+
+==Story==
+===Book 3===
+*The [[Royal Court of Princess Donut]] come across these janitor mobs on the Red line at the start of the floor. {{cite|3|1}}
+*The first recap episode of the [[Fourth Floor]] shows [[Lucia Mar]] ripping the head off a [[Jikininki]] Janitor ghoul and laughing manically. {{cite|3|3}}
+*While in the Employee Break Room on the Yellow line, a pair of Jikiniki Janitors come in carrying a broom and dust bin. Carl remembers the description and the team leaves them alone. The pair pass without incident. {{cite|3|5}}
+
+
+<!--==Dungeon Lore==-->
+
+<!--==Trivia==-->
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Janitor Mob]]
+[[Category:Floor 4]]

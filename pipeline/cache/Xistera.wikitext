@@ -1,0 +1,41 @@
+{{DISPLAYTITLE:Xistera}}
+{{Item
+|title=Carl's Xistera
+|image=Chistéra.jpg
+|imagecaption=An example of a Chistéra from wikipedia
+|type=Equippable, Ranged  
+|source=[[Fan Box]] for [[One Quadrillion! Achievement]]
+|keywords=[[Unique]]}}{{Quote | quote = This was a good prize. In fact, this was a great prize.{{cite|2|17}}}}
+
+Carl gets a [[Xistera]] in a [[Fan Box]]. It's an equippable scoop that allows him to throw things farther, particularly round shaped things. It is used in the sport [[Cesta Punta Skill|Cesta Punta]], the skill Carl got from the [[Earth Hobby Potion]]. 
+
+== Description ==
+A wicker-like scoop, two feet long, that [[Carl]] can attach to his hand and arm. It is used for throwing projectiles with high speed and accuracy. When Carl summons something from his inventory into his hand it goes right into the scoop, which adjusts itself to accommodate the projectile. He typically uses it to throw bombs or [[Potion|potions]] held in delivery devices fashioned by [[Mordecai]]. Carl has a lot of range with the xistera, and his accuracy is very good except at the longest distances, where he will often overshoot his target. When not in use the xistera can fold inward onto Carl's forearm and form a bracer, which leaves his hand free and allows him to summon his [[Enchanted War Gauntlet of the Exalted Grull|gauntlet]].
+
+Carl got the xistera from his first fan box. The [[Cesta Punta Skill]] he got from his [[Earth Hobby Potion]] gives him instinctive knowledge of how to use it, which is why his fans chose it for him. It was also much cooler than the slingshot he had been trying to use.{{cite|2|17}}
+
+For more info on cesta-punta (aka Jai alai) and real world xisteras: https://en.wikipedia.org/wiki/Jai_alai
+
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler= 
+<p>Carl receives an emergency platinum benefactor box from Open Intellect at the end of the fifth floor. It contains an attachment for the xistera that not only allows him to throw Samantha, but also increases the range dramatically.{{cite|4|34}}</p>
+<h4> Enchanted Xistera Extension Slot (Head-throwing attachment) </h4>
+<p>This is a [[unique]] item!</p>
+<p>This item was created especially for Crawler Carl by [[Open Intellect Pacifist Action Network|The Open Intellect Pacifist Action Network, Intergalactic NFC]].</p>
+<p>Attaches to the end of a xistera. Allows for the tossing of a head.</p>
+<p>This special edition head tosser is custom made to fit decapitated love doll heads.</p>
+<p>When tossing a head of a withering spirit, the distance traveled will be greatly enhanced. (500 meters x Strength)</p>
+<p>Tossed head will be magically returned once the extension slot is removed from xistera.</p>
+<p>This item bears an inscription that reads "Made for Crawler Carl by the Open Intellect Pacifist Action Network, Intergalactic NFC with design approval by CEO and president of Outreach Operations, [[Porthus|Dr. P. Hu.]]"</p>}}
+
+
+==References==
+<references />
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Utility Items]]
+[[Category:Weapons]]
+[[Category:Earth Items]]
+{{DEFAULTSORT:Xistera}}

@@ -1,0 +1,29 @@
+[[Category:Needs photo]]
+{{Item
+|image=00860.jpg
+|type=Unenchanted / Weapon
+|effects=Bash damage
+|source=Bronze [[Weapon Box]]}}{{Quote | quote = ''This place has the shittiest weapons.'' <small>[[Carl]]</small>{{cite|1|10}}}}
+
+The '''Toad Cudgel''' is a wooden stick about 3/4 the length of a baseball bat.{{cite|1|5}}
+
+==AI Description==
+The AI reads the description in a "caveman voice."
+
+<blockquote>'''Big stick for bonking. Bonk toad. Bonk mob. Bonk girlfriend and drag back to cave by hair.'''<ref>{{ref|1|6}} (p. 57). Kindle Edition.Dinniman, Matt.</ref></blockquote>
+
+==Story==
+===Book 1===
+The toad cudgel is the first unenchanted weapon [[Carl]] receives after entering the [[Dungeon]]; it comes in a Bronze [[Weapon Box]] awarded for the [[Unarmed Combat Achievement]].{{cite|1|5}}   Carl attempts to use it in combat exactly one time before putting it back in [[Carl/Inventory | his inventory]].{{cite|1|10}}  
+
+It may be one of the items that he and Donut sold on the [[Third Floor]], or it may still be in his inventory and waiting to make a comeback.
+
+== References==
+<references />
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Weapons]]
+[[Category:Floor 1]]
+[[Category:SOS]]

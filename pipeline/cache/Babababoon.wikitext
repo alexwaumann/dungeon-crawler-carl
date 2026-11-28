@@ -1,0 +1,32 @@
+{{SpoilH | 3}}
+{{Race Infobox
+| image1 = Babababoon by oUTfOLD.jpg
+| type = Dungeon Mob
+| class = Monkey
+| floors = [[Fourth Floor]]
+| bonuses = 
+| penalties = Suffering from the [[DTs]]
+}}{{Quote | quote = “By god, they look like living Botero paintings.” <small>-- [[Katia Grim]] <ref>{{ref|3|16}} (p. 242). Dandy House. Kindle Edition.</ref></small>}}
+
+'''Babababoons''' are [[mobs]] specifically created for ''[[Dungeon Crawler World: Earth]]''.  They are introduced on the [[Fourth Floor]], where they are ~ Level 17.
+
+==AI Descritption==
+<blockquote><p>
+'''Babababoon. Level 17'''.</p><p>
+Warning: This mob is suffering from the DTs. It is in stage two of three.</p><p>
+In stage two, this mob’s strength is doubled. Intelligent mobs lose the ability to speak and reason. They will attack anything that is not also suffering from the same condition.</p><p>
+(I should note that with this particular mob, you probably won’t see much of a difference between a normal one and one suffering the [[DTs]]. These guys are something else, even when they’re not suffering from withdrawal.)</p><p>The Babababoon is the king of idiotic chaos. This exclusive mob was created by taking a standard earth baboon and crossing it with the population from a Florida jail drunk tank. Not gonna lie. I’m pretty proud of this one. These guys ruin just about anything we put them in.<ref>{{ref|3|16}} (pp. 241-242). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Description==
+Babababoons  are roughly human-sized and have simian bodies, complete with bright red asses.  Their fleshy, "disconcertingly-human" faces have too-small features.  They wear the sort of hoodlum outfits you'd expect to find in a Florida drunk tank: backwards baseball caps, top hats, ripped t-shirts featuring Nick Cage's face or rude statements, etc.{{cite|3|16}}
+
+Some walk on two legs, some crawl around on all fours, but they are all incredibly fast.  They're strong, loud, unintelligent brutes that screech and climb and lunge.{{cite|3|16}}
+===Gallery===
+<gallery type="noline" navigation="true" widths="200" position="center">
+File:Babababoon by oUTfOLD.jpg|Art by u/OutFold, Reddit
+</gallery>
+
+==References==
+<references />
+[[Category:Mob Types]]
+[[Category:Floor 4]]

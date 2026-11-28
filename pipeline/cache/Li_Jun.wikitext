@@ -1,0 +1,135 @@
+{{Character info
+|name=
+|image1=Li Jun.png
+|caption-image1=
+|aliases=
+|origin=China, Earth
+|occupation=Warehouse worker (pre-crawl)
+|first_appearance=Book 1, Chapter 42
+|crawler_id=
+|crawler_#=
+|species=[[Human]]
+|class='''3rd:''' Street Monk Class
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=28 (Book 3, Ch 24)
+|highest_stat=
+|skills=
+* [[Walk on Air Skill]]
+|spells=
+|weapon=None
+|gear_head=
+* [[Engine of Tomorrow]]
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=[[Team Li Na]]
+|guild=[[Safehome Yolanda]]
+|organizations=[[Princess Posse]]
+|patrons=
+|gods=
+|allies=
+* [[Carl]]
+* [[Donut]]
+* [[Katia Grim|Katia]]
+|enemies=
+* [[Maestro]]
+* [[Eva]]
+* [[Shi Maria]]
+|status=Deceased
+|injuries=Lost an eye (Book 6)
+|conditions=Vampirism (Book 5, cured)
+}}
+{{Quote|Then nobody gets saved. We die together.|Li Jun{{cite|1|42}}}}
+
+'''Li Jun''' is a [[Crawler]] from China who partied with his sister [[Li Na]] and his best friend [[Zhang]].{{Spoiler|book=3|spoiler= He is a close ally of the [[Royal Court of Princess Donut]].}}
+
+== Description ==
+Li Jun is loyal to his family and friends. On the [[Maestro]]'s show, given two teleport points to rescue a party of four, he refused to choose who would be saved, and he refused again when [[Zhang]] tried to spend the points on him and [[Li Na]].{{cite|1|42}}
+
+{{Spoiler|book=3|spoiler=<p>He speaks haltingly{{cite|3|24}} and tends to defer to others; [[Carl]] regards him as unlikely to object to a plan, a role Li Na fills instead.{{cite|3|32}} He treats help he has received as a debt to repay{{cite|3|24}} and volunteers readily.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>He tends to keep personal problems private. He told only his sister and Zhang about his vampirism, and [[Katia Grim|Katia]] was angry to learn of it after he had been cured.{{cite|5|50}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>After the raid on [[Club Vanquisher]], he asks Carl how he is coping, having noticed that Carl stopped posting his loot in the group chat.{{cite|7|57}} According to Zhang, Li Jun feared never doing anything that mattered.{{cite|7|77}}</p>}}
+
+== Appearance ==
+Li Jun has acne scars and is about [[Carl]]'s age.{{cite|1|42}} He remains [[Human]] after choosing his class.{{cite|2|Epilogue}}
+
+{{Spoiler|book=6|spoiler=<p>He loses an eye on the [[Eighth Floor]]; a healing potion does not restore it.{{cite|6|71}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>He wears an eyepatch over the socket{{cite|7|50}} until he fills it with the [[Engine of Tomorrow]], a celestial-tier prosthetic that appears as a swirling black orb and shows a miniature clockwork engine when active.{{cite|7|57}}</p>}}
+
+=== Gallery ===
+<gallery>
+Li Jun Art by u-rcquintino, Reddit.webp|Art by u/rcquintino, Reddit
+Zhang and Li Jun Li Na.png|Li Jun with Zhang and Li Na
+</gallery>
+
+== History ==
+Before the crawl, Li Jun worked at a warehouse with [[Zhang]] and their unnamed manager. Those two and his sister [[Li Na]], all of whom he knew before the crawl, made up his party in the [[Dungeon]].{{cite|1|42}}
+
+== Story ==
+=== Book 1 ===
+On the [[Second Floor]], Li Jun, [[Zhang]], [[Li Na]], and their warehouse manager flee a group of [[Troglodyte]] bashers into a hallway blocked by [[Brindle Grub]] pupae. After a newly hatched Brindled Vespa spits acid into the manager's face, a Time Freeze halts the fight, and Li Jun and Zhang are pulled onto [[Death Watch Extreme Dungeon Mayhem|Death Watch]], a segment of the [[Maestro]]'s show.{{cite|1|42}}
+
+Seated beside [[Carl]] and [[Donut]], the two men win two teleport points, each able to send one person to the nearest safe room, but Li Jun refuses to choose who to save. Carl forces his way onto the segment and whispers an escape plan to the two men. Once returned to the hallway, Li Jun pulls his sister along, Zhang carries the manager, and all four reach a safe room.{{cite|1|42}}
+
+=== Book 2 ===
+Li Jun takes the Street Monk Class on the [[Third Floor]]. A draft leaderboard revealed on [[Odette]]'s show at the end of the floor places him ninth, as a level 25 [[Human]] Street Monk with a 100,000 gold bounty.{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>Li Jun travels the [[Fourth Floor]] with Zhang and his sister{{cite|3|3}} and soon drops out of the top ten.{{cite|3|13}} His group is among the more than a thousand crawlers trapped at station 101 on the Vermillion line during the [[Vermillion Line Rescue]].{{cite|3|21}} After the rescue fails, he reports to Carl that his party has grown to twelve. Carl teaches him to drive the train and sends him to station 36, where team [[Meadow Lark]] is preparing for the [[Stairwell Fight on the Fourth Floor]].{{cite|3|24}} He leads more than a thousand survivors there{{cite|3|25}} and helps [[Imani]] hold the station for the rest of the floor.{{cite|3|27}}</p>
+<p>He, Zhang, and Li Na are the first to volunteer for Carl's run to the trainyard, where Li Jun breaks a charging [[ManTauR|mantaur]]'s leg with a single punch. The mantaur becomes the summoning vessel for the war god [[Grull]], and as Li Jun helps drag it into the portal cart, it pulls Carl through.{{cite|3|32}} Li Jun later helps throw a second summoned mantaur back through the portal, drawing Grull away.{{cite|3|33}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>His party clears its [[Fifth Floor]] bubble on its own.{{cite|4|20}} After the rest of their team descends, he and Li Na stay behind to watch a neighboring world that still holds a feral god, reporting back to Carl's evacuation effort. Before descending, he warns Carl that [[Agatha]] appeared and took the stairs early.{{cite|4|33}}</p>}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], he and Li Na travel with [[Chris Andrews|Chris]], who keeps watch on [[Eva]]'s new team with Li Na.{{cite|5|36}} During this period he is afflicted with vampirism, which is cured after [[Miriam Dom]]'s death.{{cite|5|50}} He takes part in the coordinated raids against the hunters,{{cite|5|61}} at one point staying close enough to back Chris up.{{cite|5|60}}</p>
+<p>He, Li Na, and Zhang enter the [[Butcher's Masquerade Ball|Butcher's Masquerade]] talent competition as jugglers.{{cite|5|64}} He helps shield [[Lucia Mar]] from interested hunters{{cite|5|72}} and survives the fight against [[Imogen|Queen Imogen]] that ends the party.{{cite|5|77}} He and Li Na are present when [[Katia Grim|Katia]] executes Eva.{{cite|5|Epilogue}}</p>}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]], Li Jun's party, with Chris, begins in Beijing, China,{{cite|6|1}} where he and Li Na hunt a dragon from Chinese mythology.{{cite|6|10}} He gains two player killer marks in the fighting later called the Battle of Beijing. Afterward, Lucia Mar gives his team five tier-three personal space upgrades at [[Florin]]'s request, and Li Jun brings one to Carl. Although his team already holds exit keys, it travels to Cuba to help Carl's group.{{cite|6|63}}</p>
+<p>He joins the team that infiltrates the FOCSA building.{{cite|6|65}} During the battle with the goddess [[Ysalte]] and the demon [[Amayon]], Ysalte summons a totem of his cousin Zhe against him.{{cite|6|67}} When [[Shi Maria]] possesses Carl, she uses Carl's body to stab out and eat Li Jun's eye; Li Na heals him once the possession ends.{{cite|6|71}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Carl discovers that he inadvertently took Li Jun's [[Walk on Air Skill|Walk on Air]] skill along with the eye.{{cite|7|4}} Li Jun and his sister search for a healer able to regrow the eye;{{cite|7|5}} finding none, he buys a book to relearn the skill.{{cite|7|40}}</p>
+<p>As part of the [[Princess Posse]] army, he oversees Shanty Town's splash-tower defenses.{{cite|7|18}} He tells Carl that Agatha sought him out and that the system blocked his attempt to recruit her.{{cite|7|28}} He joins [[Operation Snake Pit]]{{cite|7|39}} and the raid on [[Club Vanquisher]], where he helps run the wire carrying Li Na's auras into the club{{cite|7|50}} and guards the entrance.{{cite|7|51}} He is one of five crawlers awarded a celestial box for the raid, from which he receives the [[Engine of Tomorrow]].{{cite|7|56}}</p>
+<p>With the god [[Harpocrates]] closing on Donut's tower, Li Jun draws him away over his sister's objections, running with a cart-mounted speaker after telling Donut to play a song he has sent her through it. His final messages say the choice was his own, ask Li Na to protect Zhang, and tell Zhang he won their bet. Carl receives a last message thanking him for the extra time with Li Jun's sister and best friend, first spoken by the [[Unwashed]] wearing Li Jun's face and then sent in chat, followed by the notice of Li Jun's death.{{cite|7|68}} The delay gives Donut the time she needs.{{cite|7|69}}</p>
+<p>Li Na installs the Engine of Tomorrow in place of one of her own eyes{{cite|7|69}} and later tells Donut that her brother's death is Donut's fault.{{cite|7|75}}</p>}}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], Zhang reveals that Li Na took the eye from her brother's body after his death, and that Li Jun had not wanted anyone told what happened in Beijing.{{cite|8|54}}</p>}}
+
+== Progression ==
+* '''Book 1:''' Level 7, unclassed, with a single bronze star and a strength of 8.{{cite|1|42}}
+* '''Book 2:''' Level 25 Street Monk, ranked ninth on the leaderboard with a 100,000 gold bounty.{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<ul><li>Level 28 by his reunion with [[Carl]]; carries no weapon.{{cite|3|24}}</li><li>Fights unarmed in a kung fu style, aided by a buff that makes his hands glow red. He is immune to acid; he, [[Li Na]], and [[Zhang]] chose acid immunity in their classes after the brindle grubs on the [[Second Floor]].{{cite|3|32}}</li></ul>}}
+
+{{Spoiler|book=6|spoiler=<ul><li>Gains two player killer marks during the Battle of Beijing.{{cite|6|63}}</li><li>Fights while walking on air.{{cite|6|67}}</li><li>Permanently loses an eye.{{cite|6|71}}</li></ul>}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Loses the [[Walk on Air Skill]] to Carl along with his eye,{{cite|7|4}} permanently, since it was taken against his will,{{cite|7|47}} then relearns it from a purchased book.{{cite|7|40}}</li><li>Receives the [[Engine of Tomorrow]], a celestial-tier prosthetic eye{{cite|7|56}} that lets him see muscles tense and slows his perception of time in short bursts, allowing him to predict attacks.{{cite|7|57}}</li></ul>}}
+
+== Trivia ==
+* The [[Maestro]] declared the two men's full names too much of a mouthful before introducing them as Li Jun and Zhang.{{cite|1|42}}
+
+{{Spoiler|book=7|spoiler=<ul><li>Li Jun tells [[Carl]] that the system's item descriptions for him usually reference Chinese rather than American pop culture.{{cite|7|3}}</li></ul>}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Crawlers]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 2]]

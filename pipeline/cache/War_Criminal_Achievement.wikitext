@@ -1,0 +1,26 @@
+{{Achievement
+  | title1 = War Criminal
+  | image1 = War criminal Achievement.jpg
+  | caption-image1 = 
+  | floor = [[First Floor]]
+  | for = Killing 21+ NPCs with 1 attack
+  | reward = Gold [[Asshole's Box]]
+}}{{Quote | quote = “There sure were a lot of babies in there, too,” Donut said in that last moment before the blast.<ref>{{ref|1|17}} (p. 138). Dandy House. Kindle Edition.</ref>}}
+
+'''War Criminal''' is an [[achievement]] awarded when a [[crawler]] kills 21+ non-combatant [[NPCs]] in a single attack.{{cite|1|19}}
+
+== AI Description ==
+<blockquote><p>'''New achievement! War Criminal.''' <br/>You have killed more than 20 non-combatants in a single attack!</p>
+<p>Question: What’s the only thing standing between an innocent child and a happy, fulfilling life?</p>
+<p>Answer: You. The answer is you.</p>
+<p>''Reward:'' You’ve received a Gold [[Asshole's Box]]!<ref>{{ref|1|19}} (p. 143). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] receive the [[You Monster! Achievement|You Monster!]] and [[War Criminal Achievement]] on the [[First Floor]] after launching a cart laden with explosives and [[Hobgoblin Pus]] into the [[Goblins|Goblin]] War Chieftan's [[boss]] room... which also happened to contain a lot of babies, pregnant goblins, and elderly goblins.{{cite|1|18}}
+
+==References==
+<references />
+
+[[Category:Achievements]]
+[[Category:Floor 1]]

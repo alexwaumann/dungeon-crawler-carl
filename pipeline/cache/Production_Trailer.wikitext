@@ -1,0 +1,48 @@
+{{Location
+| title = {{PAGENAME}}
+| image = Luxury starship green room.webp
+| imagecaption = 
+| type = Production Trailer
+| planet = Earth
+| location = Sea Level, Underwater
+| organization = Shows
+| first = Book 1, Chapter 28
+}}{{Quote | quote = "The couch is there, but everything else is virtual. They are filming from a location very far away. I’m supposed to tell you it is similar to the holodeck from your television series, ''Star Trek'', however you won’t be able to touch anything." <small>-- [[Lexis]]<ref>{{ref|1|28}} (p. 230). Dandy House. Kindle Edition.</ref></small>}}
+
+'''Production Trailers''' are small vessels inside the [[System AI]]'s [[Enhancement Zones]] where [[crawler]]s are pulled to record footage for programs.  
+
+==Description==
+[[Crawler]]s may be teleported out of the [[Dungeon]] after exiting [[stairwells]] or at pre-scheduled times to appear on [[Syndicate]] programs.  For ease of recording in a massive galaxy, crawlers are filmed inside production trailers.  Cameras are generally not visible during the recording process.{{cite|1|28}}
+
+The production company pays for the trailer in addition to the standard advertising stipend.{{cite|1|28}}  Cheaper trailers may be underground and inside the regular game [[Enhancement Zones]], while more expensive trailers are floating above sea level in the planet's oceans.  At this level, [[crawler]]s may activate certain equipped weapons but are unable to access their [[Heads-Up Display (HUD)]] or [[Crawler Menus]].{{cite|1|27}}{{cite|1|28}}
+
+Production trailers typically have a small one- or two-alien staff and/or a robotic assistant on site when crawlers are aboard.{{cite|1|28}}{{cite|1|41}}
+
+==Layout==
+Production trailers vary in size and shape based on cost.  A cheap production trailer may be roughly the size of a walk-in closet, seemingly made of plastic, with no windows or doors, and only a few chairs cramped together.{{cite|1|41}}  
+
+Nicer production trailers include at least three rooms: a "green room" where the crawler waits to begin filming, at least one recording studio, and a bathroom.  On the first few floors, green rooms may include bowls of fruit or candy.  Amenities vary based on the quality and price of the trailer.
+
+==Story==
+===Book 1===
+The first time [[Carl]] and [[Donut]] appeared on ''[[Dungeon Crawler After Hours with Odette]]'', the full production trailer was maybe 100 ft (30.48m) long, and the green room included a blue velvet couch and doors that opened and closed like camera shutters.{{cite|1|27}}{{cite|1|28}}  Although their menus are shut off, Carl is able to activate the [[Enchanted War Gauntlet of the Exalted Grull]] by clenching his fist.{{cite|1|27}}  He finds a single porthole window in the bathroom, but it is not made of glass and doesn't open.{{cite|1|28}}
+
+When the [[Royal Court of Princess Donut]] appears on ''[[Death Watch Extreme Dungeon Mayhem]]'', they are transferred to a small production trailer owned and operated by [[Senegal Production Systems]] and attended by [[Mexx-55]].  Although it is above sea level and smells like salt water, it appears to be made of plastic, is cooler than the Dungeon, has no windows or doors, and Carl can touch the ceiling without effort.  The film studio is projected onto the crawlers.{{cite|1|41}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+When Carl and Donut appear on [[Planet Beautiful]], they are pulled into a lavish velvet covered room. The room is under the ocean and still within the [[Enhancement Zones|zone of AI control]], allowing Carl to access his [[Inventory]]. This is a security trailer owned and operated by [[Senegal Production Systems]]. [[Mexx]]-6000 explains [[Enhancement Zones]] to Carl and how the [[Borant Corporation]] cheaped out by using a less secure system. {{cite|3|20}}
+</p>}}
+
+==See Also==
+* [[Dungeon Crawler World#How to Watch]]
+
+==References==
+<references />
+
+
+[[Category:Dungeon Backstage]]
+[[Category:Syndicate Locations]]
+[[Category:Dungeon Locations]]
+[[Category:Earth Locations]]
+[[Category:Shows]]

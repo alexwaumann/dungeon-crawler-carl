@@ -1,0 +1,34 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title={{PAGENAME}}
+|image= Expandable-steel-baton-841598 2048x2048.webp
+|type= Baton
+|keywords= 
+|effects=Casts level 5 [[Cone of Knockback]]
+|source= [[Fan Box]]
+|buy=
+|sell=
+}}<!--{{Quote | quote = <small></small>}}-->
+
+'''{{PAGENAME}}'''  is a baton belonging to [[Katia Grim]]. She received it in a [[Fan Box]] on the [[Fourth Floor]].
+
+== AI Description ==
+<blockquote><p>
+'''Enchanted Shade Gnoll Riot Forces Telescoping Crowd Control Baton.'''</p><p>
+This enchanted truncheon is designed to crack skulls and to teach those ungrateful bastards to show some got-damned respect.</p><p>
+This item’s length is adjustable, from 25 centimeters to 3 meters.</p><p>
+Automatically casts Level-five [[Cone of Knockback|''Cone of Knockback'']] if swung at a group of 10 or more like mobs. This triggers only once every five minutes.{{cite|3|29}}
+</p></blockquote>
+
+<!--==Description==-->
+==Story==
+Katia gets this baton in a [[Fan Box]] for most new views in 30 hours. {{cite|3|22}}
+
+==References==
+<references />
+{{Navbox Items}}
+[[Category:Floor 4]]
+[[Category:Equipped Items]]
+[[Category:Weapons]]
+{{DEFAULTSORT:Shade_Gnoll_Riot_Forces_Telescoping_Crowd_Control_Baton}}

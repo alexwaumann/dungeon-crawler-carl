@@ -1,0 +1,45 @@
+{{Character_info
+| species = [[Half-Djinn]], Half-Garbarge Scowl 
+Formerly [[Orc]]
+| image1 = Quint by Court Patient.jpg
+|caption-image1=Art by u/Court_Patient, Reddit
+| height = 
+| titles = 
+| status = Alive
+| origin = 
+| weapon =
+| occupation = Pharmacist at the [[Desperado Club]]
+| first_appearance = 
+| hair = 
+| eyes = 
+| level = 75}}{{Quote | quote = “Being a manager is a sweet gig, I gotta tell you. No AI breathing down your back.” He looked up in the air. “Because that nanny can be a right bitch sometimes.” [[Quint]] {{cite|2|15}}}}
+[[File:Quint.jpg|thumb|Quint]]
+'''{{PAGENAME}}''' is a Pharmacist at the [[Desperado Club]]. His race is a Half-Djinn, Half-Garbarge Scowl.
+
+He is a former Crawler and used to be an [[orc]]. He gives alchemy supplies to Carl and Mordicai in exchange for the three bottles of [[Rev-Up Toilet-Grade Moonshine|Rev up Moonshine]].
+
+==AI Description==
+<blockquote><p>
+'''Quint – Level 75 Half-Djinn, Half-Garbage Scowl'''<br>
+Desperado Club Pharmacist<br>
+This is a non-combatant NPC<br>
+[[Half-Djinn]]s are common amongst the [[Sixth Floor|Hunting Grounds]] and other forested levels of Dungeon Crawler World. Nobody knows for certain why there are so many hybrid Djinns out there, but one theory suggests that a rather ill-timed expletive is the cause of the population explosion. It is posited that a person in control of a Djinn’s lamp and the resulting three wishes once exclaimed, “Fuck this forest” or “Fuck this level” or “Fuck you all” or some iteration thereof, and the enslaved genie took that as a challenge. As a result, thousands of half-Djinn, half-forest creatures roam the dungeon. Only a few are intelligent. Only a few are sane. They are all dangerous little fuckers.<br>
+If you kill too many of them, rumor has it their daddy may come looking for you. {{cite|2|15}}
+</p></blockquote>
+[[File:Quint smiling.png|thumb]]
+
+==Appearance==
+The top half of Quint is an opossum, the bottom half is a miniature tornado. {{cite|2|15}}
+
+==Story==
+===Book 2===
+[[Carl]] and [[Donut]] meet Quint at their first visit to the [[Desperado Club]] when [[Mordecai]] buys some supplies off him. They buy a starter kit and a [[Hair of the Dog Potion]] and trade a couple bottles of [[Rev-Up Toilet-Grade Moonshine]] for it. He tells them about [[Lucia Mar]] and how she got kicked out of the Desperado Club for letting her dogs run loose. {{cite|2|15}}
+
+==References==
+<references />
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Desperado Club Employees]]
+[[Category:Desperado Club]]
+{{Navbox Char}}

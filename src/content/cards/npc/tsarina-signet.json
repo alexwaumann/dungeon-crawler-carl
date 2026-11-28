@@ -1,0 +1,35 @@
+{
+  "id": "tsarina-signet",
+  "name": "Tsarina Signet",
+  "say": "zar-EE-nah SIG-net",
+  "type": "npc",
+  "firstSeen": { "book": 2, "chapter": 6 },
+  "tagline": "Tattooed Elite summoner, wanted as a traitor by a sinister circus.",
+  "aliases": [{ "text": "Signet" }, { "text": "Czarina Signet" }, { "text": "Signet the Bastard", "since": { "book": 2, "chapter": 7 } }],
+  "images": [{ "src": "tsarina-signet-1.webp" }],
+  "art": "A half-elf, half-water-spirit woman with eyes that glow when she casts, standing at the edge of a ruined circus with ink-dark elementals rising behind her. She is beautiful, desperate and dangerous.",
+  "chips": [
+    { "kind": "species", "value": "Half-Naiad, half-elf" },
+    { "kind": "class", "value": "Summoner" },
+    { "kind": "role", "value": "Elite NPC" },
+    { "kind": "level", "value": 60 },
+    { "kind": "danger", "value": 4 },
+    { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 6 } },
+    { "kind": "floor", "value": 6, "since": { "book": 5, "chapter": 13 } },
+    { "kind": "status", "value": "Dead", "since": { "book": 5, "chapter": 75 } }
+  ],
+  "facts": [
+    { "id": "tattoos", "text": "Covered head to toe in moving tattoos of sea monsters, oni and dragons." },
+    { "id": "charm", "text": "Her charm aura is so strong Carl breaks his own finger to shake it." },
+    {
+      "id": "sacrifice",
+      "text": "Secretly makes Carl her blood sacrifice. It fails because he stays unscratched.",
+      "since": { "book": 2, "chapter": 7 }
+    },
+    { "id": "hostage", "text": "Puts Donut in an enchanted sleep to force Carl's help.", "since": { "book": 2, "chapter": 8 } },
+    { "id": "grimaldi", "text": "Raised by Ringmaster Grimaldi's circus, the family she now fights.", "since": { "book": 2, "chapter": 10 } },
+    { "id": "show", "text": "Star of a scripted Syndicate drama, Vengeance of the Daughter.", "since": { "book": 2, "chapter": 9 } }
+  ],
+  "links": [{ "to": "third-floor", "relation": "located-in" }, { "to": "sixth-floor", "relation": "see-also", "since": { "book": 2, "chapter": 11 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Tsarina_Signet"]
+}

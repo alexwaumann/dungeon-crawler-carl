@@ -1,0 +1,79 @@
+{{Item
+|image=Gauntlet gif wermer creations.gif
+|imagecaption=Art by @wermercreations, Instagram
+|type=Weapon (Melee), Equipped Gear
+|keywords=Enchanted
+|effects=* +3 STR
+* +1 DEX
+* +2 [[Iron Punch Skill]]
+* +1 [[Powerful Strike Skill]]
+* +2% chance to [[Stun]]
+'''UPGRADED EFFECTS'''
+* +4 STR
+* +2 DEX
+* +2 Iron Punch
+* +1 Powerful Strike
+* +2% chance to Stun
+* +(Crawler Level x 2)% Damage
+|source=Gold [[Brawler's Box]]}}The '''Enchanted War Gauntlet of the Exalted Grull''' is a charcoal-colored, angular bracer that fits over a crawler's wrist and can be activated by forming a tight fist.{{cite|1|25}}  
+
+==AI Description ==
+<blockquote>'''Enchanted War Gauntlet of the Exalted Grull. (Right-Handed)''' 
+*+ 3 Strength (In Fist Mode Only)
+*+ 1 Dexterity
+*+ 2 Skill Levels to [[Iron Punch Skill]].
+*+ 1 Skill Level to [[Powerful Strike Skill]].
+*2% chance to [[Stun Debuff|Stun]] enemy upon a successful hit.
+<p>Item is a wrist bracer that transforms into a spiked war gauntlet made of orcish steel when the hand is shaped into a fist or wields a hilted weapon for more than two seconds at a time. This item on its own does not negate the bare knuckle skill bonus.</p>
+<p>'''Warning: if you use this weapon to strike adherents of the war god [[Grull]], you have a 1.5% chance to transfigure your target into the deity himself. Trust me on this. You don’t want to do that.'''</p>
+<p>'''A bigger, redder, WARNING. Remove this item before you jerk off.'''<ref>{{cite|1|25}} (pp. 201-202). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+==Description==
+Once the War Gauntlet is equipped on the [[crawler]]'s wrist, the crawler must clench their fist to activate it.  They feel a haptic buzz up their arm, and their hand transforms into a "spiked hunk of metal" marked by multiple gleaming spikes.  When they relax their fist, the gauntlet disappears in a puff of smoke that smells of burnt hair.{{cite|1|25}}
+
+{{Spoiler | book = 3 | spoiler =<p>
+The description does not mention that the chance to summon Grull is a cumulative summoning, meaning each successful hit increases the odds of summoning by 1.5%. After two hits, there is a 3.0% chance, etc. {{cite|3|11}}</p><p>
+If the wearer accidentally summons Grull, it is considered an "involuntary summoning."  As a result, Grull will be summoned for a number of seconds equal to the "vessel's" level + 250 (Grull's level).{{cite|3|32}}
+</p>}}
+===Gallery===
+<gallery>
+War Gauntlet by Erik Wilson.jpg|Official art by Erik Wilson {{cite|1|25}}
+Gauntlet gif wermer creations.gif|Art by @wermercreations, Instagram
+Gauntlet by Goob’sArt.webp|thumb|Art by Goob’sArt
+</gallery> 
+
+===Upgraded Stats===
+When upgraded with a [[Platinum Sharpening Stone]] by rubbing the rock along the spikes, the gauntlet's spikes grow a little longer, and the gauntlet appears "extra oily and mean looking."{{cite|4|13}}  Its bonuses are now:
+*+ '''4''' Strength (In Fist Mode Only)
+*+ '''2''' Dexterity
+*+ 2 Iron Punch
+*+ 1 Powerful Strike
+*2% chance to Stun enemy on successful hit
+*'''+ (Current Crawler Level x 2)% damage to all attacks'''{{cite|4|13}}
+
+==Story==
+===Book 1===
+[[Carl]] receives the War Gauntlet in a [[Brawler's Box]] awarded for the [[Two Chicks at the Same Time Achievement]] after fighting the [[Juicer]] on the [[First Floor]].  The War Gauntlet allows him to take full advantage of the bonuses from his [[Pugilism Skill|Pugilism]], [[Powerful Strike Skill]], and [[Iron Punch Skill]].{{cite|1|25}}
+
+===Book 2===
+Carl is able to fight the ghost-mob [[Shadow Leaks]] due to his magical gauntlet. {{cite|2|21}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+While Carl is fighting [[Gore-Gore]] (a [[Mantaur]] and worshiper of [[Grull]]) the gauntlet begins to tick up from 1.5 to 3.0 with a second punch. Carl realizes the summoning chance is cumulative, meaning each successful punch increases the odds of summoning Grull by 1.5 percent. {{cite|3|11}}
+</p>}}
+
+===Book 4===
+{{Spoiler | book = 4 | spoiler =<p>
+On the [[Fifth Floor]], Carl applies a [[Platinum Sharpening Stone]] to the gauntlet to upgrade it.{{cite|4|13}} </p>}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+[[Category:Items]]
+[[Category:Equipped Items]]
+[[Category:Weapons]]
+[[Category:Carl]]
+[[Category:Floor 1]]
+{{DEFAULTSORT:War_Gauntlet_of_the_Exhalted_Grull}}

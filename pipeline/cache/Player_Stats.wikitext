@@ -1,0 +1,87 @@
+{{Quote|Everything is a stat. Just because you can't see it doesn't mean it's not really there.|[[Odette]]{{cite|1|29}}}}
+
+'''Player Stats''' (also called "stats") are the numerical values that represent a [[crawler]]'s physical, mental, and social capabilities in the [[Dungeon]]. They determine a crawler's health, mana, combat ability, and influence over others.{{cite|1|4}}
+
+== Description ==
+When a crawler enters the [[Dungeon]], the [[System AI]] assigns starting stats based on their existing physical and mental profile.{{cite|1|2}} A typical adult [[human]] has three to five points in each core stat; [[Carl]], for example, entered with Strength 6, Intelligence 3, Constitution 5, Dexterity 5, and Charisma 4.{{cite|1|4}} The natural human ceiling is only slightly higher. When an enchanted toe ring raised Carl's Strength from 6 to 9, [[Mordecai]] remarked that he was now nearly as strong as any human who had ever lived.{{cite|1|6}} A creature needs an Intelligence of at least 2 to qualify as a full crawler; below that, it is designated a [[Pets & Dungeon Familiars|pet]], and its inventory and loot boxes never activate.{{cite|1|4}}
+
+Crawlers earn three stat points per level, but cannot assign them manually until they select a [[Race]] and [[Class]] on the [[Third Floor]]. Until then, stats rise and fall on their own based on the crawler's real-life attributes.{{cite|1|4}} Once a class is chosen, banked points automatically fill the race and class minimums, and the crawler distributes the remainder freely.{{cite|1|47}} Race and class selection can also change stats directly. The cat race cost [[Donut]] three Strength but added four Dexterity, two Constitution, and one Charisma, while the [[Compensated Anarchist Class|Compensated Anarchist]] class's minimum Charisma of 25 required Carl to spend 17 banked points on Charisma.{{cite|2|2}}
+
+Some buffs override this system. Donut's [[Enhanced Growth Buff|Enhanced Growth]] buff automatically assigns four points per level (+1 Strength, +1 Intelligence, +2 Charisma), but leaves her Constitution at 2 and her Dexterity at 8 unless gear or her race and class raise them.{{cite|1|7}} Because the buff handles her distribution, she cannot assign points manually.{{cite|1|47}}
+
+== Player Stats Menu ==
+Crawlers view their stats in the Player Stats menu of their [[Heads-Up Display (HUD)|crawler interface]], the first menu [[Mordecai]] introduces to new crawlers in the [[Tutorial]]. The menu lists five adjustable stats: Strength, Intelligence, Constitution, Dexterity, and Charisma.{{cite|1|4}}
+
+{{Spoiler|book=3|spoiler=<p>Due to a bug that has persisted for a few seasons of ''[[Dungeon Crawler World]]'', percentage-based daily buffs do not appear in the Player Stats menu, although they still affect the crawler's mana pool and abilities.{{cite|3|16}}</p>}}
+
+== Core Stats ==
+According to [[Odette]], each visible stat is a composite of many smaller hidden stats and aptitudes, so raising one stat improves every trait tied to it.{{cite|1|29}} [[Skills]] are trained and leveled separately from stats.{{cite|1|10}}
+
+=== Strength ===
+'''Strength''' governs physical power.{{cite|1|8}} It is also the key stat for hand-to-hand combat, though a crawler's body must be suited to using it: [[Mordecai]] considered [[Donut]]'s Strength of 18 exceptional for the [[First Floor]], but noted that her cat form could not make full use of it in melee.{{cite|1|25}} With a Strength of 9, [[Carl]] could lift and swing a barbell loaded with roughly 250 pounds,{{cite|1|24}} and a base Strength of 30 later made him as strong as six ordinary humans.{{cite|2|14}}
+
+=== Intelligence ===
+[[File:Intelligence Art by u-mastahpotato, Reddit.webp|thumb|''Art by u/mastahpotato, Reddit'']]
+'''Intelligence''' determines a crawler's maximum [[Magic & Spells#Mana and the Magic Menu|mana points (MP)]] and their ability to recall information.{{cite|1|29}} A crawler's mana pool roughly equals their Intelligence, and higher scores regenerate faster. Carl's Intelligence of 3 gave him three mana points that refilled at about one per hour,{{cite|1|4}} while Donut's Intelligence of 17 gave her 17 mana points that refilled at about one per minute.{{cite|1|8}}
+
+Because a crawler cannot learn a spell they cannot afford to cast, Intelligence also limits which spellbooks they can use. With 24 mana points, Donut could not read a tome of [[Minion Army Spell|Minion Army]], which cost 50.{{cite|1|19}} Intelligence also affects the duration and effectiveness of some spells and [[scrolls]]: a scroll of Confusing Fog lasts about fifteen seconds for a crawler with an Intelligence of 3, but about two minutes for a crawler with Donut's Intelligence.{{cite|1|25}}
+
+{{Spoiler|book=4|spoiler=<p>Some scrolls scale off more than one stat. A scroll of [[Scroll of Meat Hooks|Meat Hooks]] lasts 30 seconds plus ten seconds per point of the caster's Intelligence, and reaches 100 meters plus 20 meters per point of Charisma. With Donut's Charisma of 120, its range came to almost three kilometers.{{cite|4|30}}</p>}}
+
+=== Constitution ===
+'''Constitution''' measures health and stamina and determines the size of a crawler's [[Health|health pool]]. It also sets the potion cooldown, the time a crawler must wait between [[Potion|potions]] of any kind, and a higher Constitution shortens it.{{cite|1|25}} Carl's cooldown ran about fifteen seconds, while Donut's was closer to two minutes. The quick-slot hotlist blocks early doses, but a potion drunk manually before the cooldown expires inflicts a [[Poison Debuff|Poison]] effect.{{cite|1|24}}
+
+=== Dexterity ===
+'''Dexterity''' governs agility, reflexes, and balance. Crawlers with high Dexterity bonuses can perform acrobatic feats such as running along walls, as [[Lucia Mar]] did early in the crawl.{{cite|1|30}} Dexterity also affects accuracy, particularly with ranged weapons and thrown explosives.{{cite|2|17}}
+
+=== Charisma ===
+'''Charisma''' governs social interaction, bargaining, and charm abilities, and it underpins Bard classes.{{cite|1|7}} A high Charisma allows a crawler to charm [[NPCs]] and [[Mobs]], overriding their hostile programming,{{cite|1|15}} and to bond with multiple [[Pets & Dungeon Familiars|pets]] of certain types.{{cite|1|47}} Charm has no effect on other crawlers or on Mordecai.{{cite|1|7}} Charisma also earns discounts in shops, which stack with any class-based discount.{{cite|2|1}} A high enough score coaxes accurate item descriptions out of shopkeepers, who are otherwise free to exaggerate, and shielded Carl and Donut from the psionic attacks of [[Brain Boiler|brain boilers]].{{cite|2|14}} Charisma bonuses do not work on some races, such as [[Half-Djinn|Half-Djinns]].{{cite|2|15}}
+
+{{Spoiler|book=5|spoiler=<p>According to [[Mistress Tiatha]], a crawler can win over a regular NPC or a white-tagged boss only if the crawler's Charisma exceeds that target's combined Constitution and Charisma. A [[Boss|Province Boss]] requires the crawler's Charisma to exceed that total by 100 points, and as far as she knew, country and floor bosses cannot be won over at all. Donut later won over the Province Boss familiar [[Ferdinand]] this way.{{cite|5|72}} This enchantment makes a target eager to please, but it is not true magical charm; the target can still object and will not follow orders against its own interests.{{cite|5|73}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Charisma becomes less effective on deeper floors. By the [[Eighth Floor]], NPC resistances had grown enough that Donut's Charisma no longer had its earlier impact.{{cite|6|20}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>A high Charisma also works defensively. Mordecai expected Donut's charm to protect her from charm-type attacks that drain a victim's energy or mana.{{cite|8|13}}</p>}}
+
+== Hidden Stats ==
+'''Wisdom''' is a sixth core stat that crawlers can neither see nor directly change. It once appeared on the stat list, but was removed after it was discovered that altering it drastically changed a person's personality.{{cite|1|4}} It can still be raised temporarily by indirect means; [[Odette]]'s production crew once boosted [[Donut]]'s Wisdom and several confidence-related stats through her cat treats before an interview.{{cite|1|29}}
+
+{{Spoiler|book=6|spoiler=<p>'''Luck''' is said not to be a real stat in the dungeon. In a note added to the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], [[Rosetta Thagra|Rosetta]] disputes this, citing the luck of fairies and sprites.{{cite|6|31}}</p>}}
+
+== Stat Buffs ==
+Items and potions can raise a crawler's stats temporarily or permanently.{{cite|1|4}} Enchanted rings, armor, and clothing raise stats as soon as they are equipped; [[Carl]]'s cloak raised his Constitution from 5 to 9.{{cite|1|6}} His War Gauntlet grants +3 Strength in fist mode and +1 Dexterity.{{cite|1|25}} Daily [[Buff|buffs]] add temporary points as well. Ten minutes of grooming with [[Donut]]'s enchanted fur brush grants her two extra points of Constitution for 30 hours.{{cite|1|35}}
+
+{{Spoiler|book=3|spoiler=<p>Stat buff [[Potion|potions]] permanently raise a single stat by a random amount (up to four for a "Superb" potion), but a crawler may drink only two of each type during their entire time in the dungeon, regardless of quality. Rare "[[Cosmic Buff Potion|Cosmic Buff]]" potions, which raise a random stat by ten points, are a separate type and are not bound by that limit.{{cite|3|7}}</p>
+<p>The [[Enchanted Night Wyrm's Ring of Divine Suffering|Ring of Divine Suffering]] grants +5% to all stats and the [[Marked For Death Skill|Marked for Death]] skill. When a crawler marked by the wearer dies by any cause, the wearer permanently gains +1 to the victim's highest stat.{{cite|3|19}}</p>
+<p>Daily buffs such as the "[[Good Rest Buff|Good Rest]]" bed bonus and an [[Upgraded Shower]] each add 10% to a crawler's stats.{{cite|3|2}} These percentage buffs are applied to base stats before equipment is factored in.{{cite|3|16}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Carl's [[Enchanted Anarchist's Battle Rattle]] jacket grants +1 to all stats for every patch sewn onto it, and a divine back patch doubled that bonus.{{cite|6|3}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Matched armor sets add bonuses beyond their individual pieces. When Donut paired her [[Cloak of the Benevolent Champion]] with its matching crupper, the set added a further 20% to the stat the cloak raises to match her highest base stat (in her case, Constitution).{{cite|8|9}}</p>}}
+
+== Stat Milestones ==
+{{Spoiler|book=3|spoiler=<p>When a stat reaches 100, the crawler is offered a choice of three special abilities. When [[Donut]]'s Charisma reached 100, she chose "[[Love Vampire Skill|Love Vampire]]," which causes one enemy of her level or lower to take the damage meant for her until that enemy dies.{{cite|3|15}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Reaching 100 in a base stat also earns an [[achievement]], and the upgrade must be chosen within three minutes. When [[Carl]]'s base Strength reached 100, his options were:</p>
+<ul><li>'''Swole''', which makes every Strength point assigned from a level-up count as two (not retroactive, and not applied to equipment bonuses)</li><li>'''Prison Bitch''', which grants an extra 20% Strength in hand-to-hand combat against opponents with lower base Strength</li><li>'''Stepson''', which gives kicks and foot-based attacks a 15% chance per hit to inflict "Ouch," a stagger effect</li></ul>
+<p>Carl chose Swole on [[Mordecai]]'s recommendation.{{cite|5|36}} Nine level-up points he later assigned to Strength counted as 18.{{cite|5|61}}</p>
+<p>When [[Katia Grim|Katia]] pushed her base Constitution past 100, she gained "[[Steely Skin Skill|Steely Skin]]," which thickens her flesh as her health drops.{{cite|5|3}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Donut faced several of these choices at once. At 100 Strength, she chose "Muscle Mommy," which raises [[Mongo]]'s Strength by 25% of her own, and at 100 Intelligence, she chose "[[Brain Trust Skill|Brain Trust]]." Charisma offers a further choice at 200, where she picked "Wholesale Discount," which lets her buy everything in the store at cost.{{cite|7|77}} Brain Trust makes all of her spells operate one level higher than their actual level.{{cite|7|80}}</p>
+<p>Base stats cap at 300, although equipment, bonuses, and spells can push a crawler's effective score higher. On the [[Ninth Floor]], [[Li Na]] used her own Ring of Divine Suffering to mark thousands of enemies during the assault on Larracos; their deaths made her the first crawler ever to max out all of her base stats, at level 87.{{cite|7|77}}</p>
+<p>Crawlers whose boosted stats exceed 300 begin receiving "natural benefits." One of Donut's was Monologue, a Charisma-based skill that frightens enemies and grants her more experience the more frightened they become.{{cite|7|86}}</p>}}
+
+== Outside the Dungeon ==
+{{Spoiler|book=4|spoiler=<p>Enhanced stats do not apply everywhere in the galaxy. When [[Carl]]'s enhanced Strength kept breaking a sponsor's robot toy, [[Loita]] explained that the toy was built for children to play with outside of an enhancement zone.{{cite|4|15}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Aboard a production ship, a "zero zone" with no enhancements left Carl feeling weak and short of breath, and his gauntlet would not form.{{cite|5|32}} He suspected he had lost every upgrade and enhanced stat while there.{{cite|5|36}}</p>}}
+
+== Trivia ==
+* The ''Soundbooth Theater Cinematic Audio'' adaptation calls the stats menu "Crawler Statistics" and does not mention Wisdom.<ref>[https://soundbooththeater.com/shop/audiobooks/dungeon-crawler-carl-book-1-episode-1-thank-you-for-volunteering-immersion-tunnel/ "Thank You for Volunteering - Scene 4"]. ''Dungeon Crawler Carl,'' season 1, episode 1, presented by Soundbooth Theater Cinematic Audio.</ref>
+
+== References ==
+<references />
+
+[[Category:Crawler Mechanics]]
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Interface]]

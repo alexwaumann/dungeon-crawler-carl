@@ -1,0 +1,143 @@
+{{Item
+|title=Stairwells
+|image=Stairwells by Outfold.jpg
+|imagecaption=Art by u/OutFold, Reddit
+|type=Dungeon Mechanic
+|keywords=
+|effects=Allows passage between floors
+|source=[[Dungeon|World Dungeon]] / [[System AI]]
+|buy=
+|sell=
+}}
+
+{{Quote|If we climb down the stairs, we die. You get halfway down, and your body just dissolves. I've seen it myself.|[[Rory]]{{cite|1|15}}}}
+
+'''Stairwells''' are exits in the [[Dungeon]] that allow [[Crawler|crawlers]] to descend from one floor to the next.{{cite|1|1}} Their number, placement, and access requirements change from floor to floor.
+
+==Appearance==
+The surface entrances to the [[First Floor]] were ornate wrought-iron staircases wide enough for twenty people to walk abreast, ending at a marble floor and a thirty-foot arched wooden door carved in the shape of a [[Kua-Tin]].{{cite|1|2}} The stairwells down from the First Floor{{cite|1|27}} and the [[Third Floor]]{{cite|2|25}} ended at nearly identical doors.
+
+Inside the [[Dungeon]], a stairwell typically appears as a tunnel-wide hole in the floor with no railing and a bright light shining straight up out of it.{{cite|1|40}} Its steps can reshape into a gentle ramp, as they did for [[Agatha]]'s shopping cart{{cite|1|22}} and on the stairwells down from the First{{cite|1|27}} and [[Second Floor|Second]] Floors.{{cite|1|47}}
+
+{{Spoiler|book=3|spoiler=<p>During [[Mordecai]]'s crawl, the stairwell doors displayed the [[Syndicate]] logo instead of a Kua-Tin.{{cite|3|30}}</p>
+<p>On the [[Fourth Floor]], stairwells stood five to a chamber, arranged in a circle, each beneath a column of light and giving off a gentle, pulsing hum.{{cite|3|18}} A faint etching of the Syndicate logo marked the center of each circle.{{cite|3|31}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], each stairwell took its form from the castle that held it, appearing in places such as the master-bedroom closet of a flying gnome house,{{cite|4|17}} a small glowing doorway in a sand-buried necropolis,{{cite|4|22}} and the captain's stateroom of a sunken submarine.{{cite|4|27}} In the open, a stairwell's light shone straight up into the sky and was visible from far away.{{cite|4|31}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], a stairwell's light rose until it stopped at the floor's artificial ceiling.{{cite|5|5}}</p>
+<p>On the [[Seventh Floor]], the stairwells were round, glowing portals with no stairs or doors, stacked one after another inside a glowing tube and enterable from any direction.{{cite|5|Epilogue}}</p>}}
+
+===Gallery===
+<gallery>
+Stairwells by Outfold.jpg|Art by u/OutFold, Reddit
+Stairwells by Erik Wilson.png|Official art by Erik Wilson{{cite|1|1}}
+Stairwell by Mashermello.png|Art by u/Mashermello, Reddit
+</gallery>
+
+==Mechanics==
+The surface entrances to the [[First Floor]] stayed open for one hour, after which no one else could enter the [[Dungeon]]. A [[crawler]] must enter a stairwell before the floor's timer expires or die in the level collapse. The number of stairwells halves with each floor, rounding up: 150,000 entrances led from Earth to the First Floor and 75,000 to the [[Second Floor]], down to a single exit on the [[Eighteenth Floor]].{{cite|1|1}}
+
+Descending a stairwell instantly refills a crawler's health.{{cite|1|4}} Once a crawler descends, they cannot return to the floor above. Stairwells appear on the [[map]] even in areas a crawler has not explored.{{cite|1|14}} They are marked as a white square labeled with their destination, such as '''Stairwell to Floor Two'''.{{cite|1|21}}
+
+A crawler who descends early is held in stasis until the floor above collapses and loses viewer favorites in the meantime; descending no earlier than six hours before collapse avoids stasis and grants a head start over earlier arrivals.{{cite|1|14}} A crawler's floor ends when they pull the handle of the door at the bottom of the stairs.{{cite|2|25}}
+
+[[Mobs]] that attempt to descend a stairwell are dissolved partway down. After [[Carl]] used this rule to destroy a [[Rage Elemental]],{{cite|1|40}} the rule was changed so that non-sapient mobs reaching a stairwell would no longer be disintegrated.{{cite|1|44}}
+
+The [[Pathfinder Skill|Pathfinder]] skill makes stairwells easier to find{{cite|2|1}} by opening up the map over a wide area.{{cite|2|2}} The [[Escape Plan Skill|Dungeon Locator]], available through Carl's [[Compensated Anarchist Class|Compensated Anarchist]] class, uses concealed map legends at major intersections to point toward exits and other points of interest.{{cite|2|2}}
+
+{{Spoiler|book=4|spoiler=<p>A stairwell set in a relatively movable object, such as a small house{{cite|4|25}} or a metal sheet,{{cite|4|32}} can be moved along with it, but it cannot be taken out of its quadrant.{{cite|4|20}} A stairwell inside a structure may not appear on a crawler's map until they reach the same level as the exit,{{cite|4|21}} though crawlers with the Pathfinder benefit can still see a buried stairwell.{{cite|4|23}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Floor-wide effects can spare stairwells: the [[Creeping Apocalypse|Gehenna Bramble]], which swallows everything except saferooms, will not come within five square meters of a stairwell,{{cite|5|52}} and the Zerzura spell, which transfers an entire town one floor down, leaves stairwells behind.{{cite|5|56}} [[Bomo]]'s Teleport to Stairwell spell lists every exit on the floor and teleports the party to one of them, with a cooldown of roughly twenty-five days.{{cite|5|3}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>According to notes in the ''[[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]]'', the platform a stairwell sits on can sometimes be moved, but an exit portal can never be placed in a crawler's inventory or brought into a [[Safe Rooms|saferoom]]. One contributor concluded that stairwells are indestructible after seeing one survive an Utter Annihilation wand, and another noted that the rules manual allows them to be gated until certain conditions are met, but never removed from the playing field.{{cite|6|61}}</p>
+<p>The sealed chambers holding the [[Eighth Floor]]'s stairwells were treated as outside the level, so no traps could be set inside them.{{cite|6|57}} The stairwells themselves could not be harmed,{{cite|6|61}} but the chamber doors could;{{cite|6|58}} when one door crumbled, the system declared that exit inaccessible and destroyed every key for it.{{cite|6|59}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Passing through a stairwell can end certain temporary effects. On the [[Tenth Floor]], the transformations caused by the first four of the AI's attacks lasted only until a crawler passed through a stairwell.{{cite|8|81}}</p>}}
+
+===Access by Floor===
+On the earliest floors, most stairwells sit in random, unguarded locations,{{cite|1|25}} though borough and city [[boss]]es hold some of them for the first four or five floors.{{cite|1|22}} From the [[Fourth Floor]] onward, stairwells stop populating randomly and become guarded, so reaching one may require completing quests or defeating bosses.{{cite|1|4}}
+
+''The following table contains spoilers through Book 8.''
+{| class="mw-collapsible mw-collapsed fandom-table"
+|+Limitations on Stairwell Entry
+!Floor
+!Limitations
+|-
+|1
+|Stairwells down to the Second Floor do not populate or open until after the first episode of [[Dungeon Crawler World: Earth]], roughly 30 hours in.{{cite|1|4}}
+|-
+|2
+|Stairwells appear with no lag time once the floor opens.{{cite|1|4}}
+|-
+|3
+|Many stairwells are hidden and do not appear on the map until a quest is completed; one sat beneath [[Grimaldi]]'s circus and emerged only once the circus was destroyed.{{cite|2|12}}
+|-
+|4
+|Stairwells sit only at stations 12, 24, 36, 48, and 72 of each colored line,{{cite|3|2}} five to a chamber.{{cite|3|18}} Crawlers may not descend early; the stairwells open only six hours before collapse.{{cite|3|3}}
+|-
+|5
+|Each of the floor's more than 4,000 castles holds a single stairwell in its throne room. A castle falls when its throne room is occupied or its quadrant boss is killed, but no stairwell in a bubble becomes passable until all four of its castles (Land, Sea, Air, and Subterranean) have fallen.{{cite|4|1}} Once the bubble is popped, all four of its stairwells open.{{cite|4|29}}
+|-
+|6
+|A stairwell held by a country boss stays locked{{cite|5|63}} until the boss is defeated.{{cite|5|56}} A stairwell can also appear in a town once its quest and boss battle are completed.{{cite|5|52}}
+|-
+|7
+|Crawlers are meant to reach the in-air portals by negotiating hundreds of kilometers of maze tubes, with no backtracking.{{cite|5|Epilogue}}
+|-
+|8
+|Each of the floor's 293 regions holds two stairwells.{{cite|6|1}} Their chambers are sealed and can only be opened with a designated key, collected during the floor's second phase;{{cite|6|27}} the stairwell locations open at the start of phase three.{{cite|6|52}}
+|-
+|9
+|293 stairwell chambers are seeded throughout the floor; they do not open until [[Faction Wars (game)|Faction Wars]] is won or 30 hours remain before collapse, whichever comes first.{{cite|7|1}} Once Faction Wars is won, several stairwells generate in a ring around the castle's location, and the 72-hour countdown to collapse begins.{{cite|7|84}}
+|-
+|10
+|In the final heat of the races, a cluster of portals to the Eleventh Floor sits on the roof of the race building in place of a finish line; crawlers may pass it on foot only if their vehicle or mount has been destroyed.{{cite|8|83}}
+|-
+|11
+|The stairwell opens only once the floor boss is defeated in the arena at the end of the parade route.{{cite|8|88}}
+|}
+
+==Story==
+On the [[First Floor]], [[Carl]] and [[Donut]] found a stairwell at the center of a giant circular maze,{{cite|1|21}} where survivors from the [[Meadow Lark]] [[Meadow Lark Elder Care Facility|elder-care facility]] had camped.{{cite|1|22}} The arena's inner walls retracted to reveal the stairwell after the pair helped defeat the [[Ball of Swine]].{{cite|1|26}} On the [[Second Floor]], they escorted the Meadow Lark group to the floor's stairwell, where Carl lured a [[Rage Elemental]] into the hole to be dissolved.{{cite|1|40}} The pair descended once the timer reached six hours.{{cite|1|47}}
+
+On the [[Third Floor]], a previously hidden stairwell emerged from the wreckage of [[Grimaldi]]'s circus.{{cite|2|12}} With an explosion imminent and the [[Desperado Club]] closed, Carl sent a crowd of [[Crawler|crawlers]] down a stairwell nearly three days early before following with Donut and [[Katia Grim|Katia]].{{cite|2|25}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], Carl worked out that the empty space at the center of each stairwell circle concealed a hidden chamber{{cite|3|30}} and warned crawlers away shortly before [[Krakaren]] monsters poured up through the floor.{{cite|3|31}} Once the stairwells opened, the survivors defending station 36 descended together.{{cite|3|34}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], Katia's group cut the top floor off a flying house to free the rest of it from a stairwell that could not leave its quadrant,{{cite|4|20}} and [[Gwendolyn Duet|Gwen]]'s team dug out{{cite|4|24}} a stairwell that had been buried in sand during a boss fight.{{cite|4|22}} Carl later pushed an open-air stairwell over to a saferoom so the group would have an escape route right outside the door.{{cite|4|32}}</p>}}
+
+{{Spoiler
+| book = 5
+| spoiler = <p>On the [[Sixth Floor]], as the [[Creeping Apocalypse Quest|Gehenna Bramble]] spread across the map, Carl had allies map known stairwells.{{cite|5|54}} In the aftermath of the final battle, the [[Enchanted Crown of the Sepsis Whore|Crown of the Sepsis Whore]] passed from the dying Eva to Katia, meaning only one of Donut or Katia would be allowed to take the stairs from the Ninth Floor to the Tenth.{{cite|5|Epilogue}} The surviving party then descended from the stairwell beneath the bramble dome.{{cite|5|77}}</p>
+<p>On the [[Seventh Floor]], [[Prepotente]] broke open the starting pod, shattering the maze and pulling every crawler into the stairwell portals at once.{{cite|5|Epilogue}}</p>
+}}
+
+{{Spoiler|book=6|spoiler=<p>Carl and Donut began the [[Eighth Floor]] beside a stairwell they could not open without a key{{cite|6|1}} and ringed it with traps.{{cite|6|4}} Keyless squads could claim a key by killing its holder at the stairwell door,{{cite|6|27}} and stolen keys drove much of the floor's crawler-on-crawler violence.{{cite|6|63}}</p>
+<p>To give keyless crawlers a way out,{{cite|6|62}} Carl freed the demon prince [[Amayon]],{{cite|6|66}} whose return spell opened a hell portal over every region of the floor. As each sealed stairwell chamber was drawn into the portal, its walls teleported away, letting crawlers positioned beneath it strike the exposed stairwell as they were swept up to the next floor.{{cite|6|72}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], Katia's crown meant neither she nor Donut could go down the stairs while the other was alive.{{cite|7|56}} When [[Faction Wars (game)|Faction Wars]] ended, several stairwells to the [[Tenth Floor]] appeared,{{cite|7|86}} and Carl and Donut walked into one together.{{cite|7|87}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the Tenth Floor, Carl's group drove into the cluster of portals on the race building's roof as the final heat ended.{{cite|8|87}} The [[Eleventh Floor]] consisted of [[The Parade in Parade of Horribles|a single parade]] ending in an arena, and a line of portal stairwells appeared there after the floor boss was defeated.{{cite|8|98}}</p>}}
+
+==Trivia==
+* Crawlers receive the [[You Found Stairs! Achievement|You Found Stairs!]] achievement for finding a stairwell to the next floor. Its only reward is being alive to read it.{{cite|1|30}}
+* For the NPCs of the [[Third Floor]]'s volcano city storyline, the next level down is the [[Sixth Floor]] rather than the [[Fourth Floor]].{{cite|2|3}} According to [[Mordecai]], the storyline's important elites carry on there while crawlers work through the Fourth and Fifth Floors.{{cite|2|7}}
+
+{{Spoiler|book=3|spoiler=<p>Descending more than six hours before collapse earned crawlers the "[[Early Bird Gets to Squirm Achievement|The Early Bird Gets to Squirm!]]" achievement, which carried no reward; the achievement was later removed by a [[Syndicate]] court order.{{cite|3|2}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Entering a stairwell while ranked in the current top 10 earns the "[[Quarry Sees Another Spring Achievement|The Quarry Sees Another Spring]]" achievement.{{cite|4|1}}</p>
+<p>According to the AI, [[Cerberus]] guards one of the stairwell exits on the [[Twelfth Floor]].{{cite|4|29}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Teleporting to a stairwell within the first thirty hours of a floor earns the "[[I Wanna Go Home Achievement|I Wanna Go Home!]]" achievement, whose only reward is a line of "fatherly advice."{{cite|5|6}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Going down the stairs less than an hour after arriving on a floor earns the "[[Fuck This Floor Achievement|Fuck This Floor]]" achievement.{{cite|6|2}}</p>
+<p>During Mordecai's own crawl, the stairwell down from the [[Tenth Floor]] stayed sealed until his party solved a puzzle within the stairwell's circle, which released a key that opened it.{{cite|6|Prologue}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Dungeon Mechanics]]
+[[Category:Crawler Mechanics]]
+[[Category:Dungeon Locations]]

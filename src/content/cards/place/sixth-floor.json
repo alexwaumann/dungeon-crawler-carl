@@ -1,0 +1,29 @@
+{
+  "id": "sixth-floor",
+  "name": "The Sixth Floor",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 31 },
+  "tagline": "Floor Six. The season's last patron auction opens with it.",
+  "aliases": [
+    { "text": "Sixth Floor" },
+    { "text": "Floor 6" },
+    { "text": "floor six" },
+    { "text": "Hunting Grounds", "since": { "book": 2, "chapter": 3 } },
+    { "text": "The Hunting Grounds", "since": { "book": 2, "chapter": 3 } }
+  ],
+  "images": [],
+  "art": "Stub. Image 1: a dark stairwell ending at a carved door marked with a large 6; nothing of the floor itself shown. Describe the floor only from Book 5 text.",
+  "chips": [
+    { "kind": "floor", "value": 6 },
+    { "kind": "theme", "value": "Unannounced" },
+    { "kind": "theme", "value": "Hunting Grounds", "since": { "book": 2, "chapter": 3 } }
+  ],
+  "facts": [
+    { "id": "auction", "text": "Its opening holds the third and final patron auction." },
+    { "id": "linked", "text": "Shares one storyline with Floors 3, 9, 12, 15 and 18.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "hunters", "text": "Tourists pay to come down and hunt crawlers here.", "since": { "book": 2, "chapter": 3 } },
+    { "id": "plants", "text": "Mind-control plants kill crawlers here by the hundreds each season.", "since": { "book": 2, "chapter": 10 } }
+  ],
+  "links": [{ "to": "the-dungeon", "relation": "located-in" }, { "to": "third-floor", "relation": "see-also", "since": { "book": 1, "chapter": 44 } }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Sixth_Floor", "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon"]
+}

@@ -1,0 +1,54 @@
+{{SpoilH | 3}}
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = Madison
+| image1 = Madison V3.jpg
+| origin = [[Dungeon]]
+| occupation = Human Resources Associate
+| first_appearance = Book 3, Chapter 17
+| species = [[Human]]
+| age = Mid 40's
+| hair = Bun on top of her head
+| level = 10
+| organizations = [[Iron Tangle]]
+| allies = 
+| enemies = 
+| status = Dead
+}}{{Quote | quote = “Why do they keep calling it human resources?” Donut asked. “It’s racist!” {{cite|3|17}}}}
+
+'''{{PAGENAME}}'''  is a Human Resources Associate on the [[Iron Tangle]]. She boards the [[Nightmare Express]] in [[Trainyard]] E and gets off at station 60. 
+
+== AI Description ==
+<blockquote><p>
+'''Madison – Human. Level 10.'''</p><p>
+Iron Tangle Human Resources Associate</p><p>
+This is a Non-Combatant NPC.</p><p>
+Madison’s real name was probably something like Jennifer or Ruth, but she had it legally changed to something more trendy right around the same time as her divorce. After multiple rounds of breast augmentation, Pilates, and labiaplasty, Madison has emerged as a new woman. She don’t need no man. While only a human resources associate—after all, she started her career late—she still walks the world with new confidence. She won’t tell this to any of her friends at her book club, but she relishes the power she has over the other Iron Tangle employees. She feels an almost sexual surge of gratification when she tells those dwarves that overtime is mandatory.
+</p></blockquote>
+
+== Description ==
+[[Madison]] is the benefits manager for the [[Kravyad]] and the [[Station Mimics]]. {{cite|3|17}}
+
+Her ex-husband Rod is with Doris, the person over in Substation B in charge of the [[Krakaren Clone (Fourth Floor)]].  {{cite|3|18}}
+
+
+== Appearance ==
+Madison is a human woman in her mid-40's, described by Carl as  a typical suburban soccer mom. She reminds him of [[Bea's Mother]] with the excessive plastic surgery. 
+
+She is wearing a white business dress (covered in soot) and a single black heel. She had an intitricate hair style in the form of a bun on top of her head that was messed up running away from the [[Festering Ghoul]]s in [[Train yard]] E.  {{cite|3|17}}
+
+==Story==
+===Book 3===
+[[Madison]] hops onto the [[Nightmare Express]] to escape a pack of [[Festering Ghoul]]s as the [[Royal Court of Princess Donut]] drives past The Iron Tangle Substation E building in [[Trainyard]] E. She demands to be taken to [[Trainyard]] A, which Carl suspects doesn't exist. Instead they agree to take her to Station 60, the employee station. 
+
+On the way, Carl grills her about the [[Kravyad]] and the [[Station Mimic]]. As he goes to warn people about the trap at station 433, [[Fire Brandy]] starts grilling Madison about her paycheck. When they get to station 60 and see the empty station, Madison insists on staying there. {{cite|3|18}} 
+
+She was hung by the dwarfs and the grimlings after they started realising that their entire lives where a lie.
+
+==References==
+<references />
+
+{{Navbox Char}}
+[[Category:Floor 4]]
+[[Category:Characters]]
+[[Category:NPCs]]

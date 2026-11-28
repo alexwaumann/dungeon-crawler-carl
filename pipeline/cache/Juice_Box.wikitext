@@ -1,0 +1,131 @@
+{{SpoilH|4}}
+{{Character info
+|name=
+|image1=Juicebox by jjjodihighroller.webp
+|caption-image1=Art by u/jjjodihighroller, Reddit
+|aliases=
+|origin=[[Hump Town]], [[Fifth Floor]]
+|occupation=Prostitute at the Toe
+|first_appearance=Book 4, Chapter 1
+|crawler_id=
+|crawler_#=
+|species=[[Changeling]]
+|class=
+|age=
+|height=Varies by form
+|weight=
+|hair=Varies by form
+|eyes=Varies by form
+|level=17 (Book 4, Ch 5) <br> 35 (Book 7, Ch 9) <br> 120 (Book 7, Ch 10)
+|highest_stat=
+|skills=
+*Race Shifter
+|spells=
+|weapon=
+|gear_head=
+|gear_torso=
+|gear_hands=
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=Co-Warlord
+|party=
+|guild=
+|organizations=[[Team Retribution]]
+|patrons=
+|gods=
+|allies=[[Carl]], [[Donut]], [[Louis]], [[Henrik]], [[Bonnie]], [[Britney]], [[Justice Light]]
+|enemies=[[Dirigible Gnome|Dirigible Gnomes]], [[Dream|The Dream]], [[War Mage Rebellion]]
+|status=Alive
+|injuries=
+|conditions=
+}}
+{{Quote|I can't lose them. They're all I have left. Remember our deal.|Juice Box{{cite|4|34}}}}
+
+'''Juice Box''' is a [[Changeling]] NPC from [[Hump Town]] on the [[Fifth Floor]], where she is the only prostitute employed by an inn called the Toe.{{cite|4|1}} The sister of [[Henrik]], she becomes one of [[Carl]] and [[Donut]]'s main sources of information in the air quadrant.{{cite|4|15}}
+
+==Description==
+Juice Box sells information as well as company. She charges [[Carl]] a gold coin for what she knows about the local borough boss{{cite|4|8}} and accepts a standing bounty of one gold for each non-local [[Crawler]] she reports.{{cite|4|5}} She drinks heavily{{cite|4|15}} and lies when it suits her, including, by Carl's reading, about why [[Hump Town]]'s changelings never take [[dromedarian]] form{{cite|4|10}} and about the existence of the [[Gate of the Feral Gods]].{{cite|4|15}} During the town's evacuation she hands out kiwi strawberry Capri Sun juice boxes to its children,{{cite|4|10}} and she later takes in the orphaned gnome girl [[Bonnie]].{{cite|4|17}}
+
+According to [[Mordecai]], she shifts quickly enough to be mistaken for a doppelganger and can chain forms faster than an opponent can react, gaining some of each race's abilities. Her shifting is limited by mass, and the stronger the creature she copies, the lower her chance of reaching its full power.{{cite|4|5}}
+
+{{Spoiler|book=7|spoiler=<p>As co-warlord she withholds information even from allies, keeping some of her papers back from Carl, and [[Louis]] reads her private messages as frightened. She tolerates her co-warlord [[Ferdinand]] because his death would forfeit control of the city's defense system.{{cite|7|9}} She says she carries something very powerful inside her that she has long been afraid to use.{{cite|7|82}}</p>}}
+
+==Appearance==
+As a changeling, Juice Box has no fixed appearance, and her tag reflects the race she is currently wearing rather than her true race. According to [[Mordecai]], changelings shift into a generic version of a race and adjust the details from there, unlike doppelgangers, which sculpt themselves from scratch.{{cite|4|5}} Her default form is a white-skinned blonde human woman of about eighteen whose jaw moves as though she is chewing gum.{{cite|4|10}} When cycling through forms, she reverts to a buzz-ard, a creature able to find things hidden in sand, between each one.{{cite|4|34}} Her other fifth-floor forms include a ratkin,{{cite|4|5}} a [[Dirigible Gnome]] woman,{{cite|4|17}} a turtle, and a [[skyfowl]].{{cite|4|34}}
+
+{{Spoiler|book=6|spoiler=<p>On the [[Eighth Floor]] she appears before the sponsors as Epitome Noflex of [[Dream|the Dream]]{{cite|6|21}} and as [[Stalwart|Prince Stalwart]] with an arrow through the eye. When speaking as herself, she uses a changeling's blank, featureless default form.{{cite|6|22}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>By the [[Ninth Floor]], her forms carry scars and her left ear forms about ten seconds after the rest of her body;{{cite|7|9}} neither shows in her blank form.{{cite|7|10}} At the warlord council she takes the form of the Unwashed, a tall, armless, midnight-black figure with electrified tentacles rising from its shoulders and hundreds of root-like legs.{{cite|7|43}} Her other ninth-floor forms include a one-eyed gnoll,{{cite|7|9}} a female draconian,{{cite|7|10}} a dynastes beetle,{{cite|7|70}} a hunter wraith,{{cite|7|79}} and a centipede-bodied swamp yak.{{cite|7|81}}</p>}}
+
+===Gallery===
+<gallery>
+JuiceBox by OutFold.jpg|Art by u/OutFold, Reddit
+Juicebox by jjjodihighroller.webp|Art by u/jjjodihighroller, Reddit
+Louis and Juicebox by mashermello and AdFar2975.webp|Art by u/Mashermello, Reddit, Colored by u/AdFar2975, Reddit
+Juicebox and Louis by the unusual em.webp|Art by @the_Unusual_Em, Instagram
+Juicebox and Samantha by hunnymi art.jpg|Art by @hunnymi_art, Instagram
+</gallery>
+
+==History==
+The changelings of [[Hump Town]] are not native to the [[Tomb of Anser|Necropolis of Anser]]. Juice Box says her people come from the [[Sixth Floor|Hunting Grounds]] and lost their route home when the town hall was destroyed.{{cite|4|10}} Their bodies never fully adapted, and roughly one birth in four now suffers [[Compression Sickness]], which leaves those affected sterile.{{cite|4|15}} After the [[Dirigible Gnome|dirigible gnomes]] bombed the changelings' village,{{cite|4|2}} a settlement the system describes as neutral,{{cite|4|16}} the [[Bactrian|bactrians]] refused them shelter and the [[Dromedarian|dromedarians]] took them in.{{cite|4|10}} Out of respect for this debt, Juice Box initially refuses to help with her brother's plan.{{cite|4|15}}
+
+Her brother [[Henrik]] belongs to the Principals, a faction outsiders describe as a cult devoted to cataloguing every known species; Juice Box says they are hunting only one.{{cite|4|15}} She states that she is not a member.{{cite|4|13}}
+
+{{Spoiler|book=7|spoiler=<p>Juice Box has lived many times before. Her recall of past lives exceeds even that of the [[Dwarf|Semeru]] dwarf Arief's uncle, one of the Jatismara who sit on her war council.{{cite|7|8}} By her own count she has had at least four hundred lives, though Class A and Class B NPCs are supposed to be recycled after twenty, and she writes down her memories as they return.{{cite|7|Justice Light}}</p>}}
+
+==Story==
+===Book 4===
+Juice Box first appears at the Toe, where [[Carl]], [[Donut]], [[Katia Grim|Katia]], and [[Mordecai]] decline her services.{{cite|4|1}} She later approaches [[Louis]] in ratkin form. Carl pays her to report any other non-locals she notices{{cite|4|5}} and buys her information on [[Ruckus]], the mechanical borough boss that roosts near town.{{cite|4|8}}
+
+When the gnomish dreadnought [[Wasteland]] moves into position to bomb [[Hump Town]], Carl shelters the town's children in the party's [[Personal Space]], and Juice Box comes along to look after them. She deflects questions about the [[Gate of the Feral Gods]] and promises to explain what her people are seeking if the party saves the town, which triggers the quest "Squeeze out the Juice Box."{{cite|4|10}} She later identifies the creature controlling [[Chris Andrews|Chris]] as an [[Infiltrator]] and insists that the parasite, not the host, be killed.{{cite|4|14}}
+
+After the town is saved, she explains the Principals' plan: [[Wynne]] is to give the ghost [[Quetzalcoatlus]] temporary flesh so that [[Henrik]] can touch her and take her form. Because Quetzalcoatlus can alter plants, Henrik hopes to create a food source that will prevent [[Compression Sickness|compression sickness]]. Juice Box also admits that the Gate is real, names its components as two pocket watches and a winding box, and explains that opening it tears a hole into the Nothing, allowing an ancient feral god through on the opening side when it closes.{{cite|4|15}}
+
+Henrik is later found dead aboard the Akula, killed by Quetzalcoatlus.{{cite|4|26}} Juice Box then recovers a memory of a past life as a school teacher whose students were killed for spreading a disease; one of the killers was a dragon-headed creature whose form she can take despite never having touched one. Louis tells her this is because she is an NPC remembering a past turn in the dungeon.{{cite|4|28}}
+
+In the floor's final hours, she agrees to help Carl only after he promises to try to take her people with him on every floor. Standing watch with him on the broken bowl, she cycles through monster forms so he can note their weaknesses, and her buzz-ard form detects Chris and [[Maggie My|Maggie]] burrowed nearby an hour before they attack. When the feral demon Slit's chain whip cleaves the bowl, she becomes a turtle and holds the winding box in place. Moments before the gate opens, Carl changes the plan: she is to go through alone to [[Larracos]], stay hidden, and tell every surviving NPC what they are. Before leaving, she holds Carl to their deal, asks him to keep Louis safe, and reveals that she and Louis are engaged.{{cite|4|34}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>Juice Box does not appear in Book 5. The Hump Town changelings, including [[Bonnie]], reach the [[Sixth Floor|Hunting Grounds]] with the crawlers.{{cite|5|52}} Their spokesman, [[Pearson]], tells Carl that Juice Box warned them to be careful of him, and that they do not know whether she is still alive.{{cite|5|58}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=<p>Juice Box reappears at a [[Faction Wars (game)|Faction Wars]] pre-production meeting, where she kills the [[Viceroys|Madness]] representative and takes his seat in the form of Epitome Noflex, [[Epitome Tagg]]'s mother. Because she is an NPC and not on any team, the sponsors may kill her but cannot have her removed.{{cite|6|21}}</p>
+<p>Since reaching the ninth floor, she has waged a guerrilla war against the sponsors, destroying their structures, killing their soldiers, infiltrating their castles, and usually killing one representative per meeting. She declines to join Carl's team because its rules would forbid her from killing sponsors. Her price for ending the attacks is for her people to be seated as a tenth team with the sponsors' protections, regeneration, and full voting rights, which Carl proposes as an action item. She then detonates a hobgoblin pus bomb, killing the Operatic Collective's representative, and escapes as a bat.{{cite|6|22}}</p>
+<p>At the end of the floor, the audience passes the action item with fifty-two percent of the vote. The NPCs are seated as the Home Team, based in Larracos, with Juice Box and Sir [[Ferdinand]] as co-warlords.{{cite|6|72}}</p>}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>The NPC team, now called [[Team Retribution]], defends Larracos as the game's only defending faction.{{cite|7|1}} Within her first month on the floor, Juice Box has made most of the city's NPCs aware of their past lives, and her raiders have reached the inner circle of every enemy encampment except the [[Blood Sultanate]].{{cite|7|8}} She asks that the truce be sealed by marriage to Louis,{{cite|7|7}} performed as a private changeling small wedding, with a larger ceremony, the Confirmation, to follow a month later.{{cite|7|10}} Contrary to her claim that her spies had been expelled from the warlords' courts, they remain active there.{{cite|7|19}}</p>
+<p>Barred from the production facility because dungeon-born are not permitted inside, she attends the live warlord council as a projection.{{cite|7|40}} There she condemns the leaders for manufacturing her people and their memories, then takes the form of the Unwashed and declares that it is coming for them all.{{cite|7|43}}</p>
+<p>[[Justice Light]] suggests that her true objective is for her people to touch as many gods as possible. She does not confirm this, but appears to accept his offer to teach her how to touch a god and survive in exchange for honoring the alliance in full.{{cite|7|Justice Light}} Her previously sparing support for Carl's army opens up soon after.{{cite|7|56}} When the [[War Mage Rebellion]] teleports directly to her and Ferdinand, [[Drick]] calls a foul,{{cite|7|62}} and the resulting adjudication keeps her off the battlefield during the war's decisive hours.{{cite|7|66}} She is cleared, but the war mages then turn on the NPCs and occupy Team Retribution's throne room.{{cite|7|68}}</p>
+<p>Learning that Louis is in trouble,{{cite|7|70}} she sets out to recover him from the Reaver stronghold and enters it alone as a hunter wraith.{{cite|7|79}} Finding that his heart and lungs have been replaced, she possesses him and teleports them both out as the No Disassembles in his inventory detonate, killing [[Fang|Warlord Fang]].{{cite|7|80}} She carries him back in the form of a swamp yak.{{cite|7|81}} She tells Carl that Louis is her anchor, but that possessing him under the hunter wraith's curse, the Inevitable Ruin, showed her that he is frightened of her and does not love her.{{cite|7|82}} She takes a fleshmancer's form for the surgery that gives Louis [[Lunette|Princess Lunette]]'s heart and lungs,{{cite|7|84}} then leaves him{{cite|7|85}} and gives him divorce papers.{{cite|7|86}}</p>
+<p>When [[Sledge|the Sledge]] transfers Larracos and its NPCs to the [[Twelfth Floor|Halls of the Ascendency]], Juice Box stays behind, telling Carl that she and Justice Light are taking the long way. Both her departure and Ferdinand's are ruled abandonments of their posts, and Team Retribution is defeated.{{cite|7|85}} She enters the Nothing through a permanent portal Justice Light built from the ruined winding box. He had said he would go with her but stays behind, believing she will emerge as a weapon capable of ending the war.{{cite|7|87}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>Juice Box does not appear in Book 8. The system AI names her as the face of the standard NPCs, one of its "Big Six" groups seeking to take over or escape the [[dungeon]], and says she was left in [[Fifteenth Floor|Sheol]], which lies outside its view.{{cite|8|86}} Carl's float in the [[The Parade in Parade of Horribles|Parade of Horribles]] features an effigy of the Unwashed, and he opens his address to the galaxy with her words.{{cite|8|92}}</p>}}
+
+==Progression==
+Juice Box's tag reads Level 17 when [[Carl]] first examines her. [[Mordecai]] considers the number misleading, estimating her Race Shifter skill at roughly the equivalent of level 15 and expecting every prostitute in [[Hump Town]] to be comparable.{{cite|4|5}}
+
+{{Spoiler|book=7|spoiler=<p>Her displayed level changes with her form, reading 35 in her human form on the ninth floor{{cite|7|9}} and 120 in her blank changeling form.{{cite|7|10}} Mordecai maintains that a high-level changeling NPC's true level cannot be determined, even in the blank form.{{cite|7|9}}</p>}}
+
+==Trivia==
+*According to Matt and Jeff, Jeff rates his own audiobook voice for Juice Box an [https://www.youtube.com/watch?v=GiGJ-ySE1DY F tier voice].
+*The description of the quest "Squeeze out the Juice Box" indicates that she is more important to the storyline than she first appears.{{cite|4|10}} Completing it grants every [[Crawler]] in the air quadrant a permanent fifty percent charisma bonus when dealing with changelings.{{cite|4|13}}
+*Her eyes go wide when she touches [[Samantha]]'s head.{{cite|4|28}}
+
+{{Spoiler|book=7|spoiler=<ul><li>As a warlord, she has no warlord menus or [[Faction Wars (game)|Faction Wars]] interface, receiving only the mental messaging system and floating system text.{{cite|7|9}}</li><li>The Unwashed is banned from use as a dungeon mob.{{cite|7|44}}</li></ul>}}
+
+==Speculation==
+*[[Henrik]]'s tag read level 30,{{cite|4|10}} but his corpse identifies him as level 50.{{cite|4|26}} Because [[Donut]]'s heat vision shows Juice Box's head burning as hot as Henrik's, which Donut had noted was hotter than any other changeling's,{{cite|4|10}} and [[Mordecai]] rates her shapeshifting as strong for her displayed level,{{cite|4|5}} her level 17 tag may understate her actual level.
+
+{{Spoiler|book=7|spoiler=<p>The source of her Unwashed form is never explained. Changelings can only take forms they have touched, a rule Mordecai states for crawlers{{cite|2|21}} and Henrik's plan shows applies to NPCs as well;{{cite|4|15}} the creature has never been used in the dungeon, and Carl wonders how it entered her library.{{cite|7|44}} [[Justice Light]] theorizes that the fifth-floor [[Quetzalcoatlus]] quest removed the gating on the changelings Carl brought to the ninth floor, allowing them to copy almost anything they touch.{{cite|7|Justice Light}}</p>}}
+
+==References==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:NPCs]]
+[[Category:Floor 5]]

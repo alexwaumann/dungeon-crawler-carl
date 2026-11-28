@@ -1,0 +1,32 @@
+[[Category:Needs photo]]
+{{Spells
+|title1= {{PAGENAME}}
+| image1=Patch.jpg
+|effect=
+Increases hobby level of patch collecting
+|associated equipment=
+[[Earth Hobby Potion]]
+|users=
+[[Donut]]
+}}{{Quote | quote = “Scutelliphily,” she said a moment later, pronouncing it slowly. “I don’t… I don’t even know what that means. I’m a scutelliphile. That sounds obscene. How can I have a skill in something and not know what it is? This makes no sense. What a waste.” [[Donut]] {{cite|2|5}}}}
+
+'''Patch collecting''' or '''badge collecting''' (also, '''scutelliphily''', from Latin ''scutellus'' meaning ''little shield'', and Greek ''phileein'' meaning ''to love'') is the hobby of collecting patches or badges.
+==Description==
+[https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjejK6a3L3wAhUQXMAKHaOGB-4QFjAAegQIBRAD&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FPatch_collecting&usg=AOvVaw07Nh-m95TVYb3YHvTfsRxn See more on Wikipedia]
+
+==Story==
+===Book 2===
+[[Donut]] gains this skill via the [[Earth Hobby Potion]] she receives in her [[Earth Box]] for choosing the [[Former Child Actor Class]] on the [[Third Floor]]. {{cite|2|5}}
+
+Donut comments on the patches of the [[201st Security Group Militia]] Elf Vincente, remarking that one of the hand sewn patches was good work but not made on a schiffli. {{cite|2|17}}
+
+{{Spoiler
+| book = 5
+| spoiler = Carl figured out the meaning of Donuts hobby. She later remarked on the quality of a silk thread. Then [[Britney]] explained the greek origin of the word.{{Cite|5|36}}
+}}
+
+==References==
+<references />
+
+[[Category:Skills]]
+[[Category:Donut]]

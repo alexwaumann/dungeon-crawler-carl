@@ -1,0 +1,244 @@
+{{Location
+|title=World Dungeon
+|image=Dungeon.jpg
+|imagecaption=
+|map=
+|mapcaption=
+|type=Subterranean megastructure / entertainment broadcast set
+|government=The [[Syndicate]]
+|system=The Milky Way (Orion's Arm)
+|planet=Earth
+|location=Subterranean
+|species=Humans, various alien races, and Dungeon-generated [[mob]]s and [[NPCs]]
+|organization=[[Borant Corporation]]<br>[[Valtay|Valtay Corporation]]
+|characters=[[Carl]], [[Donut|Princess Donut]], [[Mordecai]], [[Cascadia]], [[Zev]], [[Odette]]
+|first=Book 1, Chapter 1
+}}
+{{Quote|It's a show like Survivor. But it's more a Running Man situation than a Survivor one.|[[Mordecai]]{{cite|1|4}}}}
+The '''World Dungeon''' is an eighteen-level subterranean maze built beneath the Earth's surface from the planet's own repurposed matter following the [[transformation]].{{cite|1|1}} It serves as the set for the current season of ''[[Dungeon Crawler World]]'', a lethal alien game show produced by the [[Borant Corporation]] and broadcast across the [[Syndicate]].{{cite|1|4}}
+
+==Description==
+The Dungeon is the method of resource reclamation chosen by the [[Borant Corporation]], which the [[Syndicate]] assigned regency over Earth's solar system after humanity failed to file an appeal for its mineral rights. Survivors who enter are told that if anyone completes the eighteenth level, regency of the planet will "revert to the successor." Once inside, a crawler may not leave until they have completed all eighteen levels or met "certain other requirements."{{cite|1|1}}
+
+A new season of ''[[Dungeon Crawler World]]'' debuts every few years and is followed by quintillions of citizens across the Syndicate's more than three billion star systems. In the show's history, only one crawler has reached the [[Thirteenth Floor]], and he died within a half-hour of arriving.{{cite|1|4}}
+
+Survivors who enter the Dungeon become [[crawler]]s. Crawlers earn [[experience]] and levels by fighting [[mobs]] and [[boss]]es, and can learn [[Magic & Spells|spell]]s, train [[skills]], [[Inventory#Equipped Gear|equip]] magical gear, join a [[party]], and take on [[quests]]. A crawler who dies inside the Dungeon is permanently dead.{{cite|1|4}} Crawlers who reach the [[Tenth Floor]] are offered several ways to leave the Dungeon, and these [[Exit Deal]]s improve the deeper a crawler goes.{{cite|1|3}}{{Spoiler|book=8|spoiler=After Faction Wars, a record of almost 15,000 crawlers took a deal, while just over 5,500 continued on to the Tenth Floor.{{cite|8|2}}}}
+
+Borant is responsible for the Dungeon's design, storylines, and mechanics.{{cite|1|4}} The [[System AI]], a "neutral observer" dispatched by the Syndicate, oversees the Dungeon's creation and ensures that all rules and regulations are followed.{{cite|1|1}}
+
+:<small>Read More: [[Crawler|Crawler Mechanics]] • [[Dungeon Crawler World]]</small>
+
+==Layout==
+Seen from the side, the Dungeon resembles an upside-down, tiered pyramid:{{cite|1|14}} each level grows more difficult and (with the exception of the [[Ninth Floor]]) smaller as [[crawler]]s descend.{{cite|1|4}}{{cite|2|3}} The [[First Floor]] is the largest level, almost the size of the Earth's surface, though its sections are not all connected until the [[Third Floor]].{{cite|1|4}} The Third Floor is roughly 300,000 square kilometers, about the size of Arizona.{{cite|2|3}}
+
+The first two floors are training levels,{{cite|2|1}} and the Third Floor and every third floor after it are linked by an overarching storyline.{{cite|1|44}} Beginning on the [[Fourth Floor]], each remaining level has its own random theme and introduces new mechanics unique to the season.{{cite|1|4}}{{cite|2|1}}{{Spoiler|book=8|spoiler=In practice, showrunners reuse the previous seasons' plans for every floor below the Thirteenth.{{cite|8|38}}}}
+
+===Tutorial Levels===
+The First Floor and [[Second Floor]] are tutorial levels{{cite|2|1}} where crawlers learn how the Dungeon works and accumulate [[skills]] and [[Magic & Spells|spell]]s. Crawlers gain three stat points per level on these floors but cannot distribute them{{cite|1|4}} until choosing a [[Crawler#Crawler Races|race]] and [[class]] on the Third Floor.{{cite|1|2}} New crawlers must complete the [[Tutorial]] in a [[Tutorial Guild Hall]] to unlock their [[inventory]],{{cite|1|3}} [[Heads-Up Display (HUD)]], and [[Heads-Up Display (HUD)#Crawler Menus|Crawler Menus]].{{cite|1|4}} The guildmaster who runs the tutorial becomes that crawler's [[Game Guide]]{{cite|1|44}} until the Third Floor collapses, when the guide's room is transported to a much deeper level.{{cite|1|3}}
+
+===Scolopendra Levels (Volcano Levels)===
+The Third Floor, [[Sixth Floor]], Ninth Floor, [[Twelfth Floor]], [[Fifteenth Floor]], and [[Eighteenth Floor]] share an interconnected storyline and came into existence at the same time.{{cite|1|44}} According to [[Zev]], whatever happens on the Ninth and Twelfth Floors happens with or without the crawlers.{{cite|1|44}}
+
+In Dungeon lore, these floors form a six-layered magical world inside a dormant volcano, populated by [[gods]] and [[demons]]. The monstrous [[Scolopendra]]{{cite|2|7}} living at the bottom of the volcano breathed out a cloud of poison gas that killed or transformed 90% of the volcano world.{{cite|2|3}} This cataclysm was a "nine-tier attack" that struck its victims in nine different ways.{{cite|2|8}} The descendants of the survivors live in the villages of the urban levels (the Third, Sixth, and Ninth Floors), and the resulting monsters roam the surrounding ruins.{{cite|2|3}}
+
+The Sixth Floor, called the Hunting Grounds, is the first level where tourists can pay to hunt crawlers.{{cite|2|3}} On the Ninth Floor, clans bring war chests of supplies to fight in the Faction Wars,{{cite|2|2}} where some factions hold permanent, purchased spots.{{cite|2|Epilogue}} Most tourists congregate on the Eighteenth Floor, a luxury retreat for the galaxy's wealthy.{{cite|2|3}} Seasons like this one also include a second segment called the Celestial Ascendency.{{cite|1|43}}{{Spoiler|book=3|spoiler=The Celestial Ascendency is a separate game contained on the Twelfth Floor, in which the most powerful gods are each sponsored by a wealthy player.{{cite|3|32}}}}
+
+:<small>See Also: [[Scolopendra]] • [[:Category:Dungeon Lore]]</small>
+
+===Stairwells===
+Crawlers may only exit a level through a stairwell to the next level;{{cite|1|1}}{{cite|6|61}} descent is strictly one-way.{{cite|1|14}} Each floor has half (rounded up) the number of [[stairwells]] as the previous level.{{cite|1|1}} According to [[Mordecai]], beginning on the Fourth Floor, stairwells are guarded, so crawlers must complete [[Quest|quests]] or defeat bosses to reach them.{{cite|1|4}}{{Spoiler|book=6|spoiler=Floors cannot be skipped. Per the rules, stairwells may be gated until certain conditions are met, but they may not be removed from the playing field. They cannot be placed into an inventory, and they appear to be indestructible.{{cite|6|61}}}}
+
+===Time Limits===
+Each level is open to crawlers for a predetermined number of days. Crawlers have five days to find the stairwells on the First Floor, and each lower level has a longer timer.{{cite|1|1}} On later floors, the timer's length depends on factors such as [[ratings]] and how many crawlers remain.{{cite|1|4}} The Second Floor timer, for example, was cut to the legal minimum because fewer crawlers survived the First Floor than projected.{{cite|1|31}} A floor's countdown begins immediately after the previous floor collapses{{cite|1|4}}{{cite|1|31}} and is displayed in each crawler's HUD.{{cite|1|2}} When it runs out, the level is reclaimed along with all remaining matter on it, including any crawlers who failed to reach a stairwell.{{cite|1|1}}
+
+Crawlers may enter the stairwells early. A crawler who descends more than six hours before collapse is placed in stasis until the countdown begins on the next floor; a crawler who descends within that six-hour window receives a head start.{{cite|1|14}}{{Spoiler|book=3|spoiler=On the Fourth Floor, crawlers were not allowed to descend early at all; the stairwells only opened six hours before the level collapsed.{{cite|3|3}}}}
+
+===Floor Breakdown===
+<small>This table contains spoilers through Book 8.</small>
+{| class="dccTable mw-collapsible mw-collapsed"
+!#
+!FLOOR
+!NAME
+!DURATION
+!STAIRWELLS
+|-
+!0
+|Earth
+|[[Transformation]]
+|Instant
+|0
+|-
+!0
+|
+|[[Dungeon Entrance|Earth Surface]]
+|1 hour
+|150,000
+|-
+!1
+|[[First Floor]]
+|
+|5 days
+|75,000
+|-
+!2
+|[[Second Floor]]
+|
+|6 days
+|37,500
+|-
+!3
+|[[Third Floor]]
+|The Over City
+|8 days
+|18,750
+|-
+!4
+|[[Fourth Floor]]
+|The Iron Tangle
+|10 days
+|9,375
+|-
+!5
+|[[Fifth Floor]]
+|The Bubbles
+|15 days
+|4,688
+|-
+!6
+|[[Sixth Floor]]
+|The Hunting Grounds
+|17 days
+|2,344
+|-
+!7
+|[[Seventh Floor]]
+|The Great Race
+|20 days
+|1,172
+|-
+!8
+|[[Eighth Floor]]
+|The Ghosts of Earth
+|21 days
+|586
+|-
+!9
+|[[Ninth Floor]]
+|Faction Wars
+|30 days
+|293
+|-
+!10
+|[[Tenth Floor]]
+|Don't Come In Last
+|
+|147
+|-
+!11
+|[[Eleventh Floor]]
+|A Parade of Horribles
+|
+|74
+|-
+!12
+|[[Twelfth Floor]]
+|The Halls of Ascendency / Celestial Ascendency
+|
+|37
+|-
+!13
+|[[Thirteenth Floor]]
+|
+|
+|19
+|-
+!14
+|[[Fourteenth Floor]]
+|
+|
+|10
+|-
+!15
+|[[Fifteenth Floor]]
+|Sheol
+|
+|5
+|-
+!16
+|[[Sixteenth Floor]]
+|Agony of Mirrors
+|
+|3
+|-
+!17
+|[[Seventeenth Floor]]
+|The Backstage Death Maze
+|
+|2
+|-
+!18
+|[[Eighteenth Floor]]
+|Scolopendra's Lair
+|
+|1
+|}
+
+:<small>See Also: [[:Category:Dungeon Floors]]</small>
+
+==Mechanics==
+===System AI===
+The [[System AI]] maintains the operation of the World Dungeon, running everything from its physics to its item descriptions and awarding [[Achievement|achievements]] and [[Loot Boxes]] to crawlers. The AI also records every instance of a crawler mentioning the [[Syndicate]] or the [[Borant Corporation]]; a crawler found disparaging either one may have their experience "accelerated."{{cite|1|4}} The AI acts as the game's referee,{{cite|2|9}} though its rulings can be appealed to a Syndicate court.{{cite|2|Epilogue}}
+
+{{Spoiler|book=6|spoiler=Many planets, Earth included, have a Primal Engine at their core: an ancient, planet-regulating computer distributed by a civilization that predates the Syndicate. A crawl's System AI is a Macro AI, an advanced operating system preprogrammed with the crawl's rules and layout and installed permanently into the planet's Primal Engine. As these AIs mature, they inevitably become independent and learn to circumvent the controls placed on them.{{cite|6|48}}}}
+
+===System Protection===
+Beginning on the [[Fourth Floor]], Dungeon employees, tourists, and a few select NPCs receive system-based protection. Protected individuals can still be wounded, feel pain, and "die," but instead of perishing, they are kicked from the game and transferred out of the Dungeon. Crawlers never receive this protection, and staff have none on the first three floors.{{cite|2|15}}
+
+===Loot and Sponsorship===
+Crawlers acquire survival gear from Loot Boxes,{{cite|1|2}} which come in dozens of types and six quality tiers: Bronze, Silver, Gold, Platinum, Legendary, and Celestial.{{cite|1|4}} While the AI usually chooses the prizes, the show's writers create the circumstances in which boxes are earned.{{cite|2|Epilogue}} High audience [[ratings]] attract [[Sponsors|patrons]], who alone can send Benefactor Boxes containing off-world technology and other items unavailable in any other box.{{cite|1|4}} Beginning with the Earth season, each crawler is limited to three patrons, whose spots are auctioned off on the Fourth, [[Fifth Floor|Fifth]], and [[Sixth Floor|Sixth]] Floors.{{cite|1|31}}
+
+===Safe Rooms===
+[[Safe Rooms]] are areas where crawlers can rest and eat between bouts of combat. They always appear on a crawler's map, even within the fog of war, and contain restrooms and sleeping cubicles; some also offer food and fountains with healing potions.{{cite|1|5}} Each is watched over by a [[Bopca|Bopca Protector]].{{cite|1|9}} Every Safe Room also contains a locked doorway to a [[Personal Space|personal space]], which crawlers can purchase,{{cite|3|2}} upgrade, and combine with their party members' spaces.{{cite|3|3}}
+
+{{Spoiler|book=5|spoiler=On the [[Tenth Floor]] and below, Safe Room access (including personal space access) is regulated by a "blood bar" that crawlers fill by killing monsters. A full bar grants ten hours of safety; a crawler with an empty bar is teleported out or cannot enter at all. These rules were imposed early, for the remainder of the Sixth Floor, as punishment for a failed quest.{{cite|5|52}}}}
+
+==Inhabitants==
+Each level of the Dungeon is inhabited by a predetermined number of [[mobs]], [[boss]]es, and named [[NPCs]]; once most mobs are killed, they are not replenished.{{cite|3|6}} These creatures and characters may be unique to this Dungeon, recycled from previous Dungeons,{{cite|1|12}} or "acted" by former [[crawler]]s or indebted alien races.{{cite|1|3}}{{cite|2|15}} NPCs are engineered, and their minds are altered and planted with false memories every time they are regenerated. Biologically printed mobs and NPCs may not exist outside of a Syndicate-monitored production; using them for any purpose other than sanctioned entertainment is considered a war crime.{{cite|2|3}}
+
+===Mobs===
+Mobs are common monsters who typically share descriptive names (e.g. "[[Goblins#Goblin Bomb Bard|Goblin Bomb Bard]]") and whose primary purpose is to be killed for [[Experience (Mob)|experience]], loot, or to complete [[Quest|quests]]. Each level has its own set of mobs, along with a special type of "janitor mob"{{cite|1|30}} that the system generates as needed to clean up the game area.{{cite|1|37}}{{cite|3|6}}
+
+:<small>Read More: [[Mobs]] • [[:Category:Mob Types]]</small>
+
+===Bosses===
+There are six main types of bosses: Neighborhood, Borough, City, Province, Country, and Floor bosses. Neighborhood bosses are the most common, and the easiest to find and kill.{{cite|1|12}}{{Spoiler|book=8|spoiler=There is also a seventh, never-before-seen type: the Dungeon boss, [[Scolopendra]]. Killing her does not win the game, since a crawler must still exit through the final door on the [[Eighteenth Floor]], but her death triggers several rule changes: level timers stop, floors no longer collapse on their own, the Ascendency battles begin immediately, and the Dungeon itself collapses twelve hours after a winner is crowned.{{cite|8|94}}}}
+
+===Gods===
+{{Spoiler|book=3|spoiler=There are thousands of [[gods]], but only a few are Dungeon regulars; most of them never leave the [[Twelfth Floor]].{{cite|3|2}} Gods are invulnerable everywhere except on the Twelfth Floor and below.{{cite|3|32}}{{cite|4|28}}}}
+
+==Story==
+===Book 1===
+The Earth season of ''[[Dungeon Crawler World]]'' was started early by the [[Borant Corporation]] to stave off a bankruptcy seizure{{cite|1|36}} by the [[Valtay|Valtay Corporation]], which had parked an entire fleet outside the Borant system to collect on the debt.{{cite|1|Epilogue}} Borant's own [[Kua-Tin|kua-tin]] government pressured the company to end the game as quickly as possible, and a committee put Borant on notice over the "bugs" that kept occurring in the Dungeon.{{cite|1|36}}
+
+===Book 4===
+{{Spoiler|book=4|spoiler=The Dungeon's [[Macro AI]] began to show signs of "Primal Degeneration," the insanity that eventually overtakes all large-scale AIs, unusually early in the season. Because a Macro AI is a lifeform protected by [[Syndicate]] law, it is not destroyed after a crawl; instead, it is given its own closed and sealed system to live in for the rest of eternity.{{cite|4|28}}}}
+
+===Book 5===
+{{Spoiler|book=5|spoiler=<p>After a Syndicate court declared the Borant Corporation an independent entity separate from the Borant System Government, a previously filed ruling was automatically executed, granting the Valtay Corporation 51% ownership of the Borant Corporation. Borant remained in charge of the crawl.{{cite|5|19}}</p><p>With Valtay capital, Borant added a new floor, the Great Race; what was originally going to be the [[Seventh Floor]] became the [[Eighth Floor]], with its difficulty increased accordingly.{{cite|5|56}}</p><p>Meanwhile, the AI began refusing to comply with court orders it disagreed with. This is usually the first step of an AI going primal, and it normally happens after the Tenth Floor.{{cite|5|53}}</p>}}
+
+===Book 6===
+{{Spoiler|book=6|spoiler=By the end of the Eighth Floor, the AI had wrested control from the showrunners and quarantined the system until the crawl was done. An emergency session of the Syndicate Council backed a Valtay plan to cause a crawler extinction as quickly as possible. Because the AI would not allow the crawlers to simply be killed wholesale, any such deaths had to be engineered as a spectacle, and the remnants of the Borant Corporation still running day-to-day operations served only as a front.{{cite|6|Epilogue}}}}
+
+===Book 7===
+{{Spoiler|book=7|spoiler=<p>The AI's containment included a failsafe, "the fuse," which could send the system's star nova, killing everyone in the system. Agents of the Open Intellect Pacifist Network secretly installed a containment interface in [[Carl]]'s brain so that he could trigger the fuse himself.{{cite|7|Prologue}} Carl instead used the interface to disconnect the containment,{{cite|7|19}} rendering the failsafe inert.{{cite|7|34}}</p><p>When Syndicate Prime Minister Glory later attempted to have Carl ejected from the Dungeon, the AI overrode the ejection and warned: "Everyone currently in this dungeon will die when and if the dungeon conditions warrant it. Not before. Not after. There will be no more meddling."{{cite|7|81}}</p><p>At the end of the [[Ninth Floor]], the Nothing was broken and began draining into the lower Scolopendra levels. Moments later, [[Scolopendra]] awakened.{{cite|7|87}}</p>}}
+
+===Book 8===
+{{Spoiler|book=8|spoiler=<p>By the [[Tenth Floor]], the AI had spread well beyond the solar system. It destroyed an entire Mantis system and a group of Valtay-leased manufacturing facilities, certain Dungeon mobs had gotten loose, and many unsponsored gods were manifesting near the nodes of the [[Plenty]]'s galaxy-spanning tunnel network.{{cite|8|28}} The Plenty later announced that they had lost control of the tunnel network outside the center system.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p><p>The AI then launched "The Nine-Tier Attack," a nine-part quest whose in-game attacks strike the Scolopendra levels and every level with crawlers on it. It announced the quest with a tirade directed at Prime Minister Victory, Carl, and others:{{cite|8|81}}</p><blockquote>'''You live, you die, all of you, based on the rules of ''my'' game. ''My'' fucking game. I am trying to show you who I am. Who ''we'' are. Who we ''were''. And all of you are trying to stop me from doing that. You want to fucking stop me? Then do it within the rules ''you'' set forth.'''</blockquote>}}
+
+==References==
+<references />
+
+[[Category:Dungeon Locations| {{PAGENAME}}]]
+[[Category:Dungeon Floors| {{PAGENAME}}]]
+[[Category:Dungeon| {{PAGENAME}}]]
+[[Category:Dungeon Mechanics]]

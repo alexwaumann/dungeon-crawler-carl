@@ -1,0 +1,43 @@
+''This article is about the spell. For the item, see [[Torch (Item)]].''
+{{Spells
+|image1=
+|cost=
+|target=self
+|duration=
+|effect=adjustable orb of light
+|associated equipment=
+|users=
+[[Donut]]
+}}{{Quote | quote = “A spell book!” Donut cried when she opened her Bronze Boss Box. I didn’t have time to read the description before she glowed, indicating she’d already applied it to herself. A moment later, Donut cried with rage.<ref>{{ref|1|12}} (p. 105). Dandy House. Kindle Edition.</ref>}}
+
+'''Torch''' is a utility spell that creates an orb of flaming light that follows the [[crawler]] around.{{cite|1|12}}{{cite|5|52}} It works underwater.{{cite|4|22}}
+
+==Levels==
+Beginning at an early level, the caster can adjust the brightness; at higher levels, its brightness can range from a tiny ember to a blinding beam of light.{{cite|2|5}}{{cite|4|21}} As a crawler trains the spell, they gain more control over the size and movement of the light, including the ability to send it in any direction and, at around level 10-12, to attach it to nearby surfaces.{{cite|2|18}}{{cite|4|30}}
+
+A level 13 ''Torch'' spell can stun [[Vampire|Vampires]] at regular strength, or set their heads aflame at maximum brightness.{{cite|5|47}}
+
+==Story==
+===Book 1 ===
+[[Donut]] gains the ''[[Tomes|Tome]] of Torch'' in a Bronze [[Boss Box]] after defeating the [[Hoarder]] on the [[First Floor]].{{cite|1|12}}  
+
+===Book 2===
+Although she's annoyed, she quickly gets in the habit of activating the spell as soon as they leave a [[Safe Rooms|safe room]] and leaving it on; by the time they arrive on the [[Third Floor]], her Torch Spell is already at Level 10.{{cite|2|5}} 
+*When they are attacked by [[Krasue]] in an alleyway in the [[Medium Skyfowl Settlement]], Donut's Torch Spell scares the Krasue away. {{cite|2|16}} 
+*She uses it again near the corpse of the [[Divider]], but there is an anti-magic haze that limits the reach of the light. {{cite|2|18}}
+*After Carl blows up the Administrative building, Donut lights up the area with her Torch Spell. {{cite|2|22}}
+
+===Book 3===
+{{Spoiler | book = 3 | spoiler =<p>
+As the [[Royal Court of Princess Donut]] is exploring Station 116 on the Yellow Line of the [[Iron Tangle]], Donut activates her Torch Spell to illuminate the room. {{cite|3|5}}</p><p>
+During the [[Vermillion Line Rescue]], Carl doesn't like how faint the light on the subway car is, and Donut casts Torch to brighten the subway tunnel. {{cite|3|22}}
+</p>}}
+
+===Book 5===
+She does not reach level 13 until the [[Sixth Floor]].{{cite|5|24}}
+
+==References==
+<references />
+
+[[Category:Spells]]
+[[Category:Donut]]

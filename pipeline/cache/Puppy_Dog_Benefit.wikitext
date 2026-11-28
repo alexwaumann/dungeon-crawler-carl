@@ -1,0 +1,29 @@
+{{Spells
+|title1= {{PAGENAME}}
+|effect= Debuff male persons to be mad with desire
+|casting= Inherent benefit with having [[charisma]] over level 100
+|target= All male [[crawler]]s, [[NPCs]] and [[mobs]]
+| image1=
+|cost=
+|cooldown=
+|duration=
+|associated equipment=
+|users= [[Tsarina Signet]]
+}}{{Quote | quote = HE HAS AN ERECTION, MORDECAI. IT’S VERY INAPPROPRIATE. MONGO IS APPALLED.}}
+
+'''Puppy Dog''' is an inherent [[benefit]] that comes with having a [[Player Stats#Charisma (CHA) | Charisma]] score of 100+.  
+
+==Description==
+The Puppy Dog Benefit imparts a sort of passive [[debuff]] on male [[crawler|crawlers]], [[NPCs]], and [[mobs]] that makes them "mad with desire."  The effect is initially weak, but the longer the target is exposed, the more... physically excited they become. The only way to break the charm is for the target to break their own finger.{{cite|2|7}}
+
+==Story==
+===Book 2===
+[[Carl]] comes under the Puppy Dog effect when he meets [[Tsarina Signet]]. 
+<blockquote><p>The woman was decidedly terrifying to look upon, yet I found myself attracted to her. The effect was sudden and almost overwhelming. With horror, I felt myself getting physically excited. I pictured myself pulling the woman into my arms, kissing her on the mouth. {{cite|2|6}}</p></blockquote>
+He immediately messages [[Mordecai]], who quickly identifies it's not a charm spell since Carl still has some sense to ask. Mordecai says that a surefire way to break the effect is to break your finger. 
+<blockquote><p>It worked. I felt the spell rush away. The effect was similar to having a bucket of cold water dumped on my head. I just sat there and breathed heavily.{{cite|2|6}}</p></blockquote>
+==References==
+<references />
+
+[[Category:Benefits]]
+[[Category:Status Effects]]

@@ -1,0 +1,66 @@
+{{SpoilH | 5}}
+{{DISPLAYTITLE:Bianca Del Ciao}}
+{{Character_info
+|species=Boer Goat {{!}} [[Hellspawn Familiar]]
+|origin=Italy
+|status=Alive
+|allies=* [[Miriam Dom]]
+* [[Prepotente]]
+|level=32
+|image1=[[File:Bianca by Anonymous V2.jpg|thumb]]
+|caption-image1=Art by Anonymous, Reddit
+|title1=Bianca Del Ciao
+}}{{Quote | quote = “They make her sound mean, but she’s really sweet. Miriam says when she was a regular goat, she liked being pet on the butt. She loved eating grapes.” <small>—[[Donut]]<ref>{{ref|5|6}} (p. 67). Dandy House. Kindle Edition.</ref></small>}}
+'''Bianca Del Ciao''' was originally a Boer goat and [[Pets & Dungeon Familiars|dungeon familiar]] to [[Miriam Dom]].{{cite|5|6}} She is now a [[Hellspawn Familiar]] to [[Prepotente]].
+
+== AI Description ==
+<blockquote><p>
+'''Bianca Del Ciao. Hellspawn Familiar. Level 32.'''</p><p>
+This is a pet of Crawler [[Miriam Dom]].</p><p>
+Somebody once said, “All Dogs Go to Heaven.” Whoever said that obviously never met Susan, the Pembroke Welsh Corgi gifted to future Queen Elizabeth II by her father upon on her 18th birthday.</p><p>
+Susan was an unholy terror. The corgi was known as a vicious little psychopath. She attacked and bit numerous members of the royal court and visitors, including multiple police officers and even the royal clock winder, who was said to suffer nightmares after the incident.</p><p>
+What I’m getting at is that Susan was an asshole. I know, I know. It’s not PC to call pets—or toddlers, since we’re on the subject—assholes. But that doesn’t change the fact that these assholes exist. And if there is a hell, Susan the corgi is there. She’s there along with all the other dead asshole pets, including Brandon from Punky Brewster and Misty Malarky Ying Yang, Jimmy Carter’s Siamese cat.</p><p>
+A hellspawn familiar occurs when a regular, asshole pet is encased in a soul protection spell, yet dies anyway. The soul becomes hellbound and tainted and then shoved back into the resurrected body of the pet, rebirthing the creature. Its regular form is combined with that of a demon. It will physically grow upon each level-up, ceasing to increase in size only when it reaches level 50. It will grow wings. It will be angry and formidable. It will be scary as shit. It will also be one of the most powerful, most badass pets available within [[Dungeon Crawler World]].{{cite|5|6}}
+</p></blockquote>
+
+==Description==
+Bianca was one of fifteen brown-and-white Boer goats that [[Miriam Dom]] shepherded into the [[Dungeon]]. She enjoyed butt scratches and grapes.{{cite|5|6}}
+
+At some point during the first two days of the [[Third Floor]], she consumed an [[Enhanced Pet Biscuit]] and was transformed into a horse-sized [[Hellspawn Familiar]].{{cite|2|14}} 
+
+==Appearance==
+Bianca is a constantly-growing four-legged beast with three pairs of human-like breasts on its underside. Although she has the same horns and face shape of a male Boer goat, her fur is now so black that it seems to absorb all light, her eyes glow red, and black phantom flames constantly emanate from her body.{{cite|2|14}}{{cite|3|32}} Her skin crackles like a campfire, and she smells of fire.{{cite|5|6}} She makes a wet, bug-like chittering noise.{{cite|3|32}}
+===Gallery===
+<gallery>
+Bianca by content office 1.webp|thumb|Art by u/Content_Office_2479, Reddit
+Bianca by content office 2.webp|thumb|Art by u/Content_Office_2479, Reddit
+Bianca by Anonymous.jpg|Art by Anonymous, Reddit
+Bianca by OutFold.jpg|thumb|Art by u/OutFold, Reddit
+Bianca and Prepotente.webp|thumb|Art by @andrewmar.bsky.social, Bluesky
+Bianca and Prepotente 2 by Andrew Mar.webp|thumb|Art by @andrewmar.bsky.social, Bluesky
+Bianca Art by Mstang Thompson, Facebook.jpg|thumb|Art by Mstang Thompson, Facebook
+Miriam Dom Art by @mabus808.bsky.social.png|thumb|Art by @mabus808.bsky.social
+</gallery> 
+
+==Story==
+===Book 2===
+Carl and Donut first see Bianca on an episode of [[Dungeon Crawler World: Earth]] during the Third Floor. [[Mordecai]] mentions that she's a [[Hellspawn Familiar]], potentially one of the most powerful [[Pets & Dungeon Familiars|pets]] in the Dungeon.{{cite|2|14}}
+
+===Book 4===
+{{Spoiler | book = 4 | spoiler =<p>
+After [[Club Vanquisher]] revoked Miriam's membership on the [[Fifth Floor]] Bubbles, [[Prepotente]] unleashed Bianca in the club's lobby.  She devoured a bunch of clerics before they fled, and Club Vanquisher placed a "Holy Crusade Bounty" on her head.{{cite|4|25}}  </p>}}
+
+===Book 5===
+{{Spoiler | book = 5 | spoiler =<p>Bianca is level 32 at the beginning of the [[Sixth Floor]], and now roughly the size of a draft horse. Her ridged back has sprouted stubby wings.{{cite|5|6}}
+
+Later on the sixth floor, she gets a full set of black, smoking wings, and a saddle. She is described by Carl as the size of a large rhinoceros. Translucent, black-hued flames crackled across Bianca’s body, which smelled of burned flesh. When Prepotente is on the saddle, he also burns with the black flames. The ground burns where she walks.
+
+On the 7th Floor, Bianca is level 70, and has grown a second set of wings behind her first pair, giving her an even more insectile appearance. Her goat horns curled and glowed. Steam emanates from her eyes.</p>}}
+==References==
+<references />
+[[Category:Characters]]
+[[Category:Pets]]
+[[Category:Demons]]
+[[Category:Earth Characters]]
+
+{{Navbox Char}}

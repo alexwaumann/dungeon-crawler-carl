@@ -1,0 +1,25 @@
+{{stub}}
+
+{{Item
+|title={{PAGENAME}}
+|type=[[Personal Space]] Upgrade
+|effects=
+|source=[[Dungeon]] Market
+|buy=250,000}}
+
+The '''{{PAGENAME}}''' is a [[Personal Space]] upgrade that allows crawlers to train specific skills and spells. 
+
+At level 1, it allows for one hour a day on a specific non-magical skill. It won't train anything explosives based until level 2 which has a [[Bomber's Studio]]. {{cite|3|2}}
+
+==Story== 
+===Book 3=== 
+[[Katia Grim]] uses her coupon from [[It's Not My Fault You Fish-Headed Assholes Don't Properly Program Your Quests Box]] to purchase a Training Room upgrade. {{cite|3|2}}
+
+[[Carl]] uses the room to train his [[Pugilism Skill|Bare Knuckles Skill]] by hitting wooden dummies, [[Donut]] trains her [[Dodge Skill]] but dodging a hologram of a four armed monster lashing whips at her, and [[Katia Grim]] trains her [[Catcher Skill]] but jumping in front of rocks as they are tossed at a puppy. {{cite|3|4}}
+
+
+==References==
+<references />
+
+[[Category:Personal Spaces]]
+[[Category:Status Effects]]

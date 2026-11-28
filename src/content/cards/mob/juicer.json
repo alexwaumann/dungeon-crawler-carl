@@ -1,0 +1,28 @@
+{
+  "id": "juicer",
+  "name": "The Juicer",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 24 },
+  "tagline": "Steroid-bloated lizard gym bro, boss of the troglodyte neighborhood.",
+  "aliases": [{ "text": "Juicer" }],
+  "images": [{ "src": "juicer-1.webp" }],
+  "art": "A ridiculously muscled six-and-a-half-foot lizard-man with a scaly tail, veins like ropes and arms too big to lower, waddling in tiny black shorts. He reeks of body spray and has pimples ringing his beady eyes.",
+  "chips": [
+    { "kind": "species", "value": "Troglodyte" },
+    { "kind": "role", "value": "Neighborhood boss" },
+    { "kind": "level", "value": 9 },
+    { "kind": "floor", "value": 1 },
+    { "kind": "danger", "value": 3 },
+    { "kind": "status", "value": "Dead" }
+  ],
+  "facts": [
+    { "id": "weights", "text": "Hurls free weights the size of manhole covers; they catch fire." },
+    { "id": "gym", "text": "His lair is a 24-hour gym, motivational posters included." },
+    { "id": "donut", "text": "Donut saves Carl by biting through one of his giant veins." },
+    { "id": "veins", "text": "His weak spot is those high-pressure veins.", "since": { "book": 1, "chapter": 25 } },
+    { "id": "earth", "text": "Carl suspects he is an Earth person fused with a troglodyte.", "since": { "book": 1, "chapter": 25 } },
+    { "id": "loot", "text": "Carl loots the whole gym; Donut's boss box gives Puddle Jumper.", "since": { "book": 1, "chapter": 25 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "boss-of" }],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Juicer"]
+}

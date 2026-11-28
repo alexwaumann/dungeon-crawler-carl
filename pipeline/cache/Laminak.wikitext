@@ -1,0 +1,39 @@
+{{Race_Infobox
+| image1 = Laminak Fairy by autumnalfrost.jpg
+| caption-image1 = Art by @autumnalfrost, Tumblr
+| type = Dungeon [[Mobs]]
+| class = [[Fairy]]-class
+| floors = [[Second Floor]]
+| height = approx. 17" - 21" (43 - 53cm)<ref>Vermont Fish & Wildlife. (n.d.) Common crow. https://www.maine.gov/dacf/php/gotpests/othercritters/factsheets/crow-vt.pdf</ref>
+| bonuses = * [[Magic Missile]]
+| organizations = * Rev-Up
+}}{{Quote | quote = “Not fair,” the fairy screamed. The air crackled with her passage. She sounded desperate, on the verge of tears. “Not fair! We were going to move down to the third floor.”<ref>{{ref|1|33}} (p. 285). Dandy House. Kindle Edition.</ref>}}
+
+'''Laminaks''' are a [[fairy]]-class [[mobs|mob]] found on the Dungeon's [[Second Floor]].  They are fat, human-like, crow-sized fairies with buzzing hummingbird wings.{{cite|1|32}}  They can fly lightning fast, and their hands glow red when they cast spells.{{cite|1|33}}
+
+==Classes==
+===Laminak Rev-Up Consultant Elites===
+<blockquote>'''Laminak Rev-Up Consultant Elite – Level 6''' 
+<p>The second tier of the Rev-Up empire, these Laminak consultants don’t need to speak to a manager. They ''are'' the managers. They run their business with a brutal efficiency. It is said if one of their underlings falls behind on their sales quotas, they punish them by requiring them to take a sip of their own product. Those that survive are repurposed as workers for the filling room, or worse, as still engineers, working directly under [[Krakaren Clone (Second Floor)|Krakaren]] herself.</p>
+<p>These mobs do not have any special abilities other than immunity to most health-seeping attacks. Having survived years drinking their own product, it is said their essence is especially valuable, prized as a shield against disease.<ref>{{ref|1|32}} (p. 279). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+Laminak Rev-Up Consultant Elites are part of the [[Second Floor]] "[[Rev-Up]]" storyline. They look "like miniature winged soccer moms," with their hair cut in inverted bobs and their pantsuits and dresses made of leaves.  They can cast ''[[Magic Missile]]''.{{cite|1|32}}{{cite|1|33}}
+
+When killed, their bodies are labelled '''Laminak Rev-Up Consultant Elite Corpse (Alchemy Material)'''.  They also drop (25) [[gold]] and (5) Rev-Up Brochures.{{cite|1|33}}
+
+==Appearance==
+===Gallery===
+<gallery>
+Laminak by Erik Wilson.jpg|thumb|Rev-Up Consultant, Official art by Erik Wilson{{cite|1|34}}
+Laminak Fairy by autumnalfrost.jpg| Art by @autumnalfrost, Tumblr
+</gallery>
+
+==Story==
+===Book 1===
+[[Carl]] and [[Donut]] take on two Laminak Rev-Up Consultant Elites on the Second Floor. Donut catches the pantsuit fairy like a bird, and breaks its neck with her teeth and claws.  The other fairy screams that they were supposed to move to the next floor, and keeps screaming for someone named [[Damien]] to help.  Carl tries to hit her with his [[slingshot]], until Donut gets frustrated and kills the fairy the same way.{{cite|1|33}}
+
+==References==
+<references />
+
+[[Category:Mob Types]]
+[[Category:Floor 2]]

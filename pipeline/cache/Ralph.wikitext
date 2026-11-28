@@ -1,0 +1,83 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Character info
+| title1 = {{PAGENAME}}
+| image1 = DCC-08 cover.jpg
+|caption-image1=Official art of Ralph from the cover of the Soundbooth Theatre Immersion Tunnel: Season 1, Episode 8: A BETRAYAL MOST FOUL
+| aliases = 
+| origin = 
+| occupation = 
+| first_appearance = Book 1
+| species = [[Frenzied Gerbil]]
+| class = 
+| age = 
+| height = 
+| weight = 
+| hair = 
+| eyes = 
+| level = 11
+| skills = 
+| spells = 
+| weapon = 
+| titles = 
+| status = 
+| conditions = 
+}}{{Quote | quote = Donut looked pointedly at my foot. “It’s a small rodent. Your feet are all nice and shiny. As Miss Beatrice used to say, ‘Time to pay the Daddy tax.'" {{cite|1|45}}}}
+
+'''{{PAGENAME}}''' is a [[Frenzied Gerbil]] and a Neighborhood [[Boss]] on the [[Second Floor]].
+== AI Description ==
+<blockquote><p>
+'''Frenzied Gerbil Level 11 Neighborhood Boss!'''</p><p>
+
+Before we send you off to certain death, it’s time for a short history lesson.</p><p>
+
+When the Black Death swept through 14th century Europe, killing upwards of 200 million people and forever altering the course of human history, one of the original culprits of the epidemic was said to be the black rat, carrying plague-infested fleas into population centers to wreak their destruction.</p><p>
+
+This is, in fact, not true. The true perpetrator was actually the Asian great gerbil, who took advantage of the warmer climate to travel the silk road and bring the disease into Europe.</p><p>
+
+This is only important to know because Ralph, champion pit fighter of the [[kobold]] training grounds, lives his life in a perpetual state of rage. Why? Because he feels that human death toll of 200 million is much too low, and he will do everything in his power to triple that number.</p><p>
+
+Starting with you.</p><p>
+
+The only survivor of a family of gerbils left to starve by a child who’d grown bored with the pets, Ralph had to commit unspeakable acts of cannibalism in order to endure.</p><p>
+
+Part earth rodent, part the embodiment of death, Frenzied Gerbils are regular mobs one might encounter on the fifth or seventh floors. But Ralph here is special. He has dedicated his existence to fighting and training in hopes that one day he might exact his revenge against the humans he so despises.</p><p>
+
+He is fast, he is angry, and by the time you’re done reading this, he’s already halfway to your jugular.</p><p>
+
+You might want to duck.{{cite|1|45}}
+</p></blockquote>
+== Appearance ==
+Ralph looks like a regular ("absurdly cute") Earth gerbil, except for its mouth. The mouth looks normal when closed, but opens wider than physically possible when it opens its mouth to scream. The mouth opens so wide that it obscures the rest of the body behind it.{{cite|1|45}}
+
+==Story==
+===Book 1===
+On the [[Second Floor]], Carl and Donut find the boss chamber for the [[Kobold]]s based off the heavy music coming from the chamber, sounding like deeply distorted barking. Carl and Donut have to switch to chat due to the volume. The chamber itself is from a Portuguese municipal dog pound, with three hallways flanked by cages. Most of the cages are empty, but some of them have [[Danger Dingo]]s in them, curled up and looking pitiful.{{cite|1|45}}
+
+Donut asks if they should kill them for the free experience. Carl looks at one of the dingos who is clearly injured from a dog fight. He doesn't have any [[Heal Critter]] scrolls left, so he feeds the dingo a [[Pet Biscuit]].{{cite|1|45}}
+<blockquote><p>
+<u>Donut:</u> CARL WHAT ARE YOU DOING. THAT IS MY FOOD. <br>
+<u>Carl:</u> I’m trying something. Let’s see what happens. <br>
+<u>Donut:</u> THIS IS A BETRAYAL MOST FOUL.{{cite|1|45}}
+</p></blockquote>
+The dot on the [[Map]] goes from red to white. Carl feeds all the dingos in the pet cages, turning them all white. Carl briefly considers having Donut use her [[Second Chance Spell]] on the dead dingos, but can't figure out how to open the cages. Before he can decide anything, the doors to the boss chamber open to an arena and the fight begins.{{cite|1|45}}
+
+Carl manages to throw a [[Carl's Jug O'Boom]] into the arena before the fight freezes to do introductions. There are about 40 [[Kobold]]s, with one opening a small metal cage with [[Ralph]] in it. Carl ducks right as the AI description ends and Donut hits Ralph with a [[Magic Missile]]. Most of the [[Kobold]]s are instantly killed, but one slinks over to the wall to release the [[Danger Dingo]]s from the cages. The first dingo Carl fed eats Ralph whole, while the others tear into the remaining Kobolds.{{cite|1|45}}
+
+The boss music doesn't stop though. Donut had made a comment about this boss battle being placed here for a very specific purpose, and Carl asks her what she meant.{{cite|1|45}}
+<blockquote><p>Donut looked pointedly at my foot. “It’s a small rodent. Your feet are all nice and shiny. As Miss Beatrice used to say, ‘Time to pay the Daddy tax.’”{{cite|1|45}}</p></blockquote>
+Just then, the dingo's head explodes, with Ralph emerging from the corpse. Carl knocks him down with a punch, adding the [[Stun Debuff]] to the creature. 
+<blockquote><p>
+“If it makes you feel better, she was talking about you. You’re the daddy,” Donut said, looking down at the almost-dead boss. <br>
+“No, Donut,” I said. “That does not make me feel better. That’s the opposite of making me feel better.”
+I placed my bare, right foot upon the small monster. <br>
+“Sorry, Ralph,” I said.”{{cite|1|45}}</p></blockquote>
+
+==References==
+<references />
+
+[[Category:Floor 2]]
+[[Category:Bosses]]
+[[Category:Neighborhood Boss]]
+[[Category:Characters]]
+
+{{Navbox Char}}

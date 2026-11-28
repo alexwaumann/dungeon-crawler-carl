@@ -1,0 +1,135 @@
+{{Character info
+|name=
+|image1=Quan ch.png
+|caption-image1=
+|aliases=
+|origin=Earth
+|occupation=
+|first_appearance=Book 2, Chapter 24
+|crawler_id=
+|crawler_#=
+|species=Human {{!}} [[Half Elf|Half-Elf]]
+|class='''3rd:''' Imperial Security Trooper <br> '''6th:''' Sergeant at Arms
+|age=
+|height=
+|weight=
+|hair=
+|eyes=
+|level=70 (Book 6, Ch 56)
+|highest_stat=
+|skills=
+|spells=
+|weapon=
+|gear_head=
+|gear_torso=[[Cloak of the Benevolent Champion|Celestial-tier robe]]
+|gear_hands=
+* Ring of STR +2
+* [[Rockard's Ring of Sniping]]
+* "For Daddy" gold band
+|gear_legs=
+|gear_feet=
+|gear=
+|titles=
+|party=
+|guild=
+|organizations=
+|patrons=
+|gods=
+|allies=
+|enemies=[[Carl]], [[Donut]]
+|status=Deceased
+|injuries=Left arm severed at the shoulder (Book 4)
+|conditions=
+}}
+
+{{Quote|Thanks a lot Carl and Donut, you fucking assholes.|Quan Ch{{cite|2|24}}}}
+
+'''Quan Ch''' is an Earth [[Crawler]] and [[Half Elf|Half-Elf]] Imperial Security Trooper who first appears on the [[Third Floor]]. He is not affiliated with the [[Royal Court of Princess Donut|Royal Court]] and is known for the Celestial-tier robe he won on that floor, which allows him to fly.
+
+== Description ==
+Quan Ch is introduced cursing [[Carl]] and [[Donut]] in a group [[Quest]] chat after the pair set off a quest that placed him inside its blast radius.{{cite|2|24}}
+{{Spoiler|book=4|spoiler=<p>Through the [[Fifth Floor]], he held no player-kill skulls. Rather than killing crawlers directly, he took kills from opponents that others had already weakened.{{cite|4|31}}</p>}}
+{{Spoiler|book=6|spoiler=<p>By the [[Eighth Floor]], he had killed over sixty fellow crawlers.{{cite|6|58}}</p>}}
+
+== Appearance ==
+Quan Ch is an Asian [[Half Elf|Half-Elf]]. When he wears his Celestial robe, he floats above the ground, ethereal wings extend from his back, and his left hand glows blue.{{cite|2|Epilogue}}
+{{Spoiler|book=4|spoiler=<p>From the [[Fifth Floor]] onward, he is missing his left arm, which was torn off at the shoulder.{{cite|4|31}}</p>}}
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], he appeared pale and ill.{{cite|5|8}}</p>}}
+{{Spoiler|book=6|spoiler=<p>The stump of his left arm bears half of a tattoo depicting the upper half of a young girl's face.{{cite|6|58}}</p>}}
+
+=== Gallery ===
+<gallery>
+Quan Ch By OutFold.jpg|Art by u/OutFold, Reddit
+Quan Ch Art by @mabus808.bsky.social.webp|Art by @mabus808.bsky.social
+Quan Ch Art by u-rcquintino, Reddit.webp|Art by u/rcquintino, Reddit
+Quan Ch Art by u-the doodlemancer, Reddit.jpg|Art by u/the_doodlemancer, Reddit
+</gallery>
+
+== History ==
+{{Spoiler|book=4|spoiler=<p>Quan Ch carried a plain gold ring from Earth, engraved with the words "For Daddy."{{cite|4|32}}</p>}}
+{{Spoiler|book=6|spoiler=<p>Before the [[Dungeon]], he was a champion at a competitive card game,{{cite|6|18}} a skill he later applied to the dungeon's [[T'Ghee Card|card battles]].{{cite|6|60}}</p>}}
+
+== Story ==
+=== Book 2 ===
+On the [[Third Floor]], Quan Ch was inside the 45-square-kilometer blast radius of "[[Fools Who Broke the Glass Quest|The Fools Who Broke the Glass]]," a group quest triggered by [[Carl]], [[Donut]], and [[Katia Grim]]. He posted a message in the quest chat blaming Carl and Donut for the coming explosion,{{cite|2|24}} and Donut blocked him from the chat.{{cite|2|Epilogue}}
+
+Quan Ch survived the blast with serious injuries and reached a [[Safe Rooms|saferoom]]. Because he completed the quest without having earned it, he received the "[[Bandit Achievement|Bandit]]" achievement, which upgraded his Platinum [[Quest Box]] to a Celestial one. He was the only one of the 83 box recipients to open his box before the [[Borant Corporation]] could appeal, and it contained a glowing robe.{{cite|2|Epilogue}}
+
+=== Book 3 ===
+{{Spoiler|book=3|spoiler=<p>On the train-themed [[Fourth Floor]], Quan Ch flew through the rail tunnels and destroyed locomotives with blue lightning, gaining experience from their mantaur engineers.{{cite|3|13}} Each destroyed train put a line out of service, stranding crawlers across the railway.{{cite|3|15}}</p>}}
+
+=== Book 4 ===
+{{Spoiler|book=4|spoiler=<p>Quan Ch cost [[Prepotente]] and [[Miriam Dom]] a province boss. He woke the disabled boss with a bolt, driving off their team, then reduced it to half health and fled when it attacked him.{{cite|4|4}}</p>
+<p>The [[Fifth Floor]] divided crawlers into isolated bubbles. Quan Ch cleared his bubble early and remained in it.{{cite|4|17}} During the world quest "[[Get Orthrus Quest|Get Orthrus]]," which offered a reward for killing [[Orthrus]], the dog of the god [[Emberus]], he attacked Orthrus even though its death would doom the crawlers in two bubbles, including Carl and Donut's.{{cite|4|30}} When warned by [[Tran]], he replied that the prize was worth it and that killing Donut would be a bonus.{{cite|4|31}}</p>
+<p>Carl and Donut knocked Quan Ch from the sky twice, the second time when Carl's celestial grenade summoned Emberus. Quan Ch then ambushed Carl, unaware that Carl was still invulnerable. Carl overpowered him, and as Quan Ch activated an escape ability, Carl grabbed his left arm, which tore off at the shoulder. Quan Ch escaped down a stairwell.{{cite|4|31}}</p>}}
+
+=== Book 5 ===
+{{Spoiler
+| book = 5
+| spoiler = <p>On the [[Sixth Floor]], Quan Ch appeared on the broadcast only in a brief recap of his class change.{{cite|5|8}} By midway through the floor, his only reported activity was a single [[Odious Creepers|Odious Creeper]] kill during the world quest "The [[Creeping Apocalypse Quest|Creeping Apocalypse]]."{{cite|5|52}} He did not attend the [[Butcher's Masquerade Ball|Butcher's Masquerade]].{{cite|5|67}}</p>
+}}
+
+=== Book 6 ===
+{{Spoiler|book=6|spoiler=<p>During the [[Eighth Floor]] key hunt, Quan Ch tried to engage [[Imani]] in a card battle, but she escaped into a saferoom.{{cite|6|52}} When the [[Royal Court of Princess Donut|Royal Court]] fought [[Sister Ines]] for her key in a [[T'Ghee Card]] battle, Quan Ch joined invisibly as an eighth combatant. Using card abilities, he forced Sister Ines out of the fight, swapped hands with Donut, and took both teams' keys.{{cite|6|56}}</p>
+<p>At the exit, [[Tserendolgor|Ren]] and her squad engaged him in another card battle, which Carl joined by using teleport traps to bring in totems from Donut's separate battle. Donut's totem [[Jola]] destroyed Quan Ch's clothing, allowing Carl to collect the celestial cloak, and Donut's other totems left Quan Ch blind and unable to heal. As he was dying, Quan Ch asked Carl to return his "For Daddy" ring, which Carl took from the severed arm in his inventory and gave back to him. Quan Ch said, "She'd be ashamed of what I've become," and died. Donut was credited with the kill.{{cite|6|58}}</p>}}
+
+== Progression ==
+{| class="wikitable mw-collapsible mw-collapsed"
+|+ Level and leaderboard rank by floor (spoilers for Books 3-6)
+! Floor !! Level !! Rank !! Notes
+|-
+| [[Third Floor]] || 15 || Unknown || Imperial Security Trooper after surviving the quest explosion{{cite|2|Epilogue}}
+|-
+| [[Fourth Floor]] || 31 to 38 || 5th || Entered the top ten at level 31;{{cite|3|13}} highest-level crawler on the last leaderboard shown on the floor, with a 200,000 gold bounty{{cite|3|25}}
+|-
+| [[Fifth Floor]] || 43 to 48 || 5th to 10th || Began the floor as the highest-level crawler;{{cite|4|4}} one level above [[Carl]] when they fought;{{cite|4|31}} finished at 10th{{cite|4|34}}
+|-
+| [[Sixth Floor]] || 48 || 10th, then unranked || Class changed to Sergeant at Arms;{{cite|5|8}} dropped out of the top ten by midway through the floor{{cite|5|52}}
+|-
+| [[Eighth Floor]] || 70 || Top ten || One level above Carl;{{cite|6|56}} over sixty player-kill skulls at his death{{cite|6|58}}
+|}
+
+{{Spoiler|book=4|spoiler=<p>[[Mordecai]] judged that Quan Ch's robe granted flight and a [[Shield Spell|Shield]], and suggested that his short-range blue attack might be the [[Disrupter Spell|Disrupter]] spell.{{cite|4|4}} By the fight over [[Orthrus]], Quan Ch also used a red bolt that could freeze a thrown object in midair.{{cite|4|31}}</p>}}
+{{Spoiler|book=6|spoiler=<p>At his death, his inventory held numerous magical weapons, including a bowler hat that could decapitate a target when thrown, and almost five million gold.{{cite|6|60}}</p>}}
+{{Spoiler|book=7|spoiler=<p>After his death, the robe was identified as the [[Cloak of the Benevolent Champion]], the source of his flight, short-range bolt, shields, and cloaking. Among its other benefits, it grants a level 5 [[Find Weakened Skill|Find Weakened]] skill, which is intended to show which group member is closest to death so they can be protected; Quan Ch used it to locate weakened crawlers to kill.{{cite|7|3}}</p>}}
+
+== Trivia ==
+* The night Quan Ch opened his box, [[Borant Corporation|Borant]] removed the [[Bandit Achievement|Bandit]] and [[Hadji Achievement|Hadji]] achievements, so his prize can no longer be earned the same way.{{cite|2|Epilogue}}
+{{Spoiler|book=3|spoiler=<ul><li>Quan Ch's prize is named inconsistently: the newscast that introduces it calls it a robe,{{cite|2|Epilogue}} while [[Carl]] and [[Donut]] call it a jacket on the [[Fourth Floor]].{{cite|3|13}}</li></ul>}}
+{{Spoiler|book=4|spoiler=<ul><li>One of the rings Carl took from Quan Ch's severed arm was [[Rockard's Ring of Sniping]], which marks creatures below half health and creatures wearing magical gear on the map.{{cite|4|32}}</li></ul>}}
+{{Spoiler|book=5|spoiler=<ul><li>At [[CrawlCon]], an orc fan cosplayed as Quan Ch with a prosthetic, blood-squirting stump, which Carl autographed.{{cite|5|41}}</li></ul>}}
+{{Spoiler|book=7|spoiler=<ul><li>Quan Ch's cloak was the first Celestial item awarded during Dungeon Crawler World: Earth.{{cite|7|3}}</li><li>Carl gave the cloak to Donut, who had been credited with the kill.{{cite|7|2}}</li></ul>}}
+
+== Speculation ==
+{{Spoiler|book=6|spoiler=<p>The "For Daddy" ring,{{cite|4|32}} the tattoo of a young girl, and Quan Ch's final words{{cite|6|58}} may indicate that he was a father and that his daughter did not survive the collapse.</p>}}
+{{Spoiler|book=7|spoiler=<p>Quan Ch's card-battle totem was a turtle named Hoan Kiem,{{cite|6|56}} which is also the name of a lake in Hanoi known for its legendary turtle. [[Donut]] believed Quan Ch was from Vietnam,{{cite|7|3}} so the name may refer to his home.</p>}}
+
+== References ==
+<references />
+
+{{Navbox Char}}
+
+[[Category:Characters]]
+[[Category:Earth Crawlers]]
+[[Category:Earth Characters]]
+[[Category:Floor 3]]

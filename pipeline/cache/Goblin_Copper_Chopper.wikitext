@@ -1,0 +1,45 @@
+{{DISPLAYTITLE:{{PAGENAME}}}}
+{{Item
+|title=Goblin Copper Chopper
+|image=Copper Chooper by Content office.jpg
+|imagecaption=Art by u/Content_Office_2479, Reddit
+|type=Vehicle, Contraption
+|source=[[First Floor]] [[Goblins]]}}{{Quote | quote = He smiled, revealing a row of sharp teeth.  “Don’t you worry about that, human. You will know. Just listen to the chopper. It will tell you.”<ref>Dinniman, Matt. Dungeon Crawler Carl: A LitRPG/Gamelit Adventure (p. 132). Dandy House. Kindle Edition.</ref>}}
+The '''Goblin Copper Chopper''' is a [[Goblins|Goblin]]-made motorcycle running on a steam engine.  It has a sidecar fit for a princess.
+
+==AI Description==
+<blockquote><p>
+'''Goblin Copper Chopper with attached sidecar. Human-sized. Contraption.'''
+
+Take a junkyard bicycle, add an unreliable steam engine, remove all the bolts holding it together, replace them with chewing gum, and you get the idea. The preferred assault transport of [[Goblin Bomb Bard]]s, what this contraption lacks in reliability and safety it makes up for in absolutely nothing.<ref name="1.16">{{ref|1|16}}</ref>
+</p></blockquote>
+==Appearance==
+The framework is seemingly welded from mismatched copper scrap, and a thumping steam engine sits in the middle of the chassis.  The seat appears to be an alligator skull with white fur on top. The sturdy black wheels are made of some unknown material, more disc than tire.
+
+The detachable sidecar is little more than a bar, a single wheel on a massive spring, and a smaller flat-headed, fur-lined orc skull as a seat. The backrest is painted purple and has an extra layer of fur.<ref name="1.16" /> 
+
+===Gallery===
+<gallery>
+Goblin Copper Chopper by OutFold copy.jpg|Art by u/OutFold, Reddit
+Copper Chooper by Content office.jpg|thumb|Art by u/Content_Office_2479, Reddit
+Akira Bike Slide by eltoro215.jpg|thumb|Art by @eltoro215, Instagram
+</gallery> 
+
+==Operation==
+The steam engine runs on a [[permacube]], rather than on a lesser demon, so it will operate as long as it has fuel to heat it.  A hopper extends from the engine to the handlebars, allowing the rider to toss coal in as needed to heat the permacube.<ref name="1.16" />  At a rough speed of 20mph, the hopper will need 3-4 lumps of coal per mile (60 - 80 per hour).<ref name="1.21" />
+
+To start the engine, the rider needs to pedal the chopper like a bicycle to reach their desired speed (max of 25 mph<ref>{{ref|1|40}}</ref>), then turn the throttle to stay locked at the speed.<ref>{{ref|1|20}}</ref> Due to the engine's heat, the rider will need to hold their legs out to prevent burning. As the operator's [[Chopper Pilot Skill]] level increases, they can use the throttle to adjust the bike's speed, rather than the pedals.<ref name="1.21">{{ref|1|21}}</ref> 
+
+Pressure and heat can be further controlled by twisting spigots on the side of the bike; one reduces heat to prevent the engine from blowing, and the other reduces pressure.<ref name="1.16" />
+
+==Story==
+===Book 1===
+[[Carl]] commissions the Goblins to make the chopper on the [[First Floor]] as a way to navigate the winding tunnels more easily and cover ground quickly. For a while, it is the second most valuable item in his [[inventory]], just behind the [[Wisp Armor Spell | Tome of Wisp Armor]].<ref>{{ref|1|19}}</ref> After an encounter with [[Scat Thug]]s, Carl notes that the [[minimap]] becomes less effective at higher speeds.<ref name="1.21" />
+
+The chopper is instrumental in Carl's plan to save [[Meadow Lark]] from the [[Rage Elemental]], but is destroyed in the process. {{cite|1|40}}
+
+==References==
+<references />
+
+[[Category:Vehicles]]
+[[Category:Floor 1]]

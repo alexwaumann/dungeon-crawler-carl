@@ -1,0 +1,14 @@
+{
+  "provisional": false,
+  "note": "Numbered chapter counts confirmed against two sources (see pipeline/books.json). Prologues, interludes and epilogues are not counted; tag facts from them with the book only.",
+  "books": [
+    { "number": 1, "title": "Dungeon Crawler Carl", "chapters": 47 },
+    { "number": 2, "title": "Carl's Doomsday Scenario", "chapters": 25 },
+    { "number": 3, "title": "The Dungeon Anarchist's Cookbook", "chapters": 34 },
+    { "number": 4, "title": "The Gate of the Feral Gods", "chapters": 34 },
+    { "number": 5, "title": "The Butcher's Masquerade", "chapters": 77 },
+    { "number": 6, "title": "The Eye of the Bedlam Bride", "chapters": 72 },
+    { "number": 7, "title": "This Inevitable Ruin", "chapters": 87 },
+    { "number": 8, "title": "A Parade of Horribles", "chapters": 98 }
+  ]
+}

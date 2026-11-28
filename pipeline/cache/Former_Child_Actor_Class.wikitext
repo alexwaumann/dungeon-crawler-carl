@@ -1,0 +1,104 @@
+{{Class
+|title1=Former Child Actor Class
+|image1=
+|caption-image1=
+|type=Bard/Rogue Jack-Of-All-Trades, Earth Class
+|subclass_of=[[Character Actor Skill|Character Actor]]
+|prerequisites=
+*[[Cut! Achievement]]
+*One trillion views
+|stats=
+*+10 to [[Charisma]]
+|skills=
+*Level-3 [[Character Actor Skill]]
+*Level-5 [[Cockroach Skill]]
+|spells=
+|effects=
+*Immunity to all poisons and diseases
+*+15% faster growth in all Charisma-based skills
+|benefits=
+*[[Manager Benefit|The Manager Benefit]]
+|6th_floor=Option to permanently adopt any class previously held through [[Character Actor Skill|Character Actor]]
+|9th_floor=
+|12th_floor=
+|crawlers=
+*[[Donut]]
+}}
+{{Quote|And scene.|[[Donut]]{{cite|2|1}}}}
+
+'''Former Child Actor''' is a rare [[Class#Earth Classes|Earth Class]] and subclass of the [[Character Actor Skill|Character Actor]] class, available only to [[Crawler|crawlers]] who have earned the [[Cut! Achievement]] and reached one trillion views. [[Donut]] selects it as her main class on the [[Third Floor]].{{cite|2|1}}
+
+== AI Description ==
+<blockquote>'''This rare subclass is an offshoot of the [[Character Actor Skill|Character Actor]] class. It can only be obtained by Crawlers who have both received the "[[Cut! Achievement|Cut!]]" achievement and have obtained at least one trillion views.'''
+
+'''Once a spoiled brat superstar, then addicted to drugs, you have crawled back from the brink stronger than ever. You are ready for your comeback. This Charisma and Chance-based class could go either way. You'll either rise to the top, or you'll be dead in a ditch in a week.'''
+
+'''This unique Earth class is based on the Bard/Rogue Jack-Of-All-Trades subclass, but with a few distinctive differences.'''
+
+'''In addition to the following benefits, the most distinct aspect of this multi-faceted class is the Level-3 Character Actor skill. This skill increases in level only upon descent to the next floor.'''
+
+'''Additional benefits:'''
+
+* '''Immunity to all poisons and diseases.'''
+* '''Level-5 [[Cockroach Skill|Cockroach skill]].'''
+* '''+10 to [[Charisma]].'''
+* '''+15% faster growth in all Charisma-based skills.'''
+* '''The [[Manager Benefit]].'''
+
+'''This is an Earth Class. As an incentive to choose an Earth Class, you will receive a Silver [[Earth Box]] upon choosing this class.'''{{cite|2|1}}</blockquote>
+
+== Description ==
+The class's defining feature is the [[Character Actor Skill]], which requires the holder to choose a specialty class on each floor. The [[System AI|system AI]] determines how many of the specialty's skills and spells are granted, with higher levels of the skill producing better results, and the specialty is lost when the floor ends. The level-5 [[Cockroach Skill]] guarantees that the holder survives one otherwise lethal hit per fight, leaving them near death. The [[Manager Benefit]] assigns the crawler a manager, who is teleported to any [[Safe Room|saferoom]] the crawler enters and loses access to the [[Dungeon Codex|codex]].{{cite|2|1}}
+
+{{Spoiler|book=3|spoiler=<p>A skill granted by a specialty carries over to the next floor, minus the levels the specialty provided, as long as the holder has leveled it at least once on their own; stat bonuses do not carry over. The specialty classes offered also improve as the holder's stats rise.{{cite|3|1}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Once a specialty is chosen, the holder is locked into it for the rest of the floor.{{cite|4|1}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>From the [[Ninth Floor]] on, specialty choices come with accessories, which are delivered to the holder's saferoom mailbox as a "Former Child Actor accessory kit."{{cite|7|1}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>From the [[Tenth Floor]] on, accessories can include items for pets,{{cite|8|1}} and later for hired mercenaries.{{cite|8|90}} A second tab of specialty classes tied to the holder's deity titles also appears.{{cite|8|1}}</p>}}
+
+== Specialty Classes ==
+The specialty classes [[Donut]] selects through the Character Actor skill are listed below.
+
+{| class="wikitable sortable mw-collapsible mw-collapsed"
+! Floor !! Specialty !! Other Options Considered !! Notes
+|-
+| [[Third Floor|3]] || [[Artist Alley Mogul Class|Artist Alley Mogul]] || [[NecroBard Class|NecroBard]] || Receives the 15% bonus on sales,{{cite|2|14}} but not the 25% store discount, [[Shield Spell|Shield]], or [[Pathfinder Skill|Pathfinder]].{{cite|2|1}}
+|-
+| [[Fourth Floor|4]] || [[Football Hooligan Class|Football Hooligan]] || [[Firecracker Class|Firecracker]], [[Alley Cat Brawler Class|Alley Cat Brawler]], [[Nec-Cat-Mancer Class|Nec-Cat-Mancer]] || Receives [[Mascot Skill|Mascot]], [[Guinness Benefit|Guinness]], and +10 to [[Constitution]], but not Group Chant, Moving Riot, or the movement damage bonus.{{cite|3|1}}
+|-
+| [[Fifth Floor|5]] || [[Glass Cannon Class|Glass Cannon]] || [[Nine Tails Class|Nine Tails]], Demigod Attendant, [[Vape Shop Counter Jockey Class|Vape Shop Counter Jockey]] || Receives everything except the +15 base [[Constitution]].{{cite|4|1}}
+|-
+| [[Sixth Floor|6]] || [[Legendary Diva Class|Legendary Diva]] || N/A || Receives all starting skills plus several upgraded ones;{{cite|5|1}} spells are cast by singing.{{cite|5|4}}
+|-
+| [[Seventh Floor|7]] || [[Viper Queen Class|Viper Queen]] || N/A || Grants the ability to spit poison,{{cite|5|Epilogue}} retained afterward as the level 3 Venom Spitter skill.{{cite|6|1}}
+|-
+| [[Eighth Floor|8]] || [[Master Telephone Psychic Class|Master Telephone Psychic]] || [[Agony Urchin Class|Agony Urchin]] || Receives all listed benefits plus extra spells; her new spells include [[Brain Freeze Spell|Brain Freeze]], [[Bad Attitude Spell|Bad Attitude]], and [[Why Are You Hitting Yourself Spell|Why Are You Hitting Yourself?]].{{cite|6|1}}
+|-
+| [[Ninth Floor|9]] || [[Deathbed Hellcat Class|Deathbed Hellcat]] || [[Consecrated Enchantress Class|Consecrated Enchantress]], [[Halloween Aficionado Class|Halloween Aficionado]] || Quadruples spell range, raises [[Dexterity]] and instakill odds, and grants invisibility at will.{{cite|7|1}}
+|-
+| [[Tenth Floor|10]] || [[Assassin of Sekhmet Class|Assassin of Sekhmet]] || Zoo Warden, Problematic Influencer, Las Vegas Showgirl || Grants [[Smoke Form Spell|Smoke Form]] and the [[Healers Grasp Spell|Healer's Grasp]] aura.{{cite|8|7}}
+|-
+| [[Eleventh Floor|11]] || Elite Gurkha Warrior || Comeback Kid, Soul-Struck Flesh Ripper || Raises [[Cockroach Skill|Cockroach]] to level 15 and adds skills for pets and mercenaries.{{cite|8|88}}
+|}
+
+== Story ==
+=== Book 1 ===
+[[Donut]] reaches one trillion views while escaping the [[Rage Elemental]] on the [[Second Floor]].{{cite|1|40}} Before the descent to the [[Third Floor]], [[Odette]] advises [[Carl]] and Donut to look for a class option normally offered only to crawlers with high [[Charisma]], warning that it will improve their odds of survival but make someone very angry.{{cite|1|Epilogue}}
+
+=== Book 2 ===
+Of the 34 classes Donut is offered, the [[System AI|system AI]] recommends three: [[Artist Alley Mogul Class|Artist Alley Mogul]], [[NecroBard Class|NecroBard]], and Former Child Actor. Donut qualifies for the last through the [[Cut! Achievement|Cut!]] achievement, earned for her acting while deceiving the [[Goblin Shamanka|goblin shamankas]]. Following Odette's advice, Carl and Donut had agreed to take the [[Manager Benefit]] if it was offered and to present the choice as Donut's mistake. Donut selects Former Child Actor with Artist Alley Mogul as her first specialty, and [[Mordecai]] becomes her manager. The benefit costs Mordecai his planned transfer to a magic guild, his television, and his access to the [[Dungeon Codex|codex]].{{cite|2|1}} According to [[Zev]], viewers generally like the class, and no other crawler has chosen it.{{cite|2|4}}
+
+=== Book 5 ===
+{{Spoiler|book=5|spoiler=<p>During class selection for the [[Sixth Floor]], Donut is offered the option of permanently adopting any class she has previously held. On Mordecai's advice, she declines and keeps Former Child Actor.{{cite|5|1}}</p>}}
+
+=== Book 7 ===
+{{Spoiler|book=7|spoiler=<p>After her third atrocity during the assault on [[Larracos]], Donut is awarded the [[Oak Fell Class|Oak Fell]] class.{{cite|7|76}} She holds it in addition to Former Child Actor and retains that class's benefits.{{cite|7|77}}</p>}}
+
+== References ==
+<references />
+
+[[Category:Classes]]
+[[Category:Donut]]
+[[Category:Floor 3]]

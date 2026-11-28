@@ -1,0 +1,128 @@
+{{Syndicate Show
+|title1=
+|image1=dcclogo.jpg
+|caption-image1=
+|format=Survival competition
+|segments=
+|host=
+|staff=
+|production_company=
+* [[Blood Sultanate]]
+* [[Borant Corporation]]
+* [[Fortent]]
+* [[Squim Conglomerate]]
+* [[Valtay]]
+}}
+{{Quote|Every season, a new Dungeon Crawler World debuts across the net. Quintillions of citizens of the Syndicate become obsessed with the Crawl.|[[Mordecai]]{{cite|1|4}}}}
+'''''Dungeon Crawler World''''' is a [[Syndicate]] television program in which the surviving inhabitants of a harvested planet fight to survive a [[Dungeon]] or similar contest, broadcast to an audience of quintillions across the galaxy.{{cite|1|4}} A new season airs roughly every 2.25 Earth years, each produced by a different corporation on a different seeded world. The current season, ''[[Dungeon Crawler World: Earth]]'', is produced by the [[Borant Corporation]].{{cite|1|4}}
+
+== Overview ==
+''Dungeon Crawler World'' is owned by the [[Syndicate]] government, but each season is produced by a different corporation.{{cite|1|28}} Each company puts its own spin on the production but must use a [[Dungeon]] format sanctioned by the ''[[Indigenous Planetary Species Protection Act]]''.{{cite|1|1}}
+
+=== Premise ===
+Regardless of production company, the show's premise is always the same. The Syndicate seeds a compatible world with one of its six basic starter species, waits a couple thousand years, and then reveals itself to the largest settlement once a working government exists. This "First Contact" legally allows the Syndicate to wait a couple thousand more years, return, and strip the planet of its resources.{{cite|1|4}} The producing company mines the planet's rare elements through a planetwide collection, the [[Transformation]], and any survivors are granted the legal right to "reclaim" their lost matter by conquering a Dungeon, the broadcast rights to which belong to the producing company.{{cite|1|1}}
+
+Known starter species include [[Human|Humans]],{{cite|1|4}} [[Skyfowl]], [[Crest]], and [[Bune]]. Not every seeded world is mined; the Syndicate sometimes takes people in exchange for sparing a world, which is how the [[Bopca Protector]] [[Tally]] came to work in the Dungeon.{{cite|1|14}}
+
+=== Formats ===
+Producing companies choose from the formats sanctioned by the Act, which include the Battle Royale{{cite|1|4}} and the 18-Level World Dungeon (option 3).{{cite|1|1}}
+
+{{Spoiler|book=6|spoiler=Other games used to collect a planet's elements include the Land War.{{cite|6|37}}}}
+
+=== Broadcast ===
+The Crawl is filmed with advanced Syndicate technology. Viewers can watch from a bird's-eye view, with full control of zoom and angle, or from inside the action itself, experiencing smells and every physical sensation short of pain.{{cite|1|14}}
+
+The [[First Floor]] of the 18-Level Dungeon is not shown live; viewers instead see an edited highlights reel. From the [[Second Floor]] onward, viewers can tune in to any crawler they wish, while the host company continues to air highlight episodes. Restrooms are the only place the cameras cannot follow a crawler.{{cite|1|4}}
+
+{{Spoiler|book=3|spoiler=The Crawl once aired on delay to everyone outside the Center System. A few hundred seasons ago, [[Plenty|The Plenty]] introduced the modern tunneling system, a proprietary technology allowing near-universal real-time communication, which made it possible to watch the Crawl as it happens.{{cite|3|30}}}}
+
+=== Storylines & Secondary Productions ===
+Alongside the Crawl itself, ''Dungeon Crawler World'' includes scripted storylines, which [[Mordecai]] likens to a soap opera. Multiple storylines activate when the [[Third Floor]] opens, built around [[Elite|elites]], who (unlike most mobs and NPCs) can travel freely between the urban floors. Each storyline is created by its own team of writers and producers, often with a show of its own, and plays out whether or not crawlers get involved. A few storylines span multiple seasons on the [[Ninth Floor]].{{cite|2|7}} These productions own the scenes that occur within them; for example, scenes involving ''[[Vengeance of the Daughter]]'' belonged to that production rather than the main program.{{cite|2|11}}
+
+The Dungeon's floors are reused from season to season. When a floor is regenerated on a new planet, its NPCs wake as though it were an ordinary day, with their memories altered, and storylines are adjusted for each world. The urban Over City levels, which appear every three floors, are a ''Dungeon Crawler World'' tradition.{{cite|2|3}}
+
+=== Revenue ===
+In addition to income from the mining operation, the host company receives advertising revenue, a stipend from the Syndicate government, and a commission on every credit spent by patrons.{{cite|1|4}} Other revenue streams include tourism funds and elite monster sponsorships, though the host receives none of the show's revenue until after the season ends.{{cite|1|36}}
+
+{{Spoiler|book=3|spoiler=The host company also receives a small cut of all purchases made within the Dungeon.{{cite|3|2}}}}
+
+The host company must pay taxes to the Syndicate on every non-sponsored [[Loot Boxes|loot box]] distributed to crawlers. It receives a handful of Celestial boxes for free each season, but each additional one carries a progressively larger tax bill, because a single Celestial box can make an underperforming crawler nearly unbeatable until the [[Tenth Floor]] and distributing them freely would let showrunners extend seasons for profit.{{cite|2|Epilogue}}
+
+Private production companies may produce their own shows about the Crawl, such as ''[[Dungeon Crawler After Hours with Odette]]'', as long as they fund the production themselves and pay an advertising stipend.{{cite|1|28}} They may also contract with the host company for crawler appearances,{{cite|1|36}} which can be extremely expensive.{{cite|2|Epilogue}}
+
+=== Oversight ===
+Each Dungeon is supervised by a neutral observer AI, a [[Macro AI]], created and dispatched by the Syndicate to ensure that all rules and regulations are followed.{{cite|1|1}}
+
+{{Spoiler|book=4|spoiler=According to Mordecai, all large-scale AIs eventually go insane, a process known as Primal Degeneration or "going primal." A crawl's AI is usually erratic by the [[Twelfth Floor]], which is why the Syndicate strictly regulates macro AIs.{{cite|4|28}}}}
+
+{{Spoiler|book=5|spoiler=<p>The show is overseen by the Syndicate Crawl subcommittee,{{cite|5|1}} which is distinct from the [[Syndicate Council]] itself.{{cite|5|60}}</p><p>Because a crawl's AI cannot simply be replaced once it goes primal, the showrunners step back and the crawl continues.{{cite|5|53}}</p>}}
+
+{{Spoiler|book=6|spoiler=Each producing company must submit a detailed proposal outlining every level of its Dungeon in advance.{{cite|6|40}} The winner of the Celestial Ascendency on the Twelfth Floor earns a ten-season seat on the Syndicate crawl council.{{cite|6|19}}}}
+
+{{Spoiler|book=8|spoiler=Showrunners must have plans in place for every floor, including the [[Seventeenth Floor]], which no crawler ever reaches.{{cite|8|38}}}}
+
+== Rules & Restrictions ==
+Whenever a crawler mentions the [[Syndicate]] or the company producing the current season, the system AI records the interaction for review. A crawler found disparaging either entity, especially on camera with live viewers, may have their experience "accelerated."{{cite|1|4}}
+
+The biologically printed mobs and NPCs that populate the [[Dungeon]] may not exist outside of a Syndicate-monitored production. Using them for any purpose other than sanctioned entertainment is highly illegal.{{cite|2|3}}
+
+Each host company is allowed a single veto per season, which is almost always used to decide an appeal in the host's favor on the [[Tenth Floor]] or deeper.{{cite|2|Epilogue}}
+
+{{Spoiler|book=4|spoiler=<p>Producers often draw on their library of collected citizens to add drama as standout crawlers emerge. The use of collected children and pregnant women was banned after a [[Valtay Corporation|Valtay]] season in which the crawler [[Hoon]] found his own five children, repurposed as sentinel hunter-killers, guarding the elevator to the [[Twelfth Floor]].{{cite|4|Epilogue}}</p><p>Under the ''[[Indigenous Planetary Species Protection Act]]'', all natives have their implants scrambled once a crawl starts, so they can no longer be tracked through the planet's AI controller.{{cite|4|Epilogue}}</p>}}
+
+{{Spoiler|book=6|spoiler=Several seasons ago, the council of nations running the Crawl stopped using reconstituted loved ones under the age of maturity and ruled that all reconstituted loved ones were to be used "sparingly."{{cite|6|46}}}}
+
+== Production Companies ==
+The [[Squim Conglomerate]] produced the season immediately preceding Earth's, on the planet Aryl.{{cite|1|14}} The [[Borant Corporation]] produces the current season, ''[[Dungeon Crawler World: Earth]]'',{{cite|1|4}} and the [[Valtay Corporation]] is slated to produce the next.{{cite|1|Epilogue}}
+
+{{Spoiler|book=4|spoiler=Two seasons before Earth, the show was produced by [[Fortent]].{{cite|4|19}}}}
+
+=== Blood Sultanate ===
+Over 250 cycles ago, the [[Blood Sultanate]] produced the first Crawl to lose money, partly because its season distributed a record eighteen Celestial [[Loot Boxes|loot boxes]], each carrying a tax bill. The Sultanate has not produced a season since and keeps its place in [[Faction Wars (game)|Faction Wars]] only because it purchased a permanent spot early on.{{cite|2|Epilogue}}
+
+{{Spoiler|book=4|spoiler=The Sultanate's losses were compounded when the crawler [[Drakea]] died after an elaborate trap "unnaturally" backfired, and the Syndicate, acting on Drakea's behalf, collected a large sum from the Sultanate.{{cite|4|28}}}}
+
+=== Borant Corporation ===
+The Borant Corporation favors a fantasy-themed 18-Level World Dungeon and is known for elaborate, entertaining dungeons. It is chosen to produce about one in every fifteen seasons,{{cite|1|4}} and its next season will come at least seven or eight seasons after Earth's.{{cite|1|29}} Borant builds each Dungeon specifically for its world, going to great lengths to make sure the locals understand the game and its notifications.{{cite|1|3}} Its previous Dungeon had no rest areas, leaving crawlers to relieve themselves in the hallways (which cost them viewers); this is why restrooms and complimentary toilet paper are now everywhere.{{cite|1|4}}
+
+=== Squim Conglomerate ===
+The Squim Conglomerate always produces a battle royale, a format that lacks the Faction Wars and [[Twelfth Floor|Celestial Ascendency]] segments.{{cite|1|43}} With an entire world coming down to a single champion, the format is good for ratings but less profitable than the World Dungeon.{{cite|1|4}} Its season on Aryl, a planet seeded with a gorilla-like species, took place in a city-sized, multilevel colosseum.{{cite|1|14}}
+
+=== Valtay Corporation ===
+The Valtay Corporation, a corporate system government known for its technological advancements, produces a sci-fi version of the 18-Level World Dungeon, with androids and pulse rifles in place of goblins and trolls.{{cite|1|Epilogue}}
+
+{{Spoiler|book=4|spoiler=Valtay Dungeons use elevators instead of stairs.{{cite|4|Epilogue}}}}
+
+== History ==
+For the show's first few seasons, all contestants started as the [[Primal]] race.{{cite|2|2}} In-universe accounts of how the Crawl began differ.
+
+{{Spoiler|book=5|spoiler=According to [[Circe Took]], the original [[Syndicate Council]] nations accidentally tripped the [[Primal Engine|primal engines]], starting a chain reaction that overpopulated the galaxy, and the Syndicate then needed to collect the primal elements left on the seeded worlds. Species such as the [[Mantis|mantids]] also demanded the ability to field-test [[Macro AI]]-controlled [[Enhancement Zones|enhancement zones]], leading to the formation of a Syndicate subcommittee. Crawl historian [[Sydnee Iglacia]] scoffed repeatedly during this account.{{cite|5|33}}}}
+
+{{Spoiler|book=6|spoiler=According to [[Odette]], every planet used for a crawl or similar game serves to collect fuel, the elements produced by the biological overgrowth of the seeded systems, and the entertainment aspect came later.{{cite|6|37}}}}
+
+{{Spoiler|book=7|spoiler=The residual Goff, speaking through the body of [[Paulie]], claims the Crawl harvests primal elements from the dead and carries them to the Center System, where they extend citizens' lifespans, and that new macro AIs are created repeatedly only because the spectacle is profitable.{{cite|7|Prologue}}}}
+
+{{Spoiler|book=8|spoiler=<p>The System AI, speaking through [[Grigori The Placid|Grigori]], gave its own account tying the Syndicate's rise to the ancient Primals and the [[Eulogist]],{{cite|8|92}} and stated that the game's true origin is "not the story you've been told."{{cite|8|Epilogue Interlude: Prime Minister Victory}}</p><p>Sydnee Iglacia describes the Crawl as both a monument and a warning, and states that it exists to keep the Center System (the Eulogist) fed.{{cite|8|Epilogue Interlude: Sydnee Iglacia}}</p>}}
+
+== Trivia ==
+* Only one crawler in the show's history has reached the [[Thirteenth Floor]] of an 18-Level World Dungeon: a [[Human]] from another human-seeded world, who died within half an hour of entering.{{cite|1|4}}
+* According to [[Odette]], only 2,145 Celestial boxes had been awarded in the show's history before the Earth season. The record for a single crawler is four.{{cite|2|Epilogue}}
+
+{{Spoiler|book=3|spoiler=<ul><li>It is a tradition for [[sponsors]] to make crawlers buy their own [[Personal Space]], then pay for upgrades in the first [[Benefactor Box]] they send.{{cite|3|2}}</li><li>Showrunners often test new features for a crawl or two before deciding whether to keep them.{{cite|3|32}}</li></ul>}}
+
+{{Spoiler|book=4|spoiler=Several seasons ago, a Dungeon featured a level in which every weapon on the floor was possessed by a [[Withering Spirit]].{{cite|4|24}}}}
+
+{{Spoiler|book=5|spoiler=A few seasons ago, an entire seventh floor centered on the [[Guild of Suffering]]'s attempt to raise their god, the [[Hamed|Night Wyrm]].{{cite|5|8}}}}
+
+{{Spoiler|book=6|spoiler=<ul><li>[[Skyfowl]] seasons typically end in a Ninth Floor slaughter, because skyfowl crawlers always want to join the fighting.{{cite|6|Prologue}}</li><li>In the third and fourth seasons, a larger version of the [[Reminiscence Hydra of Malicious Compliance|Reminiscence Hydra]] (then known as a Scolopendra Nymph) served as the final boss of the entire Dungeon. Every crawler died before getting close to it.{{cite|6|46}}</li></ul>}}
+
+{{Spoiler|book=8|spoiler=''Dungeon Crawler World'' has run for well over 3,400 seasons; among the avatars of the dead at the Parade of Horribles was a troll who died during the 3,424th season.{{cite|8|92}}}}
+
+== References ==
+<references />
+
+[[Category:Shows]]
+[[Category:Syndicate]]
+[[Category:Syndicate History]]
+[[Category:Dungeon Backstage]]
+[[Category:Dungeon Lore]]

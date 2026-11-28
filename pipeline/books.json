@@ -1,0 +1,2876 @@
+{
+ "generated": "2026-11-27",
+ "series": "Dungeon Crawler Carl, by Matt Dinniman",
+ "publishedBooks": 8,
+ "notYetPublished": "Book 9 (working title reported as 'The Beautiful Place') has no announced release date as of Nov 2026 (web search; news coverage only, not cached). Reported to be the penultimate story, possibly split into two volumes.",
+ "pickerNotes": [
+  "Book 1: Chapter 1 comes BEFORE the 'Part One' heading; Part One covers ch 2-27 and Part Two ch 28-47, then an Epilogue. Picker order: 1, 2..27, 28..47, Epilogue. Part headings are not chapters.",
+  "Books 1-4: numbered chapters plus an Epilogue, no prologue (wiki tables and chapter-summaries.com agree: 47, 25, 34, 34).",
+  "Book 3 chapters have location subtitles in the wiki table (e.g. 'Red Line to station 83'); a SuperSummary study-guide URL mentions a 'Chapter 21-Interlude' section, but neither the wiki nor chapter-summaries.com lists an interlude. Unverified; treat as an open question.",
+  "Book 5: 77 numbered chapters + Epilogue, grouped under four part headings (I. The Hunt, II. The Vengeance of the Daughter, III. The Unhinged Child, IV. The Butchering).",
+  "Book 6: Prologue + 72 numbered chapters + Epilogue, three part headings.",
+  "Book 7: Prologue, Epilogue, 87 numbered chapters, and 10 unnumbered named chapters (Porthus, Dante, Tipid, Everly, Christmas Morning, Milk, Volteeg, Justice Light, Several Days Earlier, Rosetta) interleaved between numbered ones, under four part headings. A picker must offer these as their own positions.",
+  "Book 8: 98 numbered chapters, Epilogue, several 'Interlude' chapters (one before chapter 1, others mid-book and after the Epilogue) and section headings ('Horrible One/Two', 'Heat N of 7'). chapter-summaries.com also lists a recap section before chapter 1.",
+  "Ace hardcover editions (Books 1-3 from 2024, later books after) add one part of the bonus novella 'Backstage at the Pineapple Cabaret' at the back of each book. It is outside the chapter numbering; treat it as readable only after finishing that book. Self-published ebook/audiobook editions do not have it (wiki page cached).",
+  "Audiobook (narrated by Jeff Hays): no source found that documents different chapter numbering from the text; audiobook apps add opening/closing credit tracks. Unverified: if she listens, check whether her app's track numbers match chapter numbers (they may be offset by one if there is an intro track).",
+  "Soundbooth Theater's full-cast 'cinematic' adaptation of Book 1 is released as episodes, not chapters; positions in this pipeline refer to the novel's chapters.",
+  "Graphic novel/webtoon adaptations exist (search results) with their own numbering; not covered."
+ ],
+ "books": [
+  {
+   "number": 1,
+   "title": "Dungeon Crawler Carl",
+   "floors": "Floors 1-2",
+   "numberedChapters": 47,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": false,
+   "hasEpilogue": true,
+   "unnumberedChapters": [],
+   "partHeadings": [
+    "PART ONE",
+    "PART TWO"
+   ],
+   "sequence": [
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "PART ONE",
+     "kind": "part-heading"
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "PART TWO",
+     "kind": "part-heading"
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "35",
+     "kind": "chapter",
+     "number": 35
+    },
+    {
+     "label": "36",
+     "kind": "chapter",
+     "number": 36
+    },
+    {
+     "label": "37",
+     "kind": "chapter",
+     "number": 37
+    },
+    {
+     "label": "38",
+     "kind": "chapter",
+     "number": 38
+    },
+    {
+     "label": "39",
+     "kind": "chapter",
+     "number": 39
+    },
+    {
+     "label": "40",
+     "kind": "chapter",
+     "number": 40
+    },
+    {
+     "label": "41",
+     "kind": "chapter",
+     "number": 41
+    },
+    {
+     "label": "42",
+     "kind": "chapter",
+     "number": 42
+    },
+    {
+     "label": "43",
+     "kind": "chapter",
+     "number": 43
+    },
+    {
+     "label": "44",
+     "kind": "chapter",
+     "number": 44
+    },
+    {
+     "label": "45",
+     "kind": "chapter",
+     "number": 45
+    },
+    {
+     "label": "46",
+     "kind": "chapter",
+     "number": 46
+    },
+    {
+     "label": "47",
+     "kind": "chapter",
+     "number": 47
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "Sep 21, 2020 paperback (self-published); Ace print edition Aug 2024; audiobook Jan 28, 2021",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_1_Chapter_Summaries",
+     "cached": "cache/Book_1_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '47 Chapters + Epilogue'",
+     "url": "https://chapter-summaries.com/books/dungeon-crawler-carl/chapters/",
+     "cached": "cache/external/cs_dungeon-crawler-carl.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Crawler_Carl_%28Book%29",
+     "cached": "cache/Dungeon_Crawler_Carl_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 2,
+   "title": "Carl's Doomsday Scenario",
+   "floors": "Floor 3",
+   "numberedChapters": 25,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": false,
+   "hasEpilogue": true,
+   "unnumberedChapters": [],
+   "partHeadings": [],
+   "sequence": [
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "Jan 2021 paperback/ebook; audiobook Apr 22, 2021; Ace print Sep 2024",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_2_Chapter_Summaries",
+     "cached": "cache/Book_2_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '25 Chapters + Epilogue'",
+     "url": "https://chapter-summaries.com/books/carls-doomsday-scenario/chapters/",
+     "cached": "cache/external/cs_carls-doomsday-scenario.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Carl%27s_Doomsday_Scenario_%28Book%29",
+     "cached": "cache/Carl_s_Doomsday_Scenario_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 3,
+   "title": "The Dungeon Anarchist's Cookbook",
+   "floors": "Floor 4",
+   "numberedChapters": 34,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": false,
+   "hasEpilogue": true,
+   "unnumberedChapters": [],
+   "partHeadings": [],
+   "sequence": [
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "Mar 19, 2021; audiobook May 14, 2021; Ace print Oct 2024",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_3_Chapter_Summaries",
+     "cached": "cache/Book_3_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '34 Chapters + Epilogue'",
+     "url": "https://chapter-summaries.com/books/the-dungeon-anarchists-cookbook/chapters/",
+     "cached": "cache/external/cs_the-dungeon-anarchists-cookbook.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Dungeon_Anarchist%27s_Cookbook_%28Book%29",
+     "cached": "cache/Dungeon_Anarchist_s_Cookbook_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 4,
+   "title": "The Gate of the Feral Gods",
+   "floors": "Floor 5",
+   "numberedChapters": 34,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": false,
+   "hasEpilogue": true,
+   "unnumberedChapters": [],
+   "partHeadings": [],
+   "sequence": [
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "2021; audiobook Sep 16, 2021",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_4_Chapter_Summaries",
+     "cached": "cache/Book_4_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '34 Chapters + Epilogue'",
+     "url": "https://chapter-summaries.com/books/the-gate-of-the-feral-gods/chapters/",
+     "cached": "cache/external/cs_the-gate-of-the-feral-gods.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/The_Gate_of_the_Feral_Gods_%28Book%29",
+     "cached": "cache/The_Gate_of_the_Feral_Gods_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 5,
+   "title": "The Butcher's Masquerade",
+   "floors": "Floors 6-7",
+   "numberedChapters": 77,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": false,
+   "hasEpilogue": true,
+   "unnumberedChapters": [],
+   "partHeadings": [
+    "I. The Hunt",
+    "II. The Vengeance of the Daughter",
+    "III. The Unhinged Child",
+    "IV. The Butchering"
+   ],
+   "sequence": [
+    {
+     "label": "I. The Hunt",
+     "kind": "part-heading"
+    },
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "II. The Vengeance of the Daughter",
+     "kind": "part-heading"
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "III. The Unhinged Child",
+     "kind": "part-heading"
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "35",
+     "kind": "chapter",
+     "number": 35
+    },
+    {
+     "label": "36",
+     "kind": "chapter",
+     "number": 36
+    },
+    {
+     "label": "37",
+     "kind": "chapter",
+     "number": 37
+    },
+    {
+     "label": "38",
+     "kind": "chapter",
+     "number": 38
+    },
+    {
+     "label": "39",
+     "kind": "chapter",
+     "number": 39
+    },
+    {
+     "label": "40",
+     "kind": "chapter",
+     "number": 40
+    },
+    {
+     "label": "41",
+     "kind": "chapter",
+     "number": 41
+    },
+    {
+     "label": "42",
+     "kind": "chapter",
+     "number": 42
+    },
+    {
+     "label": "43",
+     "kind": "chapter",
+     "number": 43
+    },
+    {
+     "label": "44",
+     "kind": "chapter",
+     "number": 44
+    },
+    {
+     "label": "45",
+     "kind": "chapter",
+     "number": 45
+    },
+    {
+     "label": "46",
+     "kind": "chapter",
+     "number": 46
+    },
+    {
+     "label": "47",
+     "kind": "chapter",
+     "number": 47
+    },
+    {
+     "label": "48",
+     "kind": "chapter",
+     "number": 48
+    },
+    {
+     "label": "49",
+     "kind": "chapter",
+     "number": 49
+    },
+    {
+     "label": "50",
+     "kind": "chapter",
+     "number": 50
+    },
+    {
+     "label": "51",
+     "kind": "chapter",
+     "number": 51
+    },
+    {
+     "label": "52",
+     "kind": "chapter",
+     "number": 52
+    },
+    {
+     "label": "53",
+     "kind": "chapter",
+     "number": 53
+    },
+    {
+     "label": "54",
+     "kind": "chapter",
+     "number": 54
+    },
+    {
+     "label": "55",
+     "kind": "chapter",
+     "number": 55
+    },
+    {
+     "label": "IV. The Butchering",
+     "kind": "part-heading"
+    },
+    {
+     "label": "56",
+     "kind": "chapter",
+     "number": 56
+    },
+    {
+     "label": "57",
+     "kind": "chapter",
+     "number": 57
+    },
+    {
+     "label": "58",
+     "kind": "chapter",
+     "number": 58
+    },
+    {
+     "label": "59",
+     "kind": "chapter",
+     "number": 59
+    },
+    {
+     "label": "60",
+     "kind": "chapter",
+     "number": 60
+    },
+    {
+     "label": "61",
+     "kind": "chapter",
+     "number": 61
+    },
+    {
+     "label": "62",
+     "kind": "chapter",
+     "number": 62
+    },
+    {
+     "label": "63",
+     "kind": "chapter",
+     "number": 63
+    },
+    {
+     "label": "64",
+     "kind": "chapter",
+     "number": 64
+    },
+    {
+     "label": "65",
+     "kind": "chapter",
+     "number": 65
+    },
+    {
+     "label": "66",
+     "kind": "chapter",
+     "number": 66
+    },
+    {
+     "label": "67",
+     "kind": "chapter",
+     "number": 67
+    },
+    {
+     "label": "68",
+     "kind": "chapter",
+     "number": 68
+    },
+    {
+     "label": "69",
+     "kind": "chapter",
+     "number": 69
+    },
+    {
+     "label": "70",
+     "kind": "chapter",
+     "number": 70
+    },
+    {
+     "label": "71",
+     "kind": "chapter",
+     "number": 71
+    },
+    {
+     "label": "72",
+     "kind": "chapter",
+     "number": 72
+    },
+    {
+     "label": "73",
+     "kind": "chapter",
+     "number": 73
+    },
+    {
+     "label": "74",
+     "kind": "chapter",
+     "number": 74
+    },
+    {
+     "label": "75",
+     "kind": "chapter",
+     "number": 75
+    },
+    {
+     "label": "76",
+     "kind": "chapter",
+     "number": 76
+    },
+    {
+     "label": "77",
+     "kind": "chapter",
+     "number": 77
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "Kindle Feb 19, 2022; audiobook May 26, 2022",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_5_Chapter_Summaries",
+     "cached": "cache/Book_5_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '77 Chapters + Epilogue'",
+     "url": "https://chapter-summaries.com/books/the-butchers-masquerade/chapters/",
+     "cached": "cache/external/cs_the-butchers-masquerade.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/The_Butcher%27s_Masquerade_%28Book%29",
+     "cached": "cache/The_Butcher_s_Masquerade_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 6,
+   "title": "The Eye of the Bedlam Bride",
+   "floors": "Floor 8",
+   "numberedChapters": 72,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": true,
+   "hasEpilogue": true,
+   "unnumberedChapters": [],
+   "partHeadings": [
+    "I. Havana",
+    "II. The Father",
+    "III. The Bedlam"
+   ],
+   "sequence": [
+    {
+     "label": "Prologue",
+     "kind": "prologue"
+    },
+    {
+     "label": "I. Havana",
+     "kind": "part-heading"
+    },
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "35",
+     "kind": "chapter",
+     "number": 35
+    },
+    {
+     "label": "36",
+     "kind": "chapter",
+     "number": 36
+    },
+    {
+     "label": "37",
+     "kind": "chapter",
+     "number": 37
+    },
+    {
+     "label": "II. The Father",
+     "kind": "part-heading"
+    },
+    {
+     "label": "38",
+     "kind": "chapter",
+     "number": 38
+    },
+    {
+     "label": "39",
+     "kind": "chapter",
+     "number": 39
+    },
+    {
+     "label": "40",
+     "kind": "chapter",
+     "number": 40
+    },
+    {
+     "label": "41",
+     "kind": "chapter",
+     "number": 41
+    },
+    {
+     "label": "42",
+     "kind": "chapter",
+     "number": 42
+    },
+    {
+     "label": "43",
+     "kind": "chapter",
+     "number": 43
+    },
+    {
+     "label": "44",
+     "kind": "chapter",
+     "number": 44
+    },
+    {
+     "label": "45",
+     "kind": "chapter",
+     "number": 45
+    },
+    {
+     "label": "46",
+     "kind": "chapter",
+     "number": 46
+    },
+    {
+     "label": "47",
+     "kind": "chapter",
+     "number": 47
+    },
+    {
+     "label": "48",
+     "kind": "chapter",
+     "number": 48
+    },
+    {
+     "label": "49",
+     "kind": "chapter",
+     "number": 49
+    },
+    {
+     "label": "50",
+     "kind": "chapter",
+     "number": 50
+    },
+    {
+     "label": "51",
+     "kind": "chapter",
+     "number": 51
+    },
+    {
+     "label": "III. The Bedlam",
+     "kind": "part-heading"
+    },
+    {
+     "label": "52",
+     "kind": "chapter",
+     "number": 52
+    },
+    {
+     "label": "53",
+     "kind": "chapter",
+     "number": 53
+    },
+    {
+     "label": "54",
+     "kind": "chapter",
+     "number": 54
+    },
+    {
+     "label": "55",
+     "kind": "chapter",
+     "number": 55
+    },
+    {
+     "label": "56",
+     "kind": "chapter",
+     "number": 56
+    },
+    {
+     "label": "57",
+     "kind": "chapter",
+     "number": 57
+    },
+    {
+     "label": "58",
+     "kind": "chapter",
+     "number": 58
+    },
+    {
+     "label": "59",
+     "kind": "chapter",
+     "number": 59
+    },
+    {
+     "label": "60",
+     "kind": "chapter",
+     "number": 60
+    },
+    {
+     "label": "61",
+     "kind": "chapter",
+     "number": 61
+    },
+    {
+     "label": "62",
+     "kind": "chapter",
+     "number": 62
+    },
+    {
+     "label": "63",
+     "kind": "chapter",
+     "number": 63
+    },
+    {
+     "label": "64",
+     "kind": "chapter",
+     "number": 64
+    },
+    {
+     "label": "65",
+     "kind": "chapter",
+     "number": 65
+    },
+    {
+     "label": "66",
+     "kind": "chapter",
+     "number": 66
+    },
+    {
+     "label": "67",
+     "kind": "chapter",
+     "number": 67
+    },
+    {
+     "label": "68",
+     "kind": "chapter",
+     "number": 68
+    },
+    {
+     "label": "69",
+     "kind": "chapter",
+     "number": 69
+    },
+    {
+     "label": "70",
+     "kind": "chapter",
+     "number": 70
+    },
+    {
+     "label": "71",
+     "kind": "chapter",
+     "number": 71
+    },
+    {
+     "label": "72",
+     "kind": "chapter",
+     "number": 72
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "Kindle Jul 2, 2023; audiobook Sep 1, 2023",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_6_Chapter_Summaries",
+     "cached": "cache/Book_6_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '72 Chapters + Prologue + Epilogue'",
+     "url": "https://chapter-summaries.com/books/the-eye-of-the-bedlam-bride/chapters/",
+     "cached": "cache/external/cs_the-eye-of-the-bedlam-bride.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/The_Eye_of_the_Bedlam_Bride_%28Book%29",
+     "cached": "cache/The_Eye_of_the_Bedlam_Bride_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 7,
+   "title": "This Inevitable Ruin",
+   "floors": "Floor 9",
+   "numberedChapters": 87,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": true,
+   "hasEpilogue": true,
+   "unnumberedChapters": [
+    "Porthus",
+    "Dante",
+    "Tipid",
+    "Everly",
+    "Christmas Morning",
+    "Milk",
+    "Volteeg",
+    "Justice Light",
+    "Several Days Earlier",
+    "Rosetta"
+   ],
+   "partHeadings": [
+    "Part I: The Ceasefire",
+    "Part II: The Ramp-Up",
+    "Part III: Open Hostilities",
+    "Part IV: The Peeling of Larracos"
+   ],
+   "sequence": [
+    {
+     "label": "Prologue",
+     "kind": "prologue"
+    },
+    {
+     "label": "Porthus",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "Part I: The Ceasefire",
+     "kind": "part-heading"
+    },
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "Dante",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "Tipid",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "Everly",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "Christmas Morning",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "Part II: The Ramp-Up",
+     "kind": "part-heading"
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "Milk",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "Volteeg",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "35",
+     "kind": "chapter",
+     "number": 35
+    },
+    {
+     "label": "36",
+     "kind": "chapter",
+     "number": 36
+    },
+    {
+     "label": "37",
+     "kind": "chapter",
+     "number": 37
+    },
+    {
+     "label": "38",
+     "kind": "chapter",
+     "number": 38
+    },
+    {
+     "label": "39",
+     "kind": "chapter",
+     "number": 39
+    },
+    {
+     "label": "40",
+     "kind": "chapter",
+     "number": 40
+    },
+    {
+     "label": "41",
+     "kind": "chapter",
+     "number": 41
+    },
+    {
+     "label": "42",
+     "kind": "chapter",
+     "number": 42
+    },
+    {
+     "label": "43",
+     "kind": "chapter",
+     "number": 43
+    },
+    {
+     "label": "44",
+     "kind": "chapter",
+     "number": 44
+    },
+    {
+     "label": "45",
+     "kind": "chapter",
+     "number": 45
+    },
+    {
+     "label": "46",
+     "kind": "chapter",
+     "number": 46
+    },
+    {
+     "label": "47",
+     "kind": "chapter",
+     "number": 47
+    },
+    {
+     "label": "48",
+     "kind": "chapter",
+     "number": 48
+    },
+    {
+     "label": "49",
+     "kind": "chapter",
+     "number": 49
+    },
+    {
+     "label": "50",
+     "kind": "chapter",
+     "number": 50
+    },
+    {
+     "label": "51",
+     "kind": "chapter",
+     "number": 51
+    },
+    {
+     "label": "52",
+     "kind": "chapter",
+     "number": 52
+    },
+    {
+     "label": "53",
+     "kind": "chapter",
+     "number": 53
+    },
+    {
+     "label": "54",
+     "kind": "chapter",
+     "number": 54
+    },
+    {
+     "label": "55",
+     "kind": "chapter",
+     "number": 55
+    },
+    {
+     "label": "Part III: Open Hostilities",
+     "kind": "part-heading"
+    },
+    {
+     "label": "Justice Light",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "56",
+     "kind": "chapter",
+     "number": 56
+    },
+    {
+     "label": "57",
+     "kind": "chapter",
+     "number": 57
+    },
+    {
+     "label": "58",
+     "kind": "chapter",
+     "number": 58
+    },
+    {
+     "label": "59",
+     "kind": "chapter",
+     "number": 59
+    },
+    {
+     "label": "60",
+     "kind": "chapter",
+     "number": 60
+    },
+    {
+     "label": "61",
+     "kind": "chapter",
+     "number": 61
+    },
+    {
+     "label": "62",
+     "kind": "chapter",
+     "number": 62
+    },
+    {
+     "label": "63",
+     "kind": "chapter",
+     "number": 63
+    },
+    {
+     "label": "64",
+     "kind": "chapter",
+     "number": 64
+    },
+    {
+     "label": "65",
+     "kind": "chapter",
+     "number": 65
+    },
+    {
+     "label": "66",
+     "kind": "chapter",
+     "number": 66
+    },
+    {
+     "label": "67",
+     "kind": "chapter",
+     "number": 67
+    },
+    {
+     "label": "68",
+     "kind": "chapter",
+     "number": 68
+    },
+    {
+     "label": "Part IV: The Peeling of Larracos",
+     "kind": "part-heading"
+    },
+    {
+     "label": "Several Days Earlier",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "Rosetta",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "69",
+     "kind": "chapter",
+     "number": 69
+    },
+    {
+     "label": "70",
+     "kind": "chapter",
+     "number": 70
+    },
+    {
+     "label": "71",
+     "kind": "chapter",
+     "number": 71
+    },
+    {
+     "label": "72",
+     "kind": "chapter",
+     "number": 72
+    },
+    {
+     "label": "73",
+     "kind": "chapter",
+     "number": 73
+    },
+    {
+     "label": "74",
+     "kind": "chapter",
+     "number": 74
+    },
+    {
+     "label": "75",
+     "kind": "chapter",
+     "number": 75
+    },
+    {
+     "label": "76",
+     "kind": "chapter",
+     "number": 76
+    },
+    {
+     "label": "77",
+     "kind": "chapter",
+     "number": 77
+    },
+    {
+     "label": "78",
+     "kind": "chapter",
+     "number": 78
+    },
+    {
+     "label": "79",
+     "kind": "chapter",
+     "number": 79
+    },
+    {
+     "label": "80",
+     "kind": "chapter",
+     "number": 80
+    },
+    {
+     "label": "81",
+     "kind": "chapter",
+     "number": 81
+    },
+    {
+     "label": "82",
+     "kind": "chapter",
+     "number": 82
+    },
+    {
+     "label": "83",
+     "kind": "chapter",
+     "number": 83
+    },
+    {
+     "label": "84",
+     "kind": "chapter",
+     "number": 84
+    },
+    {
+     "label": "85",
+     "kind": "chapter",
+     "number": 85
+    },
+    {
+     "label": "86",
+     "kind": "chapter",
+     "number": 86
+    },
+    {
+     "label": "87",
+     "kind": "chapter",
+     "number": 87
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    }
+   ],
+   "published": "Paperback Nov 3, 2024; Kindle Nov 11, 2024; audiobook Feb 11, 2025",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_7_Chapter_Summaries",
+     "cached": "cache/Book_7_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '87 Chapters)'",
+     "url": "https://chapter-summaries.com/books/this-inevitable-ruin/chapters/",
+     "cached": "cache/external/cs_this-inevitable-ruin.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/This_Inevitable_Ruin_%28Book%29",
+     "cached": "cache/This_Inevitable_Ruin_Book.wikitext"
+    }
+   ]
+  },
+  {
+   "number": 8,
+   "title": "A Parade of Horribles",
+   "floors": "Floor 10 onward",
+   "numberedChapters": 98,
+   "numberedChaptersContiguous": true,
+   "hasPrologue": false,
+   "hasEpilogue": true,
+   "unnumberedChapters": [
+    "Interlude: Chandra",
+    "Interlude: Minus",
+    "Interlude: Quasar",
+    "Interlude: Sydnee Iglacia",
+    "Interlude: Prime Minister Victory",
+    "Interlude: Louis Santiago 2"
+   ],
+   "partHeadings": [
+    "Horrible One: Control",
+    "Heat 1 of 7",
+    "Heat 2 of 7",
+    "Heat 3 of 7",
+    "Heat 4 of 7",
+    "Heat 5 of 7",
+    "Heat 6 of 7",
+    "Heat 7 of 7",
+    "Horrible Two: A Parade of Horribles"
+   ],
+   "sequence": [
+    {
+     "label": "Interlude: Chandra",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "Horrible One: Control",
+     "kind": "part-heading"
+    },
+    {
+     "label": "Heat 1 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "1",
+     "kind": "chapter",
+     "number": 1
+    },
+    {
+     "label": "2",
+     "kind": "chapter",
+     "number": 2
+    },
+    {
+     "label": "3",
+     "kind": "chapter",
+     "number": 3
+    },
+    {
+     "label": "4",
+     "kind": "chapter",
+     "number": 4
+    },
+    {
+     "label": "5",
+     "kind": "chapter",
+     "number": 5
+    },
+    {
+     "label": "Heat 2 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "6",
+     "kind": "chapter",
+     "number": 6
+    },
+    {
+     "label": "7",
+     "kind": "chapter",
+     "number": 7
+    },
+    {
+     "label": "8",
+     "kind": "chapter",
+     "number": 8
+    },
+    {
+     "label": "9",
+     "kind": "chapter",
+     "number": 9
+    },
+    {
+     "label": "10",
+     "kind": "chapter",
+     "number": 10
+    },
+    {
+     "label": "11",
+     "kind": "chapter",
+     "number": 11
+    },
+    {
+     "label": "12",
+     "kind": "chapter",
+     "number": 12
+    },
+    {
+     "label": "13",
+     "kind": "chapter",
+     "number": 13
+    },
+    {
+     "label": "14",
+     "kind": "chapter",
+     "number": 14
+    },
+    {
+     "label": "15",
+     "kind": "chapter",
+     "number": 15
+    },
+    {
+     "label": "16",
+     "kind": "chapter",
+     "number": 16
+    },
+    {
+     "label": "17",
+     "kind": "chapter",
+     "number": 17
+    },
+    {
+     "label": "18",
+     "kind": "chapter",
+     "number": 18
+    },
+    {
+     "label": "19",
+     "kind": "chapter",
+     "number": 19
+    },
+    {
+     "label": "20",
+     "kind": "chapter",
+     "number": 20
+    },
+    {
+     "label": "21",
+     "kind": "chapter",
+     "number": 21
+    },
+    {
+     "label": "Heat 3 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "22",
+     "kind": "chapter",
+     "number": 22
+    },
+    {
+     "label": "23",
+     "kind": "chapter",
+     "number": 23
+    },
+    {
+     "label": "24",
+     "kind": "chapter",
+     "number": 24
+    },
+    {
+     "label": "25",
+     "kind": "chapter",
+     "number": 25
+    },
+    {
+     "label": "26",
+     "kind": "chapter",
+     "number": 26
+    },
+    {
+     "label": "27",
+     "kind": "chapter",
+     "number": 27
+    },
+    {
+     "label": "28",
+     "kind": "chapter",
+     "number": 28
+    },
+    {
+     "label": "29",
+     "kind": "chapter",
+     "number": 29
+    },
+    {
+     "label": "30",
+     "kind": "chapter",
+     "number": 30
+    },
+    {
+     "label": "31",
+     "kind": "chapter",
+     "number": 31
+    },
+    {
+     "label": "32",
+     "kind": "chapter",
+     "number": 32
+    },
+    {
+     "label": "Heat 4 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "33",
+     "kind": "chapter",
+     "number": 33
+    },
+    {
+     "label": "34",
+     "kind": "chapter",
+     "number": 34
+    },
+    {
+     "label": "35",
+     "kind": "chapter",
+     "number": 35
+    },
+    {
+     "label": "36",
+     "kind": "chapter",
+     "number": 36
+    },
+    {
+     "label": "37",
+     "kind": "chapter",
+     "number": 37
+    },
+    {
+     "label": "38",
+     "kind": "chapter",
+     "number": 38
+    },
+    {
+     "label": "39",
+     "kind": "chapter",
+     "number": 39
+    },
+    {
+     "label": "40",
+     "kind": "chapter",
+     "number": 40
+    },
+    {
+     "label": "41",
+     "kind": "chapter",
+     "number": 41
+    },
+    {
+     "label": "42",
+     "kind": "chapter",
+     "number": 42
+    },
+    {
+     "label": "43",
+     "kind": "chapter",
+     "number": 43
+    },
+    {
+     "label": "44",
+     "kind": "chapter",
+     "number": 44
+    },
+    {
+     "label": "45",
+     "kind": "chapter",
+     "number": 45
+    },
+    {
+     "label": "46",
+     "kind": "chapter",
+     "number": 46
+    },
+    {
+     "label": "47",
+     "kind": "chapter",
+     "number": 47
+    },
+    {
+     "label": "48",
+     "kind": "chapter",
+     "number": 48
+    },
+    {
+     "label": "49",
+     "kind": "chapter",
+     "number": 49
+    },
+    {
+     "label": "50",
+     "kind": "chapter",
+     "number": 50
+    },
+    {
+     "label": "51",
+     "kind": "chapter",
+     "number": 51
+    },
+    {
+     "label": "Heat 5 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "Interlude: Minus",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "52",
+     "kind": "chapter",
+     "number": 52
+    },
+    {
+     "label": "53",
+     "kind": "chapter",
+     "number": 53
+    },
+    {
+     "label": "54",
+     "kind": "chapter",
+     "number": 54
+    },
+    {
+     "label": "55",
+     "kind": "chapter",
+     "number": 55
+    },
+    {
+     "label": "56",
+     "kind": "chapter",
+     "number": 56
+    },
+    {
+     "label": "57",
+     "kind": "chapter",
+     "number": 57
+    },
+    {
+     "label": "58",
+     "kind": "chapter",
+     "number": 58
+    },
+    {
+     "label": "59",
+     "kind": "chapter",
+     "number": 59
+    },
+    {
+     "label": "60",
+     "kind": "chapter",
+     "number": 60
+    },
+    {
+     "label": "61",
+     "kind": "chapter",
+     "number": 61
+    },
+    {
+     "label": "62",
+     "kind": "chapter",
+     "number": 62
+    },
+    {
+     "label": "63",
+     "kind": "chapter",
+     "number": 63
+    },
+    {
+     "label": "64",
+     "kind": "chapter",
+     "number": 64
+    },
+    {
+     "label": "65",
+     "kind": "chapter",
+     "number": 65
+    },
+    {
+     "label": "66",
+     "kind": "chapter",
+     "number": 66
+    },
+    {
+     "label": "Heat 6 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "67",
+     "kind": "chapter",
+     "number": 67
+    },
+    {
+     "label": "68",
+     "kind": "chapter",
+     "number": 68
+    },
+    {
+     "label": "69",
+     "kind": "chapter",
+     "number": 69
+    },
+    {
+     "label": "70",
+     "kind": "chapter",
+     "number": 70
+    },
+    {
+     "label": "71",
+     "kind": "chapter",
+     "number": 71
+    },
+    {
+     "label": "72",
+     "kind": "chapter",
+     "number": 72
+    },
+    {
+     "label": "73",
+     "kind": "chapter",
+     "number": 73
+    },
+    {
+     "label": "74",
+     "kind": "chapter",
+     "number": 74
+    },
+    {
+     "label": "75",
+     "kind": "chapter",
+     "number": 75
+    },
+    {
+     "label": "76",
+     "kind": "chapter",
+     "number": 76
+    },
+    {
+     "label": "77",
+     "kind": "chapter",
+     "number": 77
+    },
+    {
+     "label": "Heat 7 of 7",
+     "kind": "part-heading"
+    },
+    {
+     "label": "78",
+     "kind": "chapter",
+     "number": 78
+    },
+    {
+     "label": "79",
+     "kind": "chapter",
+     "number": 79
+    },
+    {
+     "label": "80",
+     "kind": "chapter",
+     "number": 80
+    },
+    {
+     "label": "81",
+     "kind": "chapter",
+     "number": 81
+    },
+    {
+     "label": "82",
+     "kind": "chapter",
+     "number": 82
+    },
+    {
+     "label": "83",
+     "kind": "chapter",
+     "number": 83
+    },
+    {
+     "label": "84",
+     "kind": "chapter",
+     "number": 84
+    },
+    {
+     "label": "85",
+     "kind": "chapter",
+     "number": 85
+    },
+    {
+     "label": "86",
+     "kind": "chapter",
+     "number": 86
+    },
+    {
+     "label": "87",
+     "kind": "chapter",
+     "number": 87
+    },
+    {
+     "label": "Horrible Two: A Parade of Horribles",
+     "kind": "part-heading"
+    },
+    {
+     "label": "Interlude: Quasar",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "88",
+     "kind": "chapter",
+     "number": 88
+    },
+    {
+     "label": "89",
+     "kind": "chapter",
+     "number": 89
+    },
+    {
+     "label": "90",
+     "kind": "chapter",
+     "number": 90
+    },
+    {
+     "label": "91",
+     "kind": "chapter",
+     "number": 91
+    },
+    {
+     "label": "92",
+     "kind": "chapter",
+     "number": 92
+    },
+    {
+     "label": "93",
+     "kind": "chapter",
+     "number": 93
+    },
+    {
+     "label": "94",
+     "kind": "chapter",
+     "number": 94
+    },
+    {
+     "label": "95",
+     "kind": "chapter",
+     "number": 95
+    },
+    {
+     "label": "96",
+     "kind": "chapter",
+     "number": 96
+    },
+    {
+     "label": "97",
+     "kind": "chapter",
+     "number": 97
+    },
+    {
+     "label": "98",
+     "kind": "chapter",
+     "number": 98
+    },
+    {
+     "label": "Epilogue",
+     "kind": "epilogue"
+    },
+    {
+     "label": "Interlude: Sydnee Iglacia",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "Interlude: Prime Minister Victory",
+     "kind": "unnumbered-chapter"
+    },
+    {
+     "label": "Interlude: Louis Santiago 2",
+     "kind": "unnumbered-chapter"
+    }
+   ],
+   "published": "Paperback, ebook and audiobook May 12, 2026",
+   "sources": [
+    {
+     "what": "chapter table",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/Book_8_Chapter_Summaries",
+     "cached": "cache/Book_8_Chapter_Summaries.wikitext"
+    },
+    {
+     "what": "chapter count cross-check: '98 Chapters)'",
+     "url": "https://chapter-summaries.com/books/a-parade-of-horribles/chapters/",
+     "cached": "cache/external/cs_a-parade-of-horribles.html"
+    },
+    {
+     "what": "book page (dates, editions)",
+     "url": "https://dungeon-crawler-carl.fandom.com/wiki/A_Parade_of_Horribles_%28Book%29",
+     "cached": "cache/A_Parade_of_Horribles_Book.wikitext"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{{Race_Infobox
+| type = Alien Race / Dungeon NPC
+| floors = All
+| image1 = Bopca by OutFold.jpg
+| caption-image1 = Art by u/Outfold, Reddit
+| height = short
+| npcs = '''FLOOR 1'''
+* [[Tally]]
+* [[Sebastian]]
+'''Floor 2'''
+* Qwist
+'''FLOOR 3'''
+* Gordo
+'''FLOOR 4'''
+* [[Wendita]]
+* Nodd
+'''FLOOR 6'''
+* Marta
+'''FLOOR 8'''
+* Pahzi
+* Vitasy
+}}{{Quote | quote = “My good sir, I must ask you sheath your sword immediately!” the Bopca cried. “This is a family establishment!”<ref>{{ref|2|4}} (p. 46). Dandy House. Kindle Edition.</ref>}}
+'''Bopca''' are an alien race, but often work as non-combatant [[NPCs]] inside the [[Dungeon]].
+
+==Description==
+Bopca are a stout, green-tinted, hairy dwarfish race that smell vaguely like wet moss.{{cite|1|9}} The females and males are equally shaggy.{{cite|3|2}}  In general, Bopca are good cooks but known for having "a miserly streak"; giving discounts goes against their better nature.{{cite|3|2}}
+
+An alien race, many Bopca signed contracts with [[Borant Corporation]] to work as [[NPCs|NPC]] [[Safe Rooms |safe room]] attendants; in exchange, Borant spared their homeworlds from [[transformation]].{{cite|1|14}} They are generally good cooks, but are known and, while they can't discuss the Dungeon's finer points with [[crawler|crawlers]], they can share information about [[Safe Rooms]] and [[Personal Space|Personal Spaces]].{{cite|1|10}}  They do not have access to the newsfeed, and instead receive a physical newsletter after each episode of ''[[Dungeon Crawler World: Earth]]''.{{cite|2|8}}
+
+Bopcas hate to discount anything, even if they don't reap any benefit from the higher price. One gets extra experience in the [[Negotiation Skill]] if a Bobca lowers their price. {{cite|3|2}}
+===Gallery===
+<gallery>
+Bopca by OutFold.jpg|Art by u/Outfold, Reddit
+Bopca by Erik Wilson.png|thumb|Official art by Erik Wilson {{cite|1|9}}
+Bopca Art by @frayedfables, Instagram.webp|thumb|Art by @frayedfables, Instagram
+</gallery>
+
+==Classes==
+===Bopca Protector===
+<blockquote>'''Caretaker of this saferoom.''' <br />'''This is a Non-Combatant [[NPCs|NPC]].''' <p>'''Bopca Protectors are magical, gnome-like creatures who exist solely to watch over Safe Rooms. They do everything from scrub the toilets to prepare your food. They are surly, smelly, and they never wash their hands.'''<ref>{{ref|1|9}} (p. 82). Dandy House. Kindle Edition.</ref></p></blockquote>
+
+This [[class]] of Bopca manage, clean, and cook for full-service [[Safe Rooms]] inside the Dungeon.{{cite|1|9}}  Their levels may vary widely from 21 to 63.{{cite|1|9}}{{cite|1|26}}  
+
+Beginning on the [[Fourth Floor]], crawlers can purchase [[Personal Space]]s and upgrades from Bopca Protectors.  The Bopcas are given a set price to present to crawlers, which can be negotiated down by up to 25%; however, the Bopca are incentivized with rewards (including their choice of location on the next floor, larger food budgets, etc.) to keep the prices high and for selling upgrades, and are known for being naturally adverse to discounts.  Crawlers receive extra [[skills|skill]] experience if they can talk a Bopca down.{{cite|3|2}}
+
+==Trivia==
+* Carl often likens the Bopca to dwarves, or straight-up calls them "'''gnomes'''."{{cite|3|2}}
+
+==References==
+<references />
+
+[[Category:Races]]
+[[Category:Syndicate Races]]
+[[Category:Personal Spaces]]
+[[Category:Dungeon Backstage]]

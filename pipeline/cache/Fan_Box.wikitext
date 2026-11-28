@@ -1,0 +1,163 @@
+{{Item
+|title=
+|image=
+|imagecaption=
+|type=[[Loot Boxes]]
+|keywords=
+|effects=Fans vote on specific items for crawlers
+|source=Viewership achievements
+|buy=
+|sell=
+}}
+
+{{Quote|I felt my stomach drop. ''You assholes'', I thought.|[[Carl]]{{cite|2|17}}}}
+
+The '''Fan Box''' is a [[Loot Boxes|Loot Box]] awarded to a [[crawler]] for gaining a massive fan following or for performing in an event that raises the crawler's public visibility. Its contents are chosen by an audience vote, and the box typically cannot be opened for thirty hours after it is awarded.{{cite|2|13}}
+
+== AI Description ==
+<blockquote>'''Admin Note: You have received your first Fan Box. Fan boxes contain items that are voted for by those who follow your progress. Once a box is received, you may not open it for thirty hours while the fans vote for the contents.'''{{cite|2|13}}</blockquote>
+
+== Description ==
+Box tier determines the electorate. A gold box polls only viewers who have added the crawler to their favorites list, more valuable boxes charge for a vote, and a legendary box may restrict the ballot to a single system.{{cite|2|17}}{{cite|7|58}}
+
+A fan box will not contain anything awful or physically harmful, but a worthless prize is a real risk, and trolls sometimes vote in the most useless item on the ballot.{{cite|2|17}} [[Mordecai]] warns crawlers not to get their hopes up over an early box.{{cite|2|13}} The boxes grow more significant deeper in the [[Dungeon]],{{cite|2|17}} where the prizes are meant to be unique items a crawler cannot obtain by any other means.{{cite|3|7}} A prize is not always an item, and may instead be an obligation such as a scheduled public appearance.{{cite|5|21}}
+
+Once the voting window closes, the crawler is notified that the box has become available.{{cite|3|7}} Like any other loot box, it may only be opened inside a true [[Safe Rooms|safe room]].{{cite|3|25}} The crawler has no visibility into the ballot and no way to influence it,{{cite|2|17}} though an outreach associate may learn the winning prize before the box is opened.{{cite|5|18}}
+
+One ballot entry hands the decision back to the crawler. Viewers may vote to summon the [[Prize Carousel]], which reveals nine prizes one at a time with no descriptions attached and gives the crawler ten minutes to choose one or forfeit the choice. Audiences rarely select it, and it comes up only a few times a season.{{cite|3|7}}
+
+== Story ==
+Boxes are grouped by the book in which the prize was received, which is not always the book in which the box was awarded.
+
+=== Book 2 ===
+{| class="fandom-table"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Gold
+|[[One Quadrillion! Achievement]]
+|[[Donut]]
+|Framed picture of [[Beatrice]] and [[Brad]]{{cite|2|17}}
+|-
+|Gold
+|One Quadrillion! Achievement
+|[[Carl]]
+|[[Xistera]]{{cite|2|17}}
+|}
+
+=== Book 3 ===
+{| class="fandom-table mw-collapsible mw-collapsed"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Platinum
+|[[They like me! They really like me! Achievement]]{{cite|3|2}}
+|Donut
+|[[Enchanted Mongoliensis Saddle]] for [[Mongo]]{{cite|3|7}}
+|-
+|Platinum
+|They like me! They really like me! Achievement{{cite|3|2}}
+|Carl
+|Prize Carousel selection: [[Dungeon Anarchist's Cookbook (Item)]]{{cite|3|7}}
+|-
+|Platinum
+|Most new followers in a thirty-hour period{{cite|3|22}}{{cite|3|25}}
+|[[Katia Grim|Katia]]
+|[[Enchanted Shade Gnoll Riot Forces Crowd Control Shield|Riot forces shield]] and [[Enchanted Shade Gnoll Riot Forces Telescoping Crowd Control Baton|baton]]{{cite|3|29}}
+|}
+
+=== Book 4 ===
+{| class="fandom-table mw-collapsible mw-collapsed"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Silver
+|Most switchovers during a battle{{cite|4|2}}
+|Carl
+|[[Enchanted Roll of Never-ending Duct Tape]]{{cite|4|11}}
+|-
+|Platinum
+|[[Janet Jackson’s Nipple Achievement|Janet Jackson's Nipple Achievement]]{{cite|4|28}}
+|Carl
+|Stand-up Frogger arcade cabinet{{cite|4|33}}
+|}
+
+=== Book 5 ===
+{| class="fandom-table mw-collapsible mw-collapsed"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Platinum
+|[[Double-Billed Achievement]]{{cite|5|12}}
+|Carl
+|Guest badge and fan booth at [[CrawlCon]], with three scheduled appearances{{cite|5|21}}
+|}
+
+=== Book 6 ===
+{| class="fandom-table mw-collapsible mw-collapsed"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Platinum
+|Singing at the [[Butcher's Masquerade Ball|Butcher's Masquerade]]{{cite|6|11}}
+|Donut
+|[[Bard's Golden Throat|The Bard's Golden Throat]]{{cite|6|11}}
+|-
+|Gold
+|Viewership during the meeting with [[Imogen]]{{cite|6|2}}
+|Carl
+|[[Massage Coupon|Massage coupon]] for a [[Desperado Club]] back room spa{{cite|6|11}}
+|}
+
+=== Book 7 ===
+{| class="fandom-table mw-collapsible mw-collapsed"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Gold
+|Viewership at an Earth homeless shelter{{cite|6|50}}
+|Carl
+|Roughly 2,000 rounds of ammunition and an unenchanted leather shoulder holster{{cite|7|4}}
+|}
+
+=== Book 8 ===
+{{Spoiler|book=8|spoiler=<p>The legendary box arrives as an enormous cobra head resembling the late crown princess [[Vinata]] and dumps its contents across the safe room.{{cite|8|10}} Its prize is the traditional naga wedding gift of the holdings of the defeated, added to the box by the public jury that approved [[Chandra]]'s claim on Carl as her husband under Widow's Rights.{{cite|8|Interlude Chandra}}</p>}}
+{| class="fandom-table mw-collapsible mw-collapsed"
+!Tier
+!Awarded for
+!Crawler
+!Prize
+|-
+|Legendary
+|[[Holistic Achievement|Holistic! Achievement]], voted on only by [[Naga]] viewers{{cite|7|58}}
+|Carl
+|The contents of [[Rishi]]'s household, including ruined furniture, garbage, unlicensed merchandise, and a damaged participation trophy{{cite|8|10}}
+|}
+
+== Trivia ==
+* Fan boxes are voted on by readers subscribed to Matt Dinniman's Patreon.
+* [[Mordecai]] says his own first fan box held a skyfowl sex toy.{{cite|2|17}}
+
+== Speculation ==
+* The ballot may draw on a crawler's own history rather than a generic prize pool, given the framed photograph of [[Beatrice]] and Brad among Donut's earliest fan box prizes.{{cite|2|17}}
+
+== References ==
+<references />
+
+{{Navbox Items}}
+
+[[Category:Items]]
+[[Category:Loot Boxes]]
+[[Category:Floor 3]]

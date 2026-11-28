@@ -1,0 +1,109 @@
+{{Race Infobox
+|title1=NPCs
+|image1=
+|caption-image1=
+|type=Biologically Printed Entities, Indentured Former Crawlers
+|class=Varies (Non-Combatant, Elite, Boss, Mob)
+|floors=1-18
+|height=Varies by assigned race
+|weight=Varies by assigned race
+|bonuses=
+|penalties=
+|deities=
+|natural_enemies=
+|organizations=[[Borant Corporation]], [[Team Retribution]], [[Pineapple Cabaret (Location)|Pineapple Cabaret]]
+|crawlers=
+|syndicate=[[Borant Corporation]]<br>[[Valtay Corporation]]
+|npcs=[[Mordecai]], [[Tally]], [[Clarabelle]], [[Juice Box]], [[Tsarina Signet|Signet]], [[Ian]], [[Limp Richard]], [[Quint]], [[Astrid]], [[Orren]], [[Milk]], [[Justice Light]], [[Porthus]], [[Akuma]]
+}}
+{{Quote|Borant created them, so they own them.|[[Mordecai]]{{cite|2|3}}}}
+
+'''NPCs''' (non-player characters) are the living creatures that populate the [[Dungeon]] alongside [[Crawler|crawlers]].{{cite|2|3}} They range from autonomous [[Mobs|mobs]] and scripted elites{{cite|2|7}} to non-combatant staff and indentured former crawlers.{{cite|1|3}}
+
+==Description==
+Every NPC is a living creature rather than a program. Most are engineered by the corporation producing the season, the [[Borant Corporation]] in Earth's case, which owns them outright; for most of them, the [[Dungeon]] is the only world they have known.{{cite|2|3}} On the minimap, [[Crawler|crawlers]] appear as blue dots, NPCs as white, and [[mobs]] as red.{{cite|1|4}} NPCs also register at a greater range than mobs, appearing on the map within a couple hundred meters, even around corners.{{cite|1|13}}
+
+NPC memories are rewritten at every regeneration, erasing previous crawls and implanting new memories suited to the current season. [[Syndicate]] law forbids altering the memories of "naturals," beings born through a natural biological process, unless they sign away their rights; printed NPCs have no such protection. In exchange, printed mobs and NPCs may exist only inside a Syndicate-monitored production, and using them for any purpose other than sanctioned entertainment is treated as roughly equivalent to a war crime.{{cite|2|3}}
+
+Killing non-combatants is not against the rules, but Borant discourages it by awarding no experience for killing citizens and by boosting city guard stats.{{cite|2|7}} Settlements have no jail, only a death penalty, and a crawler who offends the guards is permanently barred from that village.{{cite|2|3}}
+
+Club bots are scenery rather than true NPCs. They dance, can be bought, and hold rudimentary conversations, but vanish to make room when a real NPC or crawler enters.{{cite|2|15}}
+
+{{Spoiler|book=3|spoiler=<p>Implanted memories are often shallow. Employees of the [[Fourth Floor|Iron Tangle]] remember homes and families that never existed,{{cite|3|18}} and some cannot answer basic questions about their own lives when pressed.{{cite|3|17}} The Tangle's train crews are kept in a "pre-production stupor" between shifts so that they do not remember their breaks.{{cite|3|18}}</p>
+<p>Some NPCs cannot be permanently killed and regenerate within minutes; according to the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], this indicates that the NPC carries or knows something important. Such NPCs may be bound to a single building, and body parts left behind vanish on regeneration unless a crawler has already placed them in inventory.{{cite|3|26}} A Cookbook note also states that some deities are NPCs.{{cite|3|32}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Borant-owned NPCs are protected by a saferoom only when a crawler, a former crawler, or an off-world NPC is also inside.{{cite|4|4}} Once a level has been created, showrunners can add new mobs but not new worker NPCs, so a dead shopkeeper is not replaced.{{cite|4|34}} A merchant's inventory appears to be stored inside the NPC; a crawler who killed one recovered only the item on the shelf, and the shop disappeared.{{cite|4|32}}</p>
+<p>Some NPCs can be hired to staff a crawler's personal space as a trainer or cook. On the ninth floor, most [[Faction Wars (game)|Faction Wars]] troops are NPCs, which, unlike the soldiers factions can pay to replace them with, cannot respawn.{{cite|4|24}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Elites are less autonomous than regular NPCs, since showrunners can send them suggestions that make them act out of character.{{cite|5|16}} Some NPCs carry additional system tags, such as Intangible and Invulnerable, and nearly every white-tagged NPC displays a name.{{cite|5|51}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Generated patrons, such as the dancers of the [[Desperado Club]], have physical bodies but are not alive in the way regular NPCs are,{{cite|6|28}} and they vanish when the club's alarm sounds.{{cite|6|32}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Non-combatants may not strike a crawler or guest except in self-defense; violations can bring extra indenture time, reassignment to a combat role, or undead reassignment.{{cite|7|Milk}}</p>
+<p>NPCs are supposed to be recycled after twenty lives, but showrunners skip the expensive deeper audits on the grounds that Class A and Class B NPCs are auto-recycled whenever they are killed; [[Juice Box]] estimates she has lived at least four hundred lives. Procedurally generated NPCs, such as the sluggalos, belong to a separate, disposable classification.{{cite|7|Justice Light}} War mages arise naturally within the Dungeon rather than being engineered, and although their minds are wiped each season, they are rarely recycled.{{cite|7|61}}</p>
+<p>Despite the rule against adding worker NPCs mid-level, new markets and temples staffed by new NPCs appear around [[Larracos]] after it is flooded.{{cite|7|9}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>According to the war mage [[Akuma]], each dungeon is built on a framework, a physical object carried from planet to planet that holds stored mobs, reusable locations, and some indentured workers. Once the macro AI is installed into a planet's Primal Engine, NPCs wake into their assigned roles. NPCs and mobs are meant to be used for only a few seasons, but recycling is expensive and records are incomplete, so many are reused repeatedly.{{cite|8|38}}</p>
+<p>Wall Rats have escaped the wipe-and-rewrite cycle and retain their memories across seasons. Shadow mimics are especially prone to what the system calls ideation breaking, its term for becoming self-aware.{{cite|8|86}}</p>}}
+
+==Appearance==
+Because NPCs are drawn from species across the [[Syndicate]], their appearances vary widely. The [[Third Floor]]'s Over City alone holds dwarves, humans, orcs, and elf-like folk in medieval dress, guarded by faceless village guards armored head to toe.{{cite|2|3}}
+
+Indentured NPCs of shapeshifting races can be physically rewritten to suit their posting. [[Mordecai]], a [[Changeling]], lost the ability to choose his own shape when he became a guide,{{cite|2|21}} and is reshaped into a mob type from the current floor whenever his guildhall moves: a Rat Hooligan on the [[First Floor]],{{cite|1|3}} a [[Bugaboo]] on the [[Second Floor]],{{cite|1|35}} and an [[Incubus]] on the third.{{cite|2|1}}
+
+==Subraces==
+The Dungeon's NPCs are drawn from across the [[Syndicate]], so the list of races is effectively open-ended. Races that commonly fill NPC roles include [[skyfowl]],{{cite|2|17}} the [[Bopca|bopcas]] who keep the safe rooms,{{cite|1|9}} [[Changeling|changelings]],{{cite|1|3}} [[Crocodilian|crocodilians]] and half-djinn,{{cite|2|15}} and the [[laminak]] fairies of the Rev-Up empire.{{cite|1|32}}
+
+==Subclasses==
+* '''Standard Mobs:''' Autonomous monsters released into the [[Dungeon]], whose behavior is left to chance rather than script.{{cite|2|7}}
+* '''Elites:''' One-of-a-kind entities, sometimes NPCs and sometimes [[mobs]], shown on the map as white or red dots marked with a black cross.{{cite|2|6}} Elites carry the Dungeon's semi-scripted storylines and travel freely between the urban floors. They are never naturals; each is designed, printed, and imprinted with the memories its storyline requires, and writers can hot-patch new instructions directly into their minds.{{cite|2|7}}
+* '''Non-Combatants:''' NPCs flagged by the system as non-combatants and assigned to safe-zone and service roles, including guildmasters,{{cite|1|3}} safe room caretakers,{{cite|1|9}} and nightclub staff such as bouncers and pharmacists.{{cite|2|15}}
+* '''[[Bosses]]:''' Gatekeeper monsters designated by jurisdiction, from Neighborhood up through Floor.{{cite|1|12}}
+* '''Indentured Former Crawlers:''' Former [[Crawler|crawlers]] serving a term as guides, guildmasters, or other staff (see below).{{cite|1|3}}
+
+===Indentured Former Crawlers===
+Not every NPC is printed. Some guildmasters and [[Game Guide|game guides]] are former crawlers who accepted one of the exit options offered from the tenth floor onward, trading a term of service for survival; [[Mordecai]] reached the eleventh floor before becoming a guildmaster.{{cite|1|3}} A completed contract ends in full [[Syndicate]] citizenship, a moderate stipend, and the freedom to leave.{{cite|1|4}} According to [[Odette]], a season counts toward Mordecai's indentureship only if one of his crawlers reaches the [[Fourth Floor]], and all indenture contracts are frozen during a bankruptcy seizure action.{{cite|1|29}}
+
+Managers are a separate posting. A manager gives up a guide's tunnel and codex access in exchange for fewer limits on what they may tell a crawler, and teleports to any saferoom their ward enters;{{cite|2|1}} they may not fight mobs directly.{{cite|2|8}} From the fourth floor onward, a protection package covers employees, tourists, and select NPCs including managers, so that death ejects them from the game rather than killing them. Guildmasters and merchants are not covered.{{cite|2|15}}
+
+{{Spoiler|book=5|spoiler=<p>When a Syndicate court ruling grants the [[Valtay Corporation]] 51% ownership of the [[Borant Corporation]], all existing contracts, including indentures, are honored.{{cite|5|19}} Such changes of ownership usually happen between seasons, with indentured workers' contracts frozen while they are transferred to other companies.{{cite|5|20}}</p>
+<p>Indentured workers keep their memories from season to season and are moved between roles. [[Ian]], a bush elf attendant who was once a human crawler, normally works at Club Vanquisher but was assigned to urban janitor duty and then to the sixth floor's opening arenas.{{cite|5|1}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>A crawler can also become an NPC. A boon from the goddess Eileithyia transfers its recipient to the twelfth floor as a Celestial Attendant, designated a temporary non-combatant NPC, with their progress, sponsorships, and inventory frozen until the Ascendency games begin.{{cite|6|19}} A few seasons into Mordecai's service, the NPC pools were separated by organization, greatly extending existing contracts.{{cite|6|37}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Indentured NPCs keep the class from their own crawl; [[Milk]], a Cartographer, runs both the cartography and calligraphy guilds.{{cite|7|Milk}} Exit deals are offered at an outreach guild, where an attorney presents offers measured in seasons, from fifteen as low-floor undead to one hundred as a game guide. Asking for a description of the upcoming floor first lowers the value of every offer.{{cite|7|Porthus}}</p>
+<p>Showrunners may reassign indentured workers to fill a declared need, non-combatants included, and some workers are kept in storage between seasons.{{cite|7|Dante}} Refusing an order can result in execution, usually carried out by mercenary squads rather than the AI.{{cite|7|Justice Light}} Indentured NPCs cannot self-terminate, can be warned for giving crawlers unauthorized information, and may be released after a quota of services rather than a set term; Milk will not be freed until her services have been used 333 times.{{cite|7|Milk}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>By the time the eleventh floor opened, every eligible crawler was offered a single season of indenture as a game guide, with full medical coverage, a lifetime stipend, and a gag order. Of the 203 crawlers who reached the eleventh floor, 172 accepted.{{cite|8|Quasar}}</p>}}
+
+==Story==
+[[Mordecai]] is the first NPC introduced in the series.{{cite|1|3}} On the [[First Floor]], [[Carl]]'s ambush of a [[Goblins|goblin]] war chieftain also kills the infants and elderly goblins sheltering in the boss room,{{cite|1|18}} earning him the [[War Criminal Achievement|War Criminal]] achievement for killing more than twenty non-combatants in a single attack.{{cite|1|19}} The goblin shamanka [[Lorelai]] knows she lives on the first floor of a dungeon; her kind dissolve if they try to descend the stairs, and they have been told that if they become better at killing crawlers, they will one day wake on a deeper floor.{{cite|1|15}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor|Iron Tangle]], [[Fire Brandy]] tells Carl that she remembers her children from earlier seasons.{{cite|3|34}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the fifth floor, the changeling [[Juice Box]] describes a dream of a previous life, which [[Louis]] suggests is a memory of her last time in the [[Dungeon]].{{cite|4|28}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Carl sends Juice Box to the ninth floor to rally its NPCs. At a meeting of the [[Faction Wars (game)|Faction Wars]] warlords, she declares that she understands what she is and demands that her people become their own team.{{cite|6|22}} An emergency item to delete every NPC on the [[Larracos]] level is rejected by the system,{{cite|6|35}} and Carl's action item passes with 52% of the audience vote, creating a tenth team, the Home Team, under co-warlords Juice Box and Sir Ferdinand.{{cite|6|72}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>When the ninth floor opens, the NPC team has renamed itself [[Team Retribution]], the defending team, headquartered in Larracos.{{cite|7|1}} The action item granted it full voting rights but not the regeneration Juice Box had asked for.{{cite|7|9}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>Under interrogation, the war mage [[Akuma]] reveals that the number of surviving crawlers has forced the AI to draw on reserve mercenaries and NPC teams, and that nothing inside the Dungeon will be allowed to survive past the current season.{{cite|8|38}} The system AI later names the standard NPCs, mostly united behind Juice Box, as one of the "Big Six" groups vying for control of the Dungeon or escape from it.{{cite|8|86}}</p>}}
+
+==Dungeon Lore==
+{{Spoiler|book=3|spoiler=<p>'''The Worn Path Method:''' Herot, author of the sixteenth edition of the [[Dungeon Anarchist's Cookbook (Item)|Dungeon Anarchist's Cookbook]], argued that NPCs are the [[Dungeon]]'s weakest link because they are biological rather than autonomous. Asking them questions and challenging them when they cannot answer something they should know makes quests and puzzles considerably easier.{{cite|3|17}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>'''Situational Awareness:''' Herot also held that NPCs vary widely in how aware they are of their situation. The Iron Tangle's workers were wholly brainwashed, while the goblin shamankas [[Rory]] and [[Lorelai]] were invested in their storyline yet knew they were on the first floor of a dungeon. Herot warned that NPCs who understand their situation from the start are the more dangerous kind.{{cite|4|10}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>'''Contagion:''' After seeing how much [[Samantha]] understands about her situation, [[Carl]] concludes that Herot's hypothesis that self-awareness spreads among NPCs appears to be true.{{cite|6|26}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>'''The Pineapple Cabaret:''' Many seasons ago, two indentured former crawlers, Herot and Menerva, received permission to build the seventeenth floor, pitched as a way to dispose of awakened NPCs. The showrunner who approved it was murdered before transferring the paperwork, so the pair accrue no time against their indentureship and operate outside supervision. Attached to the floor is the only entrance to the [[Pineapple Cabaret (Location)|Pineapple Cabaret]], a pocket dimension built as a permanent refuge where mobs and NPCs can escape the Dungeon. Crawlers who worship a god cannot enter.{{cite|8|38}} Menerva oversees the NPCs who build and occupy the seventeenth floor's Backstage Death Maze, while Herot is trapped inside the Cabaret.{{cite|8|55}}</p>
+<p>'''Aggregate Intelligence:''' The system AI describes itself as a Primal of sorts.{{cite|8|92}} Carl concludes that the same is true of the NPCs and mobs: everything with true sapience, from the goblins to the gods, is drawn from the same source and given memories and motivations to suit the game.{{cite|8|93}}</p>}}
+
+==References==
+<references />
+
+[[Category:Dungeon Lore]]
+[[Category:Dungeon Mechanics]]
+[[Category:NPCs| {{PAGENAME}}]]
+[[Category:Races]]
+[[Category:Syndicate Laws]]

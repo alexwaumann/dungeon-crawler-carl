@@ -1,0 +1,24 @@
+{
+  "id": "desperado-club",
+  "name": "The Desperado Club",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 19 },
+  "tagline": "Shady members-only club. Entry pass: a dagger tattoo burned onto you.",
+  "aliases": [{ "text": "Desperado Club" }, { "text": "the Desperado" }, { "text": "Desperato" }, { "text": "Desperado Pass" }],
+  "images": [],
+  "art": "A pub door at the back of which a red, glittering door opens into an alien nightclub with casino tables, dancers and a pharmacy. A bouncer checks pass tattoos. (The interior is first seen in Book 2 ch15; image 1 could show just the bleeding-dagger pass tattoo.)",
+  "chips": [{ "kind": "role", "value": "Members' club" }, { "kind": "role", "value": "Nightclub", "since": { "book": 2, "chapter": 15 } }],
+  "facts": [
+    { "id": "pass", "text": "Carl's pass tattoo is on his neck; Donut's is over her shoulder blade." },
+    { "id": "vanquisher", "text": "Holding it rules out ever getting a rival Vanquisher pass." },
+    { "id": "class-lock", "text": "Pass holders can't become clerics, paladins or some monks.", "since": { "book": 2, "chapter": 2 } },
+    { "id": "vibe", "text": "First visit on the Third Floor: Vegas, Mardi Gras and 70s disco.", "since": { "book": 2, "chapter": 15 } },
+    { "id": "pocket", "text": "A pocket dimension: every entrance on a floor opens into one club.", "since": { "book": 2, "chapter": 15 } },
+    { "id": "hunting-stairs", "text": "A locked inner stairway is marked \"The Hunting Grounds\".", "since": { "book": 2, "chapter": 15 } }
+  ],
+  "links": [
+    { "to": "third-floor", "relation": "located-in", "since": { "book": 2, "chapter": 15 } },
+    { "to": "sixth-floor", "relation": "see-also", "since": { "book": 2, "chapter": 15 } }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Desperado_Club", "https://dungeon-crawler-carl.fandom.com/wiki/Quint"]
+}

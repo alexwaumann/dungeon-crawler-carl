@@ -1,0 +1,21 @@
+{{stub}}
+
+{{Item
+|title={{PAGENAME}}
+|type=[[Personal Space]] Upgrade
+|effects=
+|source=[[Dungeon]] Market
+|buy=255,000 Gold}}
+
+The '''{{PAGENAME}}''' is a [[Personal Space]] upgrade that allows for [[Crafting]] tables to be placed in the space. The room takes up about a quarter of a level 5 personal space.{{cite|3|3}}
+
+==Story== 
+===Book 3=== 
+[[Mordecai]] insists that [[Carl]] buys the Enhanced Crafting Studio for the [[Royal Palace of Princess Donut]].{{cite|3|2}}
+
+
+==References==
+<references />
+[[Category:Personal Spaces]]
+[[Category:Crafting Tables]]
+[[Category:Crafting]]

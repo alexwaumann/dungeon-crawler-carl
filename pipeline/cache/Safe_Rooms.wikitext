@@ -1,0 +1,178 @@
+{{Location
+|title=Safe Rooms
+|image=Safe room Art by @frayedfables, Instagram.webp
+|imagecaption=Art by @frayedfables, Instagram
+|map=
+|mapcaption=
+|type=Dungeon Mechanic
+|system=
+|planet=Earth
+|location=All Dungeon Floors
+|species=[[Bopca|Bopca Protectors]]
+|organization=[[Borant Corporation]] / [[Syndicate]]
+|characters=[[Tally]], [[Sebastian]], Gordo, [[Fitz]], Nodd, [[Wendita]], Xander, Pahzi, Qwist, [[Mordecai]]
+|first=Book 1, Chapter 5
+}}
+{{Quote|The safe rooms will always appear on your map, even if they're within the fog of war. ... The safe rooms will have restrooms, sleeping cubicles, and some will even have food and fountains with healing potions.|[[Mordecai]]{{cite|1|5}}}}
+'''Safe Rooms''' are protected areas found throughout the [[Dungeon]] where [[crawler]]s cannot be attacked. They always appear in green on a crawler's [[Map|minimap]],{{cite|1|8}} even in areas otherwise hidden by the "fog of war."{{cite|1|5}}
+
+==Function==
+When a [[crawler]] enters a safe room, they receive the notification '''Entering Safe Room.'''{{cite|1|9}} All guildhalls are safe areas, but not all safe areas are guildhalls.{{cite|1|5}}
+
+Crawlers must be inside a safe area to open [[Loot Boxes|loot boxes]]{{cite|1|2}} and, after [[Third Floor]] race and [[class]] selection, to distribute [[Player Stats|stat points]] earned by leveling up.{{cite|2|7}} If a crawler has a [[Manager Benefit|Manager]], the manager instantly teleports into any safe room that crawler enters{{cite|2|1}} and appears to return to their own base when the crawler leaves.{{cite|2|6}}
+
+{{Spoiler|book=5|spoiler=<p>Some events leave crawlers without access to one. The castle hosting the [[Butcher's Masquerade Ball]] had no safe rooms, so prize boxes won there could not be opened until afterward.{{cite|5|69}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>A dungeon-born pet who becomes a crawler after the Third Floor must find a safe room to choose a class,{{cite|8|16}} and is assigned a temporary game guide there.{{cite|8|94}}</p>}}
+
+==Protections==
+===Crawler Violence===
+[[Crawler]]s in a safe room are protected from attack and injury, and anyone who attacks them is punished.{{cite|2|15}} Stealing and violence are both forbidden, and the rule is enforced with a three-strike policy:{{cite|1|20}}<div class="half-space-list">
+# ''First Strike:'' The crawler is frozen in place for about 100 seconds and made to listen to an automated lecture about "playing nice" while the word '''Naughty''' blazes over their head.{{cite|1|20}}
+# ''Second Strike:'' The crawler is frozen in place for one hour.{{cite|1|20}}
+# ''Third Strike:'' The crawler is stripped of all [[Inventory|gear]] and teleported into a mob nest.{{cite|1|20}}</div>
+
+The freeze takes effect the instant an attack begins. When [[Frank Q]] and [[Maggie My]] opened fire on [[Carl]] and [[Donut]] in a [[First Floor]] safe room, both were frozen as they pulled their triggers.{{cite|1|20}}
+
+{{Spoiler|book=4|spoiler=<p>The protection covers everyone inside, friend or foe; [[Mordecai]] warned that the system would not let Carl tie up a dangerous ally and leave him in a safe room.{{cite|4|14}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>The strike system applies to [[hunters]] as well. A hunter who attacked [[Bomo]] twice in a [[Zockau]] safe room was frozen for a minute the first time and for an hour the second.{{cite|5|38}} It also applies within a party and to reflexive attacks: Donut received a strike when she nearly bit Carl's hand in a safe room.{{cite|5|60}} The ban on theft lasts only as long as an item's owner stays in the room.{{cite|5|70}}</p>}}
+
+===Loopholes===
+{{Spoiler|book=5|spoiler=<p>[[Lucia Mar]] regularly cast a teleportation spell inside safe rooms that carried everyone in the room to an escape point she had set outside. She also set teleport traps just inside safe room doors, which the system allows because the trap module itself sits outside at the destination.{{cite|5|35}} Non-attack spells, such as dispel magic, can still be cast inside a safe room.{{cite|5|35}} Other known methods of forcing a crawler out include a "phase trick" and the "Bopca ejection method," though protection spells layered over a safe room can block them.{{cite|5|38}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>During [[Faction Wars (game)|Faction Wars]], nearly every team with non-NPC officers built its stronghold around a safe room entrance.{{cite|7|12}} However, anyone who has once used a safe room entrance can return through it with a "doggie door" upgrade, which places a door to their own safe room in the situationally-generated hallway outside. The Reaver team used this route to sneak troops into the [[Royal Court of Princess Donut|Royal Court]]'s castle,{{cite|7|29}} although a team can bring only a limited number of NPCs into its own safe room.{{cite|7|31}}</p>}}
+
+===Mobs and Bosses===
+[[Mobs]] do not attack crawlers inside a safe room, and the AI negates any attack made inside a safe area.{{cite|1|36}} A safe room door may not open from the outside while mobs are nearby,{{cite|1|10}} but crawlers inside can still open it.{{cite|1|40}} If the door is open, mobs may wander in and interact with the room and its occupants.{{cite|1|20}} A mob that attempts to attack anyone inside is immediately teleported away,{{cite|1|20}} though not far: a [[Rage Elemental]] repeatedly ejected from a [[Second Floor]] safe room returned within 75 to 120 seconds each time.{{cite|1|40}} A pet that turns hostile after being fed an [[Enhanced Pet Biscuit|enhanced pet biscuit]] in a safe area is likewise teleported to a random place within one square mile (2.59 km<sup>2</sup>).{{cite|1|5}}
+
+{{Spoiler|book=6|spoiler=<p>A boss that does not attack is not teleported away. On the [[Eighth Floor]], the City Boss [[Asojano]] walked into a safe room Carl's party had just entered{{cite|6|10}} and was allowed to stay because he never attacked, while the hostile ghommids who followed him were teleported away.{{cite|6|11}} The party received the [[Interloper Achievement|Interloper]] achievement for the encounter.{{cite|6|11}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>The rules extend to sapient items: a cursed sock that attacked a crawler inside a safe room was teleported away like any mob.{{cite|8|59}}</p>}}
+
+===Durability===
+{{Spoiler|book=3|spoiler=<p>Donut's [[Hole Spell|Hole]] spell cannot be used on safe room doors.{{cite|3|16}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Safe rooms survive even when everything around them is destroyed, such as during aerial bombardment. According to Mordecai, a safe room is fully protected while a crawler, former crawler, or off-world NPC is inside, but one holding only Borant-owned NPCs is probably destroyed along with its surroundings.{{cite|4|4}} After a neighboring bactrian town was bombed flat, its one remaining safe room was still usable,{{cite|4|13}} and held the only bactrian found alive.{{cite|4|15}}</p>
+<p>Safe rooms are not fully insulated from conditions outside. When a god rampaged outside one [[Fifth Floor]] bubble, crawlers sheltering inside reported that the door was glowing red hot{{cite|4|28}} and the interior doorknobs were melting.{{cite|4|29}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>Occupants can still feel what happens outside; crawlers who entered one just before a large explosion were thrown off their feet as the building shook.{{cite|5|5}} The Gehenna Bramble that overran much of the [[Sixth Floor]] could engulf everything except stairwells and safe rooms,{{cite|5|52}} and never breached the safe room walls in the towns it swallowed.{{cite|5|70}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Safe rooms themselves cannot be damaged, unlike the doorways the system attaches to them for certain guild upgrades.{{cite|7|6}} When the city of Larracos on the [[Ninth Floor]] was destroyed, several of its safe rooms remained as doorways set into the walls of the resulting pit.{{cite|7|86}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Eleventh Floor]], Mordecai warned that safe rooms were not safe from the nine-tier attack; one crawler sheltering inside was affected and survived only because of quick healing.{{cite|8|95}}</p>}}
+
+===Visibility===
+According to Frank Q, a crawler sleeping in a safe room does not appear on the [[minimap]], and appears intangible and translucent to anyone outside their [[party]].{{cite|1|20}} Safe rooms do not block every form of spying, however: a [[Suppurating Eye Spell|Suppurating Eye]] spell cast onto a letter Carl had taken out of his inventory in the Narwhal's safe room{{cite|2|17}} let the caster see and hear everything nearby.{{cite|2|21}}
+
+{{Spoiler|book=5|spoiler=<p>Anyone inside a safe room does not appear on the map to those outside, even after a Ping spell reveals everything else nearby.{{cite|5|61}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>An [[Eye in the Sky Scroll|Eye in the Sky]] scroll can locate its target anywhere unless they are in a safe room or using advanced hiding skills or spells.{{cite|6|60}}</p>}}
+
+==Restrictions==
+===Closure===
+On the [[First Floor]], there was no limit on how long a [[crawler]] could stay in a safe room, though staying inside offered no protection from level collapse.{{cite|1|5}} Because so many crawlers remained in safe rooms through the collapse of the First Floor, the dungeon announced partway through the [[Second Floor]] that all safe rooms and safe areas would close one hour before level collapse, teleporting any crawlers still inside to just outside the room. A "Time to Safe Room Closure" countdown appears alongside the level collapse timer.{{cite|1|39}}
+
+Event quests can also close safe rooms. When the [[Fools Who Broke the Glass Quest|Fools Who Broke the Glass]] event quest began on the [[Third Floor]], crawlers inside the quest zone had sixty seconds to enter a safe room if they wished to opt out, after which all safe room access within the zone was shut off until the quest ended. Quest hosts, who cannot opt out, are barred from safe rooms entirely.{{cite|2|24}}
+
+{{Spoiler|book=5|spoiler=<p>Partway through the [[Sixth Floor]], the dungeon introduced the "blood bar," a status bar that limits safe room access, including access to [[Personal Space|Personal Spaces]], for [[hunters]] and crawlers alike. The bar counts down while its owner is inside a safe area, and a full bar grants ten Earth hours. A crawler whose bar empties while inside is teleported to a random location outside, and a crawler with an empty bar cannot enter a safe room at all, including guildhalls and pubs that double as safe rooms. The bar is filled by killing.{{cite|5|52}}</p>
+<p>Any killing counts: hunters in a bramble-choked town kept their bars filled by cutting back the Gehenna Bramble.{{cite|5|70}} The [[Desperado Club]] applies the rule only at its door; a crawler needs a full blood bar to enter, but the bar does not drain inside.{{cite|5|58}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>The blood bar returned on the [[Ninth Floor]] once the fighting phase of [[Faction Wars (game)|Faction Wars]] began, applying to everyone so that no one could hide in a safe room for the whole floor.{{cite|7|12}} Dungeon-born mercenaries were not affected by it.{{cite|7|32}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], the blood bar was in effect from the start, with every crawler beginning on a full ten-hour bar.{{cite|8|7}} Safe room access was also blocked whenever a race heat was underway{{cite|8|1}} and during pit stops.{{cite|8|44}}</p>}}
+
+===Spells and Items===
+Only a few [[Magic & Spells|spells]], such as [[Clockwork Triplicate]], work inside a safe room, and spells cast there do not appear to gain experience.{{cite|2|5}}
+
+Explosives are rendered inert inside a safe room and display an "Inert While in Safe Room" status, with their true status noted in parentheses. This lets crawlers handle and assemble ordnance indoors, although the explosive's underlying timer keeps counting down.{{cite|1|40}} Some items cannot be used in a safe room at all; [[Donut]] received an error message when she tried to scratch off a [[Dungeon Gold Rush|lottery ticket]] in one.{{cite|1|39}}
+
+{{Spoiler|book=3|spoiler=<p>Other items work only inside a safe room. The [[Seize the Day Toothpaste]], which multiplies a crawler's damage against bosses for 30 hours, can only be applied in one.{{cite|3|15}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>Smoke bombs are an exception to the explosives rule and can still go off inside a safe room.{{cite|4|18}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>A dread trap carried into a safe room still activates if touched, but its poison has no effect there.{{cite|8|61}}</p>}}
+
+==Layout==
+On the upper [[tutorial]] floors, safe rooms appear every few miles{{cite|1|20}} and take the form of restaurants, waiting areas, and other spaces teleported intact from Earth's surface, including a Polish fast food restaurant,{{cite|1|9}} a bus station or DMV waiting area,{{cite|1|19}} an Alabama Waffle House and a Peruvian Taco Bell,{{cite|1|22}} and a storm shelter with its restroom signs in French.{{cite|1|30}} Their windows show nothing but solid walls beyond.{{cite|1|9}}
+
+On the [[Third Floor]], the inns in each village are listed as safe rooms on the [[Map|minimap]],{{cite|2|3}} such as the Belly-Rubbed Pug, a renaissance fair-style pub that kept the three screens and general layout of the staffed safe rooms on the floors above.{{cite|2|4}} Further safe rooms are scattered throughout the ruins outside the villages, and holographic signposts point the way to them.{{cite|2|3}}
+
+{{Spoiler|book=3|spoiler=<p>On the [[Fourth Floor]], safe rooms appear at every transfer station of the Iron Tangle and return to the style of the first two floors, such as fast food restaurants{{cite|3|2}} and an enclosed mall food court.{{cite|3|15}} Not every establishment with a screen is a safe room: the Downward Dog, a hidden tavern on the Fourth Floor, had a screen and a Personal Space entrance, but crawlers could not open boxes there and were not protected from mobs.{{cite|3|25}}</p>}}
+
+{{Spoiler|book=4|spoiler=<p>On the [[Fifth Floor]], [[Mordecai]] explained that a bar whose proprietor is not a Bopca has roughly a 50/50 chance of being a true safe room.{{cite|4|4}} Some were hidden, such as the All-Seeing Spleen, which sat beneath a trap door in the rocky ground.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=5|spoiler=<p>On the [[Sixth Floor]], every pub has an entrance to the crawlers' Personal Space, but only some are true safe rooms; of the seven pubs on one street, only the smallest was a real one.{{cite|5|5}} A true safe room may look like a pub from outside but hold a fast food restaurant within.{{cite|5|7}}</p>}}
+
+{{Spoiler|book=6|spoiler=<p>Safe rooms on the [[Eighth Floor]] included a coffee shop in Havana,{{cite|6|7}} a gothic crypt holding a much larger medieval pub inside,{{cite|6|10}} an ordinary house,{{cite|6|20}} and a traditional roadside safe room run by a Bopca.{{cite|6|27}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>On the [[Ninth Floor]], many safe rooms appear as little more than entrances scattered across the battlefield, such as a small wooden bait shop with no proprietor{{cite|7|12}} and an ash-covered espresso stand.{{cite|7|82}}</p>}}
+
+{{Spoiler|book=8|spoiler=<p>On the [[Tenth Floor]], safe room rules were applied by area rather than only by room,{{cite|8|14}} and each area announced its status on entry.{{cite|8|12}} Individual establishments within covered areas could be exempt.{{cite|8|37}} On the [[Eleventh Floor]], the parade float staging area was declared a safe room outright.{{cite|8|88}}</p>}}
+
+===Screens===
+Safe rooms generally have three monitors displaying information in [[Syndicate Standard]]. In restaurant safe rooms, the monitors stand where a menu would otherwise be;{{cite|1|9}} in the storm shelter, they were mounted on the wall.{{cite|1|30}} Unlike a standard view screen, they do not let crawlers grab and enlarge text that scrolls past too quickly to read.{{cite|2|7}}
+
+====Screen 1====
+The first screen shows countdown timers to level collapse and the next episode of ''[[Dungeon Crawler World: Earth]]'' above the number of remaining crawlers, which updates in real time.{{cite|1|9}} The screen is formatted as:
+<blockquote><p>'''Countdown until Level Collapse:''' <br/>'''- days, - hours'''</p>
+<p>'''Countdown until the [premiere or next episode] of ''Dungeon Crawler World: Earth''.''' <br/>''' - hours, - minutes.'''</p>
+<p>'''Remaining Crawlers:''' <br/>'''4,322,395'''{{cite|1|9}}</p></blockquote>
+
+====Screen 2====
+The center screen shows ''Dungeon Crawler World: Earth'' when it tunnels, and otherwise displays the most recent [[leaderboard]].{{cite|1|14}} On the first three floors, the screen shows the following message in its place: '''Leaderboard will populate upon collapse of the third level.'''{{cite|1|9}} A tentative top-ten leaderboard was first revealed on [[Odette]]'s show at the close of the Third Floor, with each line formatted as:{{cite|2|Epilogue}}
+<blockquote>'''6. Carl - Primal - Compensated Anarchist - Level 27 - 100,000'''{{cite|2|Epilogue}}</blockquote>
+
+{{Spoiler|book=3|spoiler=<p>At the start of the Fourth Floor, the message changes to '''Leaderboard will populate at the end of the next recap episode.'''{{cite|3|2}} Following that episode, the screen displays the top ten highest-rated crawlers.{{cite|3|3}}</p>}}
+
+====Screen 3====
+The third screen shows information specific to that safe room. A typical example on an upper floor is:
+<blockquote>'''Welcome to the Safe Room.''' <br />'''You are on the [[First Floor|First Level]].''' <br/>'''Rental Rooms currently available: 20''' <br/>'''Rental Room price: 0 [[gold]].'''<br/>'''[[Personal Space|Personal spaces]] will become available for purchase on the Fourth Level.''' <br/>'''Food is available at this location.'''{{cite|1|9}}</blockquote>
+
+{{Spoiler|book=3|spoiler=<p>On the Fourth Floor, the same screen read:</p><blockquote>'''Welcome to the Safe Room.''' <br/>'''You are on the Fourth Level.''' <br/>'''Rental Rooms currently available: 10''' <br/>'''Rental Room price: 180 gold.''' <br/>'''Personal locations available for purchase. See proprietor for details.''' <br/>'''Food is available at this location.'''{{cite|3|2}}</blockquote>}}
+
+===Facilities===
+Safe rooms typically include sleeping areas, either rooms available for rent{{cite|1|9}} or cots surrounded by curtains.{{cite|1|19}} Rooms are free on the First{{cite|1|9}} and Second Floors.{{cite|1|39}} From the Third Floor on, rooms and food cost money, and prices vary by location: the Belly-Rubbed Pug charged ten gold a night,{{cite|2|4}} while the Narwhal charged twenty.{{cite|2|14}} Crawlers with the [[NecroBard Class|NecroBard]] class receive free rooms at all safe rooms.{{cite|2|1}}
+
+Safe rooms have full-service restrooms with shower stalls, soap and shampoo dispensers, shaving cream, and disposable razors, though towels may not be provided.{{cite|1|10}} Unlike hallway bathrooms, which cannot be shared,{{cite|1|14}} a safe room's bathrooms can be used by multiple crawlers at once.{{cite|1|20}}
+
+Individual safe rooms often have a unique feature or limited service,{{cite|1|19}} such as self-serve soda fountains,{{cite|1|9}} a daily experience cookie,{{cite|1|19}} a vending machine whose candies grant +1 Dexterity for ten minutes once a day,{{cite|1|22}} a mailbox that delivers spell books to members of the [[Dungeon Book of the Floor Club]],{{cite|1|30}} and free "Mana Toast" that refills mana.{{cite|1|41}} Others are bare, with no food and a single shower.{{cite|2|19}}
+
+{{Spoiler|book=6|spoiler=<p>On the Eighth Floor, every safe room location gained a practice arena where crawlers could pay a fee to summon their [[T'Ghee Card|totem cards]] against system-summoned opponents in a limited mock battle.{{cite|6|8}}</p>}}
+
+===Staff===
+Many safe rooms, particularly restaurants and pubs, are staffed by a [[Bopca|Bopca Protector]], a non-combatant [[NPCs|NPC]] who keeps the room clean and prepares food for crawlers.{{cite|1|9}} Protectors generally answer only questions directly relating to safe rooms,{{cite|1|10}} and when a floor collapses, its Protectors move to a random deeper floor.{{cite|1|9}} They have no access to the show's feed and instead receive a physical newsletter after each recap episode.{{cite|2|8}} Not every safe room has a Protector: the bus station waiting area{{cite|1|19}} and the storm shelter had no attendant,{{cite|1|30}} and the Narwhal was run by [[Fitz]], a human NPC.{{cite|2|14}}
+
+Like other NPCs, Bopca Protectors are affected by a crawler's [[Player Stats#Charisma|Charisma]],{{cite|1|7}} and Donut's high Charisma earned her special treatment from Protectors such as [[Tally]],{{cite|1|9}} [[Sebastian]],{{cite|1|26}} and Gordo of the Belly-Rubbed Pug.{{cite|2|5}}
+
+{{Spoiler|book=3|spoiler=<p>Every safe room has a blank, locked doorway on one wall, shown on the map as an inaccessible room; once a crawler owns a Personal Space, it opens onto their space.{{cite|3|2}} Personal Spaces are sold through a safe room's Bopca Protector at a price set by the location manager, with about 25% room for negotiation.{{cite|3|2}}</p>}}
+
+==Associated Achievements==
+{| class="dccTable mw-collapsible mw-collapsed"
+!Achievement
+!Summary
+!Reward
+|-
+|N/A
+|finding your first safe room
+|Silver [[Adventurer Box]]{{cite|1|9}}
+|-
+|[[Bitchmeat! Achievement|Bitchmeat!]]
+|Another crawler attacked you in a safe room
+|none{{cite|1|21}}
+|-
+|[[Interloper Achievement|Interloper]]
+|Letting a [[boss]] into a safe room
+|Bronze [[Stranger Danger Box]]{{cite|6|11}}
+|}
+
+==Trivia==
+{{Spoiler|book=4|spoiler=<p>The description of [[Rockard's Ring of Sniping]] states that crawlers can no longer be killed by other crawlers in safe rooms, implying the rule was not always in place.{{cite|4|32}}</p>}}
+
+{{Spoiler|book=7|spoiler=<p>Safe room rules can apply outside safe rooms. The parlay shields used for negotiations during [[Faction Wars (game)|Faction Wars]] place "saferoom rules" inside their bubble,{{cite|7|33}} and the celestial attendants and other mortal NPCs on the 12th floor are said to be under safe room rules until the Ascendency begins.{{cite|7|56}}</p>}}
+
+==References==
+<references />
+
+[[Category:Dungeon Mechanics]]
+[[Category:Dungeon Locations]]

@@ -1,0 +1,25 @@
+{
+  "id": "fan-boxes",
+  "name": "Fan Boxes and Box Tiers",
+  "type": "system",
+  "firstSeen": { "book": 2, "chapter": 13 },
+  "tagline": "Loot boxes whose contents the viewers vote on. Might be junk.",
+  "aliases": [{ "text": "Fan Box" }, { "text": "celestial box", "since": { "book": 2 } }],
+  "images": [{ "src": "fan-boxes-1.webp" }],
+  "art": "A gift box stamped with a fan-vote ballot, a timer counting down while viewers argue over what goes inside. It might be a weapon, might be a cactus.",
+  "chips": [{ "kind": "theme", "value": "Viewer-voted loot" }],
+  "facts": [
+    { "id": "first", "text": "Carl and Donut each get one for the One Quadrillion! achievement." },
+    { "id": "wait", "text": "Can't be opened for thirty hours while the fans vote." },
+    { "id": "electorate", "text": "A Gold box polls only viewers who have favorited the crawler.", "since": { "book": 2, "chapter": 17 } },
+    { "id": "junk", "text": "Never harmful, but trolls can vote in something useless.", "since": { "book": 2, "chapter": 17 } },
+    { "id": "results", "text": "Donut's holds a framed photo of Bea and Brad; Carl's, a xistera.", "since": { "book": 2, "chapter": 17 } },
+    { "id": "celestial", "text": "Celestial is the top box tier: only 2,145 have ever been awarded.", "since": { "book": 2 } }
+  ],
+  "links": [{ "to": "loot-boxes", "relation": "variant-of" }],
+  "sources": [
+    "https://dungeon-crawler-carl.fandom.com/wiki/Fan_Box",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Celestial",
+    "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"
+  ]
+}

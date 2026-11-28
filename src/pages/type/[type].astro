@@ -1,0 +1,16 @@
+---
+import Base from '../../layouts/Base.astro';
+import TypePage from '../../components/TypePage';
+import { TYPE_META } from '../../components/meta';
+import { CARD_TYPES, type CardType } from '../../lib/schema';
+
+export function getStaticPaths() {
+  return CARD_TYPES.map((type) => ({ params: { type } }));
+}
+const type = Astro.params.type as CardType;
+---
+<Base title={TYPE_META[type].plural} active="types">
+  <TypePage client:only="preact" type={type}>
+    <div slot="fallback" class="loading">Loading…</div>
+  </TypePage>
+</Base>
