@@ -1,6 +1,6 @@
 # Agent notes
 
-A private, spoiler-safe fan companion site for the Dungeon Crawler Carl books. Static Astro site; content is one JSON file per card.
+A spoiler-safe fan companion site for the Dungeon Crawler Carl books. Static Astro site; content is one JSON file per card.
 
 ## Commits
 

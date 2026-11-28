@@ -9,3 +9,6 @@ dist/
 
 # Full-size source art (about 180 MB); the web-sized copies in public/art are tracked
 pipeline/art/*.png
+
+# Another site's pages, cached for research only; not redistributed
+pipeline/cache/external/

@@ -4,7 +4,7 @@ This guide documents the exact house style, prompt structure, per-type compositi
 
 ## Reference Image & Delivery Mechanism
 
-- **Approved style reference image:** `/private/tmp/claude-501/-Users-alex--t3-projects-dungeon-crawler-crawl/f5ec1f1e-93be-4a76-85c6-9dabe7a336de/scratchpad/imgtest/cat.png` (1024x1024 PNG).
+- **Approved style reference image:** the original test portrait `cat.png` (a tortoiseshell Persian in a tiara; not kept in the repo, so use finished images in this folder as references instead) (1024x1024 PNG).
 - **How it is supplied:** Passed on every generation call via the image generator's `ImagePaths` array parameter (`ImagePaths: ["<path-to-cat.png>"]`), paired with an explicit instruction in the prompt preamble stating that the reference image is strictly a **style reference** (match its linocut/woodcut linework, dark charcoal textured background, limited warm earthy fills, and neon cyan left / neon magenta right rim lighting; never copy its cat subject or crown).
 - **Output format & post-processing:** `generate_image` natively outputs 1024x1024 `.jpg` files into the agent artifact directory. Convert each approved output losslessly into `pipeline/art/<id>.png` at 1024x1024 PNG (e.g., `sips -s format png <src.jpg> --out pipeline/art/<id>.png`).
 

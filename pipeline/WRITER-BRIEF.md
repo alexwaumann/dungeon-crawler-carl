@@ -1,6 +1,6 @@
 # Card writer brief
 
-Write the real content cards for your assigned card type(s) for a private fan companion site about the "Dungeon Crawler Carl" book series, in the repo at /Users/alex/.t3/projects/dungeon-crawler-crawl. Do the work yourself; do not start subagents. Do NOT git commit, push, or deploy.
+Write the real content cards for your assigned card type(s) for a private fan companion site about the "Dungeon Crawler Carl" book series, in this repo. Do the work yourself; do not start subagents. Do NOT git commit, push, or deploy.
 
 ## The situation
 The site is for one reader who has just started Book 1. She searches a name and gets a short picture card. Spoiler safety is the whole point: every card, fact, chip, alias, and link carries the position (book, and chapter where confirmed) at which it stops being a spoiler, and the site hides everything past where she has read. A position that is too early spoils the book for her; one that is too late only hides something for a while. So when in doubt, tag later, and when a chapter cannot be confirmed use the book alone (which hides it until she finishes that book). Never set a chapter from memory. We do not have the book text.

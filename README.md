@@ -1,8 +1,8 @@
 <img src="assets/icon.svg" width="64" height="64" alt="">
 
-# dungeon-crawler-crawl
+# dungeon-crawler-carl
 
-A private, spoiler-safe companion for reading *Dungeon Crawler Carl*: type a name, get a picture card, never get spoiled. Unofficial fan project.
+A spoiler-safe companion for reading *Dungeon Crawler Carl*: type a name, get a picture card, never get spoiled. Unofficial fan project.
 
 - **Content authors and the illustrator:** read [CONTENT.md](CONTENT.md). That's all you need.
 - **Stack:** Astro (static output), Preact islands, MiniSearch, Zod.
@@ -37,7 +37,7 @@ Requires Node 22.23.4+ (Astro 7).
 
 ```
 src/content/cards/<type>/<id>.json   one card per file (see CONTENT.md)
-src/content/books.json               book titles + chapter counts (provisional)
+src/content/books.json               book titles + chapter counts
 src/lib/schema.ts                    Zod schema, vocabularies, caps
 src/lib/spoilers.ts                  position logic + view models
 src/lib/search.ts                    MiniSearch index, ranking, sound-alike keys
@@ -51,3 +51,9 @@ public/art/                          card portraits (<id>-<n>.webp)
 ```
 
 `/review/?card=<id>` is a maintainer page (not linked in the nav). It shows a card at every position where it changes.
+
+## Credits and licence notes
+
+- Unofficial fan project. Not affiliated with Matt Dinniman or the publishers of *Dungeon Crawler Carl*.
+- Card facts are adapted from the [Dungeon Crawler Carl fan wiki](https://dungeon-crawler-carl.fandom.com), whose text is licensed CC BY-SA. The raw wiki pages under `pipeline/cache/` are that wiki's text under the same licence.
+- Portraits are original generated illustrations made for this project; they are not official art.
