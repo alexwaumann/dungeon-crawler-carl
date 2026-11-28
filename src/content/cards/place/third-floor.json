@@ -12,7 +12,7 @@
     { "text": "Over City Ruins", "since": { "book": 2, "chapter": 2 } },
     { "text": "Overcity", "since": { "book": 2, "chapter": 2 } }
   ],
-  "images": [],
+  "images": [{ "src": "third-floor-1.webp" }],
   "art": "Image 1: a stairwell descending to a carved door marked with a large 3, nothing beyond shown. Later image (from Book 2 ch2): an open-air ruined city under a fake starry sky and red sun, walled villages among the ruins, a circus tent in the distance.",
   "chips": [
     { "kind": "floor", "value": 3 },

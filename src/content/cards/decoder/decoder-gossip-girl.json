@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 36 },
   "tagline": "Teen TV drama that Donut, Mordecai and Zev bond over.",
   "aliases": [{ "text": "Gossip Girl" }, { "text": "XOXO" }],
-  "images": [],
+  "images": [{ "src": "decoder-gossip-girl-1.webp" }],
   "art": "A cat, a weary guide and a fish-alien in a helmet huddled around a screen of glamorous teen drama. Everyone has opinions.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [

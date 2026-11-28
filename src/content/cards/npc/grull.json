@@ -6,7 +6,7 @@
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "War god named on Carl's gauntlet. Meeting him is not recommended.",
   "aliases": [{ "text": "the Exalted Grull" }, { "text": "War God Grull" }],
-  "images": [],
+  "images": [{ "src": "grull-1.webp" }],
   "art": "A shrine of crude war trophies and blue face paint, with worshippers who shout about glorious death. The god himself is not seen yet.",
   "chips": [
     { "kind": "species", "value": "God" },

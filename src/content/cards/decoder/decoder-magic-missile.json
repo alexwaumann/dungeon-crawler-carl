@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "The classic starter spell from Dungeons & Dragons. Donut learns it.",
   "aliases": [{ "text": "Magic Missile" }, { "text": "magic missle" }],
-  "images": [],
+  "images": [{ "src": "decoder-magic-missile-1.webp" }],
   "art": "A small glowing bolt of force streaking from a cat's paw toward a goblin. It never misses, it just doesn't always matter.",
   "chips": [{ "kind": "theme", "value": "Tabletop RPGs" }],
   "facts": [

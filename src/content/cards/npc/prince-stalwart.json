@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 44 },
   "tagline": "Skull Empire crown prince who owns the Maestro's show.",
   "aliases": [{ "text": "Stalwart" }, { "text": "Captain Enormous", "since": { "book": 6, "chapter": 35 } }],
-  "images": [],
+  "images": [{ "src": "prince-stalwart-1.webp" }],
   "art": "A massive orc crown prince with dark, bristly boar-like features and a yacht's worth of arrogance. He is the owner, not the host.",
   "chips": [
     { "kind": "species", "value": "Orc" },

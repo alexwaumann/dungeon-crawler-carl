@@ -12,7 +12,7 @@
     { "text": "leveling" },
     { "text": "level up" }
   ],
-  "images": [],
+  "images": [{ "src": "decoder-grinding-1.webp" }],
   "art": "A tired hero swinging at the hundredth identical small monster while an experience bar inches forward. A 'LEVEL UP!' burst waits at the end.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

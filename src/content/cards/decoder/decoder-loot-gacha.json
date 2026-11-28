@@ -11,7 +11,7 @@
     { "text": "drop" },
     { "text": "loot table" }
   ],
-  "images": [],
+  "images": [{ "src": "decoder-loot-gacha-1.webp" }],
   "art": "A slot machine shaped like a treasure chest, coins going in, rarity-colored light spilling out. A gambler stares hopefully.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

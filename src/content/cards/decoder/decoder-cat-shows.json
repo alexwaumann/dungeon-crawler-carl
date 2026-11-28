@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "Why Donut's full name reads like a trophy cabinet.",
   "aliases": [{ "text": "GC" }, { "text": "BWR" }, { "text": "NW" }, { "text": "Grand Champion" }, { "text": "Queen Anne Chonk" }, { "text": "show cat" }],
-  "images": [],
+  "images": [{ "src": "decoder-cat-shows-1.webp" }],
   "art": "A rosette-covered show bench with a trophy-heavy Persian cat and a judge's ribbon. The title card behind her is longer than her tail.",
   "chips": [{ "kind": "theme", "value": "Cat shows" }],
   "facts": [

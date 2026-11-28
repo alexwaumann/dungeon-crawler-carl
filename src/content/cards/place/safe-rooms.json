@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 8 },
   "tagline": "Rest stops where nothing can attack you. Always on your map.",
   "aliases": [{ "text": "safe room" }, { "text": "saferoom" }, { "text": "safe zone" }, { "text": "safe area" }],
-  "images": [],
+  "images": [{ "src": "safe-rooms-1.webp" }],
   "art": "Image 1: a heavy door glowing green on a dungeon minimap-style wall, a weary crawler stepping through. Later image (from Book 1 ch9): a bright, slightly tacky fast-food restaurant inside a dungeon, plastic booths, a play area and a small shaggy cook behind the register; crawlers sleep in back cubicles.",
   "chips": [{ "kind": "role", "value": "Safe zone" }],
   "facts": [

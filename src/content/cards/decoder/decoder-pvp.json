@@ -4,7 +4,7 @@
   "type": "decoder",
   "tagline": "Players fighting each other instead of the game's monsters.",
   "aliases": [{ "text": "PvP" }, { "text": "player versus player" }, { "text": "PK" }, { "text": "player killer" }, { "text": "ganking" }],
-  "images": [],
+  "images": [{ "src": "decoder-pvp-1.webp" }],
   "art": "A skull icon glowing above an otherwise ordinary-looking person. Other players give them a wide berth.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

@@ -4,7 +4,7 @@
   "type": "decoder",
   "tagline": "Temporary boosts (buffs) and penalties (debuffs) stuck on a character.",
   "aliases": [{ "text": "buff" }, { "text": "debuff" }, { "text": "status effect" }, { "text": "DoT" }, { "text": "damage over time" }],
-  "images": [],
+  "images": [{ "src": "decoder-buffs-debuffs-1.webp" }],
   "art": "A character with small glowing icons over their head, some green arrows pointing up and some red arrows pointing down. A timer ticks on each.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

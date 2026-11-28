@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 33 },
   "tagline": "The real folklore behind two Second Floor fairy mobs.",
   "aliases": [{ "text": "clurichaun" }, { "text": "cluricaune" }, { "text": "laminak" }, { "text": "lamiak" }, { "text": "leprechaun" }],
-  "images": [],
+  "images": [{ "src": "decoder-fae-folklore-1.webp" }],
   "art": "A drunken little fairy-cellar guardian clutching a jug, beside a Basque water spirit with webbed feet. Both look like they've stepped out of an old folk tale into a dungeon.",
   "chips": [{ "kind": "theme", "value": "Folklore" }],
   "facts": [

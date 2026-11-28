@@ -4,7 +4,7 @@
   "type": "decoder",
   "tagline": "An attack that hits everything inside a zone, friends included.",
   "aliases": [{ "text": "AoE" }, { "text": "area of effect" }, { "text": "area damage" }, { "text": "splash damage" }],
-  "images": [],
+  "images": [{ "src": "decoder-aoe-1.webp" }],
   "art": "A glowing circle on the floor with an explosion filling it, catching every monster inside. A dotted outline shows the blast radius.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

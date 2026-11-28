@@ -10,7 +10,7 @@
     { "text": "Royal Palace of Princess Donut", "since": { "book": 3, "chapter": 3 } },
     { "text": "the palace", "since": { "book": 3, "chapter": 3 } }
   ],
-  "images": [],
+  "images": [{ "src": "personal-space-1.webp" }],
   "art": "Image 1: a blank, locked doorway in the wall of a fast-food safe room, faintly glowing. Later image (from Book 3 ch3): a private apartment with a crafting studio, a training room, a giant shower and an extravagant cat tree.",
   "chips": [{ "kind": "role", "value": "Private base" }],
   "facts": [

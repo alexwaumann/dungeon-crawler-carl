@@ -11,7 +11,7 @@
     { "text": "Val Tay" },
     { "text": "the brain worms", "since": { "book": 7, "chapter": 29 } }
   ],
-  "images": [],
+  "images": [{ "src": "valtay-1.webp" }],
   "art": "A glossy high-tech corporate emblem floating over pulse rifles and androids, very different from goblins and trolls.",
   "chips": [
     { "kind": "role", "value": "Corporate government", "since": { "book": 1 } },

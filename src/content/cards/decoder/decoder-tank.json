@@ -4,7 +4,7 @@
   "type": "decoder",
   "tagline": "The three classic party jobs: soak hits, deal damage, keep everyone alive.",
   "aliases": [{ "text": "tank" }, { "text": "tanking" }, { "text": "DPS" }, { "text": "damage per second" }, { "text": "healer" }, { "text": "support" }],
-  "images": [],
+  "images": [{ "src": "decoder-tank-1.webp" }],
   "art": "Three adventurers in a classic formation: an armored shield-bearer in front, an attacker behind, a healer at the back. Icons above them name their jobs.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

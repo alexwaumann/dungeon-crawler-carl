@@ -11,7 +11,7 @@
     { "text": "The Iron Tangle", "since": { "book": 3, "chapter": 1 } },
     { "text": "Iron Tangle", "since": { "book": 3, "chapter": 1 } }
   ],
-  "images": [],
+  "images": [{ "src": "fourth-floor-1.webp" }],
   "art": "Image 1: a stairwell door marked with a large 4, a warning sign beside it, nothing beyond shown. Later image (from Book 3 ch1): a vast underground subway network of coloured lines, platforms and transfer stations, a monstrous train thundering out of a tunnel, smelling of rust and ozone.",
   "chips": [
     { "kind": "floor", "value": 4 },

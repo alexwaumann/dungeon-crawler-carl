@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 3 },
   "tagline": "Earth isn't the only planet with humans. It isn't the first, either.",
   "aliases": [{ "text": "seeded world" }, { "text": "human-seeded world" }, { "text": "previous seasons" }, { "text": "season" }, { "text": "starter species" }],
-  "images": [],
+  "images": [{ "src": "decoder-seeded-worlds-1.webp" }],
   "art": "A galactic map with several blue planets marked by the same human silhouette, one labeled 'Earth: Season'. A broadcast camera orbits each one.",
   "chips": [{ "kind": "theme", "value": "Galactic backstory" }],
   "facts": [

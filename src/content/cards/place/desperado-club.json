@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 19 },
   "tagline": "Shady members-only club. Entry pass: a dagger tattoo burned onto you.",
   "aliases": [{ "text": "Desperado Club" }, { "text": "the Desperado" }, { "text": "Desperato" }, { "text": "Desperado Pass" }],
-  "images": [],
+  "images": [{ "src": "desperado-club-1.webp" }],
   "art": "A pub door at the back of which a red, glittering door opens into an alien nightclub with casino tables, dancers and a pharmacy. A bouncer checks pass tattoos. (The interior is first seen in Book 2 ch15; image 1 could show just the bleeding-dagger pass tattoo.)",
   "chips": [{ "kind": "role", "value": "Members' club" }, { "kind": "role", "value": "Nightclub", "since": { "book": 2, "chapter": 15 } }],
   "facts": [

@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 15 },
   "tagline": "Donut names two goblin shamankas after a cozy TV mother and daughter.",
   "aliases": [{ "text": "Gilmore Girls" }, { "text": "Rory Gilmore" }, { "text": "Lorelai Gilmore" }],
-  "images": [],
+  "images": [{ "src": "decoder-gilmore-girls-1.webp" }],
   "art": "Two goblin sisters posed like a cozy small-town TV poster with coffee mugs. The joke is in the names.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [

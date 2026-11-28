@@ -12,7 +12,7 @@
     { "text": "mobs" },
     { "text": "kiting" }
   ],
-  "images": [],
+  "images": [{ "src": "decoder-aggro-1.webp" }],
   "art": "A monster's angry red attention-line snapping from one fighter to another. Whoever has the line is about to get hit.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [
