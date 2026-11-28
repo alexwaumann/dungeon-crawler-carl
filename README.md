@@ -52,8 +52,15 @@ public/art/                          card portraits (<id>-<n>.webp)
 
 `/review/?card=<id>` is a maintainer page (not linked in the nav). It shows a card at every position where it changes.
 
-## Credits and licence notes
+## Licence and credits
 
-- Unofficial fan project. Not affiliated with Matt Dinniman or the publishers of *Dungeon Crawler Carl*.
-- Card facts are adapted from the [Dungeon Crawler Carl fan wiki](https://dungeon-crawler-carl.fandom.com), whose text is licensed CC BY-SA. The raw wiki pages under `pipeline/cache/` are that wiki's text under the same licence.
-- Portraits are original generated illustrations made for this project; they are not official art.
+This is an unofficial fan project, not affiliated with Matt Dinniman or the publishers of *Dungeon Crawler Carl*. Different parts of the repo are under different terms:
+
+| What | Where | Terms |
+|---|---|---|
+| Code | `src/` (except `src/content/`), `scripts/`, `pipeline/tools/`, build config | [MIT](LICENSE) |
+| Card content | `src/content/`, `pipeline/roster.json`, `pipeline/chapters-book-*.md` | CC BY-SA. Adapted from the [Dungeon Crawler Carl fan wiki](https://dungeon-crawler-carl.fandom.com), so it stays under that wiki's share-alike licence ([Fandom licensing](https://www.fandom.com/licensing)). Credit the wiki if you reuse it. |
+| Cached wiki pages | `pipeline/cache/` | CC BY-SA, as on the wiki. Unmodified wiki text. |
+| Portraits | `public/art/` | No licence granted. Unofficial fan illustrations generated for this project; not official art. |
+
+The Dungeon Crawler Carl names, characters and story belong to their author and publishers. Nothing here grants rights to them.
