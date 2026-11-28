@@ -19,11 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-Scope: this licence covers the source code only (the site under src/ other
-than src/content/, the scripts under scripts/ and pipeline/tools/, and the
-build configuration). It does not cover the card content, the cached wiki
-pages, the artwork, or the Dungeon Crawler Carl names, characters and story.
-See "Licence and credits" in README.md.
