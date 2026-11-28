@@ -9,7 +9,7 @@ export function getStaticPaths() {
 const { id } = Astro.params;
 // The title is deliberately generic: the card may be a spoiler at the reader's position.
 ---
-<Base title="Card">
+<Base title="Card" active="types">
   <CardPage client:only="preact" id={id}>
     <div slot="fallback" class="loading">Loading card…</div>
   </CardPage>

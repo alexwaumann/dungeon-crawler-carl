@@ -1,10 +1,21 @@
 /** Header island: position pill, quick "next chapter", picker sheet and first-visit welcome. */
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { BookOpen, ChevronsRight, X } from 'lucide-preact';
+import { BookOpen, Check, X } from 'lucide-preact';
 import { getData } from '../lib/data';
-import { nextPos, posShort, type Pos } from '../lib/spoilers';
+import '../lib/nav'; // records each page as it is left, for the Back bar on the next one
+import { nextPos, posLabel, type Pos } from '../lib/spoilers';
 import { setPos, useReader } from '../lib/store';
 import { Picker } from './Picker';
+
+/** The pill reads as her place in the book: "Book 1" over "Read to Ch 6". */
+function pillLines(p: Pos): [string, string] {
+  return [`Book ${p.book}`, p.chapter === 0 ? 'Not started' : `Read to Ch ${p.chapter}`];
+}
+
+/** The advance button names its target: "Done Ch 7", or "Done B2 Ch 1" at a book's end. */
+function nextLabel(from: Pos, to: Pos): string {
+  return to.book === from.book ? `Done Ch ${to.chapter}` : `Done B${to.book} Ch ${to.chapter}`;
+}
 
 export default function HeaderBar() {
   const ds = getData();
@@ -44,18 +55,27 @@ export default function HeaderBar() {
     setPos(p);
     setOpen(false);
   };
+  const [bookLine, chLine] = pillLines(s.pos);
 
   return (
     <>
-      <div class="pill" role="group" aria-label="Your reading position">
-        <button type="button" class="pill-pos" onClick={() => setOpen(true)} aria-label={`Read through ${posShort(s.pos)}. Change position`}>
-          <BookOpen size={16} aria-hidden={true} />
-          <span>{posShort(s.pos)}</span>
+      <div class="pill" role="group" aria-label="Your place in the book">
+        <button type="button" class="pill-pos" onClick={() => setOpen(true)} aria-label={`You have read to ${posLabel(s.pos)}. Change it`}>
+          <BookOpen size={16} aria-hidden={true} class="pill-ico" />
+          <span class="pill-lines">
+            <span class="pill-book">{bookLine}</span>
+            <span class="pill-ch">{chLine}</span>
+          </span>
         </button>
         {next && (
-          <button type="button" class="pill-next" onClick={() => setPos(next)} aria-label="I finished the next chapter" title="Next chapter">
-            <ChevronsRight size={18} aria-hidden={true} />
-            <span class="pill-next-txt">+1</span>
+          <button
+            type="button"
+            class="pill-next"
+            onClick={() => setPos(next)}
+            aria-label={`I finished ${next.book === s.pos.book ? `chapter ${next.chapter}` : `Book ${next.book}, chapter ${next.chapter}`}`}
+          >
+            <Check size={16} aria-hidden={true} class="pill-ico" />
+            <span class="pill-next-txt">{nextLabel(s.pos, next)}</span>
           </button>
         )}
       </div>
@@ -75,14 +95,19 @@ export default function HeaderBar() {
                 <div class="sysbox-head">
                   <span class="sysbox-dot" /> NEW CRAWLER DETECTED
                 </div>
-                <p class="welcome-line">Set your spot. Everything after it stays hidden.</p>
+                <h1 class="welcome-h">Where are you in the book?</h1>
+                <p class="welcome-line">
+                  This is a spoiler-free picture guide to Dungeon Crawler Carl. It only shows what you have already read. Pick the last chapter you
+                  finished.
+                </p>
               </div>
             ) : (
               <button type="button" class="sheet-x" onClick={() => setOpen(false)} aria-label="Close">
                 <X size={20} aria-hidden={true} />
               </button>
             )}
-            <Picker books={ds.books} initial={s.pos} onPick={pick} />
+            {/* After the first visit, open straight on her book's chapters (with a way back to the books). */}
+            <Picker books={ds.books} initial={s.pos} onPick={pick} startBook={firstVisit ? undefined : s.pos.book} title={firstVisit ? 'Which book are you on?' : undefined} />
           </div>
         )}
       </dialog>

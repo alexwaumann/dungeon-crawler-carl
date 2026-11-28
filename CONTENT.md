@@ -13,18 +13,20 @@ This is the only document you need to add or edit content. One card = one JSON f
 3. Run `npm run validate` and fix anything it reports.
 4. Open `/review/?card=<id>` (run `npm run dev` first) and check what a reader sees at each position.
 
-The eight types and their folders:
+The eight types and their folders. The site shows the plain label, never the key; the key is what goes in `type` and in the folder name, and it never changes.
 
-| `type` | Use for | Colour |
-|---|---|---|
-| `crawler` | Crawlers (Carl, Donut, other contestants) | cyan |
-| `npc` | Non-crawler characters, including aliens, hosts, guides and gods | magenta |
-| `mob` | Mobs, bosses and pet-class mobs | red |
-| `place` | Places and dungeon floors | green |
-| `item` | Gear, loot and consumables | gold |
-| `faction` | Corporations, guilds, parties, governments | violet |
-| `system` | Game mechanics, the show, classes, races, boxes, skills | amber |
-| `decoder` | Outside knowledge the books assume: gaming slang, pop culture, in-universe background | lime |
+| `type` | Shown on the site as | Use for | Colour |
+|---|---|---|---|
+| `crawler` | Crawler / Crawlers | Crawlers (Carl, Donut, other contestants) | cyan |
+| `npc` | Character / Other characters | Non-crawler characters, including aliens, hosts, guides and gods | magenta |
+| `mob` | Creature / Creatures & bosses | Mobs, bosses and pet-class mobs | red |
+| `place` | Place / Places | Places and dungeon floors | green |
+| `item` | Item / Items | Gear, loot and consumables | gold |
+| `faction` | Faction / Factions | Corporations, guilds, parties, governments | violet |
+| `system` | Rules & show / Game rules & the show | Game mechanics, the show, classes, races, boxes, skills | amber |
+| `decoder` | Term / Terms & references | Outside knowledge the books assume: gaming slang, pop culture, in-universe background | lime |
+
+The labels and the one-line subtitles on the Browse page live in `src/components/meta.tsx`.
 
 ---
 

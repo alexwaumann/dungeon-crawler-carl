@@ -1,14 +1,42 @@
 /** Shared building blocks. Everything here renders from spoiler-safe view models only. */
 import type { ComponentChildren } from 'preact';
 import { useEffect, useRef, useState } from 'preact/hooks';
-import { Lock, Volume2 } from 'lucide-preact';
+import { Hand, Lock, Maximize2, Volume2 } from 'lucide-preact';
 import { CHIP_KINDS, type CardType } from '../lib/schema';
-import type { CardView, ChipView, FactView, LinkView, TileView } from '../lib/spoilers';
-import { reveal } from '../lib/store';
+import { untilShort, type CardView, type ChipView, type FactView, type LinkView, type TileView } from '../lib/spoilers';
+import { getState, reveal } from '../lib/store';
 import { artSrc, cardHref, typeHref } from '../lib/url';
 import { CHIP_ICON, RELATION_COLOR, TYPE_META } from './meta';
 
-export const HOLD_MS = 550;
+/** Long enough that a thumb resting on a tile while scrolling does not reveal it. */
+export const HOLD_MS = 750;
+/** A finger that moves further than this is scrolling, not holding. */
+const MOVE_PX = 10;
+export const HOLD_HINT = 'Press and hold to show it. It may be a spoiler.';
+
+/**
+ * After a completed hold the tile turns into a link under the finger; lifting the finger
+ * must not also open it. Swallow the click that follows the release (if any).
+ */
+function swallowNextClick() {
+  if (typeof document === 'undefined') return;
+  const opts = { capture: true } as const;
+  const onClick = (e: Event) => {
+    e.preventDefault();
+    e.stopPropagation();
+    done();
+  };
+  const onUp = () => setTimeout(done, 450);
+  const done = () => {
+    document.removeEventListener('click', onClick, opts);
+    document.removeEventListener('pointerup', onUp, opts);
+    document.removeEventListener('pointercancel', onUp, opts);
+  };
+  document.addEventListener('click', onClick, opts);
+  document.addEventListener('pointerup', onUp, opts);
+  document.addEventListener('pointercancel', onUp, opts);
+  setTimeout(done, 15000);
+}
 
 // ---------------------------------------------------------------- press-and-hold
 
@@ -25,38 +53,66 @@ export function HoldReveal(props: {
   disabled?: boolean;
 }) {
   const [holding, setHolding] = useState(false);
+  const [hint, setHint] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const hintTimer = useRef<ReturnType<typeof setTimeout> | undefined>(undefined);
+  const origin = useRef<{ x: number; y: number } | null>(null);
   const cancel = () => {
     if (timer.current) clearTimeout(timer.current);
     timer.current = undefined;
+    origin.current = null;
     setHolding(false);
+  };
+  /** Let go too soon: say what to do instead of doing nothing. */
+  const release = () => {
+    const early = !!timer.current;
+    cancel();
+    if (!early || props.disabled) return;
+    setHint(true);
+    if (hintTimer.current) clearTimeout(hintTimer.current);
+    hintTimer.current = setTimeout(() => setHint(false), 2800);
   };
   const start = () => {
     if (props.disabled || timer.current) return;
     setHolding(true);
+    setHint(false);
     timer.current = setTimeout(() => {
       timer.current = undefined;
+      origin.current = null;
       setHolding(false);
       try {
         navigator.vibrate?.(12);
       } catch {
         /* ignore */
       }
+      swallowNextClick();
       props.onReveal();
     }, HOLD_MS);
   };
-  useEffect(() => cancel, []);
+  useEffect(
+    () => () => {
+      cancel();
+      if (hintTimer.current) clearTimeout(hintTimer.current);
+    },
+    [],
+  );
   return (
     <button
       type="button"
-      class={`hold ${holding ? 'is-holding' : ''} ${props.class ?? ''}`}
+      class={`hold ${holding ? 'is-holding' : ''} ${hint ? 'is-hinting' : ''} ${props.class ?? ''}`}
       style={{ '--hold-ms': `${HOLD_MS}ms`, ...(props.style ?? {}) }}
-      aria-label={`${props.label}. Press and hold to reveal.`}
+      aria-label={`${props.label}. Press and hold to show it.`}
       disabled={props.disabled}
       onPointerDown={(e) => {
-        if (e.button === 0) start();
+        if (e.button !== 0) return;
+        origin.current = { x: e.clientX, y: e.clientY };
+        start();
       }}
-      onPointerUp={cancel}
+      onPointerMove={(e) => {
+        const o = origin.current;
+        if (o && Math.hypot(e.clientX - o.x, e.clientY - o.y) > MOVE_PX) cancel();
+      }}
+      onPointerUp={release}
       onPointerLeave={cancel}
       onPointerCancel={cancel}
       onContextMenu={(e) => e.preventDefault()}
@@ -67,12 +123,17 @@ export function HoldReveal(props: {
         }
       }}
       onKeyUp={(e) => {
-        if (e.key === ' ' || e.key === 'Enter') cancel();
+        if (e.key === ' ' || e.key === 'Enter') release();
       }}
       onBlur={cancel}
     >
       <span class="hold-fill" aria-hidden="true" />
       {props.children}
+      {hint && (
+        <span class="hold-hint" aria-hidden="true">
+          {HOLD_HINT}
+        </span>
+      )}
     </button>
   );
 }
@@ -135,11 +196,15 @@ export function TypeBadge({ type, link = true }: { type: CardType; link?: boolea
 export function Tile({ tile, muted, size = 'md' }: { tile: TileView; muted?: boolean; size?: 'md' | 'sm' }) {
   const m = TYPE_META[tile.type];
   if (tile.locked) {
+    // Keep "Book 1, Ch. 26" on one line (non-breaking spaces).
+    const nb = (x: string) => x.replace(/ /g, '\u00a0');
+    const soon = tile.soon ? `From ${nb(untilShort(tile.until, getState().pos))}, the chapter after your spot` : '';
+    const tag = muted ? soon || `Spoiler until ${nb(tile.until)}` : tile.soon ? 'That is the chapter after your spot.' : '';
     return (
       <HoldReveal
-        class={`tile tile-${size} is-locked ${muted ? 'is-muted' : ''}`}
+        class={`tile tile-${size} is-locked ${muted ? 'is-muted' : ''} ${tile.soon ? 'is-soon' : ''}`}
         style={{ '--c': m.color }}
-        label={muted ? `A match is hidden until ${tile.until}` : tile.from}
+        label={muted ? `A match is hidden until ${tile.until}${tile.soon ? ', the chapter after your spot' : ''}` : `${tile.from}${tile.soon ? ', the chapter after your spot' : ''}`}
         onReveal={() => reveal(tile.revealKey)}
       >
         <div class="tile-art">
@@ -147,7 +212,10 @@ export function Tile({ tile, muted, size = 'md' }: { tile: TileView; muted?: boo
         </div>
         <div class="tile-body">
           <div class="tile-name">{muted ? 'Hidden match' : tile.from}</div>
-          <div class="tile-tag">{muted ? `Spoiler until ${tile.until}` : 'Hold to reveal'}</div>
+          {tag && <div class="tile-tag">{tag}</div>}
+          <div class="tile-hold">
+            <Hand size={14} aria-hidden={true} /> Press and hold to show
+          </div>
         </div>
         <span class="tile-type">
           <TypeIcon type={tile.type} size={14} />
@@ -198,10 +266,11 @@ export function Chip({ chip }: { chip: ChipView }) {
     );
   } else if (chip.kind === 'floor') value = `Floor ${chip.value}`;
   else if (chip.kind === 'level') value = `Lv ${chip.value}`;
+  // Danger pips mean nothing without a word next to them (touch has no hover title).
   return (
     <span class={`chip chip-${chip.kind}`} title={label}>
       <I size={15} strokeWidth={2.25} aria-hidden={true} />
-      <span class="sr-only">{label}: </span>
+      {chip.kind === 'danger' ? <span class="chip-k">{label}</span> : <span class="sr-only">{label}: </span>}
       <span class="chip-v">{value}</span>
     </span>
   );
@@ -237,8 +306,10 @@ export function FactList({ facts, interactive = true }: { facts: FactView[]; int
             <li key={f.id} class="fact fact-hidden">
               <HoldReveal class="redact" label={`Spoiler until ${f.until}`} disabled={!interactive} onReveal={() => reveal(f.revealKey)}>
                 <Lock size={14} strokeWidth={2.5} aria-hidden={true} />
-                <span class="redact-label">Spoiler until {f.until}</span>
-                {interactive && <span class="redact-hint">hold</span>}
+                <span class="redact-label">
+                  Spoiler until <span class="nowrap">{f.until}</span>
+                </span>
+                {interactive && <span class="redact-hint">hold to show</span>}
               </HoldReveal>
             </li>
           ),
@@ -342,13 +413,55 @@ export function LinkList({ links }: { links: LinkView[] }) {
 
 // ---------------------------------------------------------------- whole card
 
+/** Track a media query (false during SSR). */
+export function useMedia(query: string): boolean {
+  const get = () => typeof window !== 'undefined' && !!window.matchMedia?.(query).matches;
+  const [on, setOn] = useState(get);
+  useEffect(() => {
+    const mq = window.matchMedia?.(query);
+    if (!mq) return;
+    const f = () => setOn(mq.matches);
+    f();
+    mq.addEventListener('change', f);
+    return () => mq.removeEventListener('change', f);
+  }, [query]);
+  return on;
+}
+
+/** Full-screen picture. Only ever given the image the spoiler logic chose (view.image). Tap anywhere to close. */
+function Lightbox({ src, alt, onClose }: { src: string; alt: string; onClose: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null);
+  useEffect(() => {
+    const d = ref.current;
+    if (d && !d.open) d.showModal();
+  }, []);
+  return (
+    <dialog ref={ref} class="lightbox" aria-label={alt} onClose={onClose} onClick={() => ref.current?.close()}>
+      <img src={artSrc(src)} alt={alt} />
+      <span class="lightbox-x">Tap anywhere to close</span>
+    </dialog>
+  );
+}
+
 export function CardBody({ view, interactive = true, compact = false }: { view: CardView; interactive?: boolean; compact?: boolean }) {
   const m = TYPE_META[view.type];
+  const [zoom, setZoom] = useState(false);
+  const narrow = useMedia('(max-width: 599px)');
+  const zoomable = interactive && !compact && !!view.image;
   return (
     <article class={`card ${compact ? 'is-compact' : ''}`} style={{ '--c': m.color }}>
       <header class="card-hero">
-        <div class="card-art">
-          <Art type={view.type} image={view.image} name={view.name} />
+        <div class={`card-art ${view.image ? '' : 'is-emblem'}`}>
+          {zoomable ? (
+            <button type="button" class="art-zoom" onClick={() => setZoom(true)} aria-label={`Show a bigger picture of ${view.name}`}>
+              <Art type={view.type} image={view.image} name={view.name} />
+              <span class="art-zoom-ico" aria-hidden="true">
+                <Maximize2 size={18} />
+              </span>
+            </button>
+          ) : (
+            <Art type={view.type} image={view.image} name={view.name} />
+          )}
         </div>
         <div class="card-id">
           <TypeBadge type={view.type} link={interactive} />
@@ -378,24 +491,56 @@ export function CardBody({ view, interactive = true, compact = false }: { view: 
       {view.links.length > 0 && (
         <section class="links-sec" aria-label="Connections">
           <h2 class="sec-h">Connections</h2>
-          <RadialGraph view={view} />
-          <LinkList links={view.links} />
+          {narrow && !compact ? (
+            <>
+              {/* On a phone the readable list comes first; the map is there if she wants it. */}
+              <LinkList links={view.links} />
+              <details class="graph-fold">
+                <summary>Connection map</summary>
+                <RadialGraph view={view} />
+              </details>
+            </>
+          ) : (
+            <>
+              <RadialGraph view={view} />
+              <LinkList links={view.links} />
+            </>
+          )}
         </section>
       )}
+      {zoom && view.image && <Lightbox src={view.image} alt={view.name} onClose={() => setZoom(false)} />}
     </article>
   );
 }
 
-export function LockedCard({ type, from, until, revealKey, interactive = true }: { type: CardType; from: string; until: string; revealKey: string; interactive?: boolean }) {
+export function LockedCard({
+  type,
+  from,
+  until,
+  revealKey,
+  soon = false,
+  interactive = true,
+}: {
+  type: CardType;
+  from: string;
+  until: string;
+  revealKey: string;
+  soon?: boolean;
+  interactive?: boolean;
+}) {
   return (
     <div class="locked-card" style={{ '--c': TYPE_META[type].color }}>
-      <HoldReveal class="locked-card-btn" label={from} disabled={!interactive} onReveal={() => reveal(revealKey)}>
+      <HoldReveal class="locked-card-btn" label={`${from}${soon ? ', the chapter after your spot' : ''}`} disabled={!interactive} onReveal={() => reveal(revealKey)}>
         <div class="locked-art">
           <Emblem type={type} locked />
         </div>
         <div class="locked-from">{from}</div>
-        <div class="locked-until">Spoiler until {until}</div>
-        {interactive && <div class="locked-hint">Press and hold to reveal</div>}
+        <div class="locked-until">{soon ? 'That is the chapter after your spot.' : `Spoiler until ${until}`}</div>
+        {interactive && (
+          <div class="locked-hint">
+            <Hand size={14} aria-hidden={true} /> Press and hold to show it
+          </div>
+        )}
       </HoldReveal>
     </div>
   );

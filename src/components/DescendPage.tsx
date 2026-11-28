@@ -1,13 +1,33 @@
 /** The descent rail: one banner per dungeon floor, fogged past the reader's position. */
-import { useMemo } from 'preact/hooks';
-import { ArrowDown } from 'lucide-preact';
+import type { ComponentChildren } from 'preact';
+import { useMemo, useState } from 'preact/hooks';
+import { Layers } from 'lucide-preact';
 import { getData } from '../lib/data';
-import { isUnlocked, tileView, viewCard, visibleChips, type Access, type RCard } from '../lib/spoilers';
+import { isUnlocked, tileView, viewCard, visibleChips, type Access, type RCard, type TileView } from '../lib/spoilers';
 import { reveal, useReader } from '../lib/store';
 import { cardHref } from '../lib/url';
 import { Art, ChipRow, HoldReveal, TileGrid } from './ui';
 
 const FLOORS = 18;
+/** Key cards shown per floor before a "See all N" toggle. */
+const KEYS_SHOWN = 6;
+
+/** A floor's key cards, with a toggle instead of silently cutting the list. */
+function FloorTiles({ tiles }: { tiles: TileView[] }) {
+  const [all, setAll] = useState(false);
+  if (!tiles.length) return null;
+  const extra = tiles.length > KEYS_SHOWN;
+  return (
+    <>
+      <TileGrid tiles={all || !extra ? tiles : tiles.slice(0, KEYS_SHOWN)} />
+      {extra && (
+        <button type="button" class="see-all" aria-expanded={all} onClick={() => setAll(!all)}>
+          {all ? 'Show fewer' : `See all ${tiles.length}`}
+        </button>
+      )}
+    </>
+  );
+}
 
 export default function DescendPage() {
   const ds = getData();
@@ -32,65 +52,94 @@ export default function DescendPage() {
         const v = viewCard(ds, c, access);
         return !v.locked && v.links.some((l) => l.relation === 'located-in' && !l.tile.locked && l.tile.id === floor.id);
       })
-      .slice(0, 6)
       .map((c) => tileView(ds, c, access));
+
+  // Runs of floors with nothing on them yet fold into one quiet row ("Floors 7–18").
+  const rows: ComponentChildren[] = [];
+  let blank: number[] = [];
+  const flushBlank = () => {
+    if (!blank.length) return;
+    const [a, b] = [blank[0]!, blank[blank.length - 1]!];
+    rows.push(
+      <li key={`u${a}`} class="floor is-uncharted">
+        <div class="floor-num">{a === b ? a : '…'}</div>
+        <div class="floor-main">
+          <div class="floor-name">{a === b ? `Floor ${a}: no notes yet` : `Floors ${a}–${b}: no notes yet`}</div>
+        </div>
+      </li>,
+    );
+    blank = [];
+  };
+
+  for (let n = 1; n <= FLOORS; n++) {
+    const card = floorCard.get(n);
+    if (!card) {
+      const keys = keyCards(n);
+      if (!keys.length) {
+        blank.push(n);
+        continue;
+      }
+      flushBlank();
+      rows.push(
+        <li key={n} class="floor is-uncharted">
+          <div class="floor-num">{n}</div>
+          <div class="floor-main">
+            <div class="floor-name">No floor notes yet</div>
+            <FloorTiles tiles={keys} />
+          </div>
+        </li>,
+      );
+      continue;
+    }
+    flushBlank();
+    rows.push(floorRow(n, card));
+  }
+  flushBlank();
+
+  function floorRow(n: number, card: RCard) {
+    if (!isUnlocked(ds, card, access)) {
+      const t = tileView(ds, card, access);
+      return (
+        <li key={n} class="floor is-fogged">
+          <div class="floor-num">{n}</div>
+          <HoldReveal class="floor-main fog" label={`Floor ${n}: spoiler until ${t.locked ? t.until : ''}`} onReveal={() => t.locked && reveal(t.revealKey)}>
+            <div class="floor-name">▓▓▓▓▓▓</div>
+            <div class="floor-sub">Spoiler until {t.locked ? t.until : ''}. Hold to show.</div>
+          </HoldReveal>
+        </li>
+      );
+    }
+    const v = viewCard(ds, card, access);
+    if (v.locked) return null;
+    const chips = v.chips.filter((c) => c.kind !== 'floor');
+    const keys = keyCards(n, card);
+    return (
+      <li key={n} class="floor">
+        <div class="floor-num">{n}</div>
+        <div class="floor-main">
+          <a class="floor-banner" href={cardHref(v.id)}>
+            <div class="floor-art">
+              <Art type="place" image={v.image} name={v.name} />
+            </div>
+            <div>
+              <div class="floor-name">{v.name}</div>
+              <div class="floor-sub">{v.tagline}</div>
+            </div>
+          </a>
+          <ChipRow chips={chips} />
+          <FloorTiles tiles={keys} />
+        </div>
+      </li>
+    );
+  }
 
   return (
     <div class="descend">
       <h1 class="page-h">
-        <ArrowDown size={26} aria-hidden={true} /> The Descent
+        <Layers size={26} aria-hidden={true} /> Floors
       </h1>
-      <ol class="rail">
-        {Array.from({ length: FLOORS }, (_, i) => i + 1).map((n) => {
-          const card = floorCard.get(n);
-          if (!card) {
-            const keys = keyCards(n);
-            return (
-              <li key={n} class="floor is-uncharted">
-                <div class="floor-num">{n}</div>
-                <div class="floor-main">
-                  <div class="floor-name">{keys.length ? 'No floor notes yet' : 'Uncharted'}</div>
-                  {keys.length > 0 && <TileGrid tiles={keys} />}
-                </div>
-              </li>
-            );
-          }
-          if (!isUnlocked(ds, card, access)) {
-            const t = tileView(ds, card, access);
-            return (
-              <li key={n} class="floor is-fogged">
-                <div class="floor-num">{n}</div>
-                <HoldReveal class="floor-main fog" label={`Floor ${n}: spoiler until ${t.locked ? t.until : ''}`} onReveal={() => t.locked && reveal(t.revealKey)}>
-                  <div class="floor-name">▓▓▓▓▓▓</div>
-                  <div class="floor-sub">Spoiler until {t.locked ? t.until : ''} · hold</div>
-                </HoldReveal>
-              </li>
-            );
-          }
-          const v = viewCard(ds, card, access);
-          if (v.locked) return null;
-          const chips = v.chips.filter((c) => c.kind !== 'floor');
-          const keys = keyCards(n, card);
-          return (
-            <li key={n} class="floor">
-              <div class="floor-num">{n}</div>
-              <div class="floor-main">
-                <a class="floor-banner" href={cardHref(v.id)}>
-                  <div class="floor-art">
-                    <Art type="place" image={v.image} name={v.name} />
-                  </div>
-                  <div>
-                    <div class="floor-name">{v.name}</div>
-                    <div class="floor-sub">{v.tagline}</div>
-                  </div>
-                </a>
-                <ChipRow chips={chips} />
-                {keys.length > 0 && <TileGrid tiles={keys} />}
-              </div>
-            </li>
-          );
-        })}
-      </ol>
+      <p class="page-sub">The dungeon goes down floor by floor. Tap a floor to read about it.</p>
+      <ol class="rail">{rows}</ol>
     </div>
   );
 }

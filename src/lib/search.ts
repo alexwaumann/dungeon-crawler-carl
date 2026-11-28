@@ -14,6 +14,8 @@ export interface SearchHit {
   tier: Tier;
   score: number;
   tile: TileView;
+  /** Matched only some of the query's words (the all-words search found nothing). */
+  partial?: boolean;
 }
 
 export function normalize(s: string): string {
@@ -100,43 +102,92 @@ function tierFor(idx: SearchIndex, i: number, q: string, fields: Set<string>): T
   return 3;
 }
 
-export function search(idx: SearchIndex, query: string, opts: { loose?: boolean } = {}): SearchHit[] {
-  const q = normalize(query);
-  if (!q) return [];
-  const loose = !!opts.loose;
+/**
+ * Filler words dropped from multi-word queries ("the llama things" → "llama").
+ * A query made only of these is searched as typed.
+ */
+export const STOP_WORDS = new Set([
+  'a', 'an', 'the', 'of', 'and', 'or', 'in', 'on', 'at', 'to', 'for', 'from', 'with', 'by', 'about', 'like',
+  'is', 'are', 'was', 'were', 'be', 'it', 'its', 'this', 'that', 'these', 'those', 'his', 'her', 'their',
+  'who', 'what', 'which', 'one', 'ones', 'some', 'thing', 'things', 'stuff', 'guy', 'guys', 'person', 'people',
+]);
+
+/** The words that carry meaning: filler dropped from multi-word queries, unless nothing would be left. */
+export function queryTerms(q: string): string[] {
+  const words = q.split(' ').filter(Boolean);
+  if (words.length < 2) return words;
+  const kept = words.filter((w) => !STOP_WORDS.has(w));
+  return kept.length ? kept : words;
+}
+
+/** Every one-swap spelling of a word of 5+ letters ("dount" → "donut", …): catches a transposed pair. */
+export function transpositions(term: string): string[] {
+  if (term.length < 5) return [];
+  const out = new Set<string>();
+  for (let i = 0; i < term.length - 1; i++) {
+    if (term[i] === term[i + 1]) continue;
+    out.add(term.slice(0, i) + term[i + 1] + term[i] + term.slice(i + 2));
+  }
+  return [...out];
+}
+
+type Found = Map<number, { score: number; fields: Set<string> }>;
+
+function runQuery(idx: SearchIndex, terms: string[], combineWith: 'AND' | 'OR', loose: boolean): Found {
   const fuzzy = (term: string) => (term.length <= 3 ? 0 : term.length <= 5 ? 1 : loose ? 0.4 : 0.25);
-  const found = new Map<number, { score: number; fields: Set<string> }>();
+  const found: Found = new Map();
   const add = (id: number, score: number, fields: string[]) => {
     const cur = found.get(id) ?? { score: 0, fields: new Set<string>() };
     cur.score += score;
     fields.forEach((f) => cur.fields.add(f));
     found.set(id, cur);
   };
-
-  for (const r of idx.ms.search(q, {
-    prefix: (term) => term.length >= 2,
-    fuzzy,
-    combineWith: 'OR',
-    boost: { names: 3, sound: 1.5, tagline: 0.6 },
-  })) {
+  // Each word may also match a name with two neighbouring letters swapped (exact names only, so it adds no noise).
+  const termQuery = (t: string) => {
+    const swaps = transpositions(t);
+    return swaps.length ? { combineWith: 'OR' as const, queries: [t, { combineWith: 'OR' as const, queries: swaps, fields: ['names'], prefix: false, fuzzy: 0 }] } : t;
+  };
+  for (const r of idx.ms.search(
+    { combineWith, queries: terms.map(termQuery) },
+    { prefix: (term) => term.length >= 2, fuzzy, boost: { names: 3, sound: 1.5, tagline: 0.6 } },
+  )) {
     add(r.id as number, r.score, Object.values(r.match).flat());
   }
   // Whole-query sound-alike match ("kwa tin" → "kwatin").
-  const sk = soundKey(q);
+  const sk = soundKey(terms.join(' '));
   if (sk.length >= 3) {
     for (const r of idx.ms.search(sk, { fields: ['sound'], prefix: true, fuzzy: sk.length <= 4 ? 1 : loose ? 0.4 : 0.3 })) {
       add(r.id as number, r.score * 1.5, ['sound']);
     }
   }
+  return found;
+}
 
-  const hits: SearchHit[] = [];
-  for (const [i, { score, fields }] of found) {
-    const card = idx.ds.cards[i]!;
-    const tier = tierFor(idx, i, q, fields);
-    // A locked card may only surface through its (first-appearance) names, never via tagline.
-    if (!idx.unlocked[i] && tier === 3) continue;
-    hits.push({ tier, score, tile: tileView(idx.ds, card, idx.access) });
-  }
-  hits.sort((a, b) => a.tier - b.tier || b.score - a.score);
-  return hits;
+export function search(idx: SearchIndex, query: string, opts: { loose?: boolean } = {}): SearchHit[] {
+  const raw = normalize(query);
+  if (!raw) return [];
+  const loose = !!opts.loose;
+  const terms = queryTerms(raw);
+  const q = terms.join(' ');
+
+  const toHits = (found: Found, partial: boolean): SearchHit[] => {
+    const hits: SearchHit[] = [];
+    for (const [i, { score, fields }] of found) {
+      const card = idx.ds.cards[i]!;
+      const tier = Math.min(tierFor(idx, i, raw, fields), tierFor(idx, i, q, fields)) as Tier;
+      // A locked card may only surface through its (first-appearance) names, never via tagline.
+      if (!idx.unlocked[i] && tier === 3) continue;
+      const tile = tileView(idx.ds, card, idx.access);
+      // When only some of the words match, hidden cards stay out: one stray word must not fill the page with locked tiles.
+      if (partial && tile.locked) continue;
+      hits.push({ tier, score, tile, ...(partial ? { partial } : {}) });
+    }
+    hits.sort((a, b) => a.tier - b.tier || b.score - a.score);
+    return hits;
+  };
+
+  // Every remaining word must match; only if nothing does, fall back to any word.
+  const all = toHits(runQuery(idx, terms, 'AND', loose), false);
+  if (all.length || terms.length === 1) return all;
+  return toHits(runQuery(idx, terms, 'OR', loose), true);
 }

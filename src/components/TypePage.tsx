@@ -6,6 +6,7 @@ import { isUnlocked, tileView, type Access } from '../lib/spoilers';
 import { useReader } from '../lib/store';
 import { TYPE_META } from './meta';
 import { TileGrid, TypeIcon } from './ui';
+import { BackBar, CategoryStrip } from './Wayfinding';
 
 export default function TypePage({ type }: { type: CardType }) {
   const ds = getData();
@@ -18,11 +19,14 @@ export default function TypePage({ type }: { type: CardType }) {
   const m = TYPE_META[type];
   return (
     <div style={{ '--c': m.color }}>
+      <BackBar />
+      <CategoryStrip active={type} access={access} />
       <h1 class="page-h type-h">
         <TypeIcon type={type} size={28} /> {m.plural}
       </h1>
-      {tiles.length ? <TileGrid tiles={tiles} /> : <p class="muted">None yet at your position.</p>}
-      <p class="muted more-later">More appear as you read.</p>
+      <p class="page-sub">{m.sub}</p>
+      {tiles.length ? <TileGrid tiles={tiles} /> : <p class="muted">Nothing here yet. More appear as you read.</p>}
+      {tiles.length > 0 && <p class="muted more-later">More appear as you read.</p>}
     </div>
   );
 }

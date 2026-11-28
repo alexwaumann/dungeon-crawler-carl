@@ -91,6 +91,13 @@ export function posShort(p: Pos): string {
   return `B${p.book} · Ch ${p.chapter}`;
 }
 
+/** "Ch. 7" when `s` is in the reader's book, else the full label ("Book 2, Ch. 1", "the end of Book 1"). */
+export function untilShort(s: string, pos: Pos): string {
+  const m = /^Book (\d+), (Ch\. \d+)$/.exec(s);
+  if (m && Number(m[1]) === pos.book) return m[2]!;
+  return s.startsWith('end of') ? `the ${s}` : s;
+}
+
 export function nextPos(books: Book[], p: Pos): Pos | null {
   if (p.chapter < chaptersIn(books, p.book)) return { book: p.book, chapter: p.chapter + 1 };
   const next = books.find((b) => b.number === p.book + 1);
@@ -141,8 +148,11 @@ export type FactView =
 
 export type TileView =
   | { locked: false; id: string; type: CardType; name: string; tagline: string; image?: string }
-  /** `ref` is an opaque index into dataset.cards; it never reaches the DOM. */
-  | { locked: true; type: CardType; from: string; until: string; revealKey: string; ref: number };
+  /**
+   * `ref` is an opaque index into dataset.cards; it never reaches the DOM.
+   * `soon` = it unlocks at the very next chapter after the reader's position (no name, no new date).
+   */
+  | { locked: true; type: CardType; from: string; until: string; revealKey: string; ref: number; soon: boolean };
 
 export interface LinkView {
   relation: Relation;
@@ -171,6 +181,7 @@ export interface LockedCardView {
   from: string;
   until: string;
   revealKey: string;
+  soon: boolean;
 }
 
 const PERSON_TYPES: CardType[] = ['crawler', 'npc'];
@@ -178,6 +189,13 @@ const PERSON_TYPES: CardType[] = ['crawler', 'npc'];
 export function fromLabel(card: Card): string {
   const who = PERSON_TYPES.includes(card.type) ? 'Someone' : 'Something';
   return card.firstSeen ? `${who} from ${untilLabel(card.firstSeen).replace('end of ', '')}` : who;
+}
+
+/** Does this card first appear in the chapter right after the reader's position? */
+export function isNextUp(ds: Dataset, card: Card, a: Access): boolean {
+  const next = nextPos(ds.books, a.pos);
+  if (!card.firstSeen || !next) return false;
+  return cmpTuple(sinceTuple(ds.books, card.firstSeen), [next.book, next.chapter]) === 0;
 }
 
 /** Newest image the reader may see (later array entries win ties). */
@@ -223,6 +241,7 @@ export function tileView(ds: Dataset, card: RCard, a: Access): TileView {
       until: card.firstSeen ? untilLabel(card.firstSeen) : '',
       revealKey: cardKey(card.id),
       ref: ds.cards.indexOf(card),
+      soon: isNextUp(ds, card, a),
     };
   }
   const image = pickImage(ds, card, a);
@@ -251,7 +270,7 @@ export function linkViews(ds: Dataset, card: RCard, a: Access): LinkView[] {
 
 export function viewCard(ds: Dataset, card: RCard, a: Access): CardView | LockedCardView {
   if (!isUnlocked(ds, card, a)) {
-    return { locked: true, type: card.type, from: fromLabel(card), until: untilLabel(card.firstSeen!), revealKey: cardKey(card.id) };
+    return { locked: true, type: card.type, from: fromLabel(card), until: untilLabel(card.firstSeen!), revealKey: cardKey(card.id), soon: isNextUp(ds, card, a) };
   }
   const facts: FactView[] = card.facts.map((f) => {
     const key = factKey(card.id, f.id);

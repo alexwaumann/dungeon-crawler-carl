@@ -2,13 +2,16 @@
 import { useEffect, useMemo, useRef, useState } from 'preact/hooks';
 import { Clock, Search, Sparkles, X } from 'lucide-preact';
 import { getData } from '../lib/data';
-import { CARD_TYPES } from '../lib/schema';
 import { buildIndex, search } from '../lib/search';
-import { cmpTuple, isMet, isUnlocked, sinceTuple, tileView, type Access, type TileView } from '../lib/spoilers';
+import { cmpTuple, isMet, isUnlocked, nextPos, sinceTuple, tileView, type Access, type TileView } from '../lib/spoilers';
 import { useReader } from '../lib/store';
 import { typeHref } from '../lib/url';
 import { TYPE_META } from './meta';
-import { TileGrid, TypeIcon } from './ui';
+import { TileGrid } from './ui';
+import { CategoryGrid } from './Wayfinding';
+
+/** Hidden matches shown before the rest fold into one "+N more hidden" row. */
+const HIDDEN_SHOWN = 3;
 
 export default function SearchPage() {
   const ds = getData();
@@ -17,10 +20,13 @@ export default function SearchPage() {
   const index = useMemo(() => buildIndex(ds, access), [ds, access]);
   const [q, setQ] = useState(() => (typeof location !== 'undefined' ? (new URLSearchParams(location.search).get('q') ?? '') : ''));
   const input = useRef<HTMLInputElement>(null);
+  const [moreHidden, setMoreHidden] = useState(false);
 
+  // Only jump into the box with a real keyboard and mouse: on a phone it would pop the keyboard over the page.
   useEffect(() => {
-    input.current?.focus();
+    if (window.matchMedia?.('(hover: hover) and (pointer: fine)').matches) input.current?.focus();
   }, []);
+  useEffect(() => setMoreHidden(false), [q]);
   useEffect(() => {
     const u = new URL(location.href);
     if (q) u.searchParams.set('q', q);
@@ -32,9 +38,15 @@ export default function SearchPage() {
   const near = useMemo(() => (q && hits.length === 0 ? search(index, q, { loose: true }).filter((h) => !h.tile.locked) : []), [index, q, hits]);
   const open = hits.filter((h) => !h.tile.locked).map((h) => h.tile);
   const locked = hits.filter((h) => h.tile.locked).map((h) => h.tile);
+  const partial = hits.length > 0 && hits.every((h) => h.partial);
+  const shownLocked = moreHidden ? locked : locked.slice(0, HIDDEN_SHOWN);
+  const foldedLocked = locked.length - shownLocked.length;
 
   return (
     <div class="search-page">
+      <label class="search-intro" for="q">
+        Look up anyone or anything from the book.
+      </label>
       <form class="search-box" role="search" onSubmit={(e) => e.preventDefault()}>
         <Search size={22} class="search-ico" aria-hidden={true} />
         <input
@@ -46,8 +58,7 @@ export default function SearchPage() {
           autoCorrect="off"
           autoCapitalize="off"
           spellcheck={false}
-          placeholder="Who or what?"
-          aria-label="Search names"
+          placeholder="A name, or a word like cat"
           value={q}
           onInput={(e) => setQ((e.target as HTMLInputElement).value)}
         />
@@ -64,15 +75,25 @@ export default function SearchPage() {
 
       {q ? (
         <div aria-live="polite">
+          {partial && <p class="search-note">Nothing matches all of those words. These match some of them.</p>}
           {open.length > 0 && <TileGrid tiles={open} />}
           {locked.length > 0 && (
             <div class="hidden-matches">
-              <TileGrid tiles={locked} muted />
+              <TileGrid tiles={shownLocked} muted />
+              {foldedLocked > 0 && (
+                <button type="button" class="more-hidden" onClick={() => setMoreHidden(true)}>
+                  +{foldedLocked} more hidden
+                </button>
+              )}
             </div>
           )}
           {hits.length === 0 && (
             <div class="nores">
-              <p class="nores-line">Nothing by that name in your part of the dungeon.</p>
+              <p class="nores-line">Nothing matches that yet.</p>
+              <p class="nores-help">
+                Try one word: part of a name, or what it is, like <em>cat</em>. Or look through{' '}
+                <a href={typeHref('mob')}>{TYPE_META.mob.plural}</a>.
+              </p>
               {near.length > 0 && (
                 <>
                   <h2 class="sec-h">Closest</h2>
@@ -101,8 +122,7 @@ function Home({ access, recent }: { access: Access; recent: string[] }) {
     .sort((a, b) => cmpTuple(sinceTuple(ds.books, b.firstSeen!), sinceTuple(ds.books, a.firstSeen!)))
     .slice(0, 6)
     .map((c) => tileView(ds, c, access));
-  const counts = new Map<string, number>();
-  ds.cards.forEach((c) => isUnlocked(ds, c, access) && counts.set(c.type, (counts.get(c.type) ?? 0) + 1));
+  const next = nextPos(ds.books, access.pos);
 
   return (
     <>
@@ -118,19 +138,15 @@ function Home({ access, recent }: { access: Access; recent: string[] }) {
         <h2 class="sec-h">
           <Sparkles size={16} aria-hidden={true} /> New at your position
         </h2>
-        {fresh.length ? <TileGrid tiles={fresh} /> : <p class="muted">Nobody yet. Read a chapter, then tap +1.</p>}
+        {fresh.length ? (
+          <TileGrid tiles={fresh} />
+        ) : (
+          <p class="muted">Nothing yet. When you finish a chapter, tap “Done Ch {next?.chapter ?? ''}” at the top.</p>
+        )}
       </section>
       <section>
         <h2 class="sec-h">Browse</h2>
-        <div class="type-grid">
-          {CARD_TYPES.map((t) => (
-            <a key={t} class="type-tile" href={typeHref(t)} style={{ '--c': TYPE_META[t].color }}>
-              <TypeIcon type={t} size={26} />
-              <span class="type-tile-l">{TYPE_META[t].plural}</span>
-              <span class="type-tile-n">{counts.get(t) ?? 0}</span>
-            </a>
-          ))}
-        </div>
+        <CategoryGrid access={access} />
       </section>
     </>
   );

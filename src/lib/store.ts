@@ -103,13 +103,20 @@ const cmp = (a: Pos, b: Pos) => a.book - b.book || a.chapter - b.chapter;
 
 export function setPos(pos: Pos) {
   const from = state.pos;
-  const forward = cmp(pos, from) > 0;
+  // The very first pick (the welcome sheet) is not an "advance": no toast for it.
+  const forward = state.chosen && cmp(pos, from) > 0;
   commit({ ...state, chosen: true, pos: { ...pos } }, forward ? { kind: 'advance', from, to: pos } : undefined);
 }
 
 export function reveal(key: string) {
   if (state.revealed.includes(key)) return;
   commit({ ...state, revealed: [...state.revealed, key] }, { kind: 'reveal', key });
+}
+
+/** Undo one reveal (the toast's Undo button). Only ever hides things, so it cannot leak. */
+export function unreveal(key: string) {
+  if (!state.revealed.includes(key)) return;
+  commit({ ...state, revealed: state.revealed.filter((k) => k !== key) });
 }
 
 export function hideAll() {

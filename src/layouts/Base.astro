@@ -14,11 +14,19 @@ interface Props {
 }
 const { title, active = 'none' } = Astro.props;
 const full = title ? `${title} · Crawl Companion` : 'Crawl Companion';
+// Display labels only: keys and URLs (/descend/, …) are unchanged.
 const nav = [
-  { key: 'search', label: 'Search', href: href('/'), icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm9 16-4.3-4.3' },
-  { key: 'descend', label: 'Descend', href: href('/descend/'), icon: 'M12 3v14m-6-6 6 6 6-6M5 21h14' },
+  { key: 'search', label: 'Home', href: href('/'), icon: 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14zm9 16-4.3-4.3' },
+  // stacked layers
+  { key: 'descend', label: 'Floors', href: href('/descend/'), icon: 'M12 2 2 7l10 5 10-5-10-5zM2 12l10 5 10-5M2 17l10 5 10-5' },
   { key: 'types', label: 'Browse', href: href('/browse/'), icon: 'M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z' },
-  { key: 'settings', label: 'Settings', href: href('/settings/'), icon: 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM3 12h2m14 0h2M12 3v2m0 14v2M5.6 5.6l1.4 1.4m10 10 1.4 1.4m0-12.8-1.4 1.4m-10 10-1.4 1.4' },
+  // gear
+  {
+    key: 'settings',
+    label: 'Settings',
+    href: href('/settings/'),
+    icon: 'M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2zM15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0z',
+  },
 ];
 ---
 <!doctype html>

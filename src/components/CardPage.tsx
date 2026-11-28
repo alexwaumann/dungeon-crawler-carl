@@ -5,6 +5,7 @@ import { getData } from '../lib/data';
 import { viewCard, type Access } from '../lib/spoilers';
 import { pushRecent, useReader } from '../lib/store';
 import { CardBody, LockedCard } from './ui';
+import { BackBar } from './Wayfinding';
 
 export default function CardPage({ id }: { id: string }) {
   const ds = getData();
@@ -22,9 +23,17 @@ export default function CardPage({ id }: { id: string }) {
   }, [unlocked, view && !view.locked ? view.name : '']);
 
   if (!card || !view) return <p class="muted">No such card.</p>;
-  if (view.locked) return <LockedCard type={view.type} from={view.from} until={view.until} revealKey={view.revealKey} />;
+  if (view.locked)
+    return (
+      <>
+        {/* Locked: Back only. The category link would add nothing safe that the locked box does not already show. */}
+        <BackBar />
+        <LockedCard type={view.type} from={view.from} until={view.until} revealKey={view.revealKey} soon={view.soon} />
+      </>
+    );
   return (
     <>
+      <BackBar type={view.type} />
       <CardBody view={view} />
       {card.sources.length > 0 && (
         <details class="credits">
