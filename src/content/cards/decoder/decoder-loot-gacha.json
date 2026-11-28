@@ -20,7 +20,7 @@
     { "id": "rarity", "text": "Prizes come in color-coded rarity tiers; the best are deliberately scarce." },
     { "id": "rng", "text": "RNG ('random number generator') is gamer slang for luck." },
     { "id": "drop", "text": "A drop is loot a monster leaves; its loot table lists what's possible." },
-    { "id": "rigged", "text": "Odette says the dungeon's loot isn't truly random; the AI tilts it.", "since": { "book": 1, "chapter": 29 } }
+    { "id": "rigged", "text": "Odette says the dungeon's loot isn't truly random: drama and profit steer it.", "since": { "book": 1, "chapter": 29 } }
   ],
   "links": [{ "to": "odette", "relation": "see-also", "since": { "book": 1, "chapter": 29 } }],
   "sources": ["https://en.wikipedia.org/wiki/Gacha_game", "https://en.wikipedia.org/wiki/Loot_box", "https://dungeon-crawler-carl.fandom.com/wiki/Loot_Boxes"]

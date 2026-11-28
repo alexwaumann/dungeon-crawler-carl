@@ -2,7 +2,7 @@
   "id": "decoder-aoe",
   "name": "AoE (Area of Effect)",
   "type": "decoder",
-  "tagline": "An attack that hits everything inside a zone, friends included.",
+  "tagline": "An attack that hits everything inside a zone, sometimes friends too.",
   "aliases": [{ "text": "AoE" }, { "text": "area of effect" }, { "text": "area damage" }, { "text": "splash damage" }],
   "images": [{ "src": "decoder-aoe-1.webp" }],
   "art": "A glowing circle on the floor with an explosion filling it, catching every monster inside. A dotted outline shows the blast radius.",
@@ -11,7 +11,7 @@
     { "id": "meaning", "text": "AoE attacks cover an area, like a blast circle, instead of one target." },
     { "id": "splash", "text": "Splash damage is the spill-over hitting anything near the main target." },
     { "id": "friendly-fire", "text": "In many games AoE also hurts your own party: friendly fire." },
-    { "id": "dynamite", "text": "Carl's first big AoE: Goblin Dynamite into a room full of Scatterers.", "since": { "book": 1, "chapter": 10 } },
+    { "id": "dynamite", "text": "Carl throws Goblin Dynamite into a room packed with Scatterers.", "since": { "book": 1, "chapter": 10 } },
     { "id": "shield", "text": "Carl shields Donut with his own body from his own explosion.", "since": { "book": 1, "chapter": 34 } }
   ],
   "links": [{ "to": "goblin-dynamite", "relation": "see-also", "since": { "book": 1, "chapter": 10 } }, { "to": "decoder-tank", "relation": "see-also" }],

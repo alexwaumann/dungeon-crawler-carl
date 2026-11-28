@@ -11,7 +11,7 @@
     { "text": "Hunting Grounds", "since": { "book": 2, "chapter": 3 } },
     { "text": "The Hunting Grounds", "since": { "book": 2, "chapter": 3 } }
   ],
-  "images": [],
+  "images": [{ "src": "sixth-floor-1.webp" }],
   "art": "Stub. Image 1: a dark stairwell ending at a carved door marked with a large 6; nothing of the floor itself shown. Describe the floor only from Book 5 text.",
   "chips": [
     { "kind": "floor", "value": 6 },

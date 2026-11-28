@@ -11,8 +11,8 @@
   "facts": [
     { "id": "clurichaun", "text": "Clurichauns are Irish fairies, cousins of the leprechaun, who haunt wine cellars." },
     { "id": "drunk", "text": "In legend they are always drunk and guard the cellar jealously." },
-    { "id": "laminak", "text": "Laminaks (lamiak) are Basque water spirits, often pictured with duck feet." },
-    { "id": "builders", "text": "Basque tales say they built bridges overnight, vanishing before the rooster crowed." },
+    { "id": "laminak", "text": "Laminaks (lamiak) are Basque water spirits, sometimes pictured with duck feet." },
+    { "id": "builders", "text": "Basque tales credit them with bridges built overnight, finished before cockcrow." },
     { "id": "rev-up", "text": "Here both are 'consultants' in Rev-Up, a moonshine sales empire." },
     { "id": "magic-missile", "text": "These Laminaks even cast Magic Missile." }
   ],

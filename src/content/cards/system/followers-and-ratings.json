@@ -6,15 +6,15 @@
   "tagline": "The crawl's scoreboard: how many aliens are watching you, and how closely.",
   "aliases": [{ "text": "followers" }, { "text": "views" }, { "text": "favorites" }, { "text": "ratings" }, { "text": "ratings menu" }, { "text": "viewers" }],
   "images": [{ "src": "followers-and-ratings-1.webp" }],
-  "art": "A ratings screen with counters for views, followers and favorites spinning upward. A cat is screaming with joy at the numbers.",
+  "art": "A ratings screen with counters for views, followers and favorites spinning upward.",
   "chips": [{ "kind": "theme", "value": "Popularity" }],
   "facts": [
     { "id": "views", "text": "A view counts whenever someone watches your feed for about eight seconds." },
     { "id": "followers", "text": "Followers bookmark you; favorites get live alerts on your fights and stats." },
     { "id": "patrons", "text": "Popular crawlers attract patrons, who can buy them loot boxes." },
     { "id": "floor-two", "text": "The First Floor isn't live, so real numbers start one floor down." },
-    { "id": "mordecai", "text": "Mordecai credits his old fanbase, nearly 30 million followers, with keeping him alive." },
-    { "id": "donut-first", "text": "Donut's first follower arrives on Floor 2, and she shrieks with joy.", "since": { "book": 1, "chapter": 31 } }
+    { "id": "donut-first", "text": "Donut's first follower arrives on Floor 2, and she shrieks with joy.", "since": { "book": 1, "chapter": 31 } },
+    { "id": "viral", "text": "After their Odette interview, Carl and Donut go viral: billions of views.", "since": { "book": 1, "chapter": 32 } }
   ],
   "links": [{ "to": "sponsors", "relation": "see-also" }, { "to": "donut", "relation": "see-also", "since": { "book": 1, "chapter": 31 } }],
   "sources": [

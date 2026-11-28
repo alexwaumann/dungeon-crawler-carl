@@ -4,9 +4,9 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "Dungeon deities that Mordecai says are bought, not believed in.",
-  "aliases": [{ "text": "gods" }, { "text": "deity" }, { "text": "deities" }, { "text": "god" }],
-  "images": [],
-  "art": "A pantheon of paid-for gods glimpsed as shrines and statues in the dungeon. They are sponsored like athletes.",
+  "aliases": [{ "text": "deity" }, { "text": "deities" }],
+  "images": [{ "src": "gods-1.webp" }],
+  "art": "A gilded altar to an unseen god, with a price tag hanging off it and a coin slot where the offering bowl should be. A spiked war gauntlet rests on the altar.",
   "chips": [{ "kind": "theme", "value": "Paid-for divinity" }],
   "facts": [
     { "id": "pay", "text": "Mordecai: there are no real gods here, only those who pay for the privilege." },

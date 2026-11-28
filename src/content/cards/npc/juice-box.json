@@ -5,7 +5,7 @@
   "firstSeen": { "book": 4, "chapter": 1 },
   "tagline": "Hump Town local from an inn called the Toe. Sells information.",
   "aliases": [{ "text": "Juicebox" }],
-  "images": [],
+  "images": [{ "src": "juice-box-1.webp" }],
   "art": "A young woman lounging in the doorway of a dingy desert-town inn, chewing gum and sizing up newcomers with a dealer's eye.",
   "chips": [
     { "kind": "species", "value": "Changeling", "since": { "book": 4, "chapter": 5 } },

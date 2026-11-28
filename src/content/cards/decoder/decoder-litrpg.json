@@ -3,7 +3,7 @@
   "name": "LitRPG and GameLit",
   "type": "decoder",
   "tagline": "A book genre where the story runs on video-game rules.",
-  "aliases": [{ "text": "LitRPG" }, { "text": "lit RPG" }, { "text": "GameLit" }, { "text": "progression fantasy" }],
+  "aliases": [{ "text": "LitRPG" }, { "text": "lit RPG" }, { "text": "GameLit" }],
   "images": [{ "src": "decoder-litrpg-1.webp" }],
   "art": "A paperback novel whose pages sprout floating stat boxes and level-up banners. Words and video-game menus share the page.",
   "chips": [{ "kind": "theme", "value": "Book genre" }],
@@ -12,7 +12,7 @@
     { "id": "what", "text": "In LitRPG, characters gain levels, stats and loot, and the text shows the numbers." },
     { "id": "screens", "text": "Game messages and stat boxes appear right in the prose, often in bold." },
     { "id": "gamelit", "text": "GameLit is the looser cousin: game-like worlds without full stat sheets." },
-    { "id": "origin", "text": "The label took off in Russian web fiction in the early 2010s." },
+    { "id": "origin", "text": "The label was coined in Russia around 2013." },
     { "id": "twist", "text": "This series' twist: the game is a real alien TV show.", "since": { "book": 1, "chapter": 4 } }
   ],
   "links": [

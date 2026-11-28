@@ -4,16 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "The game interface wired into every crawler's brain: maps, menus, chat.",
-  "aliases": [
-    { "text": "HUD" },
-    { "text": "heads-up display" },
-    { "text": "menu" },
-    { "text": "chat" },
-    { "text": "inventory" },
-    { "text": "UI" },
-    { "text": "minimap" },
-    { "text": "hotlist" }
-  ],
+  "aliases": [{ "text": "HUD" }, { "text": "heads-up display" }, { "text": "inventory" }, { "text": "UI" }, { "text": "minimap" }, { "text": "hotlist" }],
   "images": [{ "src": "hud-and-menus-1.webp" }],
   "art": "A first-person view through a crawler's eyes with translucent overlays: minimap, health bar, chat log and a party list floating over a stone corridor. A faint tingle shows where a thought-click lands.",
   "chips": [{ "kind": "theme", "value": "Crawler interface" }],

@@ -23,7 +23,7 @@
     { "id": "wisdom", "text": "Wisdom was dropped from the list after tweaking it changed people's personalities." },
     {
       "id": "cooldown",
-      "text": "Constitution sets potion cooldown: about 15 seconds for Carl, two minutes for Donut.",
+      "text": "Constitution sets potion cooldown, so Donut's runs long. Drinking one early poisons you.",
       "since": { "book": 1, "chapter": 25 }
     }
   ],

@@ -5,7 +5,7 @@
   "firstSeen": { "book": 3, "chapter": 12 },
   "tagline": "Skull Empire princess who becomes Katia's new sponsor.",
   "aliases": [{ "text": "Formidable" }],
-  "images": [],
+  "images": [{ "src": "formidable-1.webp" }],
   "art": "Stub: an orc princess of the Skull Empire, shown as a regal crest and silhouette. Her looks are not described until much later.",
   "chips": [{ "kind": "species", "value": "Orc" }, { "kind": "role", "value": "Sponsor" }, { "kind": "allegiance", "value": "Skull Empire" }],
   "facts": [

@@ -5,7 +5,7 @@
   "firstSeen": { "book": 4, "chapter": 24 },
   "tagline": "A furious minor goddess stuck inside a severed doll's head.",
   "aliases": [{ "text": "Sam" }, { "text": "Psamathe", "since": { "book": 4, "chapter": 24 } }],
-  "images": [],
+  "images": [{ "src": "samantha-1.webp" }],
   "art": "The human-sized severed head of a latex doll: bone-white hair with a sparkly barrette, half-gills along the neck, heavy makeup, wide unblinking eyes, bright red lips and a hinged jaw with two soft fangs. Furious, mid-threat.",
   "chips": [{ "kind": "species", "value": "Minor deity" }, { "kind": "role", "value": "Trainer", "since": { "book": 4, "chapter": 28 } }],
   "facts": [

@@ -6,7 +6,7 @@
   "firstSeen": { "book": 6, "chapter": 8 },
   "tagline": "A name tied to a swamp on the Eighth Floor's southern coast.",
   "aliases": [{ "text": "The Bedlam Bride", "since": { "book": 6, "chapter": 8 } }, { "text": "MaeMae", "since": { "book": 6, "chapter": 26 } }],
-  "images": [],
+  "images": [{ "src": "shi-maria-1.webp" }],
   "art": "Stub: Book 6 character. Her look is described only from Book 6 ch25-26; any portrait needs that position.",
   "chips": [
     { "kind": "species", "value": "Reaper Spider Minion", "since": { "book": 6, "chapter": 26 } },

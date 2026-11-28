@@ -5,7 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 43 },
   "tagline": "Floor Nine, home of a long-running war game called Faction Wars.",
   "aliases": [{ "text": "Ninth Floor" }, { "text": "Floor 9" }, { "text": "floor nine" }, { "text": "Faction Wars" }],
-  "images": [],
+  "images": [{ "src": "ninth-floor-1.webp" }],
   "art": "Stub. Image 1: a dark stairwell ending at a carved door marked with a large 9, distant war drums implied; nothing of the floor itself shown. Describe the floor only from Book 7 text.",
   "chips": [{ "kind": "floor", "value": 9 }, { "kind": "theme", "value": "Faction Wars" }],
   "facts": [

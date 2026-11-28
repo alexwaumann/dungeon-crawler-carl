@@ -11,11 +11,11 @@
     { "text": "silver box" },
     { "text": "gold box" },
     { "text": "platinum box", "since": { "book": 1, "chapter": 4 } },
-    { "text": "legendary box" },
+    { "text": "legendary box", "since": { "book": 1, "chapter": 4 } },
     { "text": "benefactor box", "since": { "book": 1, "chapter": 4 } }
   ],
   "images": [{ "src": "loot-boxes-1.webp" }],
-  "art": "A row of glowing boxes in metal tiers, bronze, silver, gold and brighter, sitting on a safe-room table. One lid is popping open in a spray of light.",
+  "art": "A row of glowing boxes in metal tiers, bronze, silver, gold and brighter, sitting on a guild-hall table. One lid is popping open in a spray of light.",
   "chips": [{ "kind": "theme", "value": "Reward system" }, { "kind": "rarity", "value": "Bronze to Celestial", "since": { "book": 1, "chapter": 4 } }],
   "facts": [
     { "id": "tiers", "text": "Six tiers: Bronze, Silver, Gold, Platinum, Legendary, Celestial.", "since": { "book": 1, "chapter": 4 } },

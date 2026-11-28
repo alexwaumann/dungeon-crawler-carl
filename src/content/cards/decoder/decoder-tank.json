@@ -14,8 +14,8 @@
     { "id": "trinity", "text": "Gamers call the trio the 'holy trinity' of party design." },
     {
       "id": "donut-range",
-      "text": "Donut's low Constitution keeps her out of melee, so she fights from range.",
-      "since": { "book": 1, "chapter": 7 }
+      "text": "Donut's low Constitution keeps her out of close-up fights, so she attacks from range.",
+      "since": { "book": 1, "chapter": 8 }
     },
     { "id": "xp-split", "text": "Party experience is split partly by role, including tanking and healing.", "since": { "book": 1, "chapter": 8 } }
   ],

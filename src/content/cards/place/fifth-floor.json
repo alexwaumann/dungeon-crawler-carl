@@ -5,7 +5,7 @@
   "firstSeen": { "book": 3 },
   "tagline": "Floor Five. Paying viewers voted on what it would be.",
   "aliases": [{ "text": "Fifth Floor" }, { "text": "Floor 5" }, { "text": "floor five" }, { "text": "the bubbles", "since": { "book": 4, "chapter": 1 } }],
-  "images": [],
+  "images": [{ "src": "fifth-floor-1.webp" }],
   "art": "Stub. Image 1: a dark stairwell ending at a carved door marked with a large 5; nothing of the floor itself shown. Describe the floor only from Book 4 text.",
   "chips": [
     { "kind": "floor", "value": 5 },

@@ -16,7 +16,7 @@
   "art": "A monster's angry red attention-line snapping from one fighter to another. Whoever has the line is about to get hit.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [
-    { "id": "mob", "text": "A 'mob' is any game-controlled monster, from old MUD slang for 'mobile'." },
+    { "id": "mob", "text": "A 'mob' is any game-controlled monster, short for 'mobile' in early text games." },
     { "id": "meaning", "text": "When a mob 'aggros', it has noticed you and is coming for you." },
     { "id": "pull", "text": "'Pulling aggro' means drawing a monster's attack, on purpose or by accident." },
     { "id": "threat", "text": "Many games track 'threat': hit or heal more, and the monster turns on you." },

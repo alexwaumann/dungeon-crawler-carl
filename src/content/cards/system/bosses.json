@@ -5,12 +5,11 @@
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Extra-tough mobs that stand between crawlers and the way forward.",
   "aliases": [
-    { "text": "boss" },
-    { "text": "neighborhood boss" },
-    { "text": "borough boss" },
-    { "text": "city boss" },
-    { "text": "boss battle" },
-    { "text": "boss room" }
+    { "text": "neighborhood boss", "since": { "book": 1, "chapter": 11 } },
+    { "text": "borough boss", "since": { "book": 1, "chapter": 12 } },
+    { "text": "city boss", "since": { "book": 1, "chapter": 12 } },
+    { "text": "boss battle", "since": { "book": 1, "chapter": 11 } },
+    { "text": "boss room", "since": { "book": 1, "chapter": 12 } }
   ],
   "images": [{ "src": "bosses-1.webp" }],
   "art": "A massive arched boss-room door with a glowing title card above it. Something huge is breathing on the other side.",

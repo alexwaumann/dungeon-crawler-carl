@@ -50,6 +50,13 @@
         "chapter": 22
       },
       "why": "First met in ch22 (card unlocks at ch21, through their signs)."
+    },
+    "after-hours-with-odette": {
+      "since": {
+        "book": 1,
+        "chapter": 28
+      },
+      "why": "The stage and alien audience are first seen in ch28 (card unlocks at ch27, when the show is only named)."
     }
   }
 }

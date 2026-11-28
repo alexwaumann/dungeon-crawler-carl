@@ -5,7 +5,7 @@
   "firstSeen": { "book": 3, "chapter": 18 },
   "tagline": "A member of Hekla's party, Brynhild's Daughters, who stabs first.",
   "aliases": [{ "text": "Eva Sigrid", "since": { "book": 3, "chapter": 21 } }],
-  "images": [],
+  "images": [{ "src": "eva-1.webp" }],
   "art": "A small woman, about five feet tall, with four arms, scaled legs and a cobra's head, in shiny green leather armor with two swords crossed on her back.",
   "chips": [{ "kind": "floor", "value": 4 }, { "kind": "status", "value": "Dead", "since": { "book": 5 } }],
   "facts": [
