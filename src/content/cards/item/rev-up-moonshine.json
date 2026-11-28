@@ -1,0 +1,18 @@
+{
+  "id": "rev-up-moonshine",
+  "name": "Rev-Up Toilet-Grade Moonshine",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 32 },
+  "tagline": "180-proof Second Floor moonshine in clay jugs. Flammable. Do not drink.",
+  "aliases": [{ "text": "toilet-grade moonshine" }, { "text": "Rev-Up moonshine" }, { "text": "moonshine jug" }],
+  "art": "A large clay jug with a little round handle and a cork, 'Rev-Up' written on its side, standing among dozens of empty and full jugs beside a filthy aluminium bathtub full of moonshine.",
+  "facts": [
+    { "id": "carried", "text": "Every clurichaun carries a jug of it." },
+    { "id": "accelerant", "text": "An accelerant: highly flammable, explosive fumes, inert until it meets a flame." },
+    { "id": "sugars", "text": "Distilled from Brindle Grub slime trails and a 'secretive, proprietary source'." },
+    { "id": "swig", "text": "One swig: Shit-Faced, 50% blindness, 5% death, 45% chance of +2 to a stat." },
+    { "id": "trade", "text": "Bars on floors 3, 6, 9, 12, 15 and 18 pay well for unopened jugs." },
+    { "id": "haul", "text": "Carl hauls off 60 full jugs and 80 empty ones.", "since": { "book": 1, "chapter": 33 } }
+  ],
+  "links": [{ "to": "jug-o-boom", "relation": "see-also" }, { "to": "brindle-grub", "relation": "see-also" }, { "to": "rev-up", "relation": "see-also" }]
+}

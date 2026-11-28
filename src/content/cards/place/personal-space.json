@@ -16,7 +16,7 @@
   "facts": [
     { "id": "fourth", "text": "Goes on sale starting on the Fourth Floor." },
     { "id": "tables", "text": "Crafting tables Carl loots are meant to be set up in one.", "since": { "book": 1, "chapter": 35 } },
-    { "id": "travels", "text": "Moves with you between floors; tables inside level up each collapse.", "since": { "book": 3, "chapter": 2 } },
+    { "id": "travels", "text": "Moves with you between floors; some fittings only upgrade when it goes down.", "since": { "book": 1, "chapter": 10 } },
     { "id": "price", "text": "Normally costs around 40,000 gold or more.", "since": { "book": 3, "chapter": 2 } },
     { "id": "combine", "text": "Party members can merge their spaces into one bigger shared hall.", "since": { "book": 3, "chapter": 3 } },
     { "id": "palace", "text": "Donut names the party's merged space the Royal Palace.", "since": { "book": 3, "chapter": 3 } }

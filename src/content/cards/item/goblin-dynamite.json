@@ -2,20 +2,16 @@
   "id": "goblin-dynamite",
   "name": "Goblin Dynamite",
   "type": "item",
-  "firstSeen": { "book": 1, "chapter": 10 },
-  "tagline": "Sticky red goblin explosive so touchy loud noises might set it off.",
+  "firstSeen": { "book": 1, "chapter": 5 },
+  "tagline": "Goblin-made dynamite. Carl's first sticks come from a loot box.",
   "aliases": [{ "text": "goblin dynamite" }],
   "images": [{ "src": "goblin-dynamite-1.webp" }],
   "art": "A wet, sticky red stick of explosive with a long wick hissing and popping like a sparkler. A hand holds a lighter just below it.",
   "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "danger", "value": 3 }],
   "facts": [
-    { "id": "loot", "text": "Some came in Carl's very first loot boxes." },
-    { "id": "wick", "text": "The long wick fizzes like a sparkler; it has to be lit by hand." },
-    {
-      "id": "first-throw",
-      "text": "Carl's first throw blows up on impact, killing dozens of Scatterers and nearly him.",
-      "since": { "book": 1, "chapter": 11 }
-    },
+    { "id": "loot", "text": "Five sticks and a lighter arrive in his Silver Goblin Box." },
+    { "id": "volatile", "text": "Red, wet and sticky, with a sparkler wick. Loud noises might set it off.", "since": { "book": 1, "chapter": 10 } },
+    { "id": "first-throw", "text": "Carl's first throw kills a roomful of Scatterers and very nearly him.", "since": { "book": 1, "chapter": 11 } },
     { "id": "goblin-pay", "text": "Rory's goblins hand over more as part of the meth deal.", "since": { "book": 1, "chapter": 16 } },
     {
       "id": "decay",
@@ -25,7 +21,7 @@
     { "id": "rat-trap", "text": "Carl hides an unstable stick in a rat corpse to punish looters.", "since": { "book": 1, "chapter": 20 } }
   ],
   "links": [
-    { "to": "scatterer", "relation": "see-also" },
+    { "to": "scatterer", "relation": "see-also", "since": { "book": 1, "chapter": 10 } },
     { "to": "goblins", "relation": "see-also" },
     { "to": "frank-q", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }
   ],

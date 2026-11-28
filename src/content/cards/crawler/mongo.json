@@ -13,7 +13,7 @@
     { "text": "velociraptor", "since": { "book": 1 } }
   ],
   "images": [{ "src": "mongo-1.webp" }],
-  "art": "A small young dinosaur, fluffed with bright pink, blue and red feathers, with beady reptilian eyes and a mouth full of tiny teeth. He is all attitude, mid-screech, possibly biting a cat on the nose.",
+  "art": "A seven-inch baby dinosaur standing on two legs, ugly enough to be cute: pinkish bare skin like raw chicken with a few scattered pink downy feathers, two tiny forearms instead of wings and a long serpentine tail. Its beaked mouth is open in a squawk, showing a row of sharp tiny teeth. Pink feathers only, no other colours.",
   "chips": [
     { "kind": "species", "value": "Mongoliensis" },
     { "kind": "status", "value": "Hostile" },

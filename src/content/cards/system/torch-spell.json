@@ -1,0 +1,23 @@
+{
+  "id": "torch-spell",
+  "name": "Torch (Donut's spell)",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "Donut's first boss-box spell: a curl of light that follows her around.",
+  "aliases": [{ "text": "Torch spell" }],
+  "images": [{ "src": "torch-spell-1.webp" }],
+  "art": "A fluffy, flat-faced tortoiseshell Persian cat scowling while a small curl of warm light floats above her head, lighting a dark stone corridor.",
+  "chips": [{ "kind": "owner", "value": "Donut" }, { "kind": "theme", "value": "Light spell" }],
+  "facts": [
+    { "id": "box", "text": "From Donut's Bronze Boss Box. She learns it before reading what it does." },
+    { "id": "rage", "text": "She cries with rage at the result. Mordecai insists it's very useful." },
+    { "id": "grows", "text": "The more she casts it, the stronger it gets." },
+    { "id": "dark", "text": "Thanks to it, they walk into pitch-black corridors without carrying a light.", "since": { "book": 1, "chapter": 15 } },
+    {
+      "id": "torches",
+      "text": "Every box keeps adding real torches anyway. She has 230 and hisses at each one.",
+      "since": { "book": 1, "chapter": 29 }
+    }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }, { "to": "decoder-magic-missile", "relation": "see-also" }]
+}

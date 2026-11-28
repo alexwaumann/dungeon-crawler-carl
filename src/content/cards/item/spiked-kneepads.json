@@ -1,0 +1,20 @@
+{
+  "id": "spiked-kneepads",
+  "name": "Enchanted Spiked Kneepads",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "Carl's first leg armor: kneepads that sprout needle spikes when needed.",
+  "aliases": [{ "text": "Spiked Kneepads of the Shade Gnoll" }, { "text": "Shade Gnoll Riot Forces" }, { "text": "Carl's kneepads" }, { "text": "knee pads" }],
+  "images": [{ "src": "spiked-kneepads-1.webp" }],
+  "art": "A pair of slip-on knee braces made of skin and fur, bristling with thin, needle-like spikes about eight inches long, like a hedgehog's back. Worn on the bare knees of a big, pantsless man.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "box", "text": "Gold Crowd Control Box prize for killing over 15 mobs with one blast." },
+    { "id": "stats", "text": "Adds 10% Damage Reflect to all his armor and cancels momentum-based attacks." },
+    { "id": "spikes", "text": "Retractable eight-inch spikes, taken from Thorn Cadavers, pop out on their own." },
+    { "id": "slime", "text": "Damage Reflect kills a slime that is busy dissolving his arm.", "since": { "book": 1, "chapter": 15 } },
+    { "id": "thugs", "text": "Two charging Scat Thugs skewer themselves on the spikes.", "since": { "book": 1, "chapter": 21 } },
+    { "id": "worst-dressed", "text": "Odette's show captions him WORST DRESSED as he stands there in them.", "since": { "book": 1, "chapter": 28 } }
+  ],
+  "links": [{ "to": "loot-boxes", "relation": "see-also" }]
+}

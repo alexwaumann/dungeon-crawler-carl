@@ -6,13 +6,13 @@
   "tagline": "Huge, ancient orc empire whose royal family owns a crawl show.",
   "aliases": [{ "text": "Skull Empire" }, { "text": "Scull Empire" }, { "text": "Skull Clan" }],
   "images": [{ "src": "skull-empire-1.webp" }],
-  "art": "A banner of a horned skull over a court of dark, bristly boar-like orc nobles. It is old, huge and proud.",
+  "art": "No emblem is described in the book. A heraldic crest of a crowned, tusked boar-like orc skull between crossed axes: old, huge and proud.",
   "chips": [{ "kind": "species", "value": "Orc" }, { "kind": "allegiance", "value": "Syndicate" }],
   "facts": [
     { "id": "size", "text": "One of the largest and oldest governments in the Syndicate." },
     { "id": "boars", "text": "Its royals look like dark, bristly wild boars." },
     { "id": "death-watch", "text": "Crown Prince Stalwart owns Death Watch Extreme Dungeon Mayhem." },
-    { "id": "faction-wars", "text": "Fights the ninth-floor Faction Wars as the Skull Clan, and usually places." },
+    { "id": "faction-wars", "text": "As the Skull Clan, it has won six of the last ten Faction Wars." },
     { "id": "rust", "text": "Ruled by King Rust, who arrives in Earth orbit.", "since": { "book": 1 } },
     { "id": "valtay", "text": "Its old alliance with the Valtay collapses on live TV.", "since": { "book": 2, "chapter": 19 } }
   ],

@@ -1,0 +1,23 @@
+{
+  "id": "rev-up",
+  "name": "Rev-Up",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 32 },
+  "tagline": "Second Floor moonshine 'business opportunity'. It's not a pyramid!",
+  "aliases": [{ "text": "Rev Up" }, { "text": "Revup" }, { "text": "Rev-Up Moonshine Consultant" }],
+  "art": "A cheerful trifold pamphlet: on the front, three laughing hillbilly fairy women holding clay moonshine jugs; inside, slogans like 'Be Your Own Boss' and a pyramid diagram covered in the words 'It's not a pyramid!'; on the back, a crossed-out ad for smoothies marked 'Discontinued'.",
+  "chips": [{ "kind": "role", "value": "Pyramid scheme" }],
+  "facts": [
+    { "id": "pamphlet", "text": "Its pamphlet: make money, be your own boss, move to the next floor down." },
+    { "id": "tiers", "text": "Clurichaun consultants fill the jugs; winged laminak managers boss them around." },
+    { "id": "quotas", "text": "Miss your sales quota and you must sip your own product." },
+    { "id": "moonshine", "text": "Its 180-proof moonshine is prized by bars on deeper floors." },
+    { "id": "smoothies", "text": "Its promised Rev-Up Smoothies are crossed out: 'Discontinued'." },
+    { "id": "top", "text": "Krakaren sits at the top of the pyramid.", "since": { "book": 1, "chapter": 34 } }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "krakaren-clone", "relation": "see-also", "since": { "book": 1, "chapter": 34 } },
+    { "to": "decoder-mlm", "relation": "see-also" }
+  ]
+}

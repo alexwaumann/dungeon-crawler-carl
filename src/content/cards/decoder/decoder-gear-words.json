@@ -1,0 +1,35 @@
+{
+  "id": "decoder-gear-words",
+  "name": "Old Armor and Weapon Words",
+  "type": "decoder",
+  "tagline": "Strange gear terms from the loot screens, translated.",
+  "aliases": [
+    { "text": "crupper" },
+    { "text": "bracer" },
+    { "text": "Pickelhaube" },
+    { "text": "spiked helmet" },
+    { "text": "redoubt" },
+    { "text": "poleax" },
+    { "text": "poleaxe" },
+    { "text": "bola" },
+    { "text": "barding" }
+  ],
+  "art": "A pegboard of labelled antique gear: a scaled armor skirt for a horse's rump, a leather archer's wristguard, a spiked army helmet, a long axe, and three weights joined by cords.",
+  "chips": [{ "kind": "theme", "value": "Military" }],
+  "facts": [
+    { "id": "crupper", "text": "Crupper: horse gear for the rump, either a tail strap or a warhorse's rump armor." },
+    { "id": "bracer", "text": "A bracer is a guard strapped around the wrist and forearm, first worn by archers." },
+    { "id": "pickelhaube", "text": "The Pickelhaube is the spiked German army helmet of the 1800s and the First World War." },
+    { "id": "redoubt", "text": "A redoubt is a small fort, often thrown up in a hurry to hold one spot." },
+    { "id": "poleax", "text": "A poleaxe is a long-handled axe-and-hammer for hitting armored foes from a step away." },
+    { "id": "bola", "text": "A bola is a throwing weapon of weights tied together that tangles a target's legs." }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Crupper",
+    "https://en.wikipedia.org/wiki/Bracer",
+    "https://en.wikipedia.org/wiki/Pickelhaube",
+    "https://en.wikipedia.org/wiki/Redoubt",
+    "https://en.wikipedia.org/wiki/Poleaxe",
+    "https://en.wikipedia.org/wiki/Bolas"
+  ]
+}

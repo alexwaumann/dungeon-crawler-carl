@@ -1,0 +1,24 @@
+{
+  "id": "bathrooms",
+  "name": "Bathrooms",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Free toilets all over the dungeon. The one place cameras can't follow.",
+  "aliases": [{ "text": "bathroom" }, { "text": "restrooms" }, { "text": "restroom" }, { "text": "hallway bathrooms", "since": { "book": 1, "chapter": 8 } }],
+  "images": [{ "src": "bathrooms-1.webp", "since": { "book": 1, "chapter": 8 } }],
+  "art": "A dungeon corridor lined with mismatched restroom doors taken from real buildings: one with a men's symbol, one with a women's, one with a handwritten Korean sign, one marked for paying customers only. One door stands open on a tiny windowless room holding only a silver toilet and a single roll of paper. No sink, no mirror.",
+  "chips": [{ "kind": "role", "value": "Camera-free zone" }],
+  "facts": [
+    { "id": "cameras", "text": "Viewers' cameras can't follow you inside, so it's the only private spot." },
+    { "id": "why", "text": "Added after crawlers in Borant's last dungeon relieved themselves in the halls." },
+    { "id": "doors", "text": "A door every quarter mile or so, each taken from a real Earth restroom.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "same-room", "text": "Every door opens into the same cramped room: silver toilet, one roll.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "litterbox", "text": "When Donut opens one, it's a knee-high cubicle with a litterbox.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "rule", "text": "From Floor 2, going anywhere else summons a party-killing Rage Elemental.", "since": { "book": 1, "chapter": 31 } }
+  ],
+  "links": [
+    { "to": "the-dungeon", "relation": "located-in" },
+    { "to": "decoder-exploits", "relation": "see-also", "since": { "book": 1, "chapter": 14 } },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 31 } }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "admins",
+  "name": "Dungeon Admins",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 35 },
+  "tagline": "Borant staff with real power in the dungeon. Hands off, or die.",
+  "aliases": [
+    { "text": "Admin" },
+    { "text": "Dungeon Admin", "since": { "book": 1, "chapter": 36 } },
+    { "text": "Administrator", "since": { "book": 1, "chapter": 41 } }
+  ],
+  "art": "A stern warning notice glowing in the air over a fresh puddle on a stone floor, while a crawler's floating menus blink out one by one.",
+  "chips": [{ "kind": "allegiance", "value": "Borant" }, { "kind": "danger", "value": 5 }],
+  "facts": [
+    { "id": "warning", "text": "A loudspeaker warns: no weapons near an Admin. Any violence means instant execution." },
+    { "id": "cameras", "text": "Mordecai: the cameras always switch off when kua-tin are around." },
+    { "id": "hud", "text": "Crawlers' menus and HUD go dark while an admin is present.", "since": { "book": 1, "chapter": 36 } },
+    {
+      "id": "fins-on",
+      "text": "Other producers send holograms; Borant sends real admins. A 'fins-on approach'.",
+      "since": { "book": 1, "chapter": 36 }
+    },
+    { "id": "power", "text": "Even the lowest-ranked one can end you, Mordecai whispers.", "since": { "book": 1, "chapter": 36 } },
+    { "id": "chat", "text": "An admin can close a chat at will, and crawlers can't reply after.", "since": { "book": 1, "chapter": 41 } }
+  ],
+  "links": [
+    { "to": "kua-tin", "relation": "see-also" },
+    { "to": "borant-corporation", "relation": "see-also" },
+    { "to": "zev", "relation": "see-also", "since": { "book": 1, "chapter": 36 } }
+  ]
+}

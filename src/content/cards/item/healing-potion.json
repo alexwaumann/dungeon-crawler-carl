@@ -1,0 +1,34 @@
+{
+  "id": "healing-potion",
+  "name": "Healing Potions and Scrolls",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 5 },
+  "tagline": "Small red bottles that restore at least half your health.",
+  "aliases": [
+    { "text": "Standard Healing Potion" },
+    { "text": "Potion of Healing" },
+    { "text": "Potion of Mana" },
+    { "text": "Poison Antidote" },
+    { "text": "Scroll of Heal Critter" },
+    { "text": "mana potion", "since": { "book": 1, "chapter": 11 } },
+    { "text": "health potion", "since": { "book": 1, "chapter": 20 } },
+    { "text": "antidote potion", "since": { "book": 1, "chapter": 24 } },
+    { "text": "potion cooldown", "since": { "book": 1, "chapter": 24 } },
+    { "text": "Heal scroll", "since": { "book": 1, "chapter": 25 } }
+  ],
+  "images": [{ "src": "healing-potion-1.webp" }],
+  "art": "A small glass bottle, about a third the size of a soda bottle, filled with red liquid and stoppered with a cork.",
+  "facts": [
+    { "id": "gift", "text": "Mordecai's first gift to Carl: one bottle that heals at least 50%." },
+    { "id": "poison", "text": "It won't cure poison or other health-seeping conditions." },
+    { "id": "hotlist", "text": "Drunk from the hotlist, it works by thought alone, skipping the taste." },
+    {
+      "id": "cooldown",
+      "text": "A cooldown blocks back-to-back doses: 15 seconds for Carl, two minutes for Donut.",
+      "since": { "book": 1, "chapter": 24 }
+    },
+    { "id": "early", "text": "Forcing one down early by hand poisons you. It tastes like kiwi juice.", "since": { "book": 1, "chapter": 24 } },
+    { "id": "scrolls", "text": "Heal scrolls have no cooldown and can be read on a party member.", "since": { "book": 1, "chapter": 25 } }
+  ],
+  "links": [{ "to": "player-stats", "relation": "see-also" }, { "to": "safe-rooms", "relation": "see-also" }]
+}

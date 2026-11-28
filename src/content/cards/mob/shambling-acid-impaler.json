@@ -1,0 +1,18 @@
+{
+  "id": "shambling-acid-impaler",
+  "name": "Shambling Acid Impaler",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Mordecai's example monster: four-legged, green, hairy, spits skin-melting darts.",
+  "aliases": [{ "text": "Shambling acid impalers" }, { "text": "Acid impaler" }],
+  "images": [{ "src": "shambling-acid-impaler-1.webp" }],
+  "art": "Drawn only from Mordecai's description: a shaggy, green, hairy beast lurching along on four legs, spitting a dart that drips skin-melting acid.",
+  "chips": [{ "kind": "floor", "value": 2 }],
+  "facts": [
+    { "id": "example", "text": "Mordecai's offhand example while teaching Carl to kill things with style." },
+    { "id": "lousy", "text": "He warns that the Second Floor will be lousy with them." },
+    { "id": "darts", "text": "They tramp about on four legs and spit darts that melt your skin off." },
+    { "id": "unseen", "text": "Carl never actually meets one in Book 1.", "since": { "book": 1 } }
+  ],
+  "links": [{ "to": "mordecai", "relation": "see-also" }, { "to": "second-floor", "relation": "located-in", "since": { "book": 1, "chapter": 27 } }]
+}

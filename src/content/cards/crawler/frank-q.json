@@ -3,10 +3,10 @@
   "name": "Frank Q",
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 13 },
-  "tagline": "Crawler who shot Rebecca W and stripped her corpse almost bare.",
+  "tagline": "The crawler Rebecca W's corpse names as her killer. One bullet.",
   "aliases": [{ "text": "Frank" }, { "text": "Frank Queue" }, { "text": "Night Elf", "since": { "book": 3, "chapter": 19 } }],
   "images": [{ "src": "frank-q-1.webp", "since": { "book": 1, "chapter": 20 } }],
-  "art": "A tall, apologetic-seeming man with an apparently bald head and the calm, cop-like manner of someone used to giving orders. He wears whatever practical dungeon gear he has scavenged and carries himself like a polite stranger you should not trust.",
+  "art": "A tall, lean white man of about forty, unshaven for a few days, with a cop's posture and an apologetic smile. A knitted football-team beanie (no logo) covers what is probably a bald head. Filthy ripped jeans, black T-shirt, heavy boots, glowing black spiked shoulder pads like enchanted football pads, a massive single-headed iron battle axe over one shoulder and a belt of throwing knives. Both hands intact.",
   "chips": [
     { "kind": "species", "value": "Human", "since": { "book": 1, "chapter": 20 } },
     { "kind": "species", "value": "Night Elf", "since": { "book": 3, "chapter": 19 } },
@@ -19,7 +19,7 @@
     { "kind": "floor", "value": 4, "since": { "book": 3, "chapter": 19 } }
   ],
   "facts": [
-    { "id": "first-victim", "text": "Rebecca W's corpse credits him with the kill. She was shot, then looted." },
+    { "id": "first-victim", "text": "Rebecca W's corpse credits him with the kill: one bullet to the chest." },
     { "id": "cover-story", "text": "Turns up in a safe room claiming to be an ICE agent whose partner died.", "since": { "book": 1, "chapter": 20 } },
     { "id": "cookie", "text": "An experience cookie gives him 9.8 EXP, not 10: he's secretly partied.", "since": { "book": 1, "chapter": 20 } },
     { "id": "ambush", "text": "Fires at Donut; the safe room's no-violence rule freezes him first.", "since": { "book": 1, "chapter": 20 } },

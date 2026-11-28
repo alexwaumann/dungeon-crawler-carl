@@ -11,7 +11,7 @@
     { "text": "Scatterer Brood Guardian", "since": { "book": 1, "chapter": 10 } }
   ],
   "images": [{ "src": "scatterer-1.webp" }],
-  "art": "Cat-sized insectile bugs rushing across a stone floor in a skittering swarm, with bigger brood guardians among them. Squashed ones leak white goo.",
+  "art": "Giant cockroaches, each the size and shape of a loaf of bread, skittering in a swarm across a torch-lit stone floor toward the viewer, antennae waving. A bare foot is about to stomp the nearest one.",
   "chips": [
     { "kind": "species", "value": "Bug" },
     { "kind": "floor", "value": 1 },
@@ -23,6 +23,11 @@
     { "id": "carapace", "text": "Small ones die easily and sometimes drop a carapace for crafting." },
     { "id": "guardian", "text": "Brood Guardians are cat-sized, fast and actually dangerous.", "since": { "book": 1, "chapter": 10 } },
     { "id": "stun", "text": "A Magic Missile stuns one long enough for Carl to finish it.", "since": { "book": 1, "chapter": 10 } },
+    {
+      "id": "hemolymph",
+      "text": "Bigger ones drop vials of their white goo, Scatterer Hemolymph, for alchemy.",
+      "since": { "book": 1, "chapter": 10 }
+    },
     { "id": "source", "text": "The Hoarder spits them out of her mouth.", "since": { "book": 1, "chapter": 11 } }
   ],
   "links": [{ "to": "first-floor", "relation": "located-in" }],

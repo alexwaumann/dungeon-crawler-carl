@@ -6,14 +6,15 @@
   "tagline": "Horse-sized llamas that spit lava. Criminal attitude, questionable merchandise.",
   "aliases": [{ "text": "Bad Llama" }, { "text": "lava llama" }, { "text": "Lama" }, { "text": "Bad Lama" }],
   "images": [{ "src": "bad-llama-1.webp" }],
-  "art": "A horse-sized llama with tan fur and huge yellow buck teeth, its throat pouch glowing red as it prepares to spit a baseball-sized gob of lava. It looks dim, mean and smells of sulfur.",
+  "art": "A horse-sized llama with a scorched, tan-coloured head and giant yellow buck teeth, its neck glowing red as it rears back to spit a baseball-sized gob of lava. It looks dim, mean and smells of sulfur.",
   "chips": [{ "kind": "species", "value": "Llama" }, { "kind": "floor", "value": 1 }, { "kind": "level", "value": 3 }, { "kind": "danger", "value": 2 }],
   "facts": [
-    { "id": "spit", "text": "A throat pouch glows red just before it spits a gob of lava." },
-    { "id": "throat", "text": "The throat is the weak spot: Carl kills one with a single punch." },
+    { "id": "spit", "text": "Its neck glows red just before it spits a gob of lava." },
+    { "id": "throat", "text": "The throat is the weak spot: a jab there finishes off the first one." },
     { "id": "loot", "text": "Drops llama steaks, a poor-quality skin and baggies of meth." },
     { "id": "trade", "text": "Carl swaps the llama's meth with goblins for a vehicle.", "since": { "book": 1, "chapter": 15 } },
-    { "id": "grull", "text": "Llamas on deeper floors may worship the god Grull.", "since": { "book": 1, "chapter": 25 } }
+    { "id": "grull", "text": "Llamas on deeper floors may worship the god Grull.", "since": { "book": 1, "chapter": 25 } },
+    { "id": "writers", "text": "Mordecai blames the drug-dealing gangster angle on the show's writers.", "since": { "book": 1, "chapter": 35 } }
   ],
   "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "grull", "relation": "see-also", "since": { "book": 1, "chapter": 25 } }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Bad_Llama", "https://dungeon-crawler-carl.fandom.com/wiki/Goblins"]

@@ -1,0 +1,24 @@
+{
+  "id": "blood-sultanate",
+  "name": "The Blood Sultanate",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 7 },
+  "tagline": "Ninth-floor royal family that Donut's crown has made her part of.",
+  "aliases": [{ "text": "Blood Sultanate" }, { "text": "Sultanate" }],
+  "images": [{ "src": "blood-sultanate-1.webp" }],
+  "art": "The book describes nothing of them before Book 1's end. Use an emblem: a small jewelled crown with a swirling deep-purple centre stone, dripping blood, on a dark royal banner. No snakes or creatures.",
+  "chips": [{ "kind": "role", "value": "Royal family" }, { "kind": "species", "value": "Naga", "since": { "book": 1, "chapter": 43 } }],
+  "facts": [
+    { "id": "succession", "text": "Wearing Donut's crown makes you a permanent member of its royal line." },
+    { "id": "kill-all", "text": "Royals must kill the Sultan and every other royal before going below Floor 9." },
+    { "id": "no-escape", "text": "Taking the crown off doesn't undo the membership." },
+    { "id": "naga", "text": "A faction of nagas, according to the Maestro.", "since": { "book": 1, "chapter": 43 } },
+    { "id": "first-out", "text": "Almost always the first of Faction Wars' nine sides to be eliminated.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [
+    { "to": "ninth-floor", "relation": "located-in" },
+    { "to": "sepsis-crown", "relation": "see-also" },
+    { "to": "donut", "relation": "see-also" },
+    { "to": "faction-wars", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }
+  ]
+}

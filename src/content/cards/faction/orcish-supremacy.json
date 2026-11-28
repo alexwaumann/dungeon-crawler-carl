@@ -1,0 +1,20 @@
+{
+  "id": "orcish-supremacy",
+  "name": "The Orcish Supremacy",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 26 },
+  "tagline": "Orc realm ruled by the Tusklings, a decadent warthog-headed aristocracy.",
+  "aliases": [{ "text": "Orcish Supremacy" }, { "text": "Orkish Supremacy" }],
+  "images": [{ "src": "orcish-supremacy-1.webp" }],
+  "art": "No emblem is described. Show one of its rulers: a squat, neckless orc aristocrat with a warthog head, a very bulky torso and comically short legs, about four and a half feet tall, wearing a tuxedo and holding a full wine flute.",
+  "chips": [{ "kind": "role", "value": "Orc government" }],
+  "facts": [
+    { "id": "conquest", "text": "The Tusklings conquered it centuries ago, beating every other clan." },
+    { "id": "decline", "text": "Its rulers are now drunken lawmakers, long past their warrior days." },
+    { "id": "ball", "text": "Its wild battle magic can fuse a drunken Tuskling party into a Ball of Swine." },
+    { "id": "plucked", "text": "The dungeon's Ball of Swine was plucked from one of its High Caucus parties." },
+    { "id": "different", "text": "Not the Skull Empire: a separate, much smaller orc system.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "lemonade", "text": "Next to the Skull Empire, Zev says, it's a child's lemonade stand.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [{ "to": "ball-of-swine", "relation": "see-also" }, { "to": "skull-empire", "relation": "see-also", "since": { "book": 1, "chapter": 44 } }]
+}

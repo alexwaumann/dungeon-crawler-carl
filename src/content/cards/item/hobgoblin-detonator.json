@@ -1,0 +1,20 @@
+{
+  "id": "hobgoblin-detonator",
+  "name": "Hobgoblin Pus and Detonators",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 17 },
+  "tagline": "A C4-like explosive and deodorant-stick triggers that set it off remotely.",
+  "aliases": [{ "text": "Hobgoblin Pus" }, { "text": "hobgoblin detonator" }, { "text": "magical trigger" }],
+  "images": [{ "src": "hobgoblin-detonator-1.webp" }],
+  "art": "A greasy blob of putty-like explosive with a small broken-off tip pushed into it, next to a trigger shaped like a stick of underarm deodorant with a button on the end.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "danger", "value": 4 }],
+  "facts": [
+    { "id": "pus", "text": "Hobgoblin Pus: a small stash of C4-like explosive that needs a trigger." },
+    { "id": "tips", "text": "Snap a tip off the trigger, push it into the bomb, press the button." },
+    { "id": "ten", "text": "One stick sets off up to ten bombs at once, after a five-second countdown." },
+    { "id": "range", "text": "Single use, with about ten kilometers of range. He finds three and wastes one testing." },
+    { "id": "cart", "text": "Carl plants it in powder barrels meant for the goblin War Chieftain." },
+    { "id": "baby-uno", "text": "The last of the pus goes into Baby Uno, the MOAB's biggest bomb.", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "links": [{ "to": "goblin-dynamite", "relation": "see-also" }, { "to": "bomb-chicken", "relation": "see-also", "since": { "book": 1, "chapter": 40 } }]
+}

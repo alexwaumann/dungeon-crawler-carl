@@ -5,9 +5,9 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 22 },
   "tagline": "Quiet night-shift caregiver guarding the Meadow Lark residents, longsword in hand.",
-  "aliases": [{ "text": "Imani C" }, { "text": "Imani Holt" }, { "text": "the stoic nurse", "since": { "book": 1, "chapter": 32 } }],
+  "aliases": [{ "text": "Imani C" }, { "text": "the stoic nurse", "since": { "book": 1, "chapter": 32 } }],
   "images": [{ "src": "imani-1.webp" }],
-  "art": "A slight young woman of about twenty in medical scrubs and an enchanted cloak, holding a longsword she is clearly still learning to use. Her expression is quiet, tired and steady, like a nurse at the end of a night shift.",
+  "art": "A slight young woman of about twenty, perhaps ninety pounds, in medical scrubs and a magical cloak, gripping a longsword she is still learning to use. Her eyes are hollowed out and haunted; she looks like a nurse at the end of the worst night shift of her life.",
   "chips": [
     { "kind": "species", "value": "Human" },
     { "kind": "role", "value": "Caregiver" },
@@ -19,10 +19,10 @@
   ],
   "facts": [
     { "id": "top-level", "text": "Level 10 when they meet: the strongest crawler Carl has seen yet." },
-    { "id": "skulls", "text": "Has twelve player-killer skulls: mercy killings of residents she couldn't save." },
+    { "id": "skulls", "text": "Twelve player-killer skulls. Brandon hints she spared residents a far worse death." },
     { "id": "speedbump", "text": "Helps build the Speedbump fortress and fights the Ball of Swine.", "since": { "book": 1, "chapter": 26 } },
     { "id": "train", "text": "Chains wheelchairs into a train to haul the residents across the Second Floor.", "since": { "book": 1, "chapter": 37 } },
-    { "id": "shelter", "text": "Gets the survivors into a safe room when the Rage Elemental hits.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "door", "text": "Her idea: open the safe-room door so the Rage Elemental gets teleported away.", "since": { "book": 1, "chapter": 40 } },
     { "id": "selection", "text": "Brandon reports she chose not to stay human on the Third Floor.", "since": { "book": 2, "chapter": 8 } }
   ],
   "links": [{ "to": "meadow-lark", "relation": "member-of" }, { "to": "ball-of-swine", "relation": "enemy", "since": { "book": 1, "chapter": 26 } }],

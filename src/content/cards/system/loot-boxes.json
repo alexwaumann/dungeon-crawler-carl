@@ -11,15 +11,20 @@
     { "text": "silver box" },
     { "text": "gold box" },
     { "text": "platinum box", "since": { "book": 1, "chapter": 4 } },
-    { "text": "legendary box", "since": { "book": 1, "chapter": 4 } },
-    { "text": "benefactor box", "since": { "book": 1, "chapter": 4 } }
+    { "text": "legendary box" },
+    { "text": "benefactor box", "since": { "book": 1, "chapter": 4 } },
+    { "text": "Pet Box" }
   ],
   "images": [{ "src": "loot-boxes-1.webp" }],
   "art": "A row of glowing boxes in metal tiers, bronze, silver, gold and brighter, sitting on a guild-hall table. One lid is popping open in a spray of light.",
   "chips": [{ "kind": "theme", "value": "Reward system" }, { "kind": "rarity", "value": "Bronze to Celestial", "since": { "book": 1, "chapter": 4 } }],
   "facts": [
     { "id": "tiers", "text": "Six tiers: Bronze, Silver, Gold, Platinum, Legendary, Celestial.", "since": { "book": 1, "chapter": 4 } },
-    { "id": "benefactor", "text": "Only patrons can send Benefactor Boxes, which can hold off-world tech.", "since": { "book": 1, "chapter": 4 } },
+    {
+      "id": "no-curses",
+      "text": "Boxes never hold cursed loot, Mordecai says, though damaged or unstable items happen.",
+      "since": { "book": 1, "chapter": 5 }
+    },
     { "id": "all-at-once", "text": "Opening is all or nothing: every box pops in turn, lowest tier first.", "since": { "book": 1, "chapter": 5 } },
     { "id": "biscuit", "text": "A Legendary Pet Box holds the Enhanced Pet Biscuit. Donut eats it.", "since": { "book": 1, "chapter": 5 } },
     { "id": "boss-box", "text": "Boss kills pay a Boss Box that scales with the boss's tier.", "since": { "book": 1, "chapter": 12 } },

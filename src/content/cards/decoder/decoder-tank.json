@@ -14,10 +14,14 @@
     { "id": "trinity", "text": "Gamers call the trio the 'holy trinity' of party design." },
     {
       "id": "donut-range",
-      "text": "Donut's low Constitution keeps her out of close-up fights, so she attacks from range.",
+      "text": "Donut is stuck at Constitution 2 and fights from range, perched on Carl's shoulder.",
       "since": { "book": 1, "chapter": 8 }
     },
-    { "id": "xp-split", "text": "Party experience is split partly by role, including tanking and healing.", "since": { "book": 1, "chapter": 8 } }
+    {
+      "id": "xp-split",
+      "text": "Carl suspects tanking and healing earn a share of party experience, not just damage.",
+      "since": { "book": 1, "chapter": 8 }
+    }
   ],
   "links": [{ "to": "royal-court", "relation": "see-also", "since": { "book": 1, "chapter": 7 } }],
   "sources": [

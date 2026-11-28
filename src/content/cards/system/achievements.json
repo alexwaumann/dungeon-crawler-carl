@@ -4,14 +4,22 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "The AI's running commentary on your choices, usually with a prize attached.",
-  "aliases": [{ "text": "achievement" }, { "text": "cheevo" }],
+  "aliases": [
+    { "text": "achievement" },
+    { "text": "cheevo" },
+    { "text": "Boss Babe", "since": { "book": 1, "chapter": 11 } },
+    { "text": "You Monster", "since": { "book": 1, "chapter": 19 } },
+    { "text": "War Criminal", "since": { "book": 1, "chapter": 19 } },
+    { "text": "Menagerie", "since": { "book": 1, "chapter": 46 } },
+    { "text": "PETA Enthusiast", "since": { "book": 1, "chapter": 47 } }
+  ],
   "images": [{ "src": "achievements-1.webp" }],
   "art": "A floating notification banner bursting into view with a fanfare, a snarky title and a loot-box reward icon. Behind it, a crawler winces at what they just did.",
   "chips": [{ "kind": "theme", "value": "Snark with prizes" }],
   "facts": [
     { "id": "first-batch", "text": "Carl earns a pile on entry: arriving early, bringing a cat, no pants." },
     { "id": "prizes", "text": "Most pay out a loot box. Some pay out only an insult." },
-    { "id": "xp", "text": "Killing his first mob is what lets Carl earn experience at all.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "xp", "text": "Killing his first mob is what lets Carl earn experience at all.", "since": { "book": 1, "chapter": 5 } },
     {
       "id": "tutorial-flood",
       "text": "The first three floors drown crawlers in easy ones; from Floor 4 they dry up.",

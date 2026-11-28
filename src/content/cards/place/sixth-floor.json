@@ -21,6 +21,7 @@
   "facts": [
     { "id": "auction", "text": "Its opening holds the third and final patron auction." },
     { "id": "linked", "text": "Shares one storyline with Floors 3, 9, 12, 15 and 18.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "governments", "text": "Zev says outside governments can't touch crawlers until this floor.", "since": { "book": 1, "chapter": 44 } },
     { "id": "hunters", "text": "Tourists pay to come down and hunt crawlers here.", "since": { "book": 2, "chapter": 3 } },
     { "id": "plants", "text": "Mind-control plants kill crawlers here by the hundreds each season.", "since": { "book": 2, "chapter": 10 } }
   ],

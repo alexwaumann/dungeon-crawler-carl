@@ -1,0 +1,43 @@
+{
+  "id": "rebecca-w",
+  "name": "Rebecca W",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "Dead level-3 crawler marked on Carl's map, close to the safe room.",
+  "aliases": [{ "text": "Rebecca" }, { "text": "Rebecca Wong", "since": { "book": 1, "chapter": 20 } }],
+  "images": [{ "src": "rebecca-w-1.webp", "since": { "book": 1, "chapter": 13 } }],
+  "art": "Head-and-shoulders portrait of a slight Asian woman of about thirty, hair pulled back in a ponytail, a bright, freshly inked full-sleeve tattoo of koi fish and a crane on her left arm and a few older tattoos. Plain clothes, quiet and wary. The book only shows her dead: draw her alive and respectfully, with no corpse, nudity or wound.",
+  "chips": [
+    { "kind": "species", "value": "Human", "since": { "book": 1, "chapter": 13 } },
+    { "kind": "status", "value": "Dead" },
+    { "kind": "level", "value": 3 },
+    { "kind": "floor", "value": 1 }
+  ],
+  "facts": [
+    { "id": "map", "text": "Her corpse lies less than 200 meters from the safe room. Nobody knows how she died." },
+    {
+      "id": "killer",
+      "text": "Her corpse reads \"Killed by Crawler Frank Q.\" Shot once, then stripped bare.",
+      "since": { "book": 1, "chapter": 13 }
+    },
+    {
+      "id": "apple-core",
+      "text": "The apple core left in her inventory shows she'd reached a tutorial guild.",
+      "since": { "book": 1, "chapter": 20 }
+    },
+    {
+      "id": "frank-claim",
+      "text": "Frank calls her Rebecca Wong, boss of a trafficking ring. That is his story.",
+      "since": { "book": 1, "chapter": 20 }
+    },
+    {
+      "id": "truth",
+      "text": "No trafficker: Frank and Maggie ambushed her group, then Frank hunted her down.",
+      "since": { "book": 1, "chapter": 43 }
+    }
+  ],
+  "links": [
+    { "to": "frank-q", "relation": "enemy", "since": { "book": 1, "chapter": 13 } },
+    { "to": "maggie-my", "relation": "enemy", "since": { "book": 1, "chapter": 43 } }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "borant-announcer",
+  "name": "The Borant Announcer",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "A woman's voice that reads out Borant's official announcements.",
+  "aliases": [{ "text": "announcement voice" }, { "text": "announcer lady" }],
+  "images": [{ "src": "borant-announcer-1.webp" }],
+  "art": "Never seen, only heard. Show an old public-address loudspeaker horn bolted high on a stone dungeon wall, sound waves rippling out of it, with a floating text panel beginning 'Hello, Crawlers!'.",
+  "chips": [{ "kind": "role", "value": "Announcer" }, { "kind": "allegiance", "value": "Borant" }],
+  "facts": [
+    { "id": "not-ai", "text": "Not the game-show voice: a woman, casual, like a manager briefing shop staff." },
+    { "id": "sealed", "text": "Announces the dungeon is sealed and thanks crawlers on Borant's behalf." },
+    { "id": "after-episodes", "text": "Returns after each recap episode with body counts and patch notes.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "we-at-borant", "text": "Cheerfully speaks as 'we at Borant' while listing new ways to die.", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "links": [{ "to": "borant-corporation", "relation": "member-of" }, { "to": "system-ai", "relation": "see-also" }]
+}

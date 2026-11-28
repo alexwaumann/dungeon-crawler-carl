@@ -7,19 +7,19 @@
   "aliases": [
     { "text": "Odette's show" },
     { "text": "After Hours" },
-    { "text": "production trailer" },
+    { "text": "production trailer", "since": { "book": 1, "chapter": 28 } },
     { "text": "green room", "since": { "book": 1, "chapter": 28 } }
   ],
   "images": [{ "src": "after-hours-with-odette-1.webp", "since": { "book": 1, "chapter": 28 } }],
-  "art": "A late-night talk-show set with a desk, a couch and an audience of many alien species. Backstage is a cramped production trailer with a frazzled associate producer.",
+  "art": "A late-night talk-show set: a black stage, a desk and a couch before a swirling blue-and-red nebula backdrop, with stadium seats and water-filled viewing pods of flickering alien spectators. Backstage, a plush blue green room with a velvet couch and a fruit-basket bar, and a porthole in its little bathroom.",
   "chips": [{ "kind": "theme", "value": "Late-night talk show" }],
   "facts": [
-    { "id": "trailer", "text": "Guests are teleported out of the dungeon into a production trailer." },
+    { "id": "trailer", "text": "Guests are teleported out of the dungeon to be interviewed on the show." },
     { "id": "hologram", "text": "Host and audience are holograms; the couch is about the only real thing.", "since": { "book": 1, "chapter": 28 } },
     { "id": "biggest", "text": "The galaxy's biggest privately made show, produced by Titan Conglomerate.", "since": { "book": 1, "chapter": 28 } },
     { "id": "donut-star", "text": "Donut wins over the crowd on her very first appearance.", "since": { "book": 1, "chapter": 28 } },
     { "id": "costume", "text": "The host is a former crawler; her crab-and-mantis look copies her old armor.", "since": { "book": 1, "chapter": 29 } },
-    { "id": "second-visit", "text": "The next visit covers Mongo, race selection and the Valtay.", "since": { "book": 1 } }
+    { "id": "second-visit", "text": "The next visit covers the rage elemental, Mongo and the Pork Boy snick.", "since": { "book": 1 } }
   ],
   "links": [{ "to": "second-floor", "relation": "see-also" }],
   "sources": [

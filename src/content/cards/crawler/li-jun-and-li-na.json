@@ -3,7 +3,7 @@
   "name": "Li Jun and Li Na",
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 42 },
-  "tagline": "Chinese crawler siblings Carl helps escape the Maestro's cruel game show.",
+  "tagline": "Li Jun's party of four, put through the Maestro's cruel game show.",
   "aliases": [
     { "text": "Li Jun" },
     { "text": "Li Na" },
@@ -13,7 +13,7 @@
     { "text": "Team Li Na", "since": { "book": 3, "chapter": 3 } }
   ],
   "images": [{ "src": "li-jun-and-li-na-1.webp" }],
-  "art": "A small group of young Chinese warehouse workers in work clothes, backs to a wall as giant wasps close in: a loyal young man, his sharp-eyed sister with black hair, and his best friend. They look terrified but are refusing to abandon each other.",
+  "art": "Two men in their late twenties, both Asian, ragged and unarmoured, sitting bewildered in garish studio chairs: Li Jun with acne scars, and his bald best friend Zhang. On a screen behind them, a young woman and a third man with a saw-toothed sword are cornered by lizard-men and a giant hornet. Keep the woman's face small; the book never describes her.",
   "chips": [
     { "kind": "species", "value": "Human" },
     { "kind": "level", "value": 7 },

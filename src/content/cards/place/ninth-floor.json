@@ -2,14 +2,20 @@
   "id": "ninth-floor",
   "name": "The Ninth Floor",
   "type": "place",
-  "firstSeen": { "book": 1, "chapter": 43 },
-  "tagline": "Floor Nine, home of a long-running war game called Faction Wars.",
-  "aliases": [{ "text": "Ninth Floor" }, { "text": "Floor 9" }, { "text": "floor nine" }, { "text": "Faction Wars" }],
+  "firstSeen": { "book": 1, "chapter": 7 },
+  "tagline": "Floor Nine. Donut's new crown has bloody family business there.",
+  "aliases": [{ "text": "Ninth Floor" }, { "text": "Floor 9" }, { "text": "floor nine" }, { "text": "Faction Wars", "since": { "book": 1, "chapter": 43 } }],
   "images": [{ "src": "ninth-floor-1.webp" }],
-  "art": "Stub. Image 1: a dark stairwell ending at a carved door marked with a large 9, distant war drums implied; nothing of the floor itself shown. Describe the floor only from Book 7 text.",
-  "chips": [{ "kind": "floor", "value": 9 }, { "kind": "theme", "value": "Faction Wars" }],
+  "art": "Stub; the book never describes the floor. Image 1: a dark stairwell ending at a heavy, closed fortress door; nothing of the floor itself shown. Describe the floor only from Book 7 text.",
+  "chips": [
+    { "kind": "floor", "value": 9 },
+    { "kind": "theme", "value": "Unannounced" },
+    { "kind": "theme", "value": "Faction Wars", "since": { "book": 1, "chapter": 43 } }
+  ],
   "facts": [
     { "id": "crown", "text": "Donut's crown puts her in a ninth-floor royal line of succession." },
+    { "id": "warning", "text": "Mordecai: stick together until here. \"That will be a challenge.\"" },
+    { "id": "war-game", "text": "Home of Faction Wars, a war game between nine factions.", "since": { "book": 1, "chapter": 43 } },
     { "id": "not-the-focus", "text": "In Faction Wars the armies matter; crawlers are a sideshow.", "since": { "book": 1, "chapter": 44 } },
     { "id": "extinction", "text": "No crawl was ever wiped out before this floor. Many end on it.", "since": { "book": 1, "chapter": 44 } },
     { "id": "linked", "text": "Shares one storyline with Floors 3, 6, 12, 15 and 18.", "since": { "book": 1, "chapter": 44 } }

@@ -1,0 +1,23 @@
+{
+  "id": "the-speedbump",
+  "name": "The Speedbump",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 26 },
+  "tagline": "Meadow Lark's bolt-together fort, built to stop a rolling boss.",
+  "aliases": [{ "text": "Speedbump" }, { "text": "the redoubt" }],
+  "images": [{ "src": "the-speedbump-1.webp" }],
+  "art": "A low, four-foot-high fort shaped like a lopsided tortoise shell, bolted together from steel workshop tables tipped on their sides, weight benches fixed on like shutters, and a lattice roof of weight-rack crossbars propped up by barbell poles. Its angled front table has a pitted wooden face studded with black throwing stars.",
+  "facts": [
+    { "id": "build", "text": "Built in about five hours from goblin workshop tables and gym equipment." },
+    { "id": "name", "text": "Brandon names it. He and Chris are the facility's maintenance men." },
+    { "id": "drill", "text": "With practice it goes up in about forty seconds: twenty to place, twenty to bolt." },
+    { "id": "wedge", "text": "Its angled front wedges the rolling Ball of Swine against the ceiling." },
+    { "id": "stab", "text": "Pinned underneath, the crew stab up through the roof until the Ball pops." },
+    { "id": "shield", "text": "A leftover section later serves Carl as a shield against tentacles.", "since": { "book": 1, "chapter": 34 } }
+  ],
+  "links": [
+    { "to": "ball-of-swine", "relation": "see-also" },
+    { "to": "meadow-lark", "relation": "see-also" },
+    { "to": "andrews-brothers", "relation": "see-also" }
+  ]
+}

@@ -6,10 +6,10 @@
   "tagline": "Lottery-style combat tickets: scratch a spot, get a random battle effect.",
   "aliases": [{ "text": "Fireball or Custard?" }, { "text": "Dungeon Gold Rush" }, { "text": "scratch-off" }, { "text": "scratch card" }],
   "images": [{ "src": "fireball-or-custard-1.webp" }],
-  "art": "A garish lottery scratch-off ticket whose revealed spot flickers between a tiny red fireball and a pink glob of custard. A coin is mid-scratch.",
+  "art": "A gas-station scratch-off ticket, red on one side and pink on the other, with a small cartoon dragon in the corner holding a spoon and licking its lips, and five scratch spots. Beside it, a red-and-green ticket showing a troll-like creature tossing gold coins, with six spots.",
   "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "owner", "value": "Donut" }],
   "facts": [
-    { "id": "boxes", "text": "Platinum Lucky Bastard Box prizes after the Rage Elemental attack." },
+    { "id": "boxes", "text": "Platinum Lucky Bastard Box prizes for hurting a mob 75 levels above them." },
     { "id": "fireball-custard", "text": "Carl's Fireball or Custard? hits the nearest foe with Fireball or healing custard." },
     { "id": "odds", "text": "Five spots, 50/50 each, with a 30-minute wait between scratches." },
     { "id": "gold-rush", "text": "Donut's Dungeon Gold Rush: six spots, about twenty mostly good outcomes." },

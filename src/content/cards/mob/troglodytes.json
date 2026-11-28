@@ -1,0 +1,28 @@
+{
+  "id": "troglodytes",
+  "name": "Troglodytes",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 23 },
+  "tagline": "Hopping, venomous lizard-men in loincloths. Fast, dumb and poisonous.",
+  "aliases": [{ "text": "Troglodyte" }, { "text": "Troglodyte Pygmy" }, { "text": "Troglodyte Basher" }, { "text": "Troglodyte Virtuoso" }],
+  "images": [{ "src": "troglodytes-1.webp" }],
+  "art": "Three-foot lizard-men like upright Komodo dragons from the waist up: small, muscular and scaly, with long, bent, kangaroo-like legs, giant fangs, loincloths and crude clubs. They hop and hiss. Behind them looms a bigger, near human-sized one, and another lashes out a long, thin tongue like a whip.",
+  "chips": [{ "kind": "species", "value": "Troglodyte" }, { "kind": "level", "value": 2 }, { "kind": "floor", "value": 1 }, { "kind": "danger", "value": 2 }],
+  "facts": [
+    { "id": "pygmy", "text": "Pygmies (level 2) are three feet tall, very fast and venomous." },
+    { "id": "basher", "text": "Bashers (level 3) are near human-sized brutes with no special tricks." },
+    { "id": "virtuoso", "text": "Virtuosos (level 4) lash a poisonous tongue up to fifteen feet." },
+    { "id": "cloak", "text": "Carl's nightgaunt cloak cancels their poison the moment it lands." },
+    { "id": "juicer", "text": "Their neighborhood boss, the Juicer, looks like a Basher on steroids.", "since": { "book": 1, "chapter": 24 } },
+    {
+      "id": "death-watch",
+      "text": "On the Maestro's show, club-wielding Bashers trap crawlers beside hatching hornets.",
+      "since": { "book": 1, "chapter": 42 }
+    }
+  ],
+  "links": [
+    { "to": "first-floor", "relation": "located-in" },
+    { "to": "nightgaunt-cloak", "relation": "see-also" },
+    { "to": "juicer", "relation": "see-also", "since": { "book": 1, "chapter": 24 } }
+  ]
+}

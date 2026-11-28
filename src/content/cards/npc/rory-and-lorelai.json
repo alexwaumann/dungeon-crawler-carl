@@ -6,7 +6,7 @@
   "tagline": "Two goblin shamankas who trade Carl a ride for meth.",
   "aliases": [{ "text": "Rory" }, { "text": "Lorelai" }, { "text": "Lorelei" }, { "text": "Laurel Eye" }, { "text": "Shamanka" }],
   "images": [{ "src": "rory-and-lorelai-1.webp" }],
-  "art": "Two goblin women, both magic-using shamankas around five feet tall, lounging in a smoky goblin workshop full of steam machinery. One has a face full of piercings and a pineapple-topped staff; the other wears a bone necklace. They are sly, amused and very aware they are monsters in someone else's game.",
+  "art": "Two green goblin women with pointed ears and sharp teeth in a steam-powered goblin workshop. Rory: about five and a quarter feet tall, muscular, in a jet-black robe, her face crowded with about fifty piercings, sharpened teeth and a forked, pierced tongue, holding a wooden staff carved with a pineapple on top. Lorelai: shorter, wearing a necklace of bones. Sly and amused.",
   "chips": [
     { "kind": "species", "value": "Goblin" },
     { "kind": "class", "value": "Goblin Shamanka" },
@@ -15,11 +15,11 @@
   ],
   "facts": [
     { "id": "named", "text": "Donut names them herself, after a TV mother-daughter pair." },
+    { "id": "look", "text": "Rory has about fifty face piercings and a forked tongue; Lorelai wears a bone necklace." },
     { "id": "rank", "text": "Second only to the goblin chieftain; they cast damage-boosting Anguish Magic." },
     { "id": "aware", "text": "Know they're mobs in a construct and hope killing crawlers moves them deeper." },
     { "id": "charmed", "text": "Carl's Goblin Pass gets him in; Donut has them sobbing within minutes." },
-    { "id": "chopper", "text": "Build Carl a motorcycle and sidecar; Rory adds a bag of dynamite.", "since": { "book": 1, "chapter": 16 } },
-    { "id": "meth-war", "text": "Ride out to start a meth war against the Bad Llamas.", "since": { "book": 1, "chapter": 16 } }
+    { "id": "chopper", "text": "Build Carl a motorcycle and sidecar, then ride off to start a meth war.", "since": { "book": 1, "chapter": 16 } }
   ],
   "links": [
     { "to": "goblins", "relation": "member-of" },

@@ -1,0 +1,18 @@
+{
+  "id": "senegal-production-systems",
+  "name": "Senegal Production Systems, Unlimited",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 41 },
+  "tagline": "Company renting bare-bones production trailers to shows about the crawl.",
+  "aliases": [{ "text": "Senegal Production Systems" }, { "text": "Senegal" }],
+  "art": "The company is never shown, only its rental: a windowless, closet-sized room with a low plastic ceiling on a small boat, two cramped chairs at one end, and a jet-black floating disk with a single blue light humming overhead.",
+  "chips": [{ "kind": "role", "value": "Trailer rentals" }],
+  "facts": [
+    { "id": "rents", "text": "Leases its trailers to several different shows that cover the crawl." },
+    { "id": "bare", "text": "Its rental is a cramped plastic box on a boat: two chairs, no snacks." },
+    { "id": "ai", "text": "The one Carl visits is run by Mexx-55, a floating black disk AI." },
+    { "id": "death-watch", "text": "Death Watch Extreme Dungeon Mayhem rents one for Carl and Donut's episode." },
+    { "id": "shoestring", "text": "Carl reads the cheap rental as a sign the show is short of money.", "since": { "book": 1, "chapter": 42 } }
+  ],
+  "links": [{ "to": "death-watch-extreme-dungeon-mayhem", "relation": "see-also" }]
+}

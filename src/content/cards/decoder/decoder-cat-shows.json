@@ -12,9 +12,13 @@
     { "id": "full-title", "text": "Her full show name: GC, BWR, NW Princess Donut the Queen Anne Chonk." },
     { "id": "gc", "text": "GC stands for Grand Champion, a high title in pedigreed cat shows." },
     { "id": "nw", "text": "NW means National Winner: one of a show season's top 25 cats." },
-    { "id": "bwr", "text": "BWR is a Breed Winner title: the top cat of its breed that season." },
+    { "id": "bwr", "text": "BWR stands for Breed Winner Regional: the best of her breed across a region." },
     { "id": "prefix", "text": "Show cats wear their titles in front of their registered names, like knighthoods." },
-    { "id": "chonk", "text": "'Chonk' is internet slang for a gloriously round cat." }
+    {
+      "id": "monarchy",
+      "text": "On Odette's show she calls cat shows an 'elective monarchy'. Really a beauty contest.",
+      "since": { "book": 1, "chapter": 28 }
+    }
   ],
   "links": [{ "to": "donut", "relation": "see-also" }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Donut", "https://en.wikipedia.org/wiki/Cat_show"]

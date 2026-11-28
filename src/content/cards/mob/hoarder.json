@@ -6,7 +6,7 @@
   "tagline": "First boss: a giant, frightened woman buried in a mountain of junk.",
   "aliases": [{ "text": "Hoarder" }, { "text": "Hoarder boss" }, { "text": "garbage troll" }],
   "images": [{ "src": "hoarder-1.webp" }],
-  "art": "A bloated, fifteen-foot human woman with black hair, slumped among towering piles of transplanted Earth junk, pleading and reaching rather than attacking. Bugs pour from her mouth onto the trash heaps.",
+  "art": "A fifteen-foot, enormously fat human woman of about 35, barefoot, with clumped black hair, open sores, a ripped t-shirt and stretched blue sweatpants with PINK down the leg. Half her face is burned and she has one misshapen tooth. She stands among fifteen-foot heaps of garbage bags, pleading rather than attacking, as cockroach-like bugs crawl out of her mouth.",
   "chips": [
     { "kind": "role", "value": "Neighborhood boss" },
     { "kind": "level", "value": 7 },
@@ -17,7 +17,7 @@
   "facts": [
     { "id": "pleads", "text": "Pleads in Spanish and spits Scatterers rather than fighting." },
     { "id": "person", "text": "Carl realises she was a woman caught at home when it all began." },
-    { "id": "leash", "text": "Carl drags her down with a dog chain from the trash, then uses fists." },
+    { "id": "leash", "text": "Carl chokes her with a dog chain from the trash, then uses fists." },
     { "id": "loot", "text": "Drops a Neighborhood Map; her killers get Bronze Boss Boxes.", "since": { "book": 1, "chapter": 12 } },
     { "id": "human-stock", "text": "Mordecai confirms some bosses are built from human stock.", "since": { "book": 1, "chapter": 12 } },
     { "id": "weakness", "text": "Her weak spot: kill a bug mid-exit and it chokes her.", "since": { "book": 1, "chapter": 25 } }

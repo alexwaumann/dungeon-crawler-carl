@@ -1,0 +1,16 @@
+{
+  "id": "mana-toast",
+  "name": "Mana Toast",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 41 },
+  "tagline": "Free toast from a safe-room toaster. Refills mana. That's it.",
+  "aliases": [{ "text": "Free Mana Toast" }],
+  "art": "A burned triangle of toast popping out of a plain metal toaster on a stainless steel counter, surrounded by crumbs.",
+  "facts": [
+    { "id": "toaster", "text": "One slice per crawler, from a toaster in an unmanned kitchen safe room." },
+    { "id": "description", "text": "Its description: it refills your mana, nothing more, plus a rude sign-off." },
+    { "id": "donut", "text": "Carl hands his slice to Donut, who keeps both." },
+    { "id": "reserve", "text": "Both slices sit in Donut's mana reserve going into Ralph's arena.", "since": { "book": 1, "chapter": 45 } }
+  ],
+  "links": [{ "to": "safe-rooms", "relation": "see-also" }, { "to": "healing-potion", "relation": "see-also" }]
+}

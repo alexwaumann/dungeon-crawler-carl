@@ -1,0 +1,39 @@
+{
+  "id": "decoder-spanish-lines",
+  "name": "Spanish Lines, Translated",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 10 },
+  "tagline": "Plain-English versions of the Spanish that Carl can't read.",
+  "aliases": [
+    { "text": "No entrar" },
+    { "text": "Centro de Salud" },
+    { "text": "Hoarder's Spanish", "since": { "book": 1, "chapter": 11 } },
+    { "text": "Ayúdame", "since": { "book": 1, "chapter": 11 } },
+    { "text": "Ayudame", "since": { "book": 1, "chapter": 11 } },
+    { "text": "Me duele el estómago", "since": { "book": 1, "chapter": 11 } },
+    { "text": "tengo miedo", "since": { "book": 1, "chapter": 11 } },
+    { "text": "Lo siento", "since": { "book": 1, "chapter": 11 } },
+    { "text": "mi hija", "since": { "book": 1, "chapter": 11 } },
+    { "text": "envíame a Jesús", "since": { "book": 1, "chapter": 11 } }
+  ],
+  "images": [{ "src": "decoder-spanish-lines-1.webp" }],
+  "art": "A weathered paper notice taped to a grimy, half-open door, its Spanish words faded, with a neat hand-written translation pinned beside it. Darkness, rustling and heaps of garbage beyond the gap.",
+  "chips": [{ "kind": "theme", "value": "Language" }],
+  "facts": [
+    { "id": "sign", "text": "Door sign 'No entrar, por orden del Centro de Salud': do not enter, by health-center order." },
+    {
+      "id": "help",
+      "text": "'Ayúdame, por favor': help me, please. 'Me duele el estómago': my stomach hurts.",
+      "since": { "book": 1, "chapter": 11 }
+    },
+    { "id": "lost", "text": "'No se donde estoy… tengo miedo': I don't know where I am… I'm scared.", "since": { "book": 1, "chapter": 11 } },
+    { "id": "sorry", "text": "'Lo siento si fui una mala persona': I'm sorry if I was a bad person.", "since": { "book": 1, "chapter": 11 } },
+    {
+      "id": "daughter",
+      "text": "'No quería que mi hija se enfermara': I didn't want my daughter to get sick.",
+      "since": { "book": 1, "chapter": 11 }
+    },
+    { "id": "jesus", "text": "'Por favor envíame a Jesús': please, send me to Jesus. 'Infierno' means hell.", "since": { "book": 1, "chapter": 11 } }
+  ],
+  "links": [{ "to": "hoarder", "relation": "see-also", "since": { "book": 1, "chapter": 11 } }]
+}

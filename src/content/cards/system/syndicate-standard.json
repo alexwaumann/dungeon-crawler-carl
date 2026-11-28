@@ -1,0 +1,33 @@
+{
+  "id": "syndicate-standard",
+  "name": "Syndicate Standard",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 3 },
+  "tagline": "The galaxy's common language, installed in every crawler's head.",
+  "aliases": [
+    { "text": "Syndicate common" },
+    { "text": "solars" },
+    { "text": "crutch", "since": { "book": 1, "chapter": 36 } },
+    { "text": "Syndicate standard day", "since": { "book": 1, "chapter": 39 } }
+  ],
+  "images": [{ "src": "syndicate-standard-1.webp" }],
+  "art": "A sign of strange glowing letters that run down the wall in columns instead of across, with a puzzled human reading it with ease.",
+  "chips": [{ "kind": "theme", "value": "Language" }],
+  "facts": [
+    { "id": "goblin", "text": "A goblin sneers that Carl isn't speaking English at all: it was programmed into him." },
+    { "id": "letters", "text": "Its letters run down the screen, not across, yet crawlers read them like a native." },
+    { "id": "donut", "text": "Donut hears herself properly and hears Carl as 'monkey grunting'.", "since": { "book": 1, "chapter": 7 } },
+    {
+      "id": "patch",
+      "text": "A patch adds missing Earth languages; now everyone understands everyone's native speech.",
+      "since": { "book": 1, "chapter": 20 }
+    },
+    {
+      "id": "solars-crutch",
+      "text": "Time comes in solars and crutches; Zev books an interview for 'minus six plus one full'.",
+      "since": { "book": 1, "chapter": 36 }
+    },
+    { "id": "day", "text": "A Syndicate standard day lasts 28 hours.", "since": { "book": 1, "chapter": 39 } }
+  ],
+  "links": [{ "to": "syndicate", "relation": "see-also" }, { "to": "hud-and-menus", "relation": "see-also" }]
+}

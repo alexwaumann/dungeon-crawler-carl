@@ -1,0 +1,18 @@
+{
+  "id": "vine-creeper",
+  "name": "Vine Creepers",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 20 },
+  "tagline": "Plant monster that bursts out of a giant pod and eats people.",
+  "aliases": [{ "text": "Vine Creeper" }],
+  "images": [{ "src": "vine-creeper-1.webp" }],
+  "art": "The book gives no close description. Draw a giant split seed pod on a dungeon floor with thorny, grasping vines bursting out of it, reaching for a fleeing figure.",
+  "chips": [{ "kind": "floor", "value": 1 }, { "kind": "danger", "value": 3 }],
+  "facts": [
+    { "id": "pod", "text": "A plant monster that comes out of a giant pod." },
+    { "id": "frank", "text": "Frank Q says one ate the man he was chasing after a shootout." },
+    { "id": "premiere", "text": "Carl remembers seeing one on the show's premiere episode." },
+    { "id": "recap", "text": "The recap shows that fleeing man running into a plant mob after all.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "frank-q", "relation": "see-also" }]
+}

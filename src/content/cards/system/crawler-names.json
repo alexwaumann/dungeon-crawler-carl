@@ -1,0 +1,36 @@
+{
+  "id": "crawler-names",
+  "name": "Crawler Names and Numbers",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 2 },
+  "tagline": "Every crawler gets an official number and name, floating over their head.",
+  "aliases": [
+    { "text": "crawler number" },
+    { "text": "crawler name" },
+    { "text": "crawler ID", "since": { "book": 1, "chapter": 4 } },
+    { "text": "boss stars", "since": { "book": 1, "chapter": 12 } },
+    { "text": "skulls", "since": { "book": 1, "chapter": 20 } },
+    { "text": "Crawler Killer", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "images": [{ "src": "crawler-names-1.webp" }],
+  "art": "An information box hovering over a barefoot man in a leather jacket: a long crawler number on top, a short name in quotes below, and a level line, like a game tooltip.",
+  "chips": [{ "kind": "theme", "value": "Crawler ID" }],
+  "facts": [
+    { "id": "carl", "text": "Carl is Crawler #4,122. Donut, who ran in ahead of him, is #4,119." },
+    { "id": "pets", "text": "Any creature above a certain weight gets an ID, even a cat.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "stars", "text": "Killing a boss adds a star beside your name: bronze for a neighborhood boss.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "initials", "text": "Carl's guess: surnames shrink to an initial, and the first Carl gets none.", "since": { "book": 1, "chapter": 14 } },
+    {
+      "id": "repeats",
+      "text": "Carl figures repeats get numbers: Gustavo 3 is the third surname-less Gustavo.",
+      "since": { "book": 1, "chapter": 14 }
+    },
+    { "id": "skulls", "text": "Skulls count crawlers you've killed, shown as 'Crawler Killer X 3'.", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "links": [
+    { "to": "hud-and-menus", "relation": "see-also" },
+    { "to": "bosses", "relation": "see-also", "since": { "book": 1, "chapter": 12 } },
+    { "to": "lucia-mar", "relation": "see-also", "since": { "book": 1, "chapter": 14 } },
+    { "to": "decoder-pvp", "relation": "see-also", "since": { "book": 1, "chapter": 20 } }
+  ]
+}

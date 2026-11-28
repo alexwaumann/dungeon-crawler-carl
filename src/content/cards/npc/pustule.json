@@ -5,7 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 2, "chapter": 16 },
   "tagline": "Hobgoblin explosives dealer on the Desperado Club's Silk Road.",
-  "aliases": [{ "text": "Pustule" }, { "text": "hobgoblin" }, { "text": "hobgoblins" }],
+  "aliases": [{ "text": "Pustule" }],
   "images": [{ "src": "pustule-1.webp" }],
   "art": "A six-foot, muscular hobgoblin merchant with an oozing sore on her face, wearing a threadbare pink T-shirt showing a unicorn in sunglasses. She is ugly, smells of rot and has a surprisingly feminine voice.",
   "chips": [{ "kind": "species", "value": "Hobgoblin" }, { "kind": "role", "value": "Explosives merchant" }, { "kind": "level", "value": 30 }],

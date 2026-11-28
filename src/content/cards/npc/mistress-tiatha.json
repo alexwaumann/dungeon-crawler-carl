@@ -1,0 +1,26 @@
+{
+  "id": "mistress-tiatha",
+  "name": "Mistress Tiatha",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 22 },
+  "tagline": "Meadow Lark's tutorial guide, known only from what Brandon quotes.",
+  "aliases": [{ "text": "Tiatha" }],
+  "images": [{ "src": "mistress-tiatha-1.webp" }],
+  "art": "Mistress Tiatha is never seen or described. Show the door of a tutorial guild with a hand-painted 'Tutorial Guild' sign, with a couple of walkers and a wheelchair parked outside it in a torch-lit dungeon hall.",
+  "chips": [{ "kind": "role", "value": "Tutorial guide" }, { "kind": "role", "value": "Guildmaster", "since": { "book": 1, "chapter": 27 } }],
+  "facts": [
+    { "id": "stairs", "text": "Told Meadow Lark that borough and city bosses guard stairwells on the first few floors." },
+    { "id": "groups", "text": "The staff ferried residents to her guild in slow groups." },
+    {
+      "id": "seeded",
+      "text": "Said the Syndicate seeded humans millions of years ago and still steers Earth culture.",
+      "since": { "book": 1, "chapter": 27 }
+    },
+    { "id": "timer", "text": "Predicted ten days for the Second Floor. It gets six.", "since": { "book": 1, "chapter": 31 } }
+  ],
+  "links": [
+    { "to": "meadow-lark", "relation": "guide-of" },
+    { "to": "mordecai", "relation": "see-also" },
+    { "to": "tutorial-guild-hall", "relation": "see-also" }
+  ]
+}

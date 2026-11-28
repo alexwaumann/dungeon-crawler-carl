@@ -1,0 +1,24 @@
+{
+  "id": "confusing-fog",
+  "name": "Scroll of Confusing Fog",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "Scroll that fills a room with fog only the monsters can see.",
+  "aliases": [{ "text": "Confusing Fog" }, { "text": "fog scroll" }],
+  "images": [{ "src": "confusing-fog-1.webp" }],
+  "art": "A rolled parchment scroll unfurling into a thick, wet, grey fog that fills a stone room, water beading on every surface.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "loot", "text": "Three came in Carl's Gold Crowd Control Box." },
+    { "id": "effect", "text": "Thick, wet fog that blinds monsters while the reader still sees through it." },
+    { "id": "juicer", "text": "Carl burns all three fighting the Juicer. Each lasts barely fifteen seconds.", "since": { "book": 1, "chapter": 24 } },
+    { "id": "intelligence", "text": "Duration scales with Intelligence: 15 seconds for Carl, 120 for Donut.", "since": { "book": 1, "chapter": 25 } },
+    { "id": "rule", "text": "Mordecai's rule: let the party's smartest member read the scrolls.", "since": { "book": 1, "chapter": 25 } },
+    { "id": "elemental", "text": "Donut's fog doesn't even slow the Rage Elemental.", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "links": [
+    { "to": "juicer", "relation": "see-also", "since": { "book": 1, "chapter": 24 } },
+    { "to": "player-stats", "relation": "see-also", "since": { "book": 1, "chapter": 25 } },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 38 } }
+  ]
+}

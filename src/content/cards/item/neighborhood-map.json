@@ -1,0 +1,19 @@
+{
+  "id": "neighborhood-map",
+  "name": "Neighborhood Map",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "Scrap of paper a neighborhood boss drops. Fills in your minimap.",
+  "aliases": [{ "text": "neighbourhood map" }, { "text": "boss map" }],
+  "images": [{ "src": "neighborhood-map-1.webp" }],
+  "art": "A plain scrap of paper lying on a stone floor beside a dead boss, while a glowing square of minimap hangs above it, suddenly filled with tunnels and red dots.",
+  "facts": [
+    { "id": "drop", "text": "A neighborhood boss's only drop. It stays put for any crawler to loot." },
+    { "id": "copies", "text": "Each crawler can grab their own copy, so Donut takes one too." },
+    { "id": "reveal", "text": "Touching it fills about a square mile of minimap: red dots, guilds, corpses." },
+    { "id": "edge", "text": "Outside its area, red dots only show when you're right on top of them.", "since": { "book": 1, "chapter": 13 } },
+    { "id": "fire", "text": "Carl loses the goblin chieftain's map behind a burning heap of coal.", "since": { "book": 1, "chapter": 18 } },
+    { "id": "bigger", "text": "Borough bosses drop a bigger version, the Borough Field Guide.", "since": { "book": 1, "chapter": 27 } }
+  ],
+  "links": [{ "to": "bosses", "relation": "see-also" }, { "to": "hoarder", "relation": "see-also" }, { "to": "hud-and-menus", "relation": "see-also" }]
+}

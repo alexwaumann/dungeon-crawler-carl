@@ -1,0 +1,34 @@
+{
+  "id": "decoder-gaming-slang",
+  "name": "Cooldowns, Crits and Other Slang",
+  "type": "decoder",
+  "tagline": "Quick definitions for gamer words the book uses without explaining.",
+  "aliases": [
+    { "text": "cooldown" },
+    { "text": "crowd control" },
+    { "text": "critical hit" },
+    { "text": "crit" },
+    { "text": "one-shot" },
+    { "text": "spawn" },
+    { "text": "spawning" },
+    { "text": "respawn" },
+    { "text": "camping" },
+    { "text": "quick slot" }
+  ],
+  "art": "A gamer's corkboard of sticky notes, each with a small icon: an hourglass, a starburst, a crowd of tiny monsters, a little tent, and a monster rising out of a glowing circle.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "cooldown", "text": "Cooldown: the wait before you can use a spell, skill or potion again." },
+    { "id": "crowd-control", "text": "Crowd control: handling, or knocking out, lots of enemies at once." },
+    { "id": "crit", "text": "A critical hit, or crit, is a lucky strike that does extra damage." },
+    { "id": "one-shot", "text": "To one-shot something is to kill it with a single hit." },
+    { "id": "spawn", "text": "Monsters 'spawn' when the game creates them; to 'respawn' is to come back after dying." },
+    { "id": "camping", "text": "Camping is parking in one spot to wait things out, or to ambush whoever arrives." }
+  ],
+  "links": [
+    { "to": "decoder-aggro", "relation": "see-also" },
+    { "to": "decoder-buffs-debuffs", "relation": "see-also" },
+    { "to": "decoder-grinding", "relation": "see-also" }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Glossary_of_video_game_terms"]
+}

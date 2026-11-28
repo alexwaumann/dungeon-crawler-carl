@@ -1,0 +1,23 @@
+{
+  "id": "gnolls",
+  "name": "Gnolls",
+  "say": "NOLLS",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "A monster race whose riot police lent their name to Carl's kneepads.",
+  "aliases": [{ "text": "Gnoll" }, { "text": "Shade Gnoll" }, { "text": "Nolls" }],
+  "images": [{ "src": "gnolls-1.webp", "since": { "book": 1, "chapter": 20 } }],
+  "art": "A pack of dog-faced, goblin-like humanoids snarling in a dungeon corridor. (Their look is first shown in Book 1 Ch. 20; date the image there.)",
+  "chips": [{ "kind": "floor", "value": 1 }],
+  "facts": [
+    { "id": "kneepads", "text": "Carl's spiked kneepads once belonged to the Shade Gnoll Riot Forces." },
+    { "id": "smart", "text": "Rory names them among the smart mobs who rule her borough.", "since": { "book": 1, "chapter": 15 } },
+    { "id": "look", "text": "On the recap they look like dog-faced goblins.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "valkyrie", "text": "On the recap, a woman in a Valkyrie helmet mows them down with a crossbow.", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "links": [
+    { "to": "spiked-kneepads", "relation": "see-also" },
+    { "to": "first-floor", "relation": "located-in", "since": { "book": 1, "chapter": 15 } },
+    { "to": "hekla", "relation": "see-also", "since": { "book": 1, "chapter": 39 } }
+  ]
+}

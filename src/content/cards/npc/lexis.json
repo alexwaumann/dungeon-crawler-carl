@@ -1,0 +1,26 @@
+{
+  "id": "lexis",
+  "name": "Lexis",
+  "say": "LEX-iss",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 27 },
+  "tagline": "Brisk associate producer who fetches crawlers for Odette's show.",
+  "aliases": [{ "text": "Plexis", "since": { "book": 1, "chapter": 29 } }, { "text": "Lexus" }],
+  "images": [{ "src": "lexis-1.webp" }],
+  "art": "An absurdly thin woman about five foot five, human but not from Earth: her head is only three-quarters as wide as it should be, almost elf-like but without pointed ears. Asian features, long blonde hair in a tight bun, a simple black dress, clutching a tablet. Brisk and businesslike, in a plush blue room with a round iris door.",
+  "chips": [{ "kind": "species", "value": "Human" }, { "kind": "role", "value": "Associate producer" }],
+  "facts": [
+    { "id": "job", "text": "Associate producer on Odette's show; collects guests and preps them before air." },
+    { "id": "not-earth", "text": "Human, but clearly not from Earth. Speaks Syndicate in a light, cartoonish voice." },
+    { "id": "weightless", "text": "Her touch feels hollow, almost weightless, like a bird's.", "since": { "book": 1, "chapter": 28 } },
+    { "id": "slip", "text": "Almost calls Borant 'the Mu…' before catching herself.", "since": { "book": 1, "chapter": 28 } },
+    { "id": "plexis", "text": "Odette calls her 'Plexis' and sends her out when the real talk starts.", "since": { "book": 1, "chapter": 29 } },
+    { "id": "bow-tie", "text": "Dresses Mongo in a bow tie for the show and nearly loses a finger.", "since": { "book": 1 } }
+  ],
+  "links": [
+    { "to": "odette", "relation": "see-also" },
+    { "to": "after-hours-with-odette", "relation": "see-also" },
+    { "to": "production-trailer", "relation": "located-in", "since": { "book": 1, "chapter": 28 } },
+    { "to": "mongo", "relation": "see-also", "since": { "book": 1 } }
+  ]
+}

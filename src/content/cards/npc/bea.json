@@ -7,15 +7,15 @@
   "tagline": "Carl's ex and Donut's owner, away in the Bahamas on day one.",
   "aliases": [{ "text": "Bea" }, { "text": "Beatrice" }, { "text": "Miss Beatrice" }, { "text": "Bee" }],
   "images": [{ "src": "bea-1.webp" }],
-  "art": "A young woman with long, straight hair posing proudly beside a trophy-winning Persian cat at a cat show, ribbons and rosettes everywhere. She is dressed for the camera, as if hoping to be on television.",
+  "art": "Bea is never physically described in the book, so keep her face generic or half-turned. A young woman at a cat show beside a fluffy, flat-faced tortoiseshell Persian cat on a judging table, surrounded by Best-in-Show ribbons, rosettes, trophies and framed photos. She is dressed for the camera.",
   "chips": [{ "kind": "species", "value": "Human" }, { "kind": "role", "value": "Donut's owner" }],
   "facts": [
     { "id": "cat-shows", "text": "Showed Donut almost every weekend; one room of the apartment is all trophies." },
     { "id": "breakup", "text": "Carl dumped her by phone after an Instagram photo of her with her ex." },
     { "id": "reality-tv", "text": "Auditioned for reality shows, desperate to get on television.", "since": { "book": 1, "chapter": 4 } },
     { "id": "agent", "text": "Donut calls her 'my agent' and expects to find her a few floors down.", "since": { "book": 1, "chapter": 12 } },
-    { "id": "leggings", "text": "Kept boxes of multi-level-marketing leggings in Donut's trophy-room closet.", "since": { "book": 1, "chapter": 32 } },
-    { "id": "replacement", "text": "Carl suspects she meant to swap Donut for a younger show cat.", "since": { "book": 1, "chapter": 34 } }
+    { "id": "dating", "text": "Donut lets slip that Bea was dating other people behind Carl's back.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "replacement", "text": "Was about to trade Donut in for a younger cat. Carl never tells her.", "since": { "book": 1, "chapter": 34 } }
   ],
   "links": [{ "to": "donut", "relation": "owns" }, { "to": "carl", "relation": "see-also" }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Beatrice"]

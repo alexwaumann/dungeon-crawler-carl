@@ -1,0 +1,18 @@
+{
+  "id": "brynhilds-daughters",
+  "name": "Brynhild's Daughters",
+  "say": "BRIN-hild",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 39 },
+  "tagline": "Hekla's ever-growing band of women warriors. Donut is a fan.",
+  "aliases": [{ "text": "Brynhilds Daughters" }, { "text": "Brunhild's Daughters" }],
+  "art": "A band of women crawlers in snow gear and mixed armour, led by a strong woman in a Valkyrie-style helmet and a gaudy, glittering breastplate, aiming a repeating crossbow that shoots fire bolts.",
+  "chips": [{ "kind": "role", "value": "Crawler party" }, { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 39 } }],
+  "facts": [
+    { "id": "named", "text": "The Floor 2 recap names the group and its leader, Hekla from Iceland." },
+    { "id": "growth", "text": "Began as Hekla plus three women who killed a yeti boss; still growing." },
+    { "id": "persona", "text": "The AI keeps feeding Hekla loot that suits her Nordic shieldmaiden image." },
+    { "id": "donut", "text": "Donut wants to join. Carl suspects he wouldn't be welcome." }
+  ],
+  "links": [{ "to": "hekla", "relation": "see-also" }, { "to": "decoder-valkyries", "relation": "see-also" }]
+}

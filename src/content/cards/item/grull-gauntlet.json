@@ -1,0 +1,20 @@
+{
+  "id": "grull-gauntlet",
+  "name": "War Gauntlet of the Exalted Grull",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 25 },
+  "tagline": "Carl's spiked war gauntlet. It appears whenever he makes a fist.",
+  "aliases": [{ "text": "Enchanted War Gauntlet" }, { "text": "Grull gauntlet" }, { "text": "Carl's gauntlet" }, { "text": "war gauntlet" }],
+  "images": [{ "src": "grull-gauntlet-1.webp" }],
+  "art": "A plain charcoal-colored bracer on a big man's right wrist, shown as his fist clenches and it becomes a black, angular gauntlet of orcish steel bristling with gleaming spikes. Brutal and unornamented, a tool. A wisp of smoke curls off it.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "box", "text": "Prize from a Gold Brawler Box for the 'Two Chicks at the Same Time' achievement." },
+    { "id": "fist", "text": "Just a wrist bracer until he clenches his fist for two seconds. Then: spiked steel." },
+    { "id": "stats", "text": "+3 Strength in fist mode, +1 Dexterity, +2 Iron Punch, 2% chance to stun." },
+    { "id": "grull", "text": "Hitting a Grull worshipper has a 1.5% chance of turning them into Grull." },
+    { "id": "fingers", "text": "No more broken fingers: he only feels the punch in his arm.", "since": { "book": 1, "chapter": 26 } },
+    { "id": "stun", "text": "Its 2% stun finally goes off for the first time, against Ralph.", "since": { "book": 1, "chapter": 45 } }
+  ],
+  "links": [{ "to": "grull", "relation": "see-also" }, { "to": "achievements", "relation": "see-also" }]
+}

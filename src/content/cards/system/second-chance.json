@@ -1,0 +1,23 @@
+{
+  "id": "second-chance",
+  "name": "Second Chance",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 30 },
+  "tagline": "Donut's necromancy spell: a dead monster gets up and fights for her.",
+  "aliases": [{ "text": "Second Chance spell" }, { "text": "necromancy" }],
+  "art": "A small dead monster lurching back to its feet, glowing neon purple, while a fluffy tortoiseshell Persian cat glows the same purple beside it, looking faintly disgusted.",
+  "chips": [{ "kind": "owner", "value": "Donut" }, { "kind": "theme", "value": "Raise the dead" }],
+  "facts": [
+    { "id": "club", "text": "Donut's first book from the Book of the Floor Club mailbox." },
+    { "id": "rules", "text": "Costs 10 mana; raises a lower-level monster for one minute per spell level." },
+    { "id": "dogs", "text": "Donut finds it gross until Carl suggests zombie dogs. Then it's the best spell ever." },
+    { "id": "purple", "text": "Raised zombies glow purple. She has no controls, only spoken orders.", "since": { "book": 1, "chapter": 32 } },
+    { "id": "jug", "text": "A raised clurichaun carries a boom jug into the Krakaren's room.", "since": { "book": 1, "chapter": 34 } },
+    {
+      "id": "level-five",
+      "text": "At level 5, corpses stay up ten minutes and can outrank her by five levels.",
+      "since": { "book": 1, "chapter": 45 }
+    }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }, { "to": "krakaren-clone", "relation": "see-also", "since": { "book": 1, "chapter": 34 } }]
+}

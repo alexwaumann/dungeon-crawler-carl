@@ -6,7 +6,7 @@
   "tagline": "Steroid-bloated lizard gym bro, boss of the troglodyte neighborhood.",
   "aliases": [{ "text": "Juicer" }],
   "images": [{ "src": "juicer-1.webp" }],
-  "art": "A ridiculously muscled six-and-a-half-foot lizard-man with a scaly tail, veins like ropes and arms too big to lower, waddling in tiny black shorts. He reeks of body spray and has pimples ringing his beady eyes.",
+  "art": "A ridiculously muscled lizard-man about six and a half feet tall, with a scaly tail, veins as thick as fingers and arms too big to lower, waddling in tiny black shorts and nothing else. Trap muscles bulge up his neck like tumours and a ring of pimples circles his beady eyes. Behind him, gym machines and a rack of free weights.",
   "chips": [
     { "kind": "species", "value": "Troglodyte" },
     { "kind": "role", "value": "Neighborhood boss" },
@@ -19,8 +19,8 @@
     { "id": "weights", "text": "Hurls free weights the size of manhole covers; they catch fire." },
     { "id": "gym", "text": "His lair is a 24-hour gym, motivational posters included." },
     { "id": "donut", "text": "Donut saves Carl by biting through one of his giant veins." },
+    { "id": "earth", "text": "Carl suspects he is an Earth person fused with a troglodyte." },
     { "id": "veins", "text": "His weak spot is those high-pressure veins.", "since": { "book": 1, "chapter": 25 } },
-    { "id": "earth", "text": "Carl suspects he is an Earth person fused with a troglodyte.", "since": { "book": 1, "chapter": 25 } },
     { "id": "loot", "text": "Carl loots the whole gym; Donut's boss box gives Puddle Jumper.", "since": { "book": 1, "chapter": 25 } }
   ],
   "links": [{ "to": "first-floor", "relation": "boss-of" }],

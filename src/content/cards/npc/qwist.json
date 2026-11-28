@@ -1,0 +1,22 @@
+{
+  "id": "qwist",
+  "name": "Qwist",
+  "say": "KWIST",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 39 },
+  "tagline": "Bopca who runs Big Shot Chicken. Fetches custard on command.",
+  "aliases": [{ "text": "Quist" }],
+  "art": "Qwist is not described beyond being a Bopca. A shaggy, gnome-like Bopca, hair so thick only black eyes and a bulbous nose show, standing behind the counter of a dusty, grubby fried-chicken restaurant, brushing a fluffy tortoiseshell Persian cat with a fur brush.",
+  "chips": [{ "kind": "species", "value": "Bopca" }, { "kind": "role", "value": "Safe room attendant" }, { "kind": "floor", "value": 2 }],
+  "facts": [
+    { "id": "chicken", "text": "Bopca Protector of Big Shot Chicken, a dusty fried-chicken safe room. The chicken is excellent." },
+    { "id": "distaste", "text": "Eyes the flood of Meadow Lark refugees with open distaste." },
+    { "id": "groomer", "text": "Keeps brushing Donut with her new brush long after the buff has kicked in." },
+    { "id": "custard", "text": "'Yes, Princess. Right away, Princess.' Brings her custard, then a second flavour." }
+  ],
+  "links": [
+    { "to": "big-shot-chicken", "relation": "located-in" },
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "tally-and-the-bopca", "relation": "see-also" }
+  ]
+}

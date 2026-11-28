@@ -1,0 +1,18 @@
+{
+  "id": "chilly-goat",
+  "name": "Chilly Goats",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 21 },
+  "tagline": "White, horned goats with mouths full of fangs. First met as corpses.",
+  "aliases": [{ "text": "Chilly Goat" }],
+  "images": [{ "src": "chilly-goat-1.webp" }],
+  "art": "A white, horned goat with a mouth full of long fangs, snarling in a stone dungeon corridor. Its look comes only from the corpses Carl examines.",
+  "chips": [{ "kind": "level", "value": 4 }, { "kind": "floor", "value": 1 }, { "kind": "danger", "value": 2 }],
+  "facts": [
+    { "id": "trail", "text": "Carl follows a trail of their corpses left by other crawlers." },
+    { "id": "names", "text": "The corpses carry fifteen different crawler names as killers or assists." },
+    { "id": "hammer", "text": "Some are smashed flat, as if by an enormous hammer." },
+    { "id": "brothers", "text": "The first ones he examines were killed by Brandon An and Chris Andrews 2." }
+  ],
+  "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "andrews-brothers", "relation": "see-also" }]
+}

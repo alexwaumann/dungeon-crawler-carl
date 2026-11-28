@@ -2,20 +2,28 @@
   "id": "safe-rooms",
   "name": "Safe Rooms",
   "type": "place",
-  "firstSeen": { "book": 1, "chapter": 8 },
+  "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Rest stops where nothing can attack you. Always on your map.",
-  "aliases": [{ "text": "safe room" }, { "text": "saferoom" }, { "text": "safe zone" }, { "text": "safe area" }],
+  "aliases": [
+    { "text": "safe room" },
+    { "text": "saferoom" },
+    { "text": "safe zone" },
+    { "text": "safe area" },
+    { "text": "sleeping cubicles" },
+    { "text": "rental rooms", "since": { "book": 1, "chapter": 9 } },
+    { "text": "Waffle House", "since": { "book": 1, "chapter": 22 } }
+  ],
   "images": [{ "src": "safe-rooms-1.webp" }],
-  "art": "Image 1: a heavy door glowing green on a dungeon minimap-style wall, a weary crawler stepping through. Later image (from Book 1 ch9): a bright, slightly tacky fast-food restaurant inside a dungeon, plastic booths, a play area and a small shaggy cook behind the register; crawlers sleep in back cubicles.",
+  "art": "Image 1: a heavy dungeon door glowing green, a weary traveller stepping through into warm light. Later image (from Book 1 ch9): a bright white-and-blue fast-food restaurant inside a dungeon, with plastic booths, a play structure with slide and ball pit, three big screens where the menu should be, and a small shaggy cook in a paper hat behind the counter.",
   "chips": [{ "kind": "role", "value": "Safe zone" }],
   "facts": [
-    { "id": "loot-boxes", "text": "The only places you can open loot boxes." },
+    { "id": "loot-boxes", "text": "The only places, besides guild halls, where you can open loot boxes." },
     { "id": "earth", "text": "Often a real Earth restaurant, teleported in whole.", "since": { "book": 1, "chapter": 9 } },
     { "id": "bopca", "text": "Many are run by a Bopca Protector who cooks for crawlers.", "since": { "book": 1, "chapter": 9 } },
-    { "id": "screens", "text": "Three screens: collapse timer, crawlers left, then the show.", "since": { "book": 1, "chapter": 9 } },
     { "id": "strikes", "text": "Attack someone inside and you freeze; third strike, stripped and dumped.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "variety", "text": "Not all serve food: one on Floor 2 is a storm shelter full of cots.", "since": { "book": 1, "chapter": 30 } },
     { "id": "closure", "text": "New rule: rooms now close an hour before the floor collapses.", "since": { "book": 1, "chapter": 39 } }
   ],
-  "links": [{ "to": "first-floor", "relation": "located-in" }],
+  "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "tutorial-guild-hall", "relation": "see-also" }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Safe_Rooms"]
 }

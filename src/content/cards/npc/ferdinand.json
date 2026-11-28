@@ -1,0 +1,23 @@
+{
+  "id": "ferdinand",
+  "name": "Ferdinand",
+  "say": "FUR-dih-nand",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 23 },
+  "tagline": "Someone from Donut's past. 'Nobody you'd know,' she says.",
+  "images": [{ "src": "ferdinand-1.webp" }],
+  "art": "The book never says who or what Ferdinand is, so show nothing that hints at it: an empty, ornate picture frame with no photo in it, standing on a shelf among cat-show rosettes and ribbons, with a question mark scratched into the dust beside it.",
+  "chips": [{ "kind": "role", "value": "Mystery" }],
+  "facts": [
+    { "id": "matted", "text": "Donut dreads ending up matted and filthy, 'like Ferdinand'." },
+    { "id": "deathbed", "text": "Her fake deathbed request: find Ferdinand and tell him she loved him.", "since": { "book": 1, "chapter": 24 } },
+    { "id": "denial", "text": "Asked outright, she claims never to have heard of him.", "since": { "book": 1, "chapter": 27 } },
+    {
+      "id": "ranking",
+      "text": "She tells Carl she loves him, just not as much as Miss Beatrice, or Ferdinand.",
+      "since": { "book": 1, "chapter": 34 }
+    },
+    { "id": "guests", "text": "She hopes he and Miss Beatrice are a show's surprise guests.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }]
+}

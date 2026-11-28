@@ -1,0 +1,38 @@
+{
+  "id": "yolanda-martinez",
+  "name": "Yolanda Martinez",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 22 },
+  "tagline": "Tiny, warm Meadow Lark nursing aide with a bow and oversized quiver.",
+  "aliases": [{ "text": "Yolanda" }, { "text": "Yolanda Martinez 13" }],
+  "images": [{ "src": "yolanda-martinez-1.webp" }],
+  "art": "A round Hispanic woman of about fifty, only four foot eleven, in medical scrubs with a plastic ID badge on her chest. She holds a bow, and her quiver is so big on her it almost drags on the floor. Warm, quick to smile, braver than she feels.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "role", "value": "Nursing aide" },
+    { "kind": "level", "value": 5 },
+    { "kind": "level", "value": 6, "since": { "book": 1, "chapter": 27 } },
+    { "kind": "level", "value": 9, "since": { "book": 1, "chapter": 37 } },
+    { "kind": "floor", "value": 1 },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 31 } },
+    { "kind": "status", "value": "Dead", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "facts": [
+    { "id": "badge", "text": "Her badge reads \"Meadow Lark. Yolanda. CNA.\": a certified nursing assistant." },
+    { "id": "maze", "text": "Tests the boss maze's little windows: her arrows bounce off, and they glow blue." },
+    {
+      "id": "mind-horrors",
+      "text": "Shoots down Mind Horrors so the brothers can kill their blimp-sized boss.",
+      "since": { "book": 1, "chapter": 37 }
+    },
+    { "id": "jack", "text": "Puts an arrow through Jack's head to stop him peeing on the wall. Too late.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "death", "text": "The Rage Elemental kills her as she stands over a fallen resident.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "life", "text": "Worked sixty-hour weeks for years to put her son through college.", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "links": [
+    { "to": "meadow-lark", "relation": "member-of" },
+    { "to": "rage-elemental", "relation": "enemy", "since": { "book": 1, "chapter": 38 } },
+    { "to": "jack", "relation": "see-also", "since": { "book": 1, "chapter": 38 } },
+    { "to": "randall", "relation": "see-also", "since": { "book": 1, "chapter": 38 } }
+  ]
+}

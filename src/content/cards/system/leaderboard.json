@@ -1,0 +1,23 @@
+{
+  "id": "leaderboard",
+  "name": "The Leaderboard",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 9 },
+  "tagline": "Safe-room scoreboard that stays blank until the Third Floor collapses.",
+  "aliases": [{ "text": "Leaderboard screen" }, { "text": "top ten", "since": { "book": 2 } }],
+  "images": [{ "src": "leaderboard-1.webp" }],
+  "art": "A big fast-food menu screen hung above a counter, showing only the heading Leaderboard and a line of small print beneath. Every slot below it is empty.",
+  "chips": [{ "kind": "theme", "value": "Crawler rankings" }],
+  "facts": [
+    { "id": "screen", "text": "The middle of the three safe-room screens. For now it shows only a heading." },
+    { "id": "third", "text": "Its fine print: it fills in once the Third Floor collapses." },
+    { "id": "premiere", "text": "When the premiere ends, the screen snaps back to the empty board.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "bounties", "text": "From the Fourth Floor, its top ten carry bounties for whoever kills them.", "since": { "book": 2 } }
+  ],
+  "links": [
+    { "to": "safe-rooms", "relation": "located-in" },
+    { "to": "third-floor", "relation": "see-also" },
+    { "to": "followers-and-ratings", "relation": "see-also" }
+  ],
+  "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Crawler"]
+}

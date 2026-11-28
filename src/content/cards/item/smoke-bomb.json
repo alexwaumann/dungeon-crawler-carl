@@ -1,0 +1,23 @@
+{
+  "id": "smoke-bomb",
+  "name": "Goblin Smoke Bombs",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 19 },
+  "tagline": "Goblin grenades that hide you in a cloud of smoke.",
+  "aliases": [{ "text": "Goblin Smoke Bomb" }],
+  "images": [{ "src": "smoke-bomb-1.webp", "since": { "book": 1, "chapter": 20 } }],
+  "art": "A small, round goblin grenade with a crackling wick, belching thick, stinking billows of multi-colored smoke.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "loot", "text": "Carl collects a couple from his pile of goblin loot boxes." },
+    { "id": "stats", "text": "Opaque smoke over a 10-meter radius for three minutes. Type: deflagration.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "concert", "text": "Its description suggests a second career as a hair-metal stage prop.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "corpse", "text": "A lit one stuffed into a corpse's inventory keeps on burning.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "rat-trap", "text": "One sits, lit, in the booby-trapped rat corpse that Frank later loots.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [
+    { "to": "goblin-dynamite", "relation": "see-also" },
+    { "to": "explosives-handling", "relation": "see-also", "since": { "book": 1, "chapter": 20 } },
+    { "to": "frank-q", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }
+  ]
+}

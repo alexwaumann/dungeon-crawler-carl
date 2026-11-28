@@ -1,0 +1,17 @@
+{
+  "id": "scat-thug",
+  "name": "Scat Thugs",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 21 },
+  "tagline": "Knee-high, raccoon-headed mobs with needle spears. About as tough as goblins.",
+  "aliases": [{ "text": "Scat Thug" }],
+  "images": [{ "src": "scat-thug-1.webp" }],
+  "art": "A gang of knee-high, two-legged creatures with raccoon heads, each clutching a long, needle-like spear, charging down a dungeon hallway outside a restroom door.",
+  "chips": [{ "kind": "level", "value": 3 }, { "kind": "floor", "value": 1 }, { "kind": "danger", "value": 1 }],
+  "facts": [
+    { "id": "ambush", "text": "A group jumps Carl and Donut in a hallway leading to a restroom." },
+    { "id": "kneepads", "text": "Two charge Carl and skewer themselves on his spiked kneepads." },
+    { "id": "spears", "text": "Carl loots their needle spears, useless to him, hoping to sell them." }
+  ],
+  "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "spiked-kneepads", "relation": "see-also" }]
+}

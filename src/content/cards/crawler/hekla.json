@@ -10,12 +10,11 @@
     { "text": "Heckla" },
     { "text": "Hecla" },
     { "text": "Brynhild's Daughters" },
-    { "text": "the Daughters" },
     { "text": "Amazonian", "since": { "book": 2, "chapter": 7 } },
     { "text": "Shieldmaiden", "since": { "book": 2, "chapter": 7 } }
   ],
   "images": [{ "src": "hekla-1.webp" }],
-  "art": "A tall blonde woman in heavy snow gear and a Valkyrie-style helmet, aiming an ornate repeating crossbow that spits fire bolts. She is filmed from a distance as a stranger on the recap, composed and unsmiling.",
+  "art": "A woman in heavy snow gear, a Valkyrie-style helmet and a ridiculous glittering breastplate, aiming an enchanted repeating crossbow that spits bolts of fire. Seen from a distance, as on a TV recap: composed and unsmiling. The book does not describe her hair, face or build; keep the helmet shadowing them.",
   "chips": [
     { "kind": "species", "value": "Human" },
     { "kind": "species", "value": "Amazonian", "since": { "book": 2, "chapter": 7 } },
@@ -26,7 +25,7 @@
     { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 7 } }
   ],
   "facts": [
-    { "id": "crossbow", "text": "Fights with an enchanted repeating crossbow that spits firebolts." },
+    { "id": "crossbow", "text": "The recaps' crossbow woman in a Valkyrie helmet, whose bolts burst into flame." },
     { "id": "daughters", "text": "Her growing party of women warriors calls itself Brynhild's Daughters." },
     { "id": "fan", "text": "Donut immediately wants to join them." },
     {

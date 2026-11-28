@@ -1,0 +1,28 @@
+{
+  "id": "fae-scale-crupper",
+  "name": "Fae Scale Crupper",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 19 },
+  "tagline": "Donut's first armor: a silver scale skirt that flatters her rear.",
+  "aliases": [
+    { "text": "Fae Scale Quadruped Crupper" },
+    { "text": "Crupper of the Fleet" },
+    { "text": "Donut's skirt" },
+    { "text": "armored skirt", "since": { "book": 1, "chapter": 28 } }
+  ],
+  "images": [{ "src": "fae-scale-crupper-1.webp" }],
+  "art": "Light, flexible silver scale armor draped over the back half of a fluffy tortoiseshell Persian cat like a short skirt, hanging halfway to the floor, with a slot for her long tail. Her belly is left uncovered.",
+  "chips": [{ "kind": "owner", "value": "Donut" }],
+  "facts": [
+    { "id": "box", "text": "Came in her Bronze Boss Box after the goblin War Chieftain died." },
+    { "id": "stats", "text": "+2 Dexterity. Made of Fae Steel, the strongest alloy fairy folk can wear." },
+    { "id": "fit", "text": "Covers her back half like a skirt, with a tail slot, but not her belly." },
+    { "id": "pretty", "text": "Its description promises it will make her backside look 'oh so pretty'." },
+    { "id": "tattoo", "text": "To her fury, it doesn't cover her brand-new tattoo." },
+    { "id": "jingle", "text": "With it and her butterfly charm, she jingles when she walks.", "since": { "book": 1, "chapter": 23 } }
+  ],
+  "links": [
+    { "to": "goblin-pass-tattoo", "relation": "see-also" },
+    { "to": "slate-butterfly-talisman", "relation": "see-also", "since": { "book": 1, "chapter": 23 } }
+  ]
+}

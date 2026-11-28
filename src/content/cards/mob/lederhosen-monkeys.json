@@ -1,0 +1,16 @@
+{
+  "id": "lederhosen-monkeys",
+  "name": "Fire-Breathing Lederhosen Monkeys",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 27 },
+  "tagline": "Little fire-breathing monkeys in lederhosen, fought by Meadow Lark early on.",
+  "aliases": [{ "text": "Lederhosen monkeys" }, { "text": "Fire-breathing monkeys" }],
+  "images": [{ "src": "lederhosen-monkeys-1.webp" }],
+  "art": "Little monkeys dressed like Oktoberfest waiters, in Bavarian leather shorts with braces and small alpine hats, breathing jets of fire. The book only has Brandon's description.",
+  "chips": [{ "kind": "floor", "value": 1 }],
+  "facts": [
+    { "id": "brandon", "text": "Only described by Brandon: they looked like waiters at an Oktoberfest tent." },
+    { "id": "culture", "text": "Brandon asked his guide why they wore Earth clothes, as Carl wonders about tuxedos." }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "enemy" }, { "to": "first-floor", "relation": "located-in" }]
+}

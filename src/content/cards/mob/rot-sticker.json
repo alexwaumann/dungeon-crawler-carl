@@ -1,0 +1,23 @@
+{
+  "id": "rot-sticker",
+  "name": "Rot Stickers",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 19 },
+  "tagline": "Little black ravioli-shaped bombs on legs. They stick to you, then explode.",
+  "aliases": [{ "text": "Rot Sticker" }, { "text": "the raviolis" }],
+  "images": [{ "src": "rot-sticker-1.webp" }],
+  "art": "A swarm of small, round, black creatures shaped like raviolis, each on tiny legs, scuttling across a stone wall and ceiling toward the viewer. One clings to a thigh, about to burst.",
+  "chips": [{ "kind": "level", "value": 2 }, { "kind": "floor", "value": 1 }, { "kind": "danger", "value": 2 }],
+  "facts": [
+    { "id": "walls", "text": "Run along walls and ceilings and suicide-bomb whoever they land on." },
+    { "id": "fuse", "text": "Latch on, then explode about three seconds later, like a sledgehammer blow." },
+    { "id": "take-down", "text": "Blasts inflict Take Down to knock you flat; Carl's trollskin shirt blocks it." },
+    { "id": "chitter", "text": "Loud chittering gives them away, so they can be squashed first." },
+    { "id": "safe-room", "text": "The safe room in their neighborhood is where Carl meets Frank Q.", "since": { "book": 1, "chapter": 20 } }
+  ],
+  "links": [
+    { "to": "first-floor", "relation": "located-in" },
+    { "to": "trollskin-shirt", "relation": "see-also" },
+    { "to": "frank-q", "relation": "see-also", "since": { "book": 1, "chapter": 20 } }
+  ]
+}

@@ -2,18 +2,19 @@
   "id": "fifth-floor",
   "name": "The Fifth Floor",
   "type": "place",
-  "firstSeen": { "book": 3 },
-  "tagline": "Floor Five. Paying viewers voted on what it would be.",
+  "firstSeen": { "book": 1, "chapter": 31 },
+  "tagline": "Floor Five. Its opening brings the second patron auction.",
   "aliases": [{ "text": "Fifth Floor" }, { "text": "Floor 5" }, { "text": "floor five" }, { "text": "the bubbles", "since": { "book": 4, "chapter": 1 } }],
   "images": [{ "src": "fifth-floor-1.webp" }],
-  "art": "Stub. Image 1: a dark stairwell ending at a carved door marked with a large 5; nothing of the floor itself shown. Describe the floor only from Book 4 text.",
+  "art": "Stub; Book 1 never describes the floor. Image 1: a dark stairwell ending at a heavy closed door; nothing of the floor itself shown. Describe the floor only from Book 4 text.",
   "chips": [
     { "kind": "floor", "value": 5 },
-    { "kind": "theme", "value": "Viewer-voted" },
+    { "kind": "theme", "value": "Viewer-voted", "since": { "book": 3 } },
     { "kind": "theme", "value": "The Bubbles", "since": { "book": 4, "chapter": 1 } }
   ],
   "facts": [
-    { "id": "quadrants", "text": "Split into Land, Sea, Air and Underground quadrants." },
+    { "id": "auction", "text": "Crawlers' second patron slot goes up for auction when it opens." },
+    { "id": "quadrants", "text": "Split into Land, Sea, Air and Underground quadrants.", "since": { "book": 3 } },
     { "id": "bubbles", "text": "1,172 sealed dome worlds, each with four castles to conquer.", "since": { "book": 4, "chapter": 1 } },
     { "id": "throne-rooms", "text": "Every stairwell sits in a castle's throne room.", "since": { "book": 4, "chapter": 1 } }
   ],

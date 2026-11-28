@@ -9,11 +9,12 @@
     { "text": "Kua-Tin" },
     { "text": "Kuatin" },
     { "text": "Kwa-tin" },
-    { "text": "fish-heads" },
-    { "text": "mudskippers", "since": { "book": 1, "chapter": 29 } }
+    { "text": "fish-heads", "since": { "book": 3 } },
+    { "text": "mudskippers", "since": { "book": 1, "chapter": 29 } },
+    { "text": "mud skippers", "since": { "book": 1, "chapter": 29 } }
   ],
-  "images": [{ "src": "kua-tin-1.webp" }],
-  "art": "Fish-like demonic figures carved into the iron stairs and giant door of the first dungeon entrance. In person they are small water-breathing aliens who need helmets or rebreathers outside water.",
+  "images": [{ "src": "kua-tin-1.webp" }, { "src": "kua-tin-2.webp", "since": { "book": 1, "chapter": 36 } }],
+  "art": "Image 1 (ch2): only the carvings on the dungeon entrance: a huge, menacing fish-demon shaped into a thirty-foot door, with smaller fish- or demon-like figures in ornate, faintly Asian-looking relief along the iron stairs. Later image (from ch36): a real kua-tin, a fish-like alien about two feet tall, in a water-filled suit or helmet with a rebreather.",
   "chips": [{ "kind": "role", "value": "Borant's owners" }],
   "facts": [
     { "id": "carvings", "text": "Carved as huge, menacing fish-demons on the dungeon entrance door." },

@@ -1,0 +1,19 @@
+{
+  "id": "book-of-the-floor-club",
+  "name": "Dungeon Book of the Floor Club",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 30 },
+  "tagline": "Boss-box membership that mails Donut a spell book every floor.",
+  "aliases": [{ "text": "Book of the Floor Club" }, { "text": "safe-room mailbox" }],
+  "images": [{ "src": "book-of-the-floor-club-1.webp" }],
+  "art": "A plain black suburban mailbox with a little red flag, standing on a pole inside a bare storm-shelter room. A glowing spell book floats out of its open door toward a fluffy cat sitting on top.",
+  "chips": [{ "kind": "owner", "value": "Donut" }, { "kind": "theme", "value": "Spell subscription" }],
+  "facts": [
+    { "id": "join", "text": "Donut joins through a boss box: one spell book per level, mailed to her." },
+    { "id": "mailbox", "text": "It arrives in a black mailbox in a safe room. Carl can't open it." },
+    { "id": "first-book", "text": "She reads the first book on the spot and gets Second Chance." },
+    { "id": "save", "text": "Afterwards she decides they should save these books, not waste them." },
+    { "id": "chris", "text": "Chris gets 'some book of the club thing' too, says Brandon.", "since": { "book": 1, "chapter": 31 } }
+  ],
+  "links": [{ "to": "loot-boxes", "relation": "see-also" }, { "to": "second-chance", "relation": "see-also" }]
+}

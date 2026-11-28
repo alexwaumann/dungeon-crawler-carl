@@ -1,0 +1,20 @@
+{
+  "id": "wisp-armor",
+  "name": "Wisp Armor",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 12 },
+  "tagline": "Spell tome that wraps the caster in light against magic attacks.",
+  "aliases": [{ "text": "Tome of Wisp Armor" }],
+  "images": [{ "src": "wisp-armor-1.webp" }],
+  "art": "A heavy spell book glowing faintly, and above it a ghostly figure wrapped in drifting tendrils of pale light, looking wispy and druid-like.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "theme", "value": "Magic defense" }],
+  "facts": [
+    { "id": "box", "text": "Carl's prize from the Bronze Boss Box after killing the Hoarder." },
+    { "id": "stats", "text": "Costs 5 mana, self only, lasts five minutes plus one per spell level." },
+    { "id": "effect", "text": "Blocks 75% of magic damage, none of the physical, and stops mind control." },
+    { "id": "vegan", "text": "Its description pitches it to club kids and anyone trying to date a vegan." },
+    { "id": "mana", "text": "Carl has only 3 mana, so Mordecai tells him to hang on to it." },
+    { "id": "value", "text": "It tops Carl's inventory when he first sorts by value.", "since": { "book": 1, "chapter": 19 } }
+  ],
+  "links": [{ "to": "player-stats", "relation": "see-also" }, { "to": "hoarder", "relation": "see-also" }]
+}

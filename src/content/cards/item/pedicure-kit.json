@@ -1,0 +1,19 @@
+{
+  "id": "pedicure-kit",
+  "name": "Enchanted Pedicure Kit of the Sylph",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 30 },
+  "tagline": "Twelve-piece foot-care kit. Nightly pampering makes Carl's bare feet deadlier.",
+  "aliases": [{ "text": "Pedicure Kit" }, { "text": "Pedicure Kit of the Sylph" }],
+  "art": "A little black zip-up folder lying open to show twelve miniature foot-care tools, from a pumice stone to a cuticle pusher, next to a big, battered bare foot.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "prize", "text": "The last loot-box prize Carl unpacks after the Ball of Swine fight." },
+    { "id": "buffs", "text": "Nightly use: +15% bare-foot damage, +3 Smush and unbreakable feet, for 30 hours." },
+    { "id": "traps", "text": "It also adds a five-second alarm before any foot-triggered trap goes off." },
+    { "id": "barefoot", "text": "Every buff requires him to stay barefoot. 'Because you know why.'" },
+    { "id": "imani", "text": "Imani, not Donut, teaches him to use it. His toes now glitter.", "since": { "book": 1, "chapter": 32 } },
+    { "id": "table", "text": "His unbreakable feet survive a falling table that should have cut them off.", "since": { "book": 1, "chapter": 35 } }
+  ],
+  "links": [{ "to": "toe-ring", "relation": "see-also" }, { "to": "imani", "relation": "see-also", "since": { "book": 1, "chapter": 32 } }]
+}

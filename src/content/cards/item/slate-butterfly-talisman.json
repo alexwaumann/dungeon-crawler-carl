@@ -1,0 +1,29 @@
+{
+  "id": "slate-butterfly-talisman",
+  "name": "Talisman of the Slate Butterfly",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 9 },
+  "tagline": "Donut's jingling butterfly collar charm. Winged fairies won't attack on sight.",
+  "aliases": [
+    { "text": "Slate Butterfly" },
+    { "text": "butterfly charm" },
+    { "text": "collar charm" },
+    { "text": "butterfly talisman" },
+    { "text": "butterfly collar charm" }
+  ],
+  "images": [{ "src": "slate-butterfly-talisman-1.webp" }],
+  "art": "A little silver butterfly charm with a small ring for clipping onto a cat's collar, caught mid-jingle. Simple and pretty, not ornate.",
+  "chips": [{ "kind": "owner", "value": "Donut" }],
+  "facts": [
+    { "id": "prize", "text": "Prize for being among the first hundred crawlers to get Magic Missile to level 3." },
+    { "id": "bonuses", "text": "+4 Light on Your Feet and +1 Intelligence. She now leaps twice as high." },
+    { "id": "fairies", "text": "Winged fairies are no longer automatically hostile to her." },
+    { "id": "tale", "text": "It honors 'the sad tale of the Slate Butterfly'. Nobody explains the tale." },
+    { "id": "bell", "text": "It jingles. Carl grumbles that bells exist to warn the birds." },
+    { "id": "charm", "text": "On the Second Floor it lets her charm two winged fairy managers.", "since": { "book": 1, "chapter": 33 } }
+  ],
+  "links": [
+    { "to": "decoder-magic-missile", "relation": "see-also" },
+    { "to": "decoder-fae-folklore", "relation": "see-also", "since": { "book": 1, "chapter": 33 } }
+  ]
+}

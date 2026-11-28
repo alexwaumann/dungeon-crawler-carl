@@ -6,7 +6,7 @@
   "tagline": "Torch-lit tunnel maze under Earth. Five days, then it collapses.",
   "aliases": [{ "text": "First Floor" }, { "text": "Floor 1" }, { "text": "floor one" }, { "text": "level 1" }],
   "images": [{ "src": "first-floor-1.webp" }],
-  "art": "A maze of rough stone tunnels lit by torches and glowing lichen, with junctions, side passages and a distant boss-room door. Goblin graffiti and scorch marks line the walls.",
+  "art": "A maze of rough stone tunnels as wide as a two-lane road, lit by torches, with side halls glowing with green lichen, junctions in every direction and plain doors set into the walls.",
   "chips": [
     { "kind": "floor", "value": 1 },
     { "kind": "theme", "value": "Tutorial tunnels" },
@@ -18,7 +18,7 @@
     { "id": "five-days", "text": "Collapses five days after the dungeon opens, with anyone still on it." },
     { "id": "sections", "text": "Split into regions: crawlers from other countries can't reach you.", "since": { "book": 1, "chapter": 4 } },
     { "id": "recaps", "text": "No live viewers yet; the galaxy only sees edited recap episodes.", "since": { "book": 1, "chapter": 4 } },
-    { "id": "stairs", "text": "Stairwells down start appearing about 31 hours in.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "stairs", "text": "Stairs down stay shut until the show's first episode airs, about 30 hours in.", "since": { "book": 1, "chapter": 4 } },
     { "id": "grid", "text": "A grid of squares, four neighborhoods each, each with its own mobs and boss.", "since": { "book": 1, "chapter": 15 } },
     { "id": "bosses-stay", "text": "Bosses here can't leave their rooms. That changes below.", "since": { "book": 1, "chapter": 33 } }
   ],

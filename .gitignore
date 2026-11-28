@@ -12,3 +12,6 @@ pipeline/art/*.png
 
 # Another site's pages, cached for research only; not redistributed
 pipeline/cache/external/
+
+# Originals of portraits that were redrawn, kept locally
+pipeline/art/_replaced/

@@ -1,0 +1,25 @@
+{
+  "id": "dungeon-crawl-tactics",
+  "name": "Dungeon Crawl Tactics",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 41 },
+  "tagline": "The round-table show Zev booked. Every guest leaves with a gift.",
+  "aliases": [{ "text": "Crawl Tactics" }, { "text": "round-table show" }],
+  "art": "An empty round table under bright studio lights, a few chairs around it and a small wrapped gift waiting at each place.",
+  "chips": [{ "kind": "theme", "value": "Round-table talk show" }],
+  "facts": [
+    { "id": "gift", "text": "Zev's first pick for them: less serious than Odette's show, with a parting gift for all." },
+    { "id": "audience", "text": "She chose it to reach viewers who aren't watching Carl and Donut yet." },
+    { "id": "swapped", "text": "Substitute admin Mukta cancels it for a show that pays more." },
+    {
+      "id": "silly",
+      "text": "Zev: it's for younger viewers, and breaks down crawlers' tactics in a silly way.",
+      "since": { "book": 1, "chapter": 44 }
+    }
+  ],
+  "links": [
+    { "to": "zev", "relation": "see-also" },
+    { "to": "death-watch-extreme-dungeon-mayhem", "relation": "see-also" },
+    { "to": "after-hours-with-odette", "relation": "see-also" }
+  ]
+}

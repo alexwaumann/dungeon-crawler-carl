@@ -1,0 +1,16 @@
+{
+  "id": "pet-carrier",
+  "name": "Magical Pet Carrier",
+  "type": "item",
+  "firstSeen": { "book": 1 },
+  "tagline": "Pricey gadget for stowing a bonded pet safely in your inventory.",
+  "aliases": [{ "text": "pet carrier" }],
+  "art": "The book does not describe one. A sturdy little travel carrier with a glowing magical latch.",
+  "facts": [
+    { "id": "odette", "text": "Odette mentions it on her show." },
+    { "id": "how", "text": "Lets crawlers put bonded pets into inventory without harming them." },
+    { "id": "cost", "text": "Supposedly expensive. Carl wants one anyway." },
+    { "id": "why", "text": "Until then, Mongo spends nights in a gerbil cage in the bathroom." }
+  ],
+  "links": [{ "to": "mongo", "relation": "see-also" }, { "to": "pets-and-taming", "relation": "see-also" }]
+}

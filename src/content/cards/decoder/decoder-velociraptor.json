@@ -1,0 +1,20 @@
+{
+  "id": "decoder-velociraptor",
+  "name": "Velociraptors",
+  "type": "decoder",
+  "firstSeen": { "book": 1 },
+  "tagline": "The real dinosaur behind Mongo: small, feathered, and nothing like the movies.",
+  "aliases": [{ "text": "velociraptor" }, { "text": "raptor" }, { "text": "Velociraptor mongoliensis" }],
+  "art": "A turkey-sized feathered dinosaur in profile: long stiff tail, clawed forelimbs, a big curved claw raised on each foot. A museum skeleton stands beside it for scale.",
+  "chips": [{ "kind": "theme", "value": "Science" }],
+  "facts": [
+    { "id": "real", "text": "Velociraptor mongoliensis lived about 75 million years ago in what is now Mongolia." },
+    { "id": "size", "text": "Real ones were turkey-sized, about two metres long counting the tail, and feathered." },
+    { "id": "claw", "text": "Each foot had a big sickle-shaped claw, probably for pinning prey." },
+    { "id": "movies", "text": "Film raptors are far bigger and scaly, modelled partly on larger relatives." },
+    { "id": "translation", "text": "'Mongoliensis' is the species half of the name; Odette says Earth called them velociraptors." },
+    { "id": "seeded", "text": "Odette says they're common across the universe, seeded on human worlds early." }
+  ],
+  "links": [{ "to": "mongo", "relation": "see-also" }],
+  "sources": ["https://en.wikipedia.org/wiki/Velociraptor"]
+}

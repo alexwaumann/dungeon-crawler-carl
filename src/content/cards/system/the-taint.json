@@ -1,0 +1,30 @@
+{
+  "id": "the-taint",
+  "name": "The Taint",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 32 },
+  "tagline": "A debuff that blocks every kind of healing while it lasts.",
+  "aliases": [
+    { "text": "Taint debuff" },
+    { "text": "Vigorous Measles", "since": { "book": 1, "chapter": 33 } },
+    { "text": "death measles", "since": { "book": 1, "chapter": 34 } }
+  ],
+  "art": "A blinking five-minute countdown and a sickly green health bar that refuses to rise, while a healing potion's glow fizzles out against a man's chest.",
+  "chips": [{ "kind": "theme", "value": "No-healing debuff" }],
+  "facts": [
+    { "id": "rule", "text": "While infected you can't heal by any method: potion, scroll or spell." },
+    { "id": "source", "text": "Carl catches it from a clurichaun's touch. The timer runs five minutes." },
+    { "id": "one-two", "text": "Carl suspects a one-two punch: block healing, then drain health with something else." },
+    { "id": "measles", "text": "The second punch: Vigorous Measles, sprayed as green mist from a tentacle.", "since": { "book": 1, "chapter": 34 } },
+    {
+      "id": "smoothie",
+      "text": "The Rev-Up Immunity Smoothie blocks new infections but won't cure a Taint already caught.",
+      "since": { "book": 1, "chapter": 34 }
+    },
+    { "id": "last-minute", "text": "After the boss blast, Carl lies near death with a minute of Taint left.", "since": { "book": 1, "chapter": 35 } }
+  ],
+  "links": [
+    { "to": "decoder-buffs-debuffs", "relation": "see-also" },
+    { "to": "krakaren-clone", "relation": "see-also", "since": { "book": 1, "chapter": 34 } }
+  ]
+}

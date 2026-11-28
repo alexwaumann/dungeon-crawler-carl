@@ -1,0 +1,22 @@
+{
+  "id": "mexx-55",
+  "name": "Mexx-55",
+  "say": "MEX fifty-five",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 41 },
+  "tagline": "Floating black disk that runs a cramped rental studio trailer.",
+  "aliases": [{ "text": "Mexx" }, { "text": "Mex 55" }],
+  "art": "A jet-black, metallic disk the size of a frisbee, humming as it hovers under a low plastic ceiling, a single blue light glowing on its rim. Below it, a windowless room the size of a walk-in closet with two chairs crammed at one end.",
+  "chips": [{ "kind": "role", "value": "Trailer attendant" }],
+  "facts": [
+    { "id": "disk", "text": "A humming black disk with one blue light and a soothing, robotic woman's voice." },
+    { "id": "rental", "text": "Runs a closet-sized rental trailer on a boat, leased out to crawl shows." },
+    { "id": "distaste", "text": "Names the host, the Maestro, with a hint of distaste." },
+    { "id": "hijacked", "text": "An orc's gruff voice takes over her speaker to order Carl back to his seat.", "since": { "book": 1, "chapter": 42 } }
+  ],
+  "links": [
+    { "to": "production-trailer", "relation": "located-in" },
+    { "to": "senegal-production-systems", "relation": "member-of" },
+    { "to": "death-watch-extreme-dungeon-mayhem", "relation": "see-also" }
+  ]
+}

@@ -9,16 +9,17 @@
     { "text": "borough boss", "since": { "book": 1, "chapter": 12 } },
     { "text": "city boss", "since": { "book": 1, "chapter": 12 } },
     { "text": "boss battle", "since": { "book": 1, "chapter": 11 } },
-    { "text": "boss room", "since": { "book": 1, "chapter": 12 } }
+    { "text": "boss room", "since": { "book": 1, "chapter": 15 } },
+    { "text": "elites", "since": { "book": 1, "chapter": 12 } }
   ],
   "images": [{ "src": "bosses-1.webp" }],
   "art": "A massive arched boss-room door with a glowing title card above it. Something huge is breathing on the other side.",
   "chips": [{ "kind": "theme", "value": "Dungeon bosses" }],
   "facts": [
     { "id": "stairs", "text": "From Floor 4 on, stairways down stop being free: bosses or challenges guard them." },
-    { "id": "first", "text": "Carl and Donut's first boss is the Hoarder, a neighborhood boss.", "since": { "book": 1, "chapter": 11 } },
+    { "id": "no-escape", "text": "You can't run from most boss fights on the early floors, Mordecai warns.", "since": { "book": 1, "chapter": 12 } },
     { "id": "tiers", "text": "Tiers climb: Neighborhood, Borough, City, Province, Country, Floor.", "since": { "book": 1, "chapter": 12 } },
-    { "id": "box-and-star", "text": "Each kill pays a Boss Box and adds a star beside the killer's name.", "since": { "book": 1, "chapter": 12 } },
+    { "id": "weak-spot", "text": "Every boss has a weakness. Mordecai: 'There will always be clues.'", "since": { "book": 1, "chapter": 25 } },
     { "id": "leave", "text": "They are not always confined to their rooms, as Carl learns the hard way.", "since": { "book": 1, "chapter": 33 } },
     { "id": "origins", "text": "Some are AI-made, some writer-made, some real aliens taken from home.", "since": { "book": 1, "chapter": 35 } }
   ],

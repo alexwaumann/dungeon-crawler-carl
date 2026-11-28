@@ -1,0 +1,16 @@
+{
+  "id": "street-preacher",
+  "name": "The Street Preacher",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 20 },
+  "tagline": "Boss promoted from neighborhood boss to borough boss by a patch note.",
+  "aliases": [{ "text": "Street Preacher" }],
+  "images": [{ "src": "street-preacher-1.webp" }],
+  "art": "Never shown in the book. Emblem: a battered street-corner soapbox with a megaphone on it, standing alone in a dungeon corridor.",
+  "chips": [{ "kind": "role", "value": "Borough boss" }, { "kind": "floor", "value": 1 }],
+  "facts": [
+    { "id": "upgrade", "text": "Borant's daily update upgrades it from neighborhood boss to borough boss." },
+    { "id": "unseen", "text": "Carl never meets it in Book 1.", "since": { "book": 1 } }
+  ],
+  "links": [{ "to": "bosses", "relation": "see-also" }]
+}

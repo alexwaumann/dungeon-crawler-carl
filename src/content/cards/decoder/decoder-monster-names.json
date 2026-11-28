@@ -1,0 +1,62 @@
+{
+  "id": "decoder-monster-names",
+  "name": "Monster Names from Myth and Games",
+  "type": "decoder",
+  "tagline": "Where some of the book's stranger creature names come from.",
+  "aliases": [
+    { "text": "nightgaunt", "since": { "book": 1, "chapter": 5 } },
+    { "text": "night-gaunt", "since": { "book": 1, "chapter": 5 } },
+    { "text": "Lovecraft", "since": { "book": 1, "chapter": 5 } },
+    { "text": "gnoll", "since": { "book": 1, "chapter": 12 } },
+    { "text": "basilisk", "since": { "book": 1, "chapter": 19 } },
+    { "text": "troglodyte", "since": { "book": 1, "chapter": 23 } },
+    { "text": "tikbalang", "since": { "book": 1, "chapter": 25 } },
+    { "text": "naga", "since": { "book": 1, "chapter": 43 } },
+    { "text": "nagas", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "art": "An antique bestiary lying open on a desk, its pages crowded with faded ink sketches of creatures too small to make out, a quill and an inkpot beside it.",
+  "chips": [{ "kind": "theme", "value": "Folklore" }],
+  "facts": [
+    {
+      "id": "nightgaunt",
+      "text": "Nightgaunts come from H.P. Lovecraft: faceless, horned, bat-winged things of the night sky.",
+      "since": { "book": 1, "chapter": 5 }
+    },
+    {
+      "id": "gnoll",
+      "text": "Gnolls are hyena-headed humanoids from D&D; the name borrows from Lord Dunsany's stories.",
+      "since": { "book": 1, "chapter": 12 }
+    },
+    {
+      "id": "basilisk",
+      "text": "A basilisk is a legendary serpent king whose gaze can kill, or turn you to stone.",
+      "since": { "book": 1, "chapter": 19 }
+    },
+    {
+      "id": "troglodyte",
+      "text": "'Troglodyte' means cave-dweller. D&D made them smelly, lizard-like cave men.",
+      "since": { "book": 1, "chapter": 23 }
+    },
+    {
+      "id": "tikbalang",
+      "text": "A tikbalang is a Filipino trickster spirit: horse head, long limbs, leads travellers astray.",
+      "since": { "book": 1, "chapter": 25 }
+    },
+    {
+      "id": "naga",
+      "text": "Nagas are serpent beings from Hindu and Buddhist myth, often half snake, half human.",
+      "since": { "book": 1, "chapter": 43 }
+    }
+  ],
+  "links": [
+    { "to": "decoder-tabletop", "relation": "see-also" },
+    { "to": "decoder-fae-folklore", "relation": "see-also", "since": { "book": 1, "chapter": 32 } }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Nightgaunt",
+    "https://en.wikipedia.org/wiki/Gnoll",
+    "https://en.wikipedia.org/wiki/Basilisk",
+    "https://en.wikipedia.org/wiki/Tikbalang",
+    "https://en.wikipedia.org/wiki/N%C4%81ga"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "explosives-handling",
+  "name": "Explosives Handling",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 11 },
+  "tagline": "Carl's bomb skills. The more he blows up, the better he gets.",
+  "aliases": [
+    { "text": "Explosive handling" },
+    { "text": "Dangerous Explosives Handling" },
+    { "text": "Goblin Explosives" },
+    { "text": "IED skill", "since": { "book": 1, "chapter": 19 } },
+    { "text": "Demolitions Workshop", "since": { "book": 1, "chapter": 19 } },
+    { "text": "Incendiary Device Handling", "since": { "book": 1, "chapter": 32 } }
+  ],
+  "images": [{ "src": "explosives-handling-1.webp" }],
+  "art": "A big barefoot man holding a lit stick of dynamite at arm's length, wincing, while little skill-level pop-ups burst around it like sparks.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "theme", "value": "Bomb-making" }],
+  "facts": [
+    { "id": "one-throw", "text": "One dynamite throw earns Carl three skills: Explosive Handling, Dangerous Explosive Handling, Goblin Explosives." },
+    { "id": "level-five", "text": "At level 5, examining a bomb shows its type and a status number.", "since": { "book": 1, "chapter": 19 } },
+    { "id": "ied", "text": "IED skill: homemade bombs hit 10% harder per level, and misfire half as often.", "since": { "book": 1, "chapter": 19 } },
+    { "id": "workshop", "text": "A Demolitions Workshop menu appears, but only works at a Sapper's Table.", "since": { "book": 1, "chapter": 19 } },
+    { "id": "jug", "text": "Inventing the Jug O'Boom leaps his bomb skills to level 7.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "nine", "text": "By the end of Floor 2, most of his bomb skills are level 9.", "since": { "book": 1, "chapter": 41 } }
+  ],
+  "links": [
+    { "to": "carl", "relation": "see-also" },
+    { "to": "goblin-dynamite", "relation": "see-also" },
+    { "to": "decoder-explosives", "relation": "see-also" },
+    { "to": "jug-o-boom", "relation": "see-also", "since": { "book": 1, "chapter": 32 } },
+    { "to": "bomb-chicken", "relation": "see-also", "since": { "book": 1, "chapter": 40 } },
+    { "to": "compensated-anarchist", "relation": "see-also", "since": { "book": 2, "chapter": 2 } }
+  ]
+}

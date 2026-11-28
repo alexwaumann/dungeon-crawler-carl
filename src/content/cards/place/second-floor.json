@@ -2,7 +2,7 @@
   "id": "second-floor",
   "name": "The Second Floor",
   "type": "place",
-  "firstSeen": { "book": 1, "chapter": 27 },
+  "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Floor Two. Its clock starts when the First Floor collapses.",
   "aliases": [{ "text": "Second Floor" }, { "text": "Floor 2" }, { "text": "floor two" }, { "text": "level 2" }],
   "images": [{ "src": "second-floor-1.webp", "since": { "book": 1, "chapter": 30 } }],
@@ -12,13 +12,14 @@
     { "kind": "theme", "value": "Unannounced" },
     { "kind": "theme", "value": "Cinderblock maze", "since": { "book": 1, "chapter": 30 } },
     { "kind": "danger", "value": 2, "since": { "book": 1, "chapter": 30 } },
-    { "kind": "status", "value": "Open" },
+    { "kind": "status", "value": "Not yet open" },
+    { "kind": "status", "value": "Open", "since": { "book": 1, "chapter": 14 } },
     { "kind": "status", "value": "Collapsed", "since": { "book": 2, "chapter": 2 } }
   ],
   "facts": [
+    { "id": "ratings", "text": "Live viewers can tune in to any crawler from this floor on." },
     { "id": "walls", "text": "White floors and magic cinderblock walls that crack but never break.", "since": { "book": 1, "chapter": 30 } },
     { "id": "six-days", "text": "Timer cut to six days, the legal minimum: too few crawlers survived.", "since": { "book": 1, "chapter": 31 } },
-    { "id": "ratings", "text": "Viewers can finally follow and favourite crawlers from here on.", "since": { "book": 1, "chapter": 31 } },
     { "id": "bathroom", "text": "Relieving yourself outside a bathroom summons a Rage Elemental.", "since": { "book": 1, "chapter": 31 } },
     { "id": "bosses-roam", "text": "Bosses can leave their rooms here. There's an achievement for that.", "since": { "book": 1, "chapter": 33 } },
     { "id": "reward-rooms", "text": "Introduces reward rooms, with prizes you can't get from boxes.", "since": { "book": 1, "chapter": 46 } }

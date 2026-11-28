@@ -4,7 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Eighteen-floor maze built beneath Earth. Finish it to win the planet back.",
-  "aliases": [{ "text": "World Dungeon" }, { "text": "the dungeon" }, { "text": "the crawl" }, { "text": "18 floors" }],
+  "aliases": [{ "text": "World Dungeon" }, { "text": "18 floors" }],
   "images": [{ "src": "the-dungeon-1.webp" }],
   "art": "An endless torch-lit stone tunnel lined with carved doors and glowing signs, stretching under a ruined city. Above ground, ornate wrought-iron staircases lead down into it.",
   "chips": [{ "kind": "owner", "value": "Borant" }, { "kind": "danger", "value": 5 }],

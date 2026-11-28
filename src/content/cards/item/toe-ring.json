@@ -6,11 +6,15 @@
   "tagline": "Carl wanted shoes. The dungeon gave him a toe ring.",
   "aliases": [{ "text": "toe ring" }, { "text": "Splatter Skunk ring" }, { "text": "Enchanted Toe Ring of the Splatter Skunk" }],
   "images": [{ "src": "toe-ring-1.webp" }],
-  "art": "A small adjustable enchanted ring on a big bare toe, glinting with skunk-stripe enamel. The joke is that he needed shoes.",
+  "art": "A small, plain enchanted ring that has resized itself onto the filthy index toe of a big bare right foot. The joke is that he wanted shoes.",
   "chips": [{ "kind": "owner", "value": "Carl" }],
   "facts": [
     { "id": "shoe-box", "text": "Came in a Gold Shoe Box for squashing a goblin with his bare foot." },
-    { "id": "bonuses", "text": "+3 Strength and +3 to the Powerful Strike skill.", "since": { "book": 1, "chapter": 6 } },
+    {
+      "id": "bonuses",
+      "text": "+3 Strength and +3 Powerful Strike, which makes each kick or punch hit three times harder.",
+      "since": { "book": 1, "chapter": 6 }
+    },
     { "id": "toe", "text": "Worn on the index toe of his right foot.", "since": { "book": 1, "chapter": 6 } },
     { "id": "hippie", "text": "Its description says it makes him look like a hula-hooping hippie.", "since": { "book": 1, "chapter": 6 } },
     { "id": "upgrade", "text": "A casino-won upgrade scroll boosts it to +10 Strength, +5 Powerful Strike.", "since": { "book": 3, "chapter": 9 } }

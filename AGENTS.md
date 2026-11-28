@@ -13,6 +13,7 @@ Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): 
 ## Working on content
 
 - Read `CONTENT.md` before adding or editing cards. It defines the card format, the word caps, and how spoiler positions (`since`) work.
+- Book 1 cards were checked against the book's own text, chapter by chapter; later books still rest on the wiki sources in `pipeline/`. The book text is not kept in this repo.
 - Spoiler positions fail towards hidden: when a chapter is not confirmed by the sources in `pipeline/`, use the book alone or a later chapter. Never set a chapter from memory.
 - Card art must show only what is known when the card first unlocks. `scripts/art-hold.json` lists images that are held back or dated later.
 

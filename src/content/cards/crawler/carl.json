@@ -12,24 +12,28 @@
     { "text": "Compensated Anarchist", "since": { "book": 2, "chapter": 2 } }
   ],
   "images": [{ "src": "carl-1.webp" }],
-  "art": "A tall, broad-shouldered man in his late twenties with short, practical brown hair, standing in a freezing night street in boxer shorts, an old leather jacket and a pair of borrowed pink foam clogs. He looks exhausted and stubborn rather than heroic, with a long-haired show cat clinging to his arms.",
+  "art": "A big man of twenty-seven, six foot three and about 230 pounds of gym muscle, standing in a freezing night street in boxer shorts, a heavy leather jacket and a pair of too-small pink foam clogs. He looks exhausted and stubborn rather than heroic. A long-haired cat, wearing nothing, squirms in his arms. The book never describes his face or hair; keep them plain.",
   "chips": [
     { "kind": "species", "value": "Human" },
     { "kind": "species", "value": "Primal", "since": { "book": 2, "chapter": 2 } },
     { "kind": "role", "value": "Royal Bodyguard", "since": { "book": 1, "chapter": 7 } },
     { "kind": "class", "value": "Compensated Anarchist", "since": { "book": 2, "chapter": 2 } },
     { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 2 } },
-    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 28 } },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 27 } },
     { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 1 } },
     { "kind": "floor", "value": 4, "since": { "book": 2 } },
     { "kind": "floor", "value": 5, "since": { "book": 4, "chapter": 1 } }
   ],
   "facts": [
     { "id": "outfit", "text": "Ran outside after Donut in boxers, a leather jacket and Bea's pink Crocs." },
-    { "id": "coast-guard", "text": "Coast Guard veteran turned marine technician, fixing electrical systems on boats." },
+    { "id": "coast-guard", "text": "Twenty-seven. Left the Coast Guard to fix electrics on rich people's party boats." },
     { "id": "toe-ring", "text": "His loot box gives him a toe ring instead of shoes. He fights barefoot.", "since": { "book": 1, "chapter": 6 } },
     { "id": "explosives", "text": "Fights with his fists and, increasingly, with homemade explosives.", "since": { "book": 1, "chapter": 17 } },
-    { "id": "viral-clip", "text": "Calls the Maestro \"pork boy\" on live TV. The clip goes viral.", "since": { "book": 1, "chapter": 44 } },
+    {
+      "id": "viral-clip",
+      "text": "Calls the Maestro \"pork boy\" on live TV. A fan-made video makes it stick.",
+      "since": { "book": 1, "chapter": 44 }
+    },
     {
       "id": "third-floor-pick",
       "text": "His Third Floor class makes him a trap-setting, bomb-making social-media menace.",
@@ -37,13 +41,13 @@
     }
   ],
   "links": [
-    { "to": "donut", "relation": "party", "since": { "book": 1, "chapter": 7 } },
+    { "to": "donut", "relation": "party", "since": { "book": 1, "chapter": 4 } },
     { "to": "royal-court", "relation": "member-of", "since": { "book": 1, "chapter": 7 } },
     { "to": "maestro", "relation": "enemy", "since": { "book": 1, "chapter": 42 } },
-    { "to": "trollskin-shirt", "relation": "owns", "since": { "book": 1, "chapter": 6 } },
+    { "to": "trollskin-shirt", "relation": "owns", "since": { "book": 1, "chapter": 5 } },
     { "to": "toe-ring", "relation": "owns", "since": { "book": 1, "chapter": 6 } },
-    { "to": "goblin-pass-tattoo", "relation": "owns", "since": { "book": 1, "chapter": 6 } },
-    { "to": "goblin-dynamite", "relation": "owns", "since": { "book": 1, "chapter": 10 } },
+    { "to": "goblin-pass-tattoo", "relation": "owns", "since": { "book": 1, "chapter": 5 } },
+    { "to": "goblin-dynamite", "relation": "owns", "since": { "book": 1, "chapter": 5 } },
     { "to": "goblin-copper-chopper", "relation": "owns", "since": { "book": 1, "chapter": 16 } },
     { "to": "jug-o-boom", "relation": "owns", "since": { "book": 1, "chapter": 32 } },
     { "to": "bigboi-boxers", "relation": "owns", "since": { "book": 1, "chapter": 35 } },

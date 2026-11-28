@@ -1,0 +1,18 @@
+{
+  "id": "borough-field-guide",
+  "name": "Borough Field Guide",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 27 },
+  "tagline": "Borough boss drop that labels which monsters lurk in nearby quadrants.",
+  "aliases": [{ "text": "Borough Field Guild" }, { "text": "field guide" }],
+  "images": [{ "src": "borough-field-guide-1.webp" }],
+  "art": "A small, battered pocket field guide lying among scattered tusks and tuxedo scraps, beside a glowing minimap divided into outlined squares, one tagged with a label.",
+  "facts": [
+    { "id": "drop", "text": "The Ball of Swine's drop, looted from the fallen Tuskling Dominatrix." },
+    { "id": "quadrants", "text": "Outlines nearby quadrants on the minimap and names their monsters and levels." },
+    { "id": "axebeak", "text": "Its first tooltip reads: 'Mobs Level 2-5. Axebeak.'" },
+    { "id": "voice", "text": "The AI reads its description in a hushed nature-documentary voice." },
+    { "id": "limit", "text": "Like the neighborhood map, it only covers the area around the boss." }
+  ],
+  "links": [{ "to": "neighborhood-map", "relation": "see-also" }, { "to": "ball-of-swine", "relation": "see-also" }]
+}

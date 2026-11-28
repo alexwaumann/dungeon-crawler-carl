@@ -2,22 +2,27 @@
   "id": "goblin-murder-dozer",
   "name": "Goblin Murder Dozer",
   "type": "mob",
-  "firstSeen": { "book": 1, "chapter": 3 },
+  "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Tractor-sized goblin war machine on treads, with a spiked wheel up front.",
   "aliases": [{ "text": "Murder Dozer" }, { "text": "Murderdozer" }, { "text": "Killdozer" }],
   "images": [{ "src": "goblin-murder-dozer-1.webp" }],
-  "art": "A tractor-sized war machine welded from rusting scrap, rolling on tank-like treads with a spinning spiked wheel at the front and pipes belching black smoke. A fur-lined pit on top holds a crowd of goblins, and it sounds like an angry steam engine.",
+  "art": "A tractor-sized war machine built from mismatched, rusting scrap, rolling on tank-like treads with a spinning, spike-covered wheel at the front and pipes belching black smoke. Three four-foot green goblins in leathery rags ride on top; the driver wears a kitchen pot as a helmet.",
   "chips": [{ "kind": "role", "value": "Goblin vehicle" }, { "kind": "floor", "value": 1 }, { "kind": "danger", "value": 2 }],
   "facts": [
-    { "id": "steam", "text": "Coal-fired and steam-driven, with a terrible turning circle." },
-    { "id": "crew", "text": "Up top, a fur-lined pit seats about fifteen goblins." },
-    { "id": "boom", "text": "Carl kills its crew and its boiler blows up outside the guild." },
-    { "id": "rigged", "text": "Mordecai suspects a shaman aimed the blast at the nearest non-goblin." },
-    { "id": "reward", "text": "The blast earns Carl the Boom! achievement and his Goblin Pass.", "since": { "book": 1, "chapter": 6 } }
+    { "id": "steam", "text": "Steam-driven and rickety, with a terrible turning circle." },
+    { "id": "crew", "text": "Up top, a fur-lined pit seats about fifteen goblins.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "boom", "text": "Carl kills its crew and its boiler blows up outside the guild.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "rigged", "text": "Mordecai suspects a shaman aimed the blast at the nearest non-goblin.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "reward", "text": "The blast earns Carl the Boom! achievement and his Goblin Pass.", "since": { "book": 1, "chapter": 5 } },
+    {
+      "id": "valve",
+      "text": "A goblin engineer's verdict: it only blew because nobody twisted the relief valve.",
+      "since": { "book": 1, "chapter": 16 }
+    }
   ],
   "links": [
     { "to": "tutorial-guild-hall", "relation": "see-also" },
-    { "to": "goblin-pass-tattoo", "relation": "see-also", "since": { "book": 1, "chapter": 6 } }
+    { "to": "goblin-pass-tattoo", "relation": "see-also", "since": { "book": 1, "chapter": 5 } }
   ],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Goblin_Murder_Dozer", "https://dungeon-crawler-carl.fandom.com/wiki/Goblins"]
 }

@@ -1,0 +1,39 @@
+{
+  "id": "decoder-film-nods",
+  "name": "Film and TV Nods",
+  "type": "decoder",
+  "tagline": "Movies and shows the book name-drops, explained in a line each.",
+  "aliases": [
+    { "text": "Master Splinter" },
+    { "text": "Teenage Mutant Ninja Turtles" },
+    { "text": "TMNT" },
+    { "text": "Star Destroyer" },
+    { "text": "Star Wars" },
+    { "text": "Wizard of Oz" },
+    { "text": "behind the curtain" },
+    { "text": "Silent Bob" },
+    { "text": "Carrie" },
+    { "text": "Say Anything" },
+    { "text": "boombox" },
+    { "text": "holodeck" }
+  ],
+  "art": "Souvenirs on a shelf: a robed rat sensei figurine, a tiny wedge-shaped starship, an emerald curtain half drawn back from a lever panel, and an old boombox.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "splinter", "text": "Master Splinter is the wise rat sensei of the Teenage Mutant Ninja Turtles." },
+    { "id": "star-destroyer", "text": "A Star Destroyer is the huge wedge-shaped warship of Star Wars." },
+    { "id": "oz", "text": "The Wizard of Oz turns out to be a man pulling levers behind a curtain." },
+    { "id": "silent-bob", "text": "Silent Bob is a film character who almost never talks, so when he does, listen." },
+    { "id": "carrie", "text": "Carrie (1976): a bullied teen is drenched in pig's blood at her prom." },
+    { "id": "say-anything", "text": "Say Anything (1989): a lovesick teen holds a boombox over his head outside her window." }
+  ],
+  "links": [{ "to": "mordecai", "relation": "see-also", "since": { "book": 1, "chapter": 2 } }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Splinter_(Teenage_Mutant_Ninja_Turtles)",
+    "https://en.wikipedia.org/wiki/Star_Destroyer",
+    "https://en.wikipedia.org/wiki/The_Wizard_of_Oz_(1939_film)",
+    "https://en.wikipedia.org/wiki/Jay_and_Silent_Bob",
+    "https://en.wikipedia.org/wiki/Carrie_(1976_film)",
+    "https://en.wikipedia.org/wiki/Say_Anything..."
+  ]
+}

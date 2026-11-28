@@ -1,0 +1,44 @@
+{
+  "id": "decoder-explosives",
+  "name": "Explosives 101",
+  "type": "decoder",
+  "tagline": "Bomb vocabulary, from homemade devices to slow-burning powder.",
+  "aliases": [
+    { "text": "IED" },
+    { "text": "improvised explosive device" },
+    { "text": "C4" },
+    { "text": "plastic explosive" },
+    { "text": "black powder" },
+    { "text": "smokeless powder" },
+    { "text": "gunpowder" },
+    { "text": "deflagration" },
+    { "text": "detonation" },
+    { "text": "napalm" },
+    { "text": "Molotov cocktail" }
+  ],
+  "art": "A chalkboard diagram in a cluttered workshop: a stick of dynamite, a lump of grey putty with wires, a small barrel stamped XXX, and a corked bottle with a burning wick, each labelled with an arrow.",
+  "chips": [{ "kind": "theme", "value": "Military" }],
+  "facts": [
+    { "id": "ied", "text": "IED means improvised explosive device: a homemade bomb built from whatever is at hand." },
+    { "id": "c4", "text": "C4 is a military plastic explosive: stable putty that needs a detonator to go off." },
+    {
+      "id": "hobgoblin",
+      "text": "Hobgoblin Pus is the dungeon's 'C4-like' version, set off by a separate trigger.",
+      "since": { "book": 1, "chapter": 17 }
+    },
+    { "id": "black-powder", "text": "Black powder is old-style gunpowder; modern guns use cleaner 'smokeless' powder instead." },
+    { "id": "deflagration", "text": "Deflagration is very fast burning; detonation is a supersonic shock wave. Fireworks deflagrate." },
+    { "id": "napalm", "text": "Napalm is jellied fuel that clings and keeps burning; a Molotov cocktail is a bottled firebomb." }
+  ],
+  "links": [
+    { "to": "goblin-dynamite", "relation": "see-also", "since": { "book": 1, "chapter": 10 } },
+    { "to": "jug-o-boom", "relation": "see-also", "since": { "book": 1, "chapter": 32 } }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Improvised_explosive_device",
+    "https://en.wikipedia.org/wiki/C-4_(explosive)",
+    "https://en.wikipedia.org/wiki/Gunpowder",
+    "https://en.wikipedia.org/wiki/Deflagration",
+    "https://en.wikipedia.org/wiki/Napalm"
+  ]
+}

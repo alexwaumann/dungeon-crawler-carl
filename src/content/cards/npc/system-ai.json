@@ -4,7 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "The voice in every crawler's head. Runs the game and loves it.",
-  "aliases": [{ "text": "the AI" }, { "text": "System AI" }, { "text": "the game show voice" }, { "text": "Daddy", "since": { "book": 3, "chapter": 14 } }],
+  "aliases": [{ "text": "the AI" }, { "text": "System AI" }, { "text": "the game show voice" }, { "text": "Daddy", "since": { "book": 1, "chapter": 30 } }],
   "images": [{ "src": "system-ai-1.webp" }],
   "art": "An invisible narrator rendered as a glowing game-show announcement panel hanging in the air, full of exclamation marks, confetti and a slightly unhinged smile. It should feel like a booming, delighted voice made visible.",
   "chips": [
@@ -13,11 +13,15 @@
     { "kind": "species", "value": "Macro AI", "since": { "book": 4, "chapter": 28 } }
   ],
   "facts": [
-    { "id": "announcer", "text": "First heard as a robotic voice announcing Earth's takeover and the dungeon." },
-    { "id": "subtitles", "text": "Speaks in your head as a gleeful game-show host, with floating subtitles.", "since": { "book": 1, "chapter": 2 } },
-    { "id": "feet", "text": "Oddly into feet: Carl's barefoot kills earn him Shoe Boxes.", "since": { "book": 1, "chapter": 5 } },
+    { "id": "announcer", "text": "Announces itself, in a robotic voice, as the Syndicate's neutral observer AI." },
+    {
+      "id": "subtitles",
+      "text": "Then a gleeful game-show-host voice starts narrating in your head, with subtitles.",
+      "since": { "book": 1, "chapter": 2 }
+    },
     { "id": "snitch", "text": "Logs any crawler who badmouths Borant or the Syndicate.", "since": { "book": 1, "chapter": 4 } },
-    { "id": "voices", "text": "Reads item descriptions in voices, from caveman to David Attenborough.", "since": { "book": 1, "chapter": 27 } },
+    { "id": "feet", "text": "Oddly into feet: Carl's barefoot kills earn him Shoe Boxes.", "since": { "book": 1, "chapter": 5 } },
+    { "id": "voices", "text": "Reads some descriptions in put-on voices, starting with a caveman's.", "since": { "book": 1, "chapter": 6 } },
     { "id": "not-random", "text": "Loot isn't random: it hands out whatever makes better TV.", "since": { "book": 1, "chapter": 29 } }
   ],
   "links": [

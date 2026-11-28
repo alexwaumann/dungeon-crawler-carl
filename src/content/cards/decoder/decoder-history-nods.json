@@ -1,0 +1,40 @@
+{
+  "id": "decoder-history-nods",
+  "name": "History Nods",
+  "type": "decoder",
+  "tagline": "Real people and events the book mentions in passing.",
+  "aliases": [
+    { "text": "Lewis and Clark" },
+    { "text": "Joan of Arc" },
+    { "text": "Pied Piper" },
+    { "text": "Hamelin" },
+    { "text": "tailgunner" },
+    { "text": "tail gunner" },
+    { "text": "thousand-yard stare" },
+    { "text": "1,000-yard stare" },
+    { "text": "Black Death" },
+    { "text": "great gerbil" }
+  ],
+  "art": "A scrapbook page of small engravings: two explorers in buckskin beside a canoe, an armored girl with a banner, a piper leading rats over a bridge, and a gunner in a bomber's tail turret.",
+  "chips": [{ "kind": "theme", "value": "History" }],
+  "facts": [
+    { "id": "lewis-clark", "text": "Lewis and Clark led the 1804–06 expedition across the American West." },
+    { "id": "joan", "text": "Joan of Arc, the teenage French warrior-saint, was burned at the stake in 1431." },
+    { "id": "pied-piper", "text": "The Pied Piper of Hamelin piped a town's rats away, then its children." },
+    {
+      "id": "tailgunner",
+      "text": "A tail gunner sat at a WWII bomber's rear, facing backward. So does Donut.",
+      "since": { "book": 1, "chapter": 40 }
+    },
+    { "id": "stare", "text": "The 'thousand-yard stare' is the blank, faraway look of soldiers after combat trauma." },
+    { "id": "plague", "text": "The Black Death killed tens of millions of Europeans; a 2015 study blamed gerbils, not rats." }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Lewis_and_Clark_Expedition",
+    "https://en.wikipedia.org/wiki/Joan_of_Arc",
+    "https://en.wikipedia.org/wiki/Pied_Piper_of_Hamelin",
+    "https://en.wikipedia.org/wiki/Tail_gunner",
+    "https://en.wikipedia.org/wiki/Thousand-yard_stare",
+    "https://en.wikipedia.org/wiki/Black_Death"
+  ]
+}

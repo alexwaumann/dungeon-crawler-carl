@@ -1,0 +1,24 @@
+{
+  "id": "jack",
+  "name": "Jack (Meadow Lark)",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 31 },
+  "tagline": "Crude old Meadow Lark resident on a walker. Keeps peeing in hallways.",
+  "images": [{ "src": "jack-1.webp" }],
+  "art": "A very old man, older than the other residents, leaning on a walker with a leer on his face. A too-small sports cap (no team logo) sits cockeyed on his bulbous head.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "role", "value": "Resident" },
+    { "kind": "floor", "value": 2 },
+    { "kind": "status", "value": "Dead", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "facts": [
+    { "id": "hat", "text": "Gets around on a walker and wears a Cincinnati Bengals cap." },
+    { "id": "marybeth", "text": "Pesters the women with \"You still alive, Marybeth?\" None of them is Marybeth." },
+    { "id": "pad", "text": "After the hallway-peeing warning, Yolanda promises to put him in an adult pad." },
+    { "id": "wall", "text": "Stands up on the moving wheelchair train and pees on the dungeon wall.", "since": { "book": 1, "chapter": 37 } },
+    { "id": "arrow", "text": "Yolanda shoots him to stop it, but the Rage Elemental is already forming.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "recap", "text": "The next recap opens on a giant close-up of him mid-pee.", "since": { "book": 1, "chapter": 39 } }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "member-of" }, { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 38 } }]
+}

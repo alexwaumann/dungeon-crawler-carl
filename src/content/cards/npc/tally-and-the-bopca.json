@@ -7,7 +7,7 @@
   "tagline": "Surly, shaggy Bopca who runs the first safe room. Superb vindaloo.",
   "aliases": [{ "text": "Tally" }, { "text": "Bopca" }, { "text": "Bopca Protector" }, { "text": "Bobca" }, { "text": "Bopka" }],
   "images": [{ "src": "tally-and-the-bopca-1.webp" }],
-  "art": "A stout, shaggy, green-tinted dwarfish cook about three feet tall, standing behind the counter of a cheerful fast-food-style restaurant with a children's play area. He smells faintly of wet moss and is very proud of his curry.",
+  "art": "A shaggy, gnome-like cook barely taller than a fast-food counter. His brown hair has an odd green tinge and covers his face, so only black eyes and a bulbous, red-veined nose show. Blue apron, plain paper hat, name tag reading 'Tally'. Stiff and surly, not smiling. Behind him, a white-and-blue fast-food restaurant with a plastic slide and ball pit, and three big screens where the menu should be.",
   "chips": [
     { "kind": "species", "value": "Bopca" },
     { "kind": "role", "value": "Safe room attendant" },
@@ -16,17 +16,16 @@
   ],
   "facts": [
     { "id": "look", "text": "Barely taller than his counter: all hair, black eyes and a red bulbous nose." },
-    { "id": "restaurant", "text": "His safe room looks like a fast-food joint, play area included." },
+    { "id": "moves", "text": "When a floor collapses he moves to a random floor, and keeps moving down." },
     { "id": "vindaloo", "text": "Cooks Carl a Murgh Vindaloo so good Carl wants to move in." },
     { "id": "royalty", "text": "Treats Donut like the royal princess she insists she is." },
     { "id": "rules", "text": "Can't discuss the dungeon, but explains safe rooms and personal spaces.", "since": { "book": 1, "chapter": 10 } },
-    { "id": "deal", "text": "Bopca work for Borant so their own homeworld is spared.", "since": { "book": 1, "chapter": 14 } }
+    { "id": "deal", "text": "Long ago he left his homeworld in a deal that spared it from mining.", "since": { "book": 1, "chapter": 14 } }
   ],
   "links": [
     { "to": "safe-rooms", "relation": "located-in" },
     { "to": "first-floor", "relation": "located-in" },
-    { "to": "personal-space", "relation": "see-also", "since": { "book": 1, "chapter": 10 } },
-    { "to": "borant-corporation", "relation": "member-of", "since": { "book": 1, "chapter": 14 } }
+    { "to": "personal-space", "relation": "see-also", "since": { "book": 1, "chapter": 10 } }
   ],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Tally", "https://dungeon-crawler-carl.fandom.com/wiki/Bopca"]
 }

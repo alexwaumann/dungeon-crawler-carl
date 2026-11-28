@@ -12,7 +12,7 @@
     { "text": "the brain worms", "since": { "book": 7, "chapter": 29 } }
   ],
   "images": [{ "src": "valtay-1.webp" }],
-  "art": "A glossy high-tech corporate emblem floating over pulse rifles and androids, very different from goblins and trolls.",
+  "art": "Image 1 (ch47): three pieces of glossy, high-tech alien gear: a compact pulse pistol, a personal shield emitter and a small communications relay, stamped with a sleek corporate mark. Later image (end of Book 1): the same mark over android war machines and pulse rifles.",
   "chips": [
     { "kind": "role", "value": "Corporate government", "since": { "book": 1 } },
     { "kind": "allegiance", "value": "Syndicate", "since": { "book": 1 } }
@@ -23,7 +23,7 @@
     { "id": "nation", "text": "A corporate system government: a business and a nation at once.", "since": { "book": 1 } },
     { "id": "debt", "text": "Their fleet was about to collect the Borant System's debts when the season started early.", "since": { "book": 1 } },
     { "id": "odette", "text": "Odette tells Carl to be very careful if they ever contact him.", "since": { "book": 1 } },
-    { "id": "hosts", "text": "They can live inside other species' bodies as hosts.", "since": { "book": 2, "chapter": 19 } }
+    { "id": "hosts", "text": "A parasitic lifeform that lives in hosts, preferably water-based ones.", "since": { "book": 1 } }
   ],
   "links": [{ "to": "borant-corporation", "relation": "see-also", "since": { "book": 1 } }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Valtay_Corporation"]

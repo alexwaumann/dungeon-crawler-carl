@@ -1,0 +1,16 @@
+{
+  "id": "juvenile-riven-wing",
+  "name": "Juvenile Riven Wing",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 46 },
+  "tagline": "Loud, long-beaked parrot thing caged in the pet reward room.",
+  "aliases": [{ "text": "Riven Wing" }, { "text": "Riven Wings" }],
+  "art": "A parrot-like bird with a long beak, squawking at full volume inside a cage.",
+  "chips": [{ "kind": "role", "value": "Pet-class mob" }, { "kind": "floor", "value": 2 }],
+  "facts": [
+    { "id": "loud", "text": "Easily the loudest creature in the reward room." },
+    { "id": "name-only", "text": "Its dot is red, and the system gives nothing but its name." },
+    { "id": "passed", "text": "First in the row of cages; Donut passes it over." }
+  ],
+  "links": [{ "to": "second-floor", "relation": "located-in" }, { "to": "reward-rooms", "relation": "see-also" }, { "to": "mongo", "relation": "see-also" }]
+}

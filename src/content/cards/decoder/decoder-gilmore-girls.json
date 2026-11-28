@@ -6,13 +6,13 @@
   "tagline": "Donut names two goblin shamankas; the names echo a TV mother-daughter duo.",
   "aliases": [{ "text": "Gilmore Girls" }, { "text": "Rory Gilmore" }, { "text": "Lorelai Gilmore" }],
   "images": [{ "src": "decoder-gilmore-girls-1.webp" }],
-  "art": "Two pierced goblin shamankas in black robes, posed like a cozy small-town TV poster with coffee mugs. The joke is in the names.",
+  "art": "Two goblin shamankas posed like a cozy small-town TV poster, holding coffee mugs. One is taller and muscled, in a jet-black robe, her face crowded with piercings; the other wears a necklace of bones. The joke is in the names.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [
     { "id": "show", "text": "Gilmore Girls (2000 to 2007) is an American TV dramedy set in small-town Connecticut." },
     { "id": "pair", "text": "Lorelai is the fast-talking young mom; Rory is her bookish teenage daughter." },
     { "id": "banter", "text": "Famous for rapid-fire pop-culture banter and a heroic amount of coffee." },
-    { "id": "joke", "text": "These Rory and Lorelai are pierced goblin shamankas instead." }
+    { "id": "joke", "text": "These two are goblin shamankas: Rory wears dozens of piercings, Lorelai a bone necklace." }
   ],
   "links": [{ "to": "goblins", "relation": "see-also", "since": { "book": 1, "chapter": 15 } }],
   "sources": [

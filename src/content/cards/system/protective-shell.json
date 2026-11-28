@@ -1,0 +1,23 @@
+{
+  "id": "protective-shell",
+  "name": "Protective Shell",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 35 },
+  "tagline": "Carl's emergency force bubble, courtesy of his boxers. Stops claws, not magic.",
+  "aliases": [{ "text": "Protective Shell spell" }],
+  "art": "A glowing, transparent half-dome of force spreading from a big barefoot man's raised right hand until it fills a stone hallway floor to ceiling.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "theme", "value": "Shield spell" }],
+  "facts": [
+    { "id": "boxers", "text": "Comes with the Enchanted BigBoi Boxers. Take them off and the spell goes too." },
+    { "id": "size", "text": "A level-15 shell: a 4.5-meter bubble that holds for 20 seconds." },
+    { "id": "static", "text": "Blocks bodies and physical attacks, not magic or ghosts. It doesn't move once cast." },
+    { "id": "cooldown", "text": "Needs no mana but has a 30-hour cooldown, so save it for emergencies." },
+    { "id": "mordecai", "text": "Mordecai had it on his own crawl. It saved him more than once." },
+    { "id": "elemental", "text": "It holds off the Rage Elemental's claws during the escape.", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "links": [
+    { "to": "bigboi-boxers", "relation": "see-also" },
+    { "to": "mordecai", "relation": "see-also" },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 38 } }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "decoder-fog-of-war",
+  "name": "Fog of War",
+  "type": "decoder",
+  "tagline": "The blank, hidden part of a game map you haven't explored yet.",
+  "aliases": [{ "text": "fog of war" }, { "text": "map fog" }],
+  "art": "A glowing map on a dark table: one half lit with corridors and coloured dots, the other half swallowed by swirling grey mist. A tiny green dot stands right at the edge.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "meaning", "text": "Fog of war hides every part of the map your character hasn't seen yet." },
+    { "id": "origin", "text": "The phrase began with real armies: the confusion of not knowing where the enemy is." },
+    { "id": "games", "text": "Strategy games darken the map and reveal only what your side has scouted." },
+    {
+      "id": "safe-rooms",
+      "text": "Mordecai explains it: safe rooms always show on the map, even through the fog.",
+      "since": { "book": 1, "chapter": 5 }
+    },
+    { "id": "speed", "text": "On the chopper, Carl notices the fog closes in tighter the faster he drives.", "since": { "book": 1, "chapter": 21 } }
+  ],
+  "links": [
+    { "to": "hud-and-menus", "relation": "see-also", "since": { "book": 1, "chapter": 5 } },
+    { "to": "goblin-copper-chopper", "relation": "see-also", "since": { "book": 1, "chapter": 21 } }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Fog_of_war"]
+}

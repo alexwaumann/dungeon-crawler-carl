@@ -1,0 +1,26 @@
+{
+  "id": "squim-conglomerate",
+  "name": "The Squim Conglomerate",
+  "say": "SKWIM",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Rival producer whose seasons are a battle royale for one champion.",
+  "aliases": [{ "text": "Squim" }, { "text": "Squim Conglomerate" }],
+  "images": [{ "src": "squim-conglomerate-1.webp", "since": { "book": 1, "chapter": 14 } }],
+  "art": "The company itself is never shown. Show its last production instead: a coliseum-like arena the size of a city, many storeys high, with mazes and a floor that is entirely water, the show's title written across its outer wall. (Seen in ch14; date the image there, or use a plain corporate emblem for ch4.)",
+  "chips": [{ "kind": "role", "value": "Season producer" }],
+  "facts": [
+    { "id": "format", "text": "Its seasons are a battle royale: a whole world fights down to one champion." },
+    { "id": "money", "text": "Good for ratings, Mordecai says, but it doesn't make much money." },
+    { "id": "aryl", "text": "Produced last season: Battle for the Planet Aryl, in a city-sized arena.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "loved-ones", "text": "Tells contestants their loved ones are safe if they kill others.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "saps", "text": "Tally says it then strips the planet, atmosphere and all, and moves on.", "since": { "book": 1, "chapter": 14 } },
+    { "id": "no-faction-wars", "text": "Its Battle Royale seasons have no Faction Wars at all.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [
+    { "to": "borant-corporation", "relation": "see-also" },
+    { "to": "dungeon-crawler-world-show", "relation": "see-also" },
+    { "to": "decoder-battle-royale", "relation": "see-also" },
+    { "to": "decoder-seeded-worlds", "relation": "see-also", "since": { "book": 1, "chapter": 14 } }
+  ]
+}

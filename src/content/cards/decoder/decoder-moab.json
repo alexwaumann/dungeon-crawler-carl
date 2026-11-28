@@ -1,0 +1,20 @@
+{
+  "id": "decoder-moab",
+  "name": "MOAB, the Real One",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 40 },
+  "tagline": "The real 'Mother of All Bombs': one enormous bomb, not a bucketful.",
+  "aliases": [{ "text": "MOAB" }, { "text": "Mother of All Bombs" }, { "text": "GBU-43/B" }, { "text": "Massive Ordnance Air Blast" }],
+  "art": "A huge olive-drab bomb with stubby fins sliding out of the open rear ramp of a cargo plane on a pallet, a small parachute pulling it out into the sky.",
+  "chips": [{ "kind": "theme", "value": "Military" }],
+  "facts": [
+    { "id": "real", "text": "The GBU-43/B MOAB is a US Air Force bomb weighing about ten tonnes." },
+    { "id": "name", "text": "Officially Massive Ordnance Air Blast; troops nicknamed it the Mother of All Bombs." },
+    { "id": "dropped", "text": "Too big for a bomb bay, it rolls out the back of a cargo plane." },
+    { "id": "combat", "text": "It was first used in combat in Afghanistan in 2017." },
+    { "id": "phrase", "text": "'Mother of all…' echoes Saddam Hussein's 1991 promise of 'the mother of all battles'." },
+    { "id": "brandon", "text": "Brandon's objection: the real one is a single giant bomb, so 'Bomb Chicken' fits better." }
+  ],
+  "links": [{ "to": "bomb-chicken", "relation": "see-also" }],
+  "sources": ["https://en.wikipedia.org/wiki/GBU-43/B_MOAB", "https://en.wikipedia.org/wiki/Mother_of_all"]
+}

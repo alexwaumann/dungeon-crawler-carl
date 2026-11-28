@@ -1,0 +1,32 @@
+{
+  "id": "decoder-cat-words",
+  "name": "Cat Words: Tortie to Zoomies",
+  "type": "decoder",
+  "tagline": "Cat-owner vocabulary for describing a certain Persian.",
+  "aliases": [
+    { "text": "tortoiseshell" },
+    { "text": "tortie" },
+    { "text": "Persian" },
+    { "text": "pspsps" },
+    { "text": "pspspsps" },
+    { "text": "zoomies" },
+    { "text": "chonk" },
+    { "text": "chonky" },
+    { "text": "flat-faced" }
+  ],
+  "art": "A fluffy, flat-faced long-haired cat with a mottled dark-and-amber coat, mid-sprint across a rug with ears back and tail puffed, motion lines streaming behind her.",
+  "chips": [{ "kind": "theme", "value": "Cats" }],
+  "facts": [
+    { "id": "tortie", "text": "A tortoiseshell ('tortie') coat is mottled black and orange-brown; nearly all torties are female." },
+    { "id": "persian", "text": "Persians are long-haired, flat-faced pedigree cats: show favourites, and pricey." },
+    { "id": "pspsps", "text": "'Pspsps' is the soft hissing noise people make to call a cat." },
+    { "id": "zoomies", "text": "Zoomies are sudden bursts of frantic running, common in cats and dogs." },
+    { "id": "chonk", "text": "'Chonk' is internet slang for a gloriously round cat." }
+  ],
+  "links": [{ "to": "donut", "relation": "see-also" }, { "to": "decoder-cat-shows", "relation": "see-also", "since": { "book": 1, "chapter": 7 } }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tortoiseshell_cat",
+    "https://en.wikipedia.org/wiki/Persian_cat",
+    "https://en.wikipedia.org/wiki/Frenetic_random_activity_periods"
+  ]
+}

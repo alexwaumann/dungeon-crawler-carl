@@ -1,0 +1,42 @@
+{
+  "id": "decoder-action-heroes",
+  "name": "Action Heroes and Tough Guys",
+  "type": "decoder",
+  "tagline": "Movie hard men and spies the narrator keeps reaching for.",
+  "aliases": [
+    { "text": "Van Damme" },
+    { "text": "Jean-Claude Van Damme" },
+    { "text": "Charles Bronson" },
+    { "text": "Death Wish" },
+    { "text": "The Matrix" },
+    { "text": "James Bond" },
+    { "text": "Bond villain" },
+    { "text": "Blofeld" },
+    { "text": "Big Trouble in Little China" },
+    { "text": "Porkchop Express", "since": { "book": 1, "chapter": 26 } },
+    { "text": "Mike Tyson" }
+  ],
+  "art": "A wall of old action-movie posters reduced to silhouettes: a martial artist mid-kick, a tuxedoed spy, a man in long coat and sunglasses dodging bullets, and a trucker in a tank top. No titles.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "van-damme", "text": "Jean-Claude Van Damme is a Belgian martial-arts film star famous for splits and high kicks." },
+    { "id": "bond", "text": "James Bond is the suave British spy; a classic Bond villain strokes a white Persian cat." },
+    { "id": "matrix", "text": "The Matrix (1999): humanity lives inside a computer simulation, and its heroes run up walls." },
+    { "id": "bronson", "text": "Charles Bronson starred in Death Wish (1974), as a grieving man who turns vigilante." },
+    {
+      "id": "porkchop",
+      "text": "The Porkchop Express is the hero's truck in Big Trouble in Little China (1986).",
+      "since": { "book": 1, "chapter": 26 }
+    },
+    { "id": "tyson", "text": "Mike Tyson was a ferocious heavyweight boxing champion, known for fast knockouts." }
+  ],
+  "links": [{ "to": "ball-of-swine", "relation": "see-also", "since": { "book": 1, "chapter": 26 } }, { "to": "decoder-a-team", "relation": "see-also" }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Jean-Claude_Van_Damme",
+    "https://en.wikipedia.org/wiki/Ernst_Stavro_Blofeld",
+    "https://en.wikipedia.org/wiki/The_Matrix",
+    "https://en.wikipedia.org/wiki/Death_Wish_(1974_film)",
+    "https://en.wikipedia.org/wiki/Big_Trouble_in_Little_China",
+    "https://en.wikipedia.org/wiki/Mike_Tyson"
+  ]
+}

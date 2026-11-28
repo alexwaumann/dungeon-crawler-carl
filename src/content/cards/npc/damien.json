@@ -1,0 +1,21 @@
+{
+  "id": "damien",
+  "name": "Damien",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 33 },
+  "tagline": "Someone a dying fairy screams for. He never comes.",
+  "aliases": [{ "text": "Damian" }],
+  "art": "Damien is never seen or described. Show the moment he is called for: a crow-sized fairy with hummingbird wings, an inverted bob haircut and a pantsuit made of leaves, screaming toward an empty, dark doorway in a cinderblock corridor.",
+  "chips": [{ "kind": "role", "value": "Location manager", "since": { "book": 1, "chapter": 35 } }],
+  "facts": [
+    { "id": "scream", "text": "A laminak fairy keeps screaming for Damien to help as Carl shoots at her." },
+    { "id": "mordecai", "text": "The name makes Mordecai hiss; he assumes Odette let it slip.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "location-manager", "text": "A location manager: each City area has one, three on this floor.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "secret", "text": "Mordecai's manager's manager. Crawlers aren't supposed to know he exists.", "since": { "book": 1, "chapter": 35 } }
+  ],
+  "links": [
+    { "to": "laminak", "relation": "see-also" },
+    { "to": "second-floor", "relation": "located-in", "since": { "book": 1, "chapter": 35 } },
+    { "to": "mordecai", "relation": "see-also", "since": { "book": 1, "chapter": 35 } }
+  ]
+}

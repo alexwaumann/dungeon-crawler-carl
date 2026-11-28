@@ -1,0 +1,30 @@
+{
+  "id": "reward-rooms",
+  "name": "Reward Rooms",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 46 },
+  "tagline": "Hidden prize rooms with things loot boxes don't carry. Usually one pick.",
+  "aliases": [
+    { "text": "reward room" },
+    { "text": "pet reward room" },
+    { "text": "Menagerie" },
+    { "text": "treasure room", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "art": "A dim room with a row of ten small cages: a loud long-beaked parrot thing, a green slime, a rat, a meatball with two legs and a mohawk, and at the end a tiny pink-feathered chicken-like dinosaur. A pile of bones looms nearby.",
+  "chips": [{ "kind": "theme", "value": "Bonus prizes" }],
+  "facts": [
+    { "id": "what", "text": "Scattered through the dungeon, they offer items loot boxes generally don't." },
+    { "id": "one-pick", "text": "Most allow one choice per party. The AI tells each crawler the prize is theirs." },
+    { "id": "first", "text": "The first sits in the kobolds' fighting pit, just past Ralph's lair." },
+    { "id": "pet-room", "text": "It's a pet room: ten caged monsters and a key that opens one cage." },
+    { "id": "timer", "text": "The cages lock for good thirty seconds after the warning." },
+    { "id": "mongo", "text": "Donut grabs the key and picks a seven-inch pink chicken-dinosaur." }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "ralph", "relation": "see-also" },
+    { "to": "mongo", "relation": "see-also" },
+    { "to": "loot-boxes", "relation": "see-also" },
+    { "to": "pets-and-taming", "relation": "see-also" }
+  ]
+}

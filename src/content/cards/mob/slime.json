@@ -1,0 +1,23 @@
+{
+  "id": "slime",
+  "name": "Green Slimes",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 15 },
+  "tagline": "Pig-sized blobs of green gelatin. Punch one and it eats your arm.",
+  "aliases": [{ "text": "Green slime" }],
+  "images": [{ "src": "slime-1.webp" }],
+  "art": "A pig-sized blob of translucent green gelatin oozing across a stone dungeon floor, a half-dissolved fingerless glove floating inside it.",
+  "chips": [{ "kind": "level", "value": 2 }, { "kind": "floor", "value": 1 }, { "kind": "danger", "value": 2 }],
+  "facts": [
+    { "id": "burn", "text": "Kicking one does nothing but burn Carl's bare feet." },
+    { "id": "arm", "text": "A punch sinks him elbow-deep; it melts his right glove and jacket sleeve." },
+    { "id": "reflect", "text": "It kills itself on his Damage Reflect while digesting his arm." },
+    { "id": "detour", "text": "With no hand protection, Carl turns back rather than fight more of them." },
+    { "id": "reward-room", "text": "A green slime sits in one cage of the pet reward room.", "since": { "book": 1, "chapter": 46 } }
+  ],
+  "links": [
+    { "to": "first-floor", "relation": "located-in" },
+    { "to": "spiked-kneepads", "relation": "see-also" },
+    { "to": "reward-rooms", "relation": "see-also", "since": { "book": 1, "chapter": 46 } }
+  ]
+}

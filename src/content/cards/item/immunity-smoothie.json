@@ -1,0 +1,32 @@
+{
+  "id": "immunity-smoothie",
+  "name": "Rev-Up Immunity Smoothie",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 32 },
+  "tagline": "Discontinued Rev-Up drink. The pamphlet calls it 'Invigorating!'",
+  "aliases": [{ "text": "Rev-Up Smoothies" }, { "text": "smoothie recipe", "since": { "book": 1, "chapter": 33 } }],
+  "art": "A glass blender jar fixed to a child-sized stationary bicycle rigged with goblin pulleys, in a dusty corner under a dangling banner that reads 'Rev-Up Smoothies! Invigorating!'",
+  "facts": [
+    { "id": "blender", "text": "A bicycle-powered blender and its recipe wait in the moonshine filling room.", "since": { "book": 1, "chapter": 33 } },
+    { "id": "promise", "text": "The recipe promises protection from the Taint and Vigorous Measles.", "since": { "book": 1, "chapter": 33 } },
+    {
+      "id": "recipe",
+      "text": "Fill a third of the glass with moonshine, add one laminak, blend until pink: ten doses.",
+      "since": { "book": 1, "chapter": 34 }
+    },
+    {
+      "id": "buzzed",
+      "text": "Each sip also inflicts Buzzed: +3 Charisma, -1 Dexterity, Shaky Cam, Truth Serum.",
+      "since": { "book": 1, "chapter": 34 }
+    },
+    { "id": "taste", "text": "Carl compares the taste to an incontinent skunk's backside.", "since": { "book": 1, "chapter": 34 } },
+    { "id": "no-cure", "text": "It blocks new infections but can't lift a Taint he already has.", "since": { "book": 1, "chapter": 34 } }
+  ],
+  "links": [
+    { "to": "rev-up-moonshine", "relation": "see-also" },
+    { "to": "rev-up", "relation": "see-also" },
+    { "to": "the-taint", "relation": "see-also", "since": { "book": 1, "chapter": 33 } },
+    { "to": "krakaren-clone", "relation": "see-also", "since": { "book": 1, "chapter": 34 } },
+    { "to": "decoder-buffs-debuffs", "relation": "see-also", "since": { "book": 1, "chapter": 34 } }
+  ]
+}

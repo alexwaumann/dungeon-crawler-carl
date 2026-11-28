@@ -1,0 +1,16 @@
+{
+  "id": "satans-lil-hedgehogs",
+  "name": "Satan's Lil' Hedgehogs",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 39 },
+  "tagline": "Second Floor mob pulled because its armor-piercing spines were overpowered.",
+  "aliases": [{ "text": "Satans Lil Hedgehogs" }, { "text": "Satan's Little Hedgehogs" }],
+  "art": "Never shown in the book. Emblem: a small hedgehog silhouette with devil horns, its quills bristling like spears, one quill punching through a scrap of armor.",
+  "chips": [{ "kind": "floor", "value": 2 }, { "kind": "status", "value": "Removed" }, { "kind": "danger", "value": 4 }],
+  "facts": [
+    { "id": "quills", "text": "The System AI rules their armor-piercing spike attack too strong for this floor." },
+    { "id": "deeper", "text": "Borant's update says they have been moved to a deeper floor." },
+    { "id": "unseen", "text": "Carl and Donut never meet one in Book 1.", "since": { "book": 1 } }
+  ],
+  "links": [{ "to": "second-floor", "relation": "located-in" }, { "to": "borant-corporation", "relation": "see-also" }]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "fur-brush",
+  "name": "Enchanted Fur Brush of the Ecclesiastic",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 35 },
+  "tagline": "Donut's boss-box brush. Ten minutes of grooming a night means extra Constitution.",
+  "aliases": [{ "text": "Fur Brush" }, { "text": "Brush of the Ecclesiastic" }],
+  "art": "A grooming brush gliding through the long fur of a smug tortoiseshell Persian cat. The book does not describe the brush itself.",
+  "chips": [{ "kind": "owner", "value": "Donut" }],
+  "facts": [
+    { "id": "box", "text": "Came in Donut's boss box after the Krakaren Clone fight." },
+    { "id": "buff", "text": "Ten minutes of brushing a night gives her +2 Constitution for 30 hours." },
+    { "id": "still-four", "text": "Even with the buff, her Constitution is only four." },
+    { "id": "bopca", "text": "Big Shot Chicken's Bopca brushes her long after the buff kicks in.", "since": { "book": 1, "chapter": 39 } },
+    { "id": "carl", "text": "Before one show, Carl brushes her himself, the way Bea once taught him.", "since": { "book": 1, "chapter": 41 } }
+  ],
+  "links": [{ "to": "pedicure-kit", "relation": "see-also" }, { "to": "krakaren-clone", "relation": "see-also" }]
+}

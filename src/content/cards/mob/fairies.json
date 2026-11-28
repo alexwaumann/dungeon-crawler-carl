@@ -1,0 +1,41 @@
+{
+  "id": "fairies",
+  "name": "Fairies",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 6 },
+  "tagline": "Fairy-class monsters, goblins' natural enemies. Carl's Goblin Pass makes them hit harder.",
+  "aliases": [{ "text": "Fairy-class" }, { "text": "Winged fairies", "since": { "book": 1, "chapter": 9 } }],
+  "images": [{ "src": "fairies-1.webp" }],
+  "art": "No look is given when this card unlocks. Emblem: a tiny winged silhouette, just a spark of light between two insect-like wings, hovering in a dark stone tunnel.",
+  "chips": [{ "kind": "species", "value": "Fairy-class" }, { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 32 } }],
+  "facts": [
+    { "id": "pass", "text": "Goblins' natural enemies: with a Goblin Pass, Carl takes 20% more damage from them." },
+    {
+      "id": "talisman",
+      "text": "Donut's new collar talisman stops winged fairies being automatically hostile to her.",
+      "since": { "book": 1, "chapter": 9 }
+    },
+    {
+      "id": "second-floor",
+      "text": "First met on the Second Floor, as clurichauns and laminaks selling moonshine.",
+      "since": { "book": 1, "chapter": 32 }
+    },
+    {
+      "id": "winged",
+      "text": "Only the winged ones fall for Donut's charm; wingless clurichauns stay hostile.",
+      "since": { "book": 1, "chapter": 33 }
+    },
+    { "id": "trouble", "text": "Mordecai grumbles that fairies are always getting themselves into trouble.", "since": { "book": 1, "chapter": 35 } },
+    {
+      "id": "baby-faced",
+      "text": "On the Maestro's show, baby-faced winged fairies splash about in a dead crawler.",
+      "since": { "book": 1, "chapter": 42 }
+    }
+  ],
+  "links": [
+    { "to": "goblins", "relation": "enemy" },
+    { "to": "goblin-pass-tattoo", "relation": "see-also" },
+    { "to": "slate-butterfly-talisman", "relation": "see-also", "since": { "book": 1, "chapter": 9 } },
+    { "to": "decoder-fae-folklore", "relation": "see-also", "since": { "book": 1, "chapter": 33 } }
+  ]
+}

@@ -9,7 +9,7 @@
     { "text": "DCW" },
     { "text": "the show" },
     { "text": "recap episode" },
-    { "text": "Dungeon Crawler World: Earth", "since": { "book": 1, "chapter": 14 } },
+    { "text": "Dungeon Crawler World: Earth", "since": { "book": 1, "chapter": 9 } },
     { "text": "the Crawl" },
     { "text": "recap" }
   ],
@@ -18,7 +18,7 @@
   "chips": [{ "kind": "theme", "value": "Survival game show" }, { "kind": "owner", "value": "Syndicate", "since": { "book": 1, "chapter": 28 } }],
   "facts": [
     { "id": "audience", "text": "Broadcast to quintillions of viewers across the Syndicate." },
-    { "id": "seasons", "text": "A new season roughly every 2.25 Earth years, each on a new world." },
+    { "id": "vr", "text": "Viewers can ride along in full-sensory VR, stopping just short of the pain.", "since": { "book": 1, "chapter": 14 } },
     { "id": "producers", "text": "Each season has a different producer. Earth's is the Borant Corporation." },
     { "id": "disparage", "text": "Badmouthing the Syndicate or Borant on camera may get you 'accelerated'." },
     { "id": "floor-one", "text": "The First Floor airs only as highlight reels; live feeds start one floor down." },

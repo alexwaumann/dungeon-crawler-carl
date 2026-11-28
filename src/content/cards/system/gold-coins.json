@@ -1,0 +1,20 @@
+{
+  "id": "gold-coins",
+  "name": "Gold Coins",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "The dungeon's money. Mordecai says mobs start dropping it on Floor 2.",
+  "aliases": [{ "text": "gold coin" }, { "text": "gold pieces", "since": { "book": 1, "chapter": 30 } }],
+  "images": [{ "src": "gold-coins-1.webp" }],
+  "art": "A small spill of thick, plain gold coins on a stone dungeon floor, glinting in torchlight.",
+  "chips": [{ "kind": "theme", "value": "Dungeon money" }],
+  "facts": [
+    { "id": "floor-two", "text": "Mordecai: mobs drop gold from the Second Floor; stores open on the Third." },
+    { "id": "rentals", "text": "Safe-room rental rooms cost 0 gold, for now.", "since": { "book": 1, "chapter": 9 } },
+    { "id": "first-drop", "text": "The first coins appear on Floor 2: a pair from a Danger Dingo.", "since": { "book": 1, "chapter": 30 } },
+    { "id": "hoard", "text": "After the Krakaren fight, Carl and Donut's hoard tops 1,000 coins.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "codex", "text": "Inventors in the Dungeon Codex earn a coin per kill made with their recipe.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "fee", "text": "Cashing out those royalties costs two coins plus a 25% fee, rounded up.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [{ "to": "safe-rooms", "relation": "see-also", "since": { "book": 1, "chapter": 9 } }]
+}

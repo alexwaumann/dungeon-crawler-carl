@@ -1,0 +1,45 @@
+{
+  "id": "carls-skills",
+  "name": "Carl's Fighting Skills",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Skills behind Carl's bare fists and feet. They grow as he fights.",
+  "aliases": [
+    { "text": "Unarmed Combat" },
+    { "text": "Pugilism", "since": { "book": 1, "chapter": 5 } },
+    { "text": "Powerful Strike", "since": { "book": 1, "chapter": 6 } },
+    { "text": "Foot Soldier", "since": { "book": 1, "chapter": 8 } },
+    { "text": "Smush", "since": { "book": 1, "chapter": 8 } },
+    { "text": "Iron Punch", "since": { "book": 1, "chapter": 12 } },
+    { "text": "bare knuckle skill", "since": { "book": 1, "chapter": 12 } }
+  ],
+  "images": [{ "src": "carls-skills-1.webp" }],
+  "art": "A big barefoot man's bloodied bare fist and bare foot, each wreathed in small floating skill-level pop-ups with plus signs, against a stone dungeon floor.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "theme", "value": "Unarmed combat" }],
+  "facts": [
+    { "id": "start", "text": "Carl arrives with Unarmed Combat at level 3. His best skill is electrical repair." },
+    { "id": "pugilism", "text": "Pugilism: each level adds 25% to his bare-knuckle damage.", "since": { "book": 1, "chapter": 5 } },
+    {
+      "id": "powerful-strike",
+      "text": "Powerful Strike multiplies unarmed hits: at level 3, triple damage. His toe ring adds three.",
+      "since": { "book": 1, "chapter": 6 }
+    },
+    {
+      "id": "smush",
+      "text": "Smush, for killing barefoot, adds 10% foot pressure per level. The AI reads it breathily.",
+      "since": { "book": 1, "chapter": 8 }
+    },
+    { "id": "iron-punch", "text": "Iron Punch boosts gauntleted fists without losing the bare-knuckle bonus.", "since": { "book": 1, "chapter": 12 } },
+    {
+      "id": "pugilism-ten",
+      "text": "A Cheat Code Potion lifts Pugilism to 10. His fists now hit like Brandon's maul.",
+      "since": { "book": 1, "chapter": 30 }
+    }
+  ],
+  "links": [
+    { "to": "carl", "relation": "see-also" },
+    { "to": "player-stats", "relation": "see-also" },
+    { "to": "toe-ring", "relation": "see-also", "since": { "book": 1, "chapter": 6 } },
+    { "to": "scatterer", "relation": "see-also", "since": { "book": 1, "chapter": 8 } }
+  ]
+}

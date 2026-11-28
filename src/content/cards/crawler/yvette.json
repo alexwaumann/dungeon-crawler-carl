@@ -1,0 +1,17 @@
+{
+  "id": "yvette",
+  "name": "Yvette",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 43 },
+  "tagline": "Frank Q and Maggie My's teenage daughter. Never joined their killings.",
+  "art": "A frightened, tearful teenage girl half-hidden behind an adult's shoulder. The book describes nothing else; keep her features plain and the mood sad rather than gory.",
+  "chips": [{ "kind": "species", "value": "Human" }, { "kind": "status", "value": "Dead" }, { "kind": "floor", "value": 1 }],
+  "facts": [
+    { "id": "guide", "text": "Weeps as their Mind Horror guide says killing crawlers is the only way." },
+    { "id": "refuses", "text": "Refuses to shoot a wounded man even when her mother puts a gun in her hand." },
+    { "id": "stealth", "text": "Hid under her mother's stealth field when her parents ambushed Carl." },
+    { "id": "trap", "text": "Badly hurt when Frank pulls lit dynamite out of Carl's booby-trapped rat." },
+    { "id": "death", "text": "Her mother strangles her rather than wait for her to heal." }
+  ],
+  "links": [{ "to": "frank-q", "relation": "family" }, { "to": "maggie-my", "relation": "family" }]
+}

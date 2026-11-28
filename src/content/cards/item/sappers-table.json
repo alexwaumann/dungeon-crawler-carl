@@ -1,0 +1,33 @@
+{
+  "id": "sappers-table",
+  "name": "Sapper's Table",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 19 },
+  "tagline": "Workbench Carl needs before his Demolitions Workshop menu will open.",
+  "aliases": [
+    { "text": "Sappers Table" },
+    { "text": "Engineer's Table" },
+    { "text": "Alchemy Workstation", "since": { "book": 1, "chapter": 33 } },
+    { "text": "Proximity Trigger", "since": { "book": 1, "chapter": 41 } },
+    { "text": "Trap Modules", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "art": "A sturdy, heavy workbench like an engineer's table, scattered with fuses and wire, a tiny black box the size of a dime trailing a long wire across its top.",
+  "chips": [{ "kind": "owner", "value": "Carl", "since": { "book": 1, "chapter": 41 } }],
+  "facts": [
+    { "id": "menu", "text": "His Demolitions Workshop menu only opens in front of one. Safe-room stores sell them." },
+    { "id": "indestructible", "text": "His looted crafting tables turn out to be indestructible.", "since": { "book": 1, "chapter": 35 } },
+    { "id": "box", "text": "A Gold Sapper's Box finally delivers one, for a trap achievement.", "since": { "book": 1, "chapter": 41 } },
+    { "id": "stable", "text": "Bombs and traps made at it won't lose stability or go off early.", "since": { "book": 1, "chapter": 41 } },
+    {
+      "id": "triggers",
+      "text": "Ten dime-sized Proximity Triggers come with it: countdowns, mob-type conditions and more.",
+      "since": { "book": 1, "chapter": 41 }
+    },
+    {
+      "id": "fourth-floor",
+      "text": "It can't be put to use until they have a personal space, on the Fourth Floor.",
+      "since": { "book": 1, "chapter": 44 }
+    }
+  ],
+  "links": [{ "to": "explosives-handling", "relation": "see-also" }, { "to": "personal-space", "relation": "see-also", "since": { "book": 1, "chapter": 35 } }]
+}

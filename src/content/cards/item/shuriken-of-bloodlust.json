@@ -1,0 +1,32 @@
+{
+  "id": "shuriken-of-bloodlust",
+  "name": "Enchanted Shuriken of Bloodlust",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 25 },
+  "tagline": "A hundred fragile ninja stars whose damage keeps compounding.",
+  "aliases": [{ "text": "Shuriken of Bloodlust" }, { "text": "ninja stars" }, { "text": "throwing stars" }],
+  "images": [{ "src": "shuriken-of-bloodlust-1.webp" }],
+  "art": "A scatter of plain black metal throwing stars, the cheap kind sold at swap meets, each glowing with a faint red enchantment. One is chipped and its glow has gone out.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "box", "text": "A hundred came in the boss box from the Juicer fight." },
+    { "id": "compound", "text": "Each hit raises damage against that monster type by 8%, compounding." },
+    { "id": "fragile", "text": "Mordecai warns they are very fragile: one chip and the enchantment is gone." },
+    {
+      "id": "math",
+      "text": "Brandon's math: poke something 200 times and it's 'literally millions' of damage.",
+      "since": { "book": 1, "chapter": 26 }
+    },
+    { "id": "ramp", "text": "Fifty are thrown into the Speedbump's front; only about twenty survive.", "since": { "book": 1, "chapter": 26 } },
+    {
+      "id": "strips",
+      "text": "Pairs bolted between boards make spike strips that wear down the Ball of Swine.",
+      "since": { "book": 1, "chapter": 26 }
+    }
+  ],
+  "links": [
+    { "to": "juicer", "relation": "see-also" },
+    { "to": "the-speedbump", "relation": "see-also", "since": { "book": 1, "chapter": 26 } },
+    { "to": "ball-of-swine", "relation": "see-also", "since": { "book": 1, "chapter": 26 } }
+  ]
+}

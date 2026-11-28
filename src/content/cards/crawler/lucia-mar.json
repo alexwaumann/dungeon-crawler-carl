@@ -9,11 +9,13 @@
     { "text": "Lucia" },
     { "text": "Lucía Mar" },
     { "text": "Lucia Mars" },
+    { "text": "Cici" },
+    { "text": "Gustavo 3" },
     { "text": "Lajabless", "since": { "book": 2, "chapter": 7 } },
     { "text": "Lucia Prime", "since": { "book": 8, "chapter": 49 } }
   ],
   "images": [{ "src": "lucia-mar-1.webp" }],
-  "art": "A girl of about thirteen in an oversized yellow soccer jersey with a thick blue stripe, flanked by two enormous rottweilers. She looks small next to them and completely unafraid.",
+  "art": "A girl of about thirteen with an angry, determined face, in an oversized yellow soccer jersey with a thick blue stripe, worn like a tabard over a full set of glowing silver armour, a mace in her hand. Two enormous rottweilers flank her: one in a chainmail sweater, the other with sparks of lightning at its mouth.",
   "chips": [
     { "kind": "species", "value": "Human" },
     { "kind": "species", "value": "Lajabless", "since": { "book": 2, "chapter": 7 } },
@@ -23,9 +25,9 @@
     { "kind": "floor", "value": 1 }
   ],
   "facts": [
-    { "id": "dogs", "text": "Her rottweilers, Cici and Gustavo, tear apart a cow-sized spider on air." },
+    { "id": "dogs", "text": "Her rottweilers, Cici and Gustavo 3, tear apart a cow-sized spider on air." },
     { "id": "look", "text": "About thirteen, in a big yellow soccer jersey over glowing silver armor." },
-    { "id": "producer", "text": "One of her dogs attacks a producer on Odette's show.", "since": { "book": 1, "chapter": 31 } },
+    { "id": "producer", "text": "One of her dogs attacks a producer on Odette's show.", "since": { "book": 1, "chapter": 29 } },
     { "id": "strongest", "text": "Mordecai suspects she's the most powerful crawler in the game.", "since": { "book": 2, "chapter": 7 } },
     { "id": "club-ban", "text": "Banned from the Desperado Club after her dogs kill staff there.", "since": { "book": 2, "chapter": 15 } },
     { "id": "vow", "text": "Publicly vows to kill Donut, then Carl, after Donut insults her dogs.", "since": { "book": 2, "chapter": 21 } }

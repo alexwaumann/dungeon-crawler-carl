@@ -1,0 +1,23 @@
+{
+  "id": "big-shot-chicken",
+  "name": "Big Shot Chicken",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 38 },
+  "tagline": "Grubby chicken-joint safe room where everyone flees the Rage Elemental.",
+  "aliases": [{ "text": "Bigshot Chicken" }],
+  "art": "Inside a dusty, run-down fried-chicken fast-food restaurant set into a dungeon wall: grimy booths, a sign reading Big Shot Chicken, and a short, shaggy, big-nosed cook glaring from behind the counter. The heavy front door bulges as something huge pounds on it from outside.",
+  "chips": [{ "kind": "role", "value": "Safe room" }],
+  "facts": [
+    { "id": "look", "text": "A dusty chicken restaurant that would never pass a health inspection." },
+    { "id": "siege", "text": "The Rage Elemental hammers at the door nonstop while everyone shelters inside." },
+    { "id": "qwist", "text": "Its Bopca Protector, Qwist, grooms Donut and fetches her custard.", "since": { "book": 1, "chapter": 39 } },
+    { "id": "rooms", "text": "Twenty rental rooms, still free on this floor, and all of them full.", "since": { "book": 1, "chapter": 39 } },
+    { "id": "chicken", "text": "The fried chicken is downright delicious. Carl can barely taste it.", "since": { "book": 1, "chapter": 39 } }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "safe-rooms", "relation": "see-also" },
+    { "to": "meadow-lark", "relation": "see-also" },
+    { "to": "rage-elemental", "relation": "see-also" }
+  ]
+}

@@ -8,24 +8,24 @@
     { "text": "goblin clan" },
     { "text": "gobbo" },
     { "text": "goblin engineer" },
-    { "text": "shaman" },
+    { "text": "shaman", "since": { "book": 1, "chapter": 3 } },
     { "text": "shamanka", "since": { "book": 1, "chapter": 15 } },
     { "text": "bomb bard", "since": { "book": 1, "chapter": 15 } }
   ],
   "images": [{ "src": "goblins-1.webp" }],
-  "art": "Small, sharp-featured green goblins in scavenged scraps, clutching pots, knives and sputtering fuses in a torch-lit tunnel. Their clan workshop behind them is full of coal smoke, rivets and steam pipes.",
+  "art": "Four-foot green goblins in leathery rags: mostly bald, with pointed ears, angular faces and sharp teeth. One swings a wooden club with a pineapple stuck on the end; another wears a kitchen pot as a helmet. A torch-lit stone tunnel behind them.",
   "chips": [{ "kind": "species", "value": "Goblin" }, { "kind": "floor", "value": 1 }, { "kind": "level", "value": 2 }, { "kind": "danger", "value": 1 }],
   "facts": [
     { "id": "first-kill", "text": "The first mob Carl kills in the dungeon." },
     { "id": "clan", "text": "Kill one and the survivors come back with the whole clan.", "since": { "book": 1, "chapter": 3 } },
     { "id": "pass", "text": "Carl's Goblin Pass stops them attacking him on sight.", "since": { "book": 1, "chapter": 6 } },
     { "id": "stairs", "text": "Goblins who try the stairs dissolve halfway down, says Rory.", "since": { "book": 1, "chapter": 15 } },
-    { "id": "funpowder", "text": "They call gunpowder \"funpowder\" and cannot resist it.", "since": { "book": 1, "chapter": 16 } },
+    { "id": "funpowder", "text": "They call gunpowder \"funpowder\" and cannot resist it.", "since": { "book": 1, "chapter": 15 } },
     { "id": "meth-war", "text": "Carl's trade with them kicks off a goblin–llama war.", "since": { "book": 1, "chapter": 16 } }
   ],
   "links": [
     { "to": "first-floor", "relation": "located-in" },
-    { "to": "goblin-murder-dozer", "relation": "owns", "since": { "book": 1, "chapter": 3 } },
+    { "to": "goblin-murder-dozer", "relation": "owns" },
     { "to": "bad-llama", "relation": "enemy", "since": { "book": 1, "chapter": 16 } },
     { "to": "goblin-copper-chopper", "relation": "see-also", "since": { "book": 1, "chapter": 16 } }
   ],

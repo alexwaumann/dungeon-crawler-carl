@@ -1,0 +1,39 @@
+{
+  "id": "tusklings",
+  "name": "Tusklings",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 26 },
+  "tagline": "Short, tusked pig-orc aristocrats who rule the Orcish Supremacy.",
+  "aliases": [
+    { "text": "Tuskling" },
+    { "text": "Tuskling Knight" },
+    { "text": "Tuskling Courtesan" },
+    { "text": "Tuskling Dominatrix", "since": { "book": 1, "chapter": 27 } }
+  ],
+  "images": [{ "src": "tusklings-1.webp" }],
+  "art": "Short, wide pig-orcs about four and a half feet tall: bright pink skin, neckless warthog heads with four tusks (two long and curved, two crossed further back), comically short legs and hooves. Males in tuxedos clutch wine flutes; females wear glittering gowns, purple eyeshadow and pierced tusks, one with a squashed purple flower on her head. All look dazed.",
+  "chips": [
+    { "kind": "species", "value": "Tuskling" },
+    { "kind": "allegiance", "value": "Orcish Supremacy" },
+    { "kind": "level", "value": 4 },
+    { "kind": "floor", "value": 1 },
+    { "kind": "danger", "value": 1 }
+  ],
+  "facts": [
+    { "id": "rulers", "text": "Conquered the Orcish Supremacy centuries ago; now soft, drunk bureaucrats." },
+    { "id": "ball", "text": "Only dangerous when wild battle magic fuses them into a Ball of Swine." },
+    { "id": "ranks", "text": "Knights are level 4 and Courtesans level 5, in tuxedos and glittering gowns." },
+    { "id": "dazed", "text": "Popped out of the Ball, they are dazed and remember nothing." },
+    {
+      "id": "dominatrix",
+      "text": "The last to fall is a level-8 Tuskling Dominatrix, holding the boss's loot.",
+      "since": { "book": 1, "chapter": 27 }
+    },
+    { "id": "dwarf", "text": "The Maestro is the same species; tusklings are the small, pink kind.", "since": { "book": 1, "chapter": 42 } }
+  ],
+  "links": [
+    { "to": "ball-of-swine", "relation": "see-also" },
+    { "to": "orcish-supremacy", "relation": "member-of" },
+    { "to": "maestro", "relation": "see-also", "since": { "book": 1, "chapter": 42 } }
+  ]
+}

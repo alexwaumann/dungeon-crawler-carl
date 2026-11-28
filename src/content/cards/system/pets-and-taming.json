@@ -1,0 +1,35 @@
+{
+  "id": "pets-and-taming",
+  "name": "Pets in the Dungeon",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 4 },
+  "tagline": "Animals in the dungeon too simple to train as crawlers become pets.",
+  "aliases": [
+    { "text": "pet menu" },
+    { "text": "pet-class mob", "since": { "book": 1, "chapter": 46 } },
+    { "text": "bonding", "since": { "book": 1, "chapter": 47 } },
+    { "text": "crawler pets", "since": { "book": 1, "chapter": 47 } },
+    { "text": "dungeon familiars", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "images": [{ "src": "pets-and-taming-1.webp" }],
+  "art": "A small pet collar with a glowing tag lying beside a bowl of dry, round pet biscuits on a stone floor, a paw print stamped on the tag.",
+  "chips": [{ "kind": "theme", "value": "Pets" }],
+  "facts": [
+    { "id": "int-two", "text": "Creatures get crawler IDs, but need Intelligence 2 to train. Otherwise: pet." },
+    { "id": "donut", "text": "After her biscuit, Donut is reclassified from pet to full crawler.", "since": { "book": 1, "chapter": 7 } },
+    { "id": "pet-class", "text": "Pet-class mobs stay level 1 until bonded, then grow fast with each level.", "since": { "book": 1, "chapter": 47 } },
+    {
+      "id": "steps",
+      "text": "Taming: first end its hostility (dot turns white), then bond (dot turns orange).",
+      "since": { "book": 1, "chapter": 47 }
+    },
+    { "id": "how-many", "text": "Usually one pet each. Some races, classes and high Charisma allow more.", "since": { "book": 1, "chapter": 47 } },
+    { "id": "collapse", "text": "An unbonded pet can't follow you down when the floor collapses.", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "links": [
+    { "to": "donut", "relation": "see-also" },
+    { "to": "enhanced-pet-biscuit", "relation": "see-also", "since": { "book": 1, "chapter": 7 } },
+    { "to": "lucia-mar", "relation": "see-also", "since": { "book": 1, "chapter": 39 } },
+    { "to": "mongo", "relation": "see-also", "since": { "book": 1, "chapter": 46 } }
+  ]
+}

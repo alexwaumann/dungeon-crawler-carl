@@ -9,7 +9,7 @@
   "art": "A pair of white boxer shorts covered in little red hearts, held up by a disappointed man looking at the ceiling. They are the only pants the dungeon will give him.",
   "chips": [{ "kind": "owner", "value": "Carl" }],
   "facts": [
-    { "id": "boss-box", "text": "Bronze Boss Box prize for killing the Krakaren Clone." },
+    { "id": "boss-box", "text": "Boss Box prize for killing the Krakaren Clone." },
     { "id": "hulk", "text": "Made for size-changing were-creatures, so they never rip." },
     { "id": "bonuses", "text": "+2 Constitution and a level-15 Protective Shell once every 30 hours." },
     { "id": "old-pair", "text": "His scorched old boxers fall apart in his hands as he swaps." },

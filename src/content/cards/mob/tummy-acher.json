@@ -1,0 +1,22 @@
+{
+  "id": "tummy-acher",
+  "name": "Tummy Acher",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 46 },
+  "tagline": "Two-legged meatball with a mohawk, caged in a pet reward room.",
+  "aliases": [{ "text": "Tummy Achers" }, { "text": "Tummy Acre" }],
+  "art": "A small, round creature like a meatball standing on two stubby legs, with a mohawk on top, peering out of a cage in a row of cages.",
+  "chips": [{ "kind": "role", "value": "Pet-class mob" }, { "kind": "floor", "value": 2 }],
+  "facts": [
+    { "id": "cage", "text": "One of ten caged creatures in the reward room behind Ralph's arena." },
+    { "id": "hostile", "text": "Its dot shows red: still hostile." },
+    { "id": "passed", "text": "Donut picks the little Mongoliensis instead." },
+    { "id": "odette", "text": "Odette: friendly, rare and popular, and a top melee tank once grown.", "since": { "book": 1 } }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "reward-rooms", "relation": "see-also" },
+    { "to": "mongo", "relation": "see-also" },
+    { "to": "odette", "relation": "see-also", "since": { "book": 1 } }
+  ]
+}

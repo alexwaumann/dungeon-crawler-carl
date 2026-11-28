@@ -4,9 +4,9 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "Donut's purple jeweled tiara, put on despite a very scary warning.",
-  "aliases": [{ "text": "Sepsis Crown" }, { "text": "Donut's crown" }],
+  "aliases": [{ "text": "Sepsis Crown" }, { "text": "Donut's crown" }, { "text": "Donut's tiara" }],
   "images": [{ "src": "sepsis-crown-1.webp" }],
-  "art": "A small, ornate jeweled crown sized for a cat, beautiful but with something faintly rotten in its glow. It sits slightly crooked on a very proud Persian.",
+  "art": "A small, cat-sized jeweled tiara glittering with smoky, dark gems around a deep purple center stone whose depths swirl with clouds, as if liquid. It sits slightly crooked on a very proud, fluffy tortoiseshell Persian.",
   "chips": [
     { "kind": "owner", "value": "Donut" },
     { "kind": "rarity", "value": "Unique" },
@@ -20,6 +20,6 @@
     { "id": "naga", "text": "The Maestro says the Sultanate is a naga faction, usually knocked out first.", "since": { "book": 1, "chapter": 43 } },
     { "id": "dust", "text": "Crumbles to dust in the blasts that end the Third Floor.", "since": { "book": 2, "chapter": 25 } }
   ],
-  "links": [{ "to": "loot-boxes", "relation": "see-also" }, { "to": "ninth-floor", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }],
+  "links": [{ "to": "loot-boxes", "relation": "see-also" }, { "to": "ninth-floor", "relation": "see-also", "since": { "book": 1, "chapter": 7 } }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Enchanted_Crown_of_the_Sepsis_Whore"]
 }

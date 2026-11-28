@@ -1,0 +1,24 @@
+{
+  "id": "nightgaunt-cloak",
+  "name": "Enchanted Nightgaunt Cloak of Stoutness",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 5 },
+  "tagline": "Carl's cloak, out of the same gold box as his shirt.",
+  "aliases": [{ "text": "Nightgaunt Cloak" }, { "text": "Cloak of Stoutness" }, { "text": "Carl's cloak" }],
+  "images": [{ "src": "nightgaunt-cloak-1.webp", "since": { "book": 1, "chapter": 6 } }],
+  "art": "A black, leathery, hooded cloak cut from a demon's wing: thin skin stretched between rows of long, body-length finger bones. The hood has a pointed, ear-like flap on each side. It looks almost weightless, draped over a leather jacket.",
+  "chips": [{ "kind": "owner", "value": "Carl" }],
+  "facts": [
+    { "id": "gold-box", "text": "Came in Carl's Gold Apparel Box, his prize for entering the dungeon pantsless." },
+    {
+      "id": "stats",
+      "text": "+4 Constitution, resists poison and ice, and adds Anti-Piercing to all his armor.",
+      "since": { "book": 1, "chapter": 6 }
+    },
+    { "id": "look", "text": "Its description says it makes him look like a dollar-store Batman.", "since": { "book": 1, "chapter": 6 } },
+    { "id": "warning", "text": "Any Nightgaunt that spots him wearing it will not be pleased.", "since": { "book": 1, "chapter": 6 } },
+    { "id": "rat-bite", "text": "Cancels a rat's poison bite almost the moment it lands.", "since": { "book": 1, "chapter": 8 } },
+    { "id": "hiding", "text": "Donut rides under it on his back, out of reach of poison tongues.", "since": { "book": 1, "chapter": 23 } }
+  ],
+  "links": [{ "to": "trollskin-shirt", "relation": "see-also" }, { "to": "loot-boxes", "relation": "see-also" }]
+}

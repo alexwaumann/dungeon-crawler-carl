@@ -1,0 +1,16 @@
+{
+  "id": "titan-conglomerate",
+  "name": "The Titan Conglomerate",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 28 },
+  "tagline": "The company behind Odette's talk show, the biggest private program going.",
+  "aliases": [{ "text": "Titan Conglomerate" }],
+  "art": "The company is never shown. Use an emblem: a monumental corporate mark glowing over an empty talk-show stage, a host's desk and couch on black floor before a starry nebula backdrop.",
+  "chips": [{ "kind": "role", "value": "Show producer" }],
+  "facts": [
+    { "id": "produces", "text": "Produces Dungeon Crawler After Hours with Odette, helped by over a dozen systems." },
+    { "id": "private", "text": "Private shows like this pay their own way, plus an advertising stipend." },
+    { "id": "biggest", "text": "Its show is the largest, most-watched private program in existence." }
+  ],
+  "links": [{ "to": "after-hours-with-odette", "relation": "runs" }]
+}

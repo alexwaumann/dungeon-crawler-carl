@@ -5,9 +5,15 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "Host of Death Watch Extreme Dungeon Mayhem. The title says it all.",
-  "aliases": [{ "text": "Maestro" }, { "text": "Mistro" }, { "text": "Pork Boy", "since": { "book": 1, "chapter": 44 } }],
+  "aliases": [
+    { "text": "Maestro" },
+    { "text": "Mistro" },
+    { "text": "Pork Boy", "since": { "book": 1, "chapter": 42 } },
+    { "text": "Prince Maestro", "since": { "book": 1, "chapter": 44 } },
+    { "text": "Carl's Naughty Little Piggie", "since": { "book": 1, "chapter": 44 } }
+  ],
   "images": [{ "src": "maestro-1.webp", "since": { "book": 1, "chapter": 42 } }],
-  "art": "A young, very muscular orc prince about six and a half feet tall, with coarse black bristly hair and a single gold-capped tusk, hamming it up on a garish TV stage. He sneers at his guests while an audience of chanting kids cheers him on.",
+  "art": "A huge, muscular orc in his early twenties, about six and a half feet tall, like a dark wild boar: black, bristly hair, a pig-like face, and a left tusk made entirely of gold. A line of earrings circles his left ear. He wears a hot-pink silk shirt buttoned halfway, with gold chains on a hairy chest. He hams it up on a garish TV set while a crowd of young boys cheers.",
   "chips": [
     { "kind": "role", "value": "Talk-show host" },
     { "kind": "species", "value": "Orc", "since": { "book": 1, "chapter": 42 } },
@@ -25,7 +31,11 @@
       "since": { "book": 1, "chapter": 42 }
     },
     { "id": "piglets", "text": "His studio audience of young boys are 'piglets' who chant 'Glurp, glurp!'", "since": { "book": 1, "chapter": 42 } },
-    { "id": "potion", "text": "Gives Frank Q and Maggie My a potion that can find any crawler.", "since": { "book": 1, "chapter": 43 } },
+    {
+      "id": "challenge",
+      "text": "Heading to Earth for the ninth floor's war game. Carl dares him to show up.",
+      "since": { "book": 1, "chapter": 43 }
+    },
     { "id": "royal", "text": "A prince of the Skull Empire; Crown Prince Stalwart is his older brother.", "since": { "book": 1, "chapter": 44 } },
     { "id": "snick", "text": "A viral 'snick' video of him and Carl makes 'Pork Boy' stick.", "since": { "book": 1, "chapter": 44 } }
   ],

@@ -11,13 +11,13 @@
     { "text": "Da Tutorial Guild" },
     { "text": "Mordecai's room", "since": { "book": 1, "chapter": 3 } }
   ],
-  "images": [{ "src": "tutorial-guild-hall-1.webp" }],
-  "art": "A small, heavily reinforced safe room behind a chained door, crammed with a guide's belongings, a desk, shelves and an urn on a pedestal. It feels like a cramped dorm room inside a bunker.",
+  "images": [{ "src": "tutorial-guild-hall-1.webp" }, { "src": "tutorial-guild-hall-2.webp", "since": { "book": 1, "chapter": 3 } }],
+  "art": "Image 1 (ch2): a plain wooden door with a brass handle in a dark-red brick dungeon wall, a barely legible 'Tutorial Guild' sign painted above it in the same red; the door cracked open on a chain. Image 2 (from ch3): a classroom-sized room with a fireplace and a bed, shelves of odds and ends and framed photos of bird-like creatures, an oval grey carpet, an empty desk and scattered classroom chairs.",
   "chips": [{ "kind": "role", "value": "Safe zone" }, { "kind": "danger", "value": 1 }],
   "facts": [
     { "id": "fake-sign", "text": "A neon \"Da Tutorial Guild\" sign is a goblin trap." },
     { "id": "door", "text": "The guildmaster won't open up while mobs are right outside." },
-    { "id": "home", "text": "It's the guide's own home rebuilt, his mother's urn included.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "home", "text": "It's the guide's own home rebuilt, down to his mother's ashes.", "since": { "book": 1, "chapter": 3 } },
     { "id": "unlocks", "text": "Finishing the tutorial switches on your HUD, menus and inventory.", "since": { "book": 1, "chapter": 5 } },
     { "id": "portal", "text": "After that, every guild door leads to your own guide's room.", "since": { "book": 1, "chapter": 8 } },
     { "id": "ends", "text": "Guide access normally ends once you reach the Fourth Floor.", "since": { "book": 1, "chapter": 8 } }

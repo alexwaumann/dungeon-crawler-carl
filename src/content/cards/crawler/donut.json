@@ -8,20 +8,20 @@
   "aliases": [
     { "text": "Donut" },
     { "text": "Doughnut" },
-    { "text": "Princess Donut the Queen Anne Chonk", "since": { "book": 1, "chapter": 7 } },
-    { "text": "Queen Anne Chonk", "since": { "book": 1, "chapter": 7 } },
+    { "text": "Princess Donut the Queen Anne Chonk" },
+    { "text": "Queen Anne Chonk" },
     { "text": "Grand Champion Best in Dungeon", "since": { "book": 1, "chapter": 7 } },
     { "text": "Former Child Actor", "since": { "book": 2, "chapter": 1 } }
   ],
   "images": [{ "src": "donut-1.webp" }],
-  "art": "A fluffy, flat-faced tortoiseshell Persian show cat with a mottled coat of black, beige and white and round yellow eyes, held to impossible grooming standards. She sits imperiously on a man's shoulder as though it were a throne.",
+  "art": "A fluffy, flat-faced Persian show cat with a squished face and a long fluffy tail, her tortoiseshell coat mottled black, beige and white. No crown, collar charm or armour yet. She sits imperiously on a man's shoulder as though it were a throne, looking pampered and personally offended.",
   "chips": [
     { "kind": "species", "value": "Persian cat" },
     { "kind": "role", "value": "Show cat" },
     { "kind": "role", "value": "Party leader", "since": { "book": 1, "chapter": 7 } },
     { "kind": "class", "value": "Former Child Actor", "since": { "book": 2, "chapter": 1 } },
     { "kind": "floor", "value": 1, "since": { "book": 1, "chapter": 2 } },
-    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 28 } },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 27 } },
     { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 1 } },
     { "kind": "floor", "value": 4, "since": { "book": 2 } },
     { "kind": "floor", "value": 5, "since": { "book": 4, "chapter": 1 } }
@@ -32,7 +32,11 @@
     { "id": "voice", "text": "Comes out of it talking, in a voice both sultry and pompous.", "since": { "book": 1, "chapter": 6 } },
     { "id": "leader", "text": "Highest stats in the party, so she's in charge. She names it the Royal Court.", "since": { "book": 1, "chapter": 7 } },
     { "id": "shoulder", "text": "Fights from Carl's shoulder, firing Magic Missile.", "since": { "book": 1, "chapter": 8 } },
-    { "id": "caps", "text": "Types in ALL CAPS in party chat, no matter how often Carl objects.", "since": { "book": 1, "chapter": 15 } }
+    {
+      "id": "fame",
+      "text": "Charms Odette's audience on her first interview and is instantly hooked on fame.",
+      "since": { "book": 1, "chapter": 28 }
+    }
   ],
   "links": [
     { "to": "royal-court", "relation": "leads", "since": { "book": 1, "chapter": 7 } },

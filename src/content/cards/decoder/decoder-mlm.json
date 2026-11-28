@@ -1,0 +1,43 @@
+{
+  "id": "decoder-mlm",
+  "name": "Pyramid Schemes and MLMs",
+  "type": "decoder",
+  "tagline": "Sales 'opportunities' where the real product is recruiting more sellers.",
+  "aliases": [
+    { "text": "MLM" },
+    { "text": "multi-level marketing" },
+    { "text": "pyramid scheme" },
+    { "text": "downline" },
+    { "text": "upline" },
+    { "text": "It's not a pyramid" },
+    { "text": "pox party" },
+    { "text": "chickenpox party" },
+    { "text": "anti-vax" },
+    { "text": "speak to the manager" },
+    { "text": "Live, Laugh, Love" }
+  ],
+  "art": "A glossy trifold pamphlet showing a pyramid of grinning stick-figure sellers: the one at the top clutches a moneybag, the many at the bottom hold unsold boxes of product. 'Not a pyramid!' is scrawled across it.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "mlm", "text": "In multi-level marketing, sellers profit mostly by recruiting other sellers beneath them." },
+    { "id": "pyramid", "text": "When recruiting is the real business, it's a pyramid scheme. Most at the bottom lose money." },
+    { "id": "lines", "text": "Your 'upline' recruited you; your 'downline' is everyone you recruit." },
+    { "id": "leggings", "text": "Carl compares Rev-Up to Bea's plan to sell boxes of leggings from home.", "since": { "book": 1, "chapter": 32 } },
+    {
+      "id": "manager",
+      "text": "The laminaks 'are the managers': a dig at the let-me-speak-to-your-manager type.",
+      "since": { "book": 1, "chapter": 32 }
+    },
+    {
+      "id": "pox",
+      "text": "A 'Pox party' notice mocks anti-vaccine parents who spread chickenpox on purpose.",
+      "since": { "book": 1, "chapter": 33 }
+    }
+  ],
+  "links": [
+    { "to": "bea", "relation": "see-also", "since": { "book": 1, "chapter": 32 } },
+    { "to": "decoder-fae-folklore", "relation": "see-also", "since": { "book": 1, "chapter": 32 } },
+    { "to": "krakaren-clone", "relation": "see-also", "since": { "book": 1, "chapter": 34 } }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Multi-level_marketing", "https://en.wikipedia.org/wiki/Pyramid_scheme", "https://en.wikipedia.org/wiki/Pox_party"]
+}

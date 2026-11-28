@@ -1,0 +1,18 @@
+{
+  "id": "recap-host",
+  "name": "The Recap Host",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 14 },
+  "tagline": "Four-eyed orange lizard who narrates the recap episodes. Hard to follow.",
+  "aliases": [{ "text": "recap commentator" }, { "text": "orange lizard host" }, { "text": "four-eyed host" }],
+  "images": [{ "src": "recap-host-1.webp" }],
+  "art": "An orange-hued, lizard-like alien with four eyes, talking breathlessly into the camera from a small inset in the top corner of a broadcast screen, with carnage playing behind it.",
+  "chips": [{ "kind": "role", "value": "Show host" }],
+  "facts": [
+    { "id": "corner", "text": "Opens the premiere from a corner of the screen, gushing about last season." },
+    { "id": "pronoun", "text": "Carl can't tell if it's a he, a she or an it." },
+    { "id": "accent", "text": "Speaks a gravelly Syndicate so thick that Carl can barely follow it.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "pack-hunter", "text": "Mentions on air that Mongo is a pack hunter, which gives Carl an idea.", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "links": [{ "to": "dungeon-crawler-world-show", "relation": "see-also" }]
+}

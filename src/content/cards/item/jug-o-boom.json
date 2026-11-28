@@ -14,7 +14,7 @@
     { "id": "no-loot", "text": "Anything it burns to a husk can't be looted." },
     { "id": "codex", "text": "Earns the Dungeonpreneur achievement and a Dungeon Codex entry.", "since": { "book": 1, "chapter": 35 } },
     { "id": "elemental", "text": "One jug knocks almost a quarter off the Rage Elemental's health.", "since": { "book": 1, "chapter": 39 } },
-    { "id": "royalty", "text": "Pays Carl one gold per kill whenever other crawlers use his recipe.", "since": { "book": 1, "chapter": 44 } }
+    { "id": "royalty", "text": "Pays Carl one gold per kill whenever other crawlers use his recipe.", "since": { "book": 1, "chapter": 35 } }
   ],
   "links": [
     { "to": "goblin-dynamite", "relation": "see-also" },

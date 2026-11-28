@@ -1,0 +1,23 @@
+{
+  "id": "decoder-npc",
+  "name": "NPCs and Non-Combatants",
+  "type": "decoder",
+  "tagline": "Game characters nobody plays: shopkeepers, guides, quest-givers. Some never fight.",
+  "aliases": [{ "text": "NPC" }, { "text": "NPCs" }, { "text": "non-player character" }, { "text": "non-combatant" }, { "text": "Non-Combatant NPC" }],
+  "art": "A friendly shopkeeper behind a counter, a small white dot floating over his head, while armed adventurers stride past. A hand-lettered sign on the counter reads 'Will not fight'.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "meaning", "text": "NPC means non-player character: anyone in a game the players don't control." },
+    { "id": "non-combatant", "text": "A non-combatant NPC can't or won't fight. It's there to talk, teach or sell." },
+    { "id": "slang", "text": "As internet slang, calling someone an NPC means they seem to run on autopilot." },
+    { "id": "mordecai", "text": "Mordecai's infobox labels him a Non-Combatant NPC. He was a crawler once.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "minimap", "text": "On the minimap, NPCs are white dots; crawlers are blue and mobs red.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "charisma", "text": "Donut's Charisma sways NPCs and mobs, but other crawlers are immune to it.", "since": { "book": 1, "chapter": 7 } }
+  ],
+  "links": [
+    { "to": "mordecai", "relation": "see-also", "since": { "book": 1, "chapter": 3 } },
+    { "to": "tally-and-the-bopca", "relation": "see-also", "since": { "book": 1, "chapter": 9 } },
+    { "to": "decoder-aggro", "relation": "see-also" }
+  ],
+  "sources": ["https://en.wikipedia.org/wiki/Non-player_character"]
+}

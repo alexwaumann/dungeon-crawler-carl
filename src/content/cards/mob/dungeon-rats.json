@@ -1,0 +1,26 @@
+{
+  "id": "dungeon-rats",
+  "name": "Dungeon Rats",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 8 },
+  "tagline": "Screeching rats half Donut's size that infest every First Floor corridor.",
+  "aliases": [{ "text": "Level two rats" }, { "text": "Giant rats" }],
+  "images": [{ "src": "dungeon-rats-1.webp" }],
+  "art": "A pack of five rats, each about half the size of a large long-haired cat and huge for rats, screeching and hissing as they charge down a torch-lit stone tunnel, teeth bared.",
+  "chips": [
+    { "kind": "species", "value": "Rat" },
+    { "kind": "level", "value": 2 },
+    { "kind": "level", "value": 3, "since": { "book": 1, "chapter": 23 } },
+    { "kind": "floor", "value": 1 },
+    { "kind": "danger", "value": 1 }
+  ],
+  "facts": [
+    { "id": "pack", "text": "Attack in screeching packs of five; a bite can poison." },
+    { "id": "burst", "text": "Kicked into a wall, they burst like water balloons, with far too much blood." },
+    { "id": "nuisance", "text": "Soon Carl kills them with a single kick or stomp.", "since": { "book": 1, "chapter": 15 } },
+    { "id": "bomb", "text": "Carl hides a lit bomb in a dead rat's inventory as a booby trap.", "since": { "book": 1, "chapter": 20 } },
+    { "id": "corpse-fed", "text": "Near Meadow Lark's dead, they grow fat on corpses and reach level 3.", "since": { "book": 1, "chapter": 23 } },
+    { "id": "janitors", "text": "Mordecai: they are the First Floor's corpse disposal, like the grubs below.", "since": { "book": 1, "chapter": 37 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "brindle-grub", "relation": "see-also", "since": { "book": 1, "chapter": 37 } }]
+}

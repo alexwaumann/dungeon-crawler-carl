@@ -1,0 +1,31 @@
+{
+  "id": "goblin-war-chieftain",
+  "name": "Goblin War Chieftain",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 15 },
+  "tagline": "Leader of Rory's goblin clan. She calls him terrible, even soft.",
+  "aliases": [{ "text": "War Chieftain" }, { "text": "Goblin chieftain" }],
+  "images": [{ "src": "goblin-war-chieftain-1.webp", "since": { "book": 1, "chapter": 17 } }],
+  "art": "The book only gives Donut's glimpse: a huge, ugly goblin sitting in a stone room, reading a book. Draw him big for a goblin, green and mostly bald, with pointed ears and sharp teeth, seated with an open book and unaware of anything outside the door. (Date the image Book 1 Ch. 17.)",
+  "chips": [
+    { "kind": "species", "value": "Goblin" },
+    { "kind": "role", "value": "Clan leader" },
+    { "kind": "role", "value": "Neighborhood boss", "since": { "book": 1, "chapter": 16 } },
+    { "kind": "floor", "value": 1 },
+    { "kind": "status", "value": "Dead", "since": { "book": 1, "chapter": 18 } }
+  ],
+  "facts": [
+    { "id": "rank", "text": "Goblin clans answer to a War Chieftain, or more rarely a Goblin Warlord." },
+    { "id": "loyal", "text": "Rory won't abandon him, though she calls him terrible and soft." },
+    { "id": "lair", "text": "His lair is the boss room behind the goblin workshop.", "since": { "book": 1, "chapter": 16 } },
+    { "id": "glimpse", "text": "Donut's only glimpse: a huge, ugly goblin, sitting and reading a book.", "since": { "book": 1, "chapter": 17 } },
+    { "id": "cart", "text": "Carl wheels in a cart of black powder and scrap metal, then detonates it.", "since": { "book": 1, "chapter": 17 } },
+    { "id": "babies", "text": "His room also held goblin babies, elders and pregnant goblins.", "since": { "book": 1, "chapter": 18 } }
+  ],
+  "links": [
+    { "to": "goblins", "relation": "leads" },
+    { "to": "rory-and-lorelai", "relation": "see-also" },
+    { "to": "first-floor", "relation": "boss-of", "since": { "book": 1, "chapter": 16 } },
+    { "to": "hobgoblin-detonator", "relation": "see-also", "since": { "book": 1, "chapter": 17 } }
+  ]
+}

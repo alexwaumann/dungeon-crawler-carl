@@ -1,0 +1,23 @@
+{
+  "id": "randall",
+  "name": "Randall",
+  "type": "crawler",
+  "firstSeen": { "book": 1, "chapter": 27 },
+  "tagline": "Elderly Meadow Lark resident whose walker goes click, click, click.",
+  "images": [{ "src": "randall-1.webp" }],
+  "art": "An elderly man edging forward behind a walker, friendly and a little lost, wrinkling his nose at a terrible smell. The book gives nothing else about his looks; keep him plain.",
+  "chips": [
+    { "kind": "species", "value": "Human" },
+    { "kind": "role", "value": "Resident" },
+    { "kind": "floor", "value": 1 },
+    { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 38 } },
+    { "kind": "status", "value": "Dead", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "facts": [
+    { "id": "arena", "text": "Wanders into the boss arena right after the fight, complaining about the smell." },
+    { "id": "train", "text": "Rides the last car of the wheelchair train and is thrown off when it lurches.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "death", "text": "Killed by the Rage Elemental while Yolanda stands over him.", "since": { "book": 1, "chapter": 38 } },
+    { "id": "pigeon", "text": "Elle's verdict: \"Dumb as a pigeon,\" but he deserved better.", "since": { "book": 1, "chapter": 38 } }
+  ],
+  "links": [{ "to": "meadow-lark", "relation": "member-of" }, { "to": "rage-elemental", "relation": "enemy", "since": { "book": 1, "chapter": 38 } }]
+}

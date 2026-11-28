@@ -57,6 +57,97 @@
         "chapter": 28
       },
       "why": "The stage and alien audience are first seen in ch28 (card unlocks at ch27, when the show is only named)."
+    },
+    "rebecca-w": {
+      "since": {
+        "book": 1,
+        "chapter": 13
+      },
+      "why": "Her look is first shown in ch13 (card unlocks at ch12, when she is only a name on the map)."
+    },
+    "goblin-war-chieftain": {
+      "since": {
+        "book": 1,
+        "chapter": 17
+      },
+      "why": "First glimpsed in ch17 (card unlocks at ch15, when he is only mentioned)."
+    },
+    "gnolls": {
+      "since": {
+        "book": 1,
+        "chapter": 20
+      },
+      "why": "First shown on the ch20 recap (card unlocks at ch12, through the kneepads' name)."
+    },
+    "laminak": {
+      "since": {
+        "book": 1,
+        "chapter": 33
+      },
+      "why": "Their close-up look is ch33 (card unlocks at ch32, when they are seen from a distance)."
+    },
+    "kobolds": {
+      "since": {
+        "book": 1,
+        "chapter": 41
+      },
+      "why": "First met and described in ch41 (card unlocks at ch30, when they are only named)."
+    },
+    "nightgaunt-cloak": {
+      "since": {
+        "book": 1,
+        "chapter": 6
+      },
+      "why": "First worn and described in ch6 (card unlocks at ch5, when it is only named)."
+    },
+    "sappers-table": {
+      "since": {
+        "book": 1,
+        "chapter": 41
+      },
+      "why": "The table and triggers are first seen in ch41 (card unlocks at ch19, through a menu message)."
+    },
+    "smoke-bomb": {
+      "since": {
+        "book": 1,
+        "chapter": 20
+      },
+      "why": "The coloured smoke is first seen in ch20 (card unlocks at ch19, when they are only listed)."
+    },
+    "bathrooms": {
+      "since": {
+        "book": 1,
+        "chapter": 8
+      },
+      "why": "First seen in ch8 (card unlocks at ch4, when they are only mentioned)."
+    },
+    "squim-conglomerate": {
+      "since": {
+        "book": 1,
+        "chapter": 14
+      },
+      "why": "Its arena is first shown in ch14 (card unlocks at ch4, when it is only named)."
+    },
+    "second-chance": {
+      "since": {
+        "book": 1,
+        "chapter": 32
+      },
+      "why": "The spell's glow is first seen in ch32 (card unlocks at ch30)."
+    },
+    "death-watch-extreme-dungeon-mayhem": {
+      "since": {
+        "book": 1,
+        "chapter": 42
+      },
+      "why": "The set is first seen in ch42 (card unlocks at ch41, when the show is only named)."
+    },
+    "krakaren-clone": {
+      "since": {
+        "book": 1,
+        "chapter": 35
+      },
+      "why": "The body is first seen in ch35 (card unlocks at ch34, when only its tentacles are seen)."
     }
   }
 }

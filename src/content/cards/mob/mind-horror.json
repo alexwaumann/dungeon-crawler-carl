@@ -1,0 +1,27 @@
+{
+  "id": "mind-horror",
+  "name": "Mind Horrors",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 30 },
+  "tagline": "Floating brains with jellyfish tentacles whose psychic attack gives crushing headaches.",
+  "aliases": [{ "text": "Mind Horror" }],
+  "art": "Floating, brain-shaped bodies with tangles of jellyfish-like tentacles hanging beneath, drifting slowly like small blimps down a cinder-block corridor.",
+  "chips": [{ "kind": "level", "value": 4 }, { "kind": "floor", "value": 2 }, { "kind": "danger", "value": 2 }],
+  "facts": [
+    { "id": "psionic", "text": "Their psionic attack brings a near-crippling headache before they are even in sight." },
+    { "id": "donut", "text": "Donut is not affected by it at all." },
+    { "id": "blimps", "text": "Slow and frail; they burst like jam-filled kickballs when punched down." },
+    { "id": "boss", "text": "Their boss, a giant blimp in a warehouse, falls to Brandon, Chris and Yolanda.", "since": { "book": 1, "chapter": 37 } },
+    {
+      "id": "guide",
+      "text": "Frank and Maggie's guild guide was a Mind Horror who told them to kill crawlers.",
+      "since": { "book": 1, "chapter": 43 }
+    }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "andrews-brothers", "relation": "enemy", "since": { "book": 1, "chapter": 37 } },
+    { "to": "frank-q", "relation": "see-also", "since": { "book": 1, "chapter": 43 } },
+    { "to": "maggie-my", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }
+  ]
+}

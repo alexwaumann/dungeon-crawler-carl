@@ -1,0 +1,21 @@
+{
+  "id": "mukta",
+  "name": "Mukta",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 41 },
+  "tagline": "Substitute admin who books Carl and Donut onto a show without asking.",
+  "art": "Mukta is never seen, only heard in chat and over a speaker. Show a cold, glowing system chat message marked with an admin badge, floating in a cramped, windowless room on a boat.",
+  "chips": [{ "kind": "role", "value": "Substitute admin" }],
+  "facts": [
+    { "id": "substitute", "text": "Fills in for Zev, who has been put 'in a time out'." },
+    { "id": "override", "text": "Overrides Zev's booking for a show that pays a higher fee." },
+    { "id": "no-say", "text": "'You seem to be under the impression that you have a say in this.'" },
+    { "id": "threat", "text": "Threatens to have Carl 'accelerated' if he walks off the set.", "since": { "book": 1, "chapter": 42 } },
+    { "id": "no-show", "text": "Promises a talk after the show, then never turns up.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [
+    { "to": "zev", "relation": "see-also" },
+    { "to": "death-watch-extreme-dungeon-mayhem", "relation": "see-also" },
+    { "to": "admins", "relation": "member-of" }
+  ]
+}

@@ -16,7 +16,8 @@
       "id": "safe-rooms",
       "text": "Safe-room rules freeze attackers, so crawlers can't murder each other there.",
       "since": { "book": 1, "chapter": 20 }
-    }
+    },
+    { "id": "yolanda", "text": "Even Yolanda earns a skull, for the arrow that stopped Jack.", "since": { "book": 1, "chapter": 39 } }
   ],
   "links": [
     { "to": "frank-q", "relation": "see-also", "since": { "book": 1, "chapter": 20 } },

@@ -1,0 +1,19 @@
+{
+  "id": "the-bloom",
+  "name": "The Bloom",
+  "type": "faction",
+  "firstSeen": { "book": 1, "chapter": 36 },
+  "tagline": "Ultranationalist kua-tin ruling party. Everyone just calls it the Party.",
+  "aliases": [{ "text": "Bloom" }, { "text": "Bloom party" }],
+  "art": "Never described. Use an emblem: a small lapel badge shaped like a stylised opening flower, pinned to the chest of a fish-like alien's water-filled suit.",
+  "chips": [{ "kind": "role", "value": "Ruling party" }],
+  "facts": [
+    { "id": "rise", "text": "Under 15% of the vote when Mordecai signed his contract; now it rules." },
+    { "id": "bankrupt", "text": "Has run the kua-tin system into bankruptcy." },
+    { "id": "badges", "text": "Every kua-tin must now wear a badge showing whether they're a member." },
+    { "id": "hurry", "text": "Pushing Borant to end the season fast, which means getting crawlers killed." },
+    { "id": "fear", "text": "Zev's boss is a member; one wrong word could wipe out her family." },
+    { "id": "pleased", "text": "Delighted when Carl's viral video embarrasses the Skull Empire.", "since": { "book": 1, "chapter": 44 } }
+  ],
+  "links": [{ "to": "kua-tin", "relation": "leads" }, { "to": "borant-corporation", "relation": "see-also" }, { "to": "zev", "relation": "see-also" }]
+}

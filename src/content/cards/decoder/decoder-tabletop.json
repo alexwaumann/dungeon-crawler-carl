@@ -1,0 +1,40 @@
+{
+  "id": "decoder-tabletop",
+  "name": "Tabletop RPGs: D&D and Pathfinder",
+  "type": "decoder",
+  "tagline": "Dice, character sheets and imagination: the games behind the genre.",
+  "aliases": [
+    { "text": "D&D" },
+    { "text": "Dungeons and Dragons" },
+    { "text": "Dungeons & Dragons" },
+    { "text": "Pathfinder" },
+    { "text": "tabletop RPG" },
+    { "text": "dungeon master" },
+    { "text": "DM" },
+    { "text": "murder hobo" },
+    { "text": "bugbear" },
+    { "text": "kobold", "since": { "book": 1, "chapter": 30 } },
+    { "text": "kobolds", "since": { "book": 1, "chapter": 30 } }
+  ],
+  "art": "A kitchen table covered in a hand-drawn dungeon map, oddly shaped dice, pencils and character sheets, with a folding cardboard screen hiding the game master's notes.",
+  "chips": [{ "kind": "theme", "value": "Tabletop RPGs" }],
+  "facts": [
+    { "id": "dnd", "text": "Dungeons & Dragons (1974) is the original tabletop role-playing game, played with dice and talk." },
+    { "id": "pathfinder", "text": "Pathfinder (2009) is a popular rival game built on an older version of D&D's rules." },
+    { "id": "dm", "text": "The dungeon master narrates the world, plays every monster and rules on what happens." },
+    { "id": "murder-hobo", "text": "'Murder hobo' mocks players who just roam from fight to fight, killing and looting." },
+    { "id": "bugbear", "text": "A bugbear is a big, hairy D&D goblin; the word once meant a bogeyman." },
+    {
+      "id": "kobold",
+      "text": "D&D kobolds are small lizard-like dragon servants. These ones look like armored chihuahuas.",
+      "since": { "book": 1, "chapter": 41 }
+    }
+  ],
+  "links": [{ "to": "decoder-magic-missile", "relation": "see-also" }, { "to": "decoder-litrpg", "relation": "see-also" }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Dungeons_%26_Dragons",
+    "https://en.wikipedia.org/wiki/Pathfinder_Roleplaying_Game",
+    "https://en.wikipedia.org/wiki/Dungeon_Master",
+    "https://en.wikipedia.org/wiki/Bugbear"
+  ]
+}

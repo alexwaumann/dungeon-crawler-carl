@@ -1,0 +1,61 @@
+{
+  "id": "decoder-achievement-jokes",
+  "name": "Achievement Name Jokes",
+  "type": "decoder",
+  "firstSeen": { "book": 1, "chapter": 6 },
+  "tagline": "The pop-culture punchlines hidden in the AI's achievement messages.",
+  "aliases": [
+    { "text": "You're a wizard" },
+    { "text": "Harry Potter" },
+    { "text": "Two Chicks at the Same Time", "since": { "book": 1, "chapter": 25 } },
+    { "text": "Office Space", "since": { "book": 1, "chapter": 25 } },
+    { "text": "Martyrs", "since": { "book": 1, "chapter": 25 } },
+    { "text": "Elon Musk", "since": { "book": 1, "chapter": 35 } },
+    { "text": "Albert II", "since": { "book": 1, "chapter": 39 } },
+    { "text": "Wheel of Fortune", "since": { "book": 1, "chapter": 46 } },
+    { "text": "ceramic dalmatian", "since": { "book": 1, "chapter": 46 } },
+    { "text": "Harambe", "since": { "book": 1, "chapter": 46 } },
+    { "text": "Steve Irwin", "since": { "book": 1, "chapter": 47 } },
+    { "text": "PETA", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "images": [{ "src": "decoder-achievement-jokes-1.webp" }],
+  "art": "A pop-up achievement banner bursting with confetti, with a small pointed wizard's hat perched on its corner.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "wizard", "text": "'You're a wizard, Crawler!' twists Harry Potter's famous 'You're a wizard, Harry.'" },
+    {
+      "id": "two-chicks",
+      "text": "'Two Chicks at the Same Time' quotes Office Space; Martyrs is a brutal French horror film.",
+      "since": { "book": 1, "chapter": 25 }
+    },
+    {
+      "id": "elon",
+      "text": "Dungeonpreneur's 'don't let it go to your head, Elon' jabs at tech billionaire Elon Musk.",
+      "since": { "book": 1, "chapter": 35 }
+    },
+    {
+      "id": "albert",
+      "text": "Albert II, a rhesus monkey, reached space in 1949 but died when his parachute failed.",
+      "since": { "book": 1, "chapter": 39 }
+    },
+    {
+      "id": "dalmatian",
+      "text": "'I'll take the ceramic dalmatian, Pat!': old Wheel of Fortune winners shopped a prize showroom.",
+      "since": { "book": 1, "chapter": 46 }
+    },
+    {
+      "id": "irwin",
+      "text": "Harambe: a zoo gorilla shot in 2016. Steve Irwin: TV's Crocodile Hunter, killed by a stingray.",
+      "since": { "book": 1, "chapter": 47 }
+    }
+  ],
+  "links": [{ "to": "achievements", "relation": "see-also" }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Office_Space",
+    "https://en.wikipedia.org/wiki/Martyrs_(2008_film)",
+    "https://en.wikipedia.org/wiki/Albert_II_(monkey)",
+    "https://en.wikipedia.org/wiki/Wheel_of_Fortune_(American_game_show)",
+    "https://en.wikipedia.org/wiki/Killing_of_Harambe",
+    "https://en.wikipedia.org/wiki/Steve_Irwin"
+  ]
+}

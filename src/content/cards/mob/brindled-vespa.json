@@ -1,0 +1,24 @@
+{
+  "id": "brindled-vespa",
+  "name": "Brindled Vespas",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 42 },
+  "tagline": "Human-sized hornets that hatch from Brindle Grub pupae and spit acid.",
+  "aliases": [{ "text": "Brindled Vespa" }, { "text": "Brindle Vespa" }],
+  "art": "A human-sized hornet bursting from a wet, pulsing pupa sac, with a pair of arms ending in grasping, clawed fingers. Only the top half of its bug face looks like the grub it came from. It spits a glob of white, sizzling acid.",
+  "chips": [{ "kind": "level", "value": 8, "since": { "book": 1, "chapter": 47 } }, { "kind": "floor", "value": 2 }, { "kind": "danger", "value": 3 }],
+  "facts": [
+    { "id": "hatch", "text": "Burst out of the human-sized grub pupae that crowd the Second Floor's halls." },
+    { "id": "acid", "text": "Spit globs of white goo that burn like acid." },
+    { "id": "arms", "text": "A huge hornet body with a pair of arms and grasping, clawed fingers." },
+    { "id": "halved", "text": "The System AI halves their numbers and weakens their acid a little.", "since": { "book": 1, "chapter": 44 } },
+    { "id": "slingshot", "text": "One slingshot hit to a wing grounds them and stops the spitting.", "since": { "book": 1, "chapter": 47 } },
+    { "id": "mongo", "text": "One grabs Mongo to eat him, and Donut beheads it in a flash.", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "links": [
+    { "to": "brindle-grub", "relation": "see-also" },
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "troglodytes", "relation": "see-also" },
+    { "to": "mongo", "relation": "see-also", "since": { "book": 1, "chapter": 47 } }
+  ]
+}

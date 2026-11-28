@@ -4,7 +4,11 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Galactic government whose rules let Borant seize Earth.",
-  "aliases": [{ "text": "the Syndicate" }, { "text": "Syndicate Council", "since": { "book": 2 } }],
+  "aliases": [
+    { "text": "the Syndicate" },
+    { "text": "Syndicate Government", "since": { "book": 1, "chapter": 28 } },
+    { "text": "Syndicate Council", "since": { "book": 2 } }
+  ],
   "images": [{ "src": "syndicate-1.webp" }],
   "art": "A vast intergalactic government seal floating over a chamber of countless alien delegates. It is bureaucratic, legalistic and enormous.",
   "chips": [{ "kind": "role", "value": "Galactic government" }],
@@ -17,7 +21,7 @@
       "since": { "book": 1, "chapter": 4 }
     },
     { "id": "show", "text": "Its favorite show is Dungeon Crawler World; the crawl outearns the mining.", "since": { "book": 1, "chapter": 4 } },
-    { "id": "warning", "text": "An oversight committee formally warns Borant about its deadly 'bugs'.", "since": { "book": 1, "chapter": 37 } },
+    { "id": "warning", "text": "A committee puts Borant on notice over its deadly 'bugs'.", "since": { "book": 1, "chapter": 36 } },
     { "id": "court", "text": "A Syndicate court overrules Borant's appeal after the Third Floor ends.", "since": { "book": 2 } }
   ],
   "links": [

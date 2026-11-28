@@ -1,0 +1,29 @@
+{
+  "id": "pork-boy-snick",
+  "name": "The Pork Boy Snick",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 44 },
+  "tagline": "Viral fan video of Carl and the Maestro. Its maker is unknown.",
+  "aliases": [
+    { "text": "Pork Boy Snick" },
+    { "text": "snick" },
+    { "text": "Carl's Naughty Little Piggie" },
+    { "text": "Maestro sex tape", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "art": "A glowing video thumbnail with a play button, showing only the silhouettes of a big man and a tusked orc in a pink silk shirt, surrounded by trending arrows and laughing alien faces. Nothing explicit.",
+  "chips": [{ "kind": "theme", "value": "Viral fan video" }],
+  "facts": [
+    { "id": "what", "text": "A snick is a fan-fiction video you can watch from any character's point of view." },
+    { "id": "this-one", "text": "This one is short, explicit, flawless, and turns up hours after Carl's interview." },
+    { "id": "names", "text": "Everyone now calls the Maestro 'Pork Boy' and 'Carl's Naughty Little Piggie'." },
+    { "id": "fee", "text": "Carl's appearance fee doubles in an hour, matching Lucia Mar's." },
+    { "id": "ignored", "text": "The Skull Empire asks people to drop the nickname. Nobody does.", "since": { "book": 1 } },
+    { "id": "suspect", "text": "Carl privately suspects the System AI made it.", "since": { "book": 1 } }
+  ],
+  "links": [
+    { "to": "maestro", "relation": "see-also" },
+    { "to": "carl", "relation": "see-also" },
+    { "to": "followers-and-ratings", "relation": "see-also" },
+    { "to": "system-ai", "relation": "see-also", "since": { "book": 1 } }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "puddle-jumper",
+  "name": "Puddle Jumper",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 25 },
+  "tagline": "Donut's teleport spell: a short hop for her party, within eyesight.",
+  "aliases": [{ "text": "Puddle Jumper spell" }],
+  "images": [{ "src": "puddle-jumper-1.webp" }],
+  "art": "A fluffy tortoiseshell Persian cat glowing on a big barefoot man's shoulder as the pair flicker out of one spot in a stone hallway and reappear far down it.",
+  "chips": [{ "kind": "owner", "value": "Donut" }, { "kind": "theme", "value": "Teleport spell" }],
+  "facts": [
+    { "id": "box", "text": "From a spell book in Donut's boss box after the Juicer fight." },
+    { "id": "how", "text": "Moves Donut and up to three others to any spot she can see." },
+    { "id": "cost", "text": "Costs 20 mana, with a ten-second delay and a five-hour cooldown." },
+    { "id": "teleport", "text": "Mordecai: at level 15 it's almost as good as Teleport, a top-tier spell." },
+    { "id": "mana", "text": "With only 26 mana, one cast nearly empties her.", "since": { "book": 1, "chapter": 33 } },
+    { "id": "escape", "text": "It snatches Carl and Donut 500 feet clear of the Rage Elemental.", "since": { "book": 1, "chapter": 40 } }
+  ],
+  "links": [
+    { "to": "donut", "relation": "see-also" },
+    { "to": "juicer", "relation": "see-also" },
+    { "to": "rage-elemental", "relation": "see-also", "since": { "book": 1, "chapter": 40 } }
+  ]
+}

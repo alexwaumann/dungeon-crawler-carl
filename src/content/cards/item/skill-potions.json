@@ -1,0 +1,38 @@
+{
+  "id": "skill-potions",
+  "name": "Skill Potions",
+  "type": "item",
+  "firstSeen": { "book": 1, "chapter": 19 },
+  "tagline": "Potions that raise one particular skill, like Carl's Determine Value.",
+  "aliases": [
+    { "text": "Skill Potion" },
+    { "text": "Determine Value" },
+    { "text": "skill tonic", "since": { "book": 1, "chapter": 25 } },
+    { "text": "Cheat Code Potion", "since": { "book": 1, "chapter": 30 } },
+    { "text": "Legendary Skill Potion", "since": { "book": 1, "chapter": 43 } },
+    { "text": "Potion of Determine Value", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "images": [{ "src": "skill-potions-1.webp" }],
+  "art": "A small corked potion bottle with a plain paper label, beside a glowing inventory list that is shuffling itself into order.",
+  "facts": [
+    { "id": "determine-value", "text": "The first adds a level of Determine Value: Carl can sort his inventory by worth." },
+    { "id": "second", "text": "A second Determine Value dose changes nothing he can see.", "since": { "book": 1, "chapter": 25 } },
+    {
+      "id": "cheat-code",
+      "text": "A Cheat Code Potion expires within minutes; it lifts Carl's Pugilism by 3.",
+      "since": { "book": 1, "chapter": 30 }
+    },
+    { "id": "legendary", "text": "The Maestro hands Frank and Maggie a Legendary one: Find Crawler to 15.", "since": { "book": 1, "chapter": 43 } },
+    {
+      "id": "find-crawler",
+      "text": "At level 15, Find Crawler can locate any named crawler, however far away.",
+      "since": { "book": 1, "chapter": 43 }
+    },
+    { "id": "history", "text": "A third Determine Value adds a History tab, with a surprise in it.", "since": { "book": 1, "chapter": 47 } }
+  ],
+  "links": [
+    { "to": "hud-and-menus", "relation": "see-also" },
+    { "to": "maestro", "relation": "see-also", "since": { "book": 1, "chapter": 43 } },
+    { "to": "maggie-my", "relation": "see-also", "since": { "book": 1, "chapter": 43 } }
+  ]
+}

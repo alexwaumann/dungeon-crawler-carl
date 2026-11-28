@@ -1,36 +1,44 @@
 {
   "id": "andrews-brothers",
-  "name": "Brandon and Chris Andrews",
+  "name": "Brandon An and Chris Andrews",
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 21 },
-  "tagline": "Two crawlers leaving spray-painted signs and a trail of dead goats.",
+  "tagline": "Two crawlers credited with killing a goat monster near a stairs sign.",
   "aliases": [
-    { "text": "Brandon Andrews" },
+    { "text": "Brandon An" },
+    { "text": "Chris Andrews 2" },
     { "text": "Chris Andrews" },
     { "text": "Brandon" },
     { "text": "Chris" },
-    { "text": "Brandon An" },
+    { "text": "Brandon Andrews", "since": { "book": 1, "chapter": 22 } },
     { "text": "the Andrews brothers", "since": { "book": 1, "chapter": 22 } },
     { "text": "Igneous", "since": { "book": 3, "chapter": 8 } }
   ],
   "images": [{ "src": "andrews-brothers-1.webp", "since": { "book": 1, "chapter": 22 } }],
-  "art": "Two brothers in their maintenance-worker clothes: Brandon cheerful, talkative and gesturing at a hand-drawn plan, Chris quiet and watchful a step behind him. They look like ordinary working men who have decided to carry an entire nursing home to safety.",
+  "art": "Two brothers. Brandon: a chubby Black man in a heavy winter jacket, no armour, cheerful, with a comically huge glittering war hammer looped over his shoulder, its round head nearly as wide as a motorbike tyre. Chris: taller and less stocky, a plain metal skullcap, no visible weapon, quiet and watchful a step behind.",
   "chips": [
     { "kind": "species", "value": "Human", "since": { "book": 1, "chapter": 22 } },
     { "kind": "role", "value": "Maintenance men", "since": { "book": 1, "chapter": 26 } },
+    { "kind": "level", "value": 6, "since": { "book": 1, "chapter": 22 } },
+    { "kind": "level", "value": 8, "since": { "book": 1, "chapter": 27 } },
+    { "kind": "level", "value": 9, "since": { "book": 1, "chapter": 37 } },
     { "kind": "floor", "value": 1 },
     { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 31 } },
     { "kind": "floor", "value": 3, "since": { "book": 1, "chapter": 41 } }
   ],
   "facts": [
-    { "id": "signs", "text": "Their \"Stairs + People\" signs and goat kills lead Carl toward them." },
+    { "id": "signs", "text": "Their \"Stairs + People\" signs and goat kills lead Carl to Meadow Lark.", "since": { "book": 1, "chapter": 22 } },
     {
       "id": "no-one-left",
       "text": "Refuse to abandon Meadow Lark's residents; plan to escort them floor by floor.",
       "since": { "book": 1, "chapter": 22 }
     },
     { "id": "talker", "text": "Brandon talks enough for both; his brother Chris barely says a word.", "since": { "book": 1, "chapter": 22 } },
-    { "id": "gear", "text": "Brandon swings a huge glittering hammer; Chris wears a metal skullcap.", "since": { "book": 1, "chapter": 22 } },
+    {
+      "id": "gear",
+      "text": "Brandon swings a huge hammer that crackles with lightning; Chris conjures a magic spear.",
+      "since": { "book": 1, "chapter": 26 }
+    },
     { "id": "day-job", "text": "Maintenance men, not nurses, working overtime on a broken oven that night.", "since": { "book": 1, "chapter": 26 } },
     { "id": "selection", "text": "Brandon stays human on the Third Floor. Chris does not.", "since": { "book": 2, "chapter": 8 } }
   ],

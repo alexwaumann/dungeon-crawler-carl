@@ -2,7 +2,7 @@
   "id": "decoder-fae-folklore",
   "name": "Clurichauns and Laminaks",
   "type": "decoder",
-  "firstSeen": { "book": 1, "chapter": 33 },
+  "firstSeen": { "book": 1, "chapter": 32 },
   "tagline": "The real folklore behind two Second Floor fairy mobs.",
   "aliases": [{ "text": "clurichaun" }, { "text": "cluricaune" }, { "text": "laminak" }, { "text": "lamiak" }, { "text": "leprechaun" }],
   "images": [{ "src": "decoder-fae-folklore-1.webp" }],
@@ -14,7 +14,7 @@
     { "id": "laminak", "text": "Laminaks (lamiak) are Basque water spirits, sometimes pictured with duck feet." },
     { "id": "builders", "text": "Basque tales credit them with bridges built overnight, finished before cockcrow." },
     { "id": "rev-up", "text": "Here both are 'consultants' in Rev-Up, a moonshine sales empire." },
-    { "id": "magic-missile", "text": "These Laminaks even cast Magic Missile." }
+    { "id": "magic-missile", "text": "These Laminaks even cast Magic Missile.", "since": { "book": 1, "chapter": 33 } }
   ],
   "links": [
     { "to": "second-floor", "relation": "see-also" },

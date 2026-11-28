@@ -7,7 +7,7 @@
   "tagline": "War god named on Carl's gauntlet. Meeting him is not recommended.",
   "aliases": [{ "text": "the Exalted Grull" }, { "text": "War God Grull" }],
   "images": [{ "src": "grull-1.webp" }],
-  "art": "A shrine of crude war trophies and blue face paint, with worshippers who shout about glorious death. The god himself is not seen yet.",
+  "art": "Grull himself is not described in Book 1. Show his worshippers instead: a centaur and a horse-headed figure smeared with blue face paint, raising weapons and bellowing about glorious death, with a black, spiked war gauntlet in the foreground.",
   "chips": [
     { "kind": "species", "value": "God" },
     { "kind": "role", "value": "War god" },
@@ -15,7 +15,7 @@
     { "kind": "danger", "value": 5, "since": { "book": 3, "chapter": 33 } }
   ],
   "facts": [
-    { "id": "gauntlet", "text": "Punching his worshippers with Carl's new gauntlet has a tiny chance of summoning him." },
+    { "id": "gauntlet", "text": "Hitting his worshippers with Carl's gauntlet has a 1.5% chance of turning them into Grull." },
     { "id": "fans", "text": "His followers include horses and centaurs, wear blue paint, and crave glorious death." },
     { "id": "paid-gods", "text": "Mordecai says the dungeon has no real gods, only those who pay for it." },
     { "id": "warning", "text": "Odette warns his worshippers start turning up on the next floor.", "since": { "book": 2 } },

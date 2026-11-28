@@ -1,0 +1,18 @@
+{
+  "id": "mrs-parsons",
+  "name": "Mrs. Parsons",
+  "type": "npc",
+  "firstSeen": { "book": 1, "chapter": 1 },
+  "tagline": "Carl's grumpy ground-floor neighbour. The first death he sees.",
+  "aliases": [{ "text": "Mrs Parsons" }, { "text": "Mrs. Parson" }],
+  "images": [{ "src": "mrs-parsons-1.webp" }],
+  "art": "An old woman leaning out of a lit ground-floor apartment window on a freezing winter night, her head wrapped in a towel like a swami's turban, beady eyes narrowed in disapproval at someone below. A dark Seattle apartment building behind her.",
+  "chips": [{ "kind": "species", "value": "Human" }, { "kind": "status", "value": "Dead" }],
+  "facts": [
+    { "id": "complaints", "text": "Lives in a ground-floor flat in Carl's building and loves filing complaints." },
+    { "id": "window", "text": "Leans out in a towel turban at 2 a.m. to see what the racket is." },
+    { "id": "mid-sentence", "text": "Dies mid-sentence when the building is crushed flat." },
+    { "id": "aftermath", "text": "Moments later, Carl finds her head near his feet." }
+  ],
+  "links": [{ "to": "transformation", "relation": "see-also" }, { "to": "carl", "relation": "see-also" }]
+}

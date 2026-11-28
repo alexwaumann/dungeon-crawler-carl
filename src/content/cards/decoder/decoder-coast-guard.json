@@ -1,0 +1,45 @@
+{
+  "id": "decoder-coast-guard",
+  "name": "Coast Guard Words",
+  "type": "decoder",
+  "tagline": "A sailor's old job decoded: the service, the ships and the shorthand.",
+  "aliases": [
+    { "text": "Coast Guard" },
+    { "text": "US Coast Guard" },
+    { "text": "USCG" },
+    { "text": "MK" },
+    { "text": "Machinery Technician" },
+    { "text": "cutter" },
+    { "text": "USCGC Stratton" },
+    { "text": "Stratton" },
+    { "text": "active duty" },
+    { "text": "Bates boots" }
+  ],
+  "art": "A large white ship with a slanted red stripe on its bow cutting through grey waves. In the foreground, an open toolbox and a pair of black zip-up service boots.",
+  "chips": [{ "kind": "theme", "value": "Military" }],
+  "facts": [
+    { "id": "uscg", "text": "The US Coast Guard is a military branch for sea rescue, patrols and boat safety." },
+    {
+      "id": "mk",
+      "text": "An MK, or Machinery Technician, keeps a ship's engines and systems running. Carl was one.",
+      "since": { "book": 1, "chapter": 2 }
+    },
+    { "id": "cutter", "text": "A cutter is any Coast Guard ship 65 feet or longer; crews sleep in narrow 'racks'." },
+    {
+      "id": "stratton",
+      "text": "The USCGC Stratton, where Carl last played D&D, is a real large Coast Guard cutter.",
+      "since": { "book": 1, "chapter": 41 }
+    },
+    {
+      "id": "boots",
+      "text": "Bates zip-up tactical boots match his old service boots, which is why the gift stings.",
+      "since": { "book": 1, "chapter": 43 }
+    }
+  ],
+  "links": [{ "to": "carl", "relation": "see-also", "since": { "book": 1, "chapter": 2 } }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/United_States_Coast_Guard",
+    "https://en.wikipedia.org/wiki/USCGC_Stratton",
+    "https://en.wikipedia.org/wiki/Cutter_(boat)"
+  ]
+}

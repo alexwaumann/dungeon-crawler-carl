@@ -1,0 +1,28 @@
+{
+  "id": "faction-wars",
+  "name": "Faction Wars",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 43 },
+  "tagline": "Ninth-floor war game between nine factions. Donut's crown drafted her in.",
+  "aliases": [{ "text": "Celestial Ascendancy" }],
+  "art": "A war map of a vast underground floor split into nine territories, each marked with a different banner. A small tiara with smoky dark gems lies on the edge of the map.",
+  "chips": [{ "kind": "theme", "value": "Ninth-floor war game" }],
+  "facts": [
+    { "id": "skull-clan", "text": "The Maestro's family clan has won six of the last ten, top three every time." },
+    { "id": "sultanate", "text": "The Blood Sultanate, Donut's crown family, is usually first of the nine eliminated." },
+    { "id": "squim", "text": "Squim seasons skip it: their Battle Royale has no Faction Wars or Celestial Ascendancy." },
+    { "id": "maestro", "text": "The Maestro vows to be there this season as his clan's War Leader." },
+    { "id": "game-within", "text": "Zev: it runs with or without crawlers, 'a game within the game'.", "since": { "book": 1, "chapter": 44 } },
+    {
+      "id": "extinction",
+      "text": "Whole seasons of crawlers often die on the ninth floor, though never before it.",
+      "since": { "book": 1, "chapter": 44 }
+    }
+  ],
+  "links": [
+    { "to": "ninth-floor", "relation": "located-in" },
+    { "to": "sepsis-crown", "relation": "see-also" },
+    { "to": "maestro", "relation": "see-also" },
+    { "to": "skull-empire", "relation": "see-also", "since": { "book": 1, "chapter": 44 } }
+  ]
+}

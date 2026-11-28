@@ -6,7 +6,7 @@
   "tagline": "Frank Q's supposedly dead partner. Very alive, very armed, five skulls.",
   "aliases": [{ "text": "Maggie" }, { "text": "Maggie Mai" }, { "text": "Maggie Mae" }, { "text": "Infiltrator", "since": { "book": 4, "chapter": 14 } }],
   "images": [{ "src": "maggie-my-1.webp" }],
-  "art": "An athletic woman of about forty with close-cropped brown hair and a hard, watchful face. She stands slightly behind her partner, hand near a weapon, playing the part of a harmless mother.",
+  "art": "An athletic white woman of about forty with close-cropped brown hair and a hard, watchful face. She wears shining metallic trousers and boots and a leather jacket with both sleeves, a pistol in her hand, half-faded as if stepping out of a stealth field. No child or family cues.",
   "chips": [
     { "kind": "species", "value": "Human" },
     { "kind": "role", "value": "Player killer" },

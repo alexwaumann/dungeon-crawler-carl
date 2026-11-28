@@ -1,0 +1,51 @@
+{
+  "id": "decoder-seattle",
+  "name": "Seattle and Washington State",
+  "type": "decoder",
+  "tagline": "A quick guide to the city and state where the story starts.",
+  "aliases": [
+    { "text": "Seattle" },
+    { "text": "Washington State" },
+    { "text": "Pacific Northwest" },
+    { "text": "Cascades" },
+    { "text": "Cascade Range" },
+    { "text": "Yakima", "since": { "book": 1, "chapter": 8 } },
+    { "text": "Puget Sound", "since": { "book": 1, "chapter": 15 } },
+    { "text": "Seahawks", "since": { "book": 1, "chapter": 20 } },
+    { "text": "Lake Washington", "since": { "book": 1, "chapter": 21 } },
+    { "text": "I-5", "since": { "book": 1, "chapter": 21 } },
+    { "text": "Wenatchee", "since": { "book": 1, "chapter": 22 } }
+  ],
+  "art": "A rainy city skyline of towers and a tall needle-shaped observation tower beside a grey sea inlet, a ferry crossing, with snowy mountains on the far horizon.",
+  "chips": [{ "kind": "theme", "value": "Real world" }],
+  "facts": [
+    { "id": "seattle", "text": "Seattle is the biggest city in Washington State, in the rainy US Northwest." },
+    { "id": "cascades", "text": "The Cascades are the mountains east of Seattle; winter storms close the passes." },
+    {
+      "id": "puget",
+      "text": "Puget Sound is the sea inlet on Seattle's west side. The dungeon map's edge sits there.",
+      "since": { "book": 1, "chapter": 15 }
+    },
+    {
+      "id": "seahawks",
+      "text": "The Seahawks are Seattle's American football team; Frank Q wears their beanie.",
+      "since": { "book": 1, "chapter": 20 }
+    },
+    {
+      "id": "lake",
+      "text": "Lake Washington walls the city's east side; I-5 is its main north–south freeway.",
+      "since": { "book": 1, "chapter": 21 }
+    },
+    {
+      "id": "towns",
+      "text": "Yakima and Wenatchee lie across the mountains. Meadow Lark's residents came from Wenatchee.",
+      "since": { "book": 1, "chapter": 22 }
+    }
+  ],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Seattle",
+    "https://en.wikipedia.org/wiki/Puget_Sound",
+    "https://en.wikipedia.org/wiki/Cascade_Range",
+    "https://en.wikipedia.org/wiki/Wenatchee,_Washington"
+  ]
+}

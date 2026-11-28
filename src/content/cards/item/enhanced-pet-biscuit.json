@@ -4,15 +4,20 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Mystery pet treat with over a hundred effects, some of them disastrous.",
-  "aliases": [{ "text": "pet biscuit" }, { "text": "the biscuit" }, { "text": "dog biscuit" }],
+  "aliases": [
+    { "text": "pet biscuit" },
+    { "text": "Pet Biscuits" },
+    { "text": "the biscuit" },
+    { "text": "dog biscuit" },
+    { "text": "Enhanced Growth", "since": { "book": 1, "chapter": 7 } }
+  ],
   "images": [{ "src": "enhanced-pet-biscuit-1.webp" }],
-  "art": "An ordinary-looking bone-shaped pet treat glowing faintly with sparkles in a loot-box nest. It looks innocent and is about to change everything.",
-  "chips": [{ "kind": "rarity", "value": "Legendary", "since": { "book": 1, "chapter": 6 } }],
+  "art": "A tiny, round, brown cat treat, smaller than a fingernail, hard with a crumbly texture, sitting on a big man's palm. It looks completely ordinary.",
   "facts": [
-    { "id": "odds", "text": "Roughly half its effects are good; the rest range from meh to catastrophe." },
-    { "id": "sell", "text": "Carl weighs selling it, since he still has no pants or shoes." },
-    { "id": "cat-bonus", "text": "His Legendary Pet Box reward for being first in with a cat.", "since": { "book": 1, "chapter": 6 } },
-    { "id": "snatch", "text": "Donut snatches it from his hand and melts into a furry heap.", "since": { "book": 1, "chapter": 6 } },
+    { "id": "safe-zone", "text": "In a safe zone, a bad result just teleports the pet up to a mile away." },
+    { "id": "cat-bonus", "text": "Came in his Legendary Pet Box, a prize for being first in with a cat." },
+    { "id": "snatch", "text": "Donut snatches it from his hand and melts into a quivering, hairy blob." },
+    { "id": "regular", "text": "Plain pet biscuits feed a pet for a whole day. Pets can't resist them." },
     { "id": "growth", "text": "Result: Enhanced Growth. Donut talks, thinks, and levels with boosted stats.", "since": { "book": 1, "chapter": 7 } },
     { "id": "crawler", "text": "It made her a full crawler, so his pet-healing scroll finds no target.", "since": { "book": 1, "chapter": 24 } }
   ],

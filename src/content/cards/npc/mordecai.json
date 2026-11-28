@@ -9,18 +9,19 @@
     { "text": "Mordechai" },
     { "text": "Mordekai" },
     { "text": "Mortacai" },
-    { "text": "game guide", "since": { "book": 1, "chapter": 3 } },
+    { "text": "Morty", "since": { "book": 1, "chapter": 3 } },
+    { "text": "Rat Hooligan", "since": { "book": 1, "chapter": 3 } },
     { "text": "Changeling", "since": { "book": 1, "chapter": 3 } },
     { "text": "Skyfowl", "since": { "book": 1, "chapter": 3 } },
+    { "text": "game guide", "since": { "book": 1, "chapter": 8 } },
     { "text": "Bugaboo", "since": { "book": 1, "chapter": 35 } },
-    { "text": "Morty", "since": { "book": 5, "chapter": 50 } },
     { "text": "Uncle Morty", "since": { "book": 5, "chapter": 50 } }
   ],
   "images": [{ "src": "mordecai-1.webp" }],
-  "art": "A bearded, rat-like humanoid about a head shorter than an average man, wearing a black vest, blue trousers and worn sandals, standing in a cluttered guild room. He looks weary, sardonic and far older than he seems.",
+  "art": "A bearded, rat-like humanoid about a head shorter than a big man, with furry hands, wearing a black vest, blue trousers and well-worn sandals, standing in a classroom-sized guild room with a fireplace, a bed and shelves of framed photos of eagle-like bird people. He looks weary and sardonic.",
   "chips": [
     { "kind": "role", "value": "Guildmaster" },
-    { "kind": "role", "value": "Game guide", "since": { "book": 1, "chapter": 3 } },
+    { "kind": "role", "value": "Game guide", "since": { "book": 1, "chapter": 8 } },
     { "kind": "role", "value": "Donut's manager", "since": { "book": 2, "chapter": 1 } },
     { "kind": "species", "value": "Rat-kin", "since": { "book": 1, "chapter": 3 } },
     { "kind": "species", "value": "Bugaboo", "since": { "book": 1, "chapter": 35 } },
@@ -31,14 +32,18 @@
     { "kind": "floor", "value": 3, "since": { "book": 2, "chapter": 1 } }
   ],
   "facts": [
-    { "id": "splinter", "text": "A rat-man in sandals who slept through the dungeon opening. Carl thinks Master Splinter." },
-    { "id": "urn", "text": "Donut knocks over the urn holding his mother's ashes.", "since": { "book": 1, "chapter": 3 } },
+    { "id": "splinter", "text": "A bearded rat-man who slept through the dungeon opening. Carl thinks Master Splinter." },
     {
       "id": "ex-crawler",
-      "text": "Former crawler from another world: born an eagle-like Skyfowl, crawled as a shapeshifting Changeling.",
+      "text": "Ex-crawler from another world: born an eagle-like Skyfowl, reached the Eleventh Floor as a Changeling.",
       "since": { "book": 1, "chapter": 3 }
     },
-    { "id": "final-tour", "text": "Took an exit deal to work as a guide; Earth's season is his last tour.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "final-tour", "text": "Took a deal to work as a guide; Earth's season is his last tour.", "since": { "book": 1, "chapter": 4 } },
+    {
+      "id": "indenture",
+      "text": "Odette: the season only counts toward his freedom if a crawler of his reaches Floor 4.",
+      "since": { "book": 1, "chapter": 29 }
+    },
     { "id": "new-forms", "text": "The dungeon gives him a new body each floor. On the Second, a Bugaboo.", "since": { "book": 1, "chapter": 35 } },
     { "id": "manager", "text": "Donut's class quietly makes him her full-time manager.", "since": { "book": 2, "chapter": 1 } }
   ],
@@ -47,7 +52,7 @@
     { "to": "donut", "relation": "guide-of", "since": { "book": 1, "chapter": 8 } },
     { "to": "tutorial-guild-hall", "relation": "runs" },
     { "to": "first-floor", "relation": "located-in" },
-    { "to": "borant-corporation", "relation": "member-of", "since": { "book": 1, "chapter": 4 } },
+    { "to": "borant-corporation", "relation": "member-of", "since": { "book": 1, "chapter": 29 } },
     { "to": "odette", "relation": "see-also", "since": { "book": 1, "chapter": 29 } }
   ],
   "sources": [

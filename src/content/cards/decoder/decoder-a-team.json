@@ -1,0 +1,46 @@
+{
+  "id": "decoder-a-team",
+  "name": "The A-Team and Other 80s TV",
+  "type": "decoder",
+  "tagline": "Eighties action shows, the kind that ran in reruns all day.",
+  "aliases": [
+    { "text": "The A-Team" },
+    { "text": "A-Team" },
+    { "text": "B.A. Baracus" },
+    { "text": "Mr. T" },
+    { "text": "Murdock" },
+    { "text": "Hannibal Smith" },
+    { "text": "Knight Rider" },
+    { "text": "KITT" },
+    { "text": "MacGyver" },
+    { "text": "Stargate" }
+  ],
+  "art": "A battered dark van with a red stripe parked beside a sleek black talking car with a red scanner light, a roll of duct tape and a paperclip on the bumper. A boxy old TV glows behind them.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "show", "text": "The A-Team (1983–87): four ex-soldiers on the run fix problems with improvised gear." },
+    { "id": "crew", "text": "Hannibal plans, Face charms, B.A. Baracus fights, and 'Howling Mad' Murdock flies." },
+    {
+      "id": "tv",
+      "text": "Donut learned it from the channel Carl left on: A-Team reruns and Charles Bronson films.",
+      "since": { "book": 1, "chapter": 13 }
+    },
+    { "id": "goblins", "text": "Donut names three goblins B.A., Face and Murdock, after the team.", "since": { "book": 1, "chapter": 15 } },
+    {
+      "id": "knight-rider",
+      "text": "Knight Rider (1982–86): a crime fighter and his talking car. Donut says Carl loves it.",
+      "since": { "book": 1, "chapter": 24 }
+    },
+    {
+      "id": "macgyver",
+      "text": "MacGyver: an agent who escapes using whatever junk is lying around. Donut means the original.",
+      "since": { "book": 1, "chapter": 26 }
+    }
+  ],
+  "links": [{ "to": "goblins", "relation": "see-also", "since": { "book": 1, "chapter": 15 } }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/The_A-Team",
+    "https://en.wikipedia.org/wiki/Knight_Rider_(1982_TV_series)",
+    "https://en.wikipedia.org/wiki/MacGyver_(1985_TV_series)"
+  ]
+}

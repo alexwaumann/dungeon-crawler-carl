@@ -1,0 +1,23 @@
+{
+  "id": "creators-fee",
+  "name": "Accounts Tab and Creator's Fee",
+  "type": "system",
+  "firstSeen": { "book": 1, "chapter": 44 },
+  "tagline": "Where Carl's invention royalties pile up, minus the dungeon's cut.",
+  "aliases": [{ "text": "Creator's Fee" }, { "text": "ACCOUNTS tab" }, { "text": "Cash Out" }],
+  "art": "A floating game-menu tab labelled ACCOUNTS, holding one line about a moonshine-jug royalty, a small Cash Out button, and fine print too tiny to read.",
+  "chips": [{ "kind": "owner", "value": "Carl" }, { "kind": "theme", "value": "Royalty account" }],
+  "facts": [
+    { "id": "tab", "text": "An Admin notice adds a new ACCOUNTS tab to Carl's interface." },
+    { "id": "jug", "text": "It tracks his Jug O'Boom royalty: one gold coin per kill. Four so far." },
+    { "id": "fee", "text": "Cashing out costs two coins plus a 25% deposit fee, rounded up." },
+    { "id": "robbery", "text": "Carl calls it highway robbery: four coins would net him one." },
+    { "id": "forfeit", "text": "The count updates daily, and anything not cashed out is lost if he dies." }
+  ],
+  "links": [
+    { "to": "jug-o-boom", "relation": "see-also" },
+    { "to": "dungeon-codex", "relation": "see-also" },
+    { "to": "gold-coins", "relation": "see-also" },
+    { "to": "hud-and-menus", "relation": "see-also" }
+  ]
+}

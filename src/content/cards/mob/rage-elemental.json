@@ -6,7 +6,7 @@
   "tagline": "Bathroom-rule enforcer from the 13th floor. Kills your whole party.",
   "aliases": [{ "text": "Rage Elemental" }, { "text": "the elemental" }, { "text": "Rage Elementals" }],
   "images": [{ "src": "rage-elemental-1.webp", "since": { "book": 1, "chapter": 38 } }],
-  "art": "A towering cloud of churning black and purple smoke with a skull-like face and real, glassy obsidian claws reaching out of the haze. Arrows pass straight through it. (Its look is first described in Book 1 ch38; date the image from there.)",
+  "art": "A fifteen-foot, equally wide mass of sizzling black and purple smoke on six legs, each tipped with rake-sized obsidian claws; the two front claws are longer, with extra finger joints. In the smoke flickers a huge horned skull, like a badger's with curved goat horns, its eyes glowing red fire that pours smoke. Only the claws look solid. (First described in Book 1 Ch. 38; date the image there.)",
   "chips": [
     { "kind": "species", "value": "Elemental" },
     { "kind": "floor", "value": 2 },
@@ -19,7 +19,7 @@
     { "id": "jack", "text": "Summoned when Jack pees on a wall during Meadow Lark's escape.", "since": { "book": 1, "chapter": 38 } },
     { "id": "deaths", "text": "It kills Yolanda and Randall before the group reaches safety.", "since": { "book": 1, "chapter": 38 } },
     { "id": "souls", "text": "Said to vanish only after claiming 666 souls.", "since": { "book": 1, "chapter": 38 } },
-    { "id": "smoke", "text": "Its body is smoke; only the claws are solid. Explosives work best.", "since": { "book": 1, "chapter": 39 } },
+    { "id": "smoke", "text": "Arrows shatter on its smoke; only the claws are solid. Bombs do hurt it.", "since": { "book": 1, "chapter": 39 } },
     { "id": "stairwell", "text": "Carl lures it into a stairwell, where mobs dissolve.", "since": { "book": 1, "chapter": 40 } }
   ],
   "links": [

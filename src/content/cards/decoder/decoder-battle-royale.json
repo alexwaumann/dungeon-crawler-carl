@@ -1,0 +1,27 @@
+{
+  "id": "decoder-battle-royale",
+  "name": "Battle Royale",
+  "type": "decoder",
+  "tagline": "Last-one-standing format: everybody fights until a single winner remains.",
+  "aliases": [{ "text": "battle royale" }, { "text": "last one standing" }, { "text": "last man standing" }, { "text": "Hunger Games" }, { "text": "Fortnite" }],
+  "art": "A crowded round arena seen from above, dozens of tiny fighters clashing while a glowing ring shrinks around them. A single winner's crown hovers over the centre.",
+  "chips": [{ "kind": "theme", "value": "Gaming slang" }],
+  "facts": [
+    { "id": "meaning", "text": "A battle royale drops a crowd of fighters into one arena; only one walks out." },
+    { "id": "film", "text": "The name comes from Battle Royale, a 2000 Japanese film about students forced to fight." },
+    { "id": "games", "text": "Shooters like Fortnite and PUBG made it one of the biggest video-game formats." },
+    {
+      "id": "squim",
+      "text": "Mordecai says the Squim Conglomerate runs its seasons this way: one world, one champion.",
+      "since": { "book": 1, "chapter": 4 }
+    },
+    {
+      "id": "aryl",
+      "text": "Squim's last season, Battle for the Planet Aryl, set whole crowds against each other.",
+      "since": { "book": 1, "chapter": 14 }
+    },
+    { "id": "no-segments", "text": "The Maestro grumbles that Battle Royale seasons have no Faction Wars.", "since": { "book": 1, "chapter": 43 } }
+  ],
+  "links": [{ "to": "decoder-seeded-worlds", "relation": "see-also", "since": { "book": 1, "chapter": 14 } }],
+  "sources": ["https://en.wikipedia.org/wiki/Battle_royale_game", "https://en.wikipedia.org/wiki/Battle_Royale_(film)"]
+}

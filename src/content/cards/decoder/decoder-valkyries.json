@@ -1,0 +1,33 @@
+{
+  "id": "decoder-valkyries",
+  "name": "Valkyries and Shieldmaidens",
+  "type": "decoder",
+  "tagline": "Norse warrior women of myth and saga, and their famous helmets.",
+  "aliases": [
+    { "text": "Valkyrie" },
+    { "text": "Valkyries" },
+    { "text": "Brynhild" },
+    { "text": "Brynhildr" },
+    { "text": "Brunhilde" },
+    { "text": "shieldmaiden" },
+    { "text": "shield-maiden" },
+    { "text": "Valhalla" },
+    { "text": "Norse mythology" }
+  ],
+  "art": "A Norse warrior woman in a winged helmet and breastplate on a rocky outcrop, spear raised, ravens circling overhead. A ring of fire glows faintly behind her.",
+  "chips": [{ "kind": "theme", "value": "Folklore" }],
+  "facts": [
+    { "id": "valkyries", "text": "In Norse myth, Valkyries choose which warriors die in battle and carry them to Valhalla." },
+    { "id": "helmets", "text": "Opera and later art gave them winged helmets, breastplates and spears." },
+    { "id": "brynhild", "text": "Brynhild is the most famous Valkyrie: Odin puts her to sleep for defying him." },
+    { "id": "shieldmaidens", "text": "Shieldmaidens are the women warriors of Norse sagas, fighting alongside men." },
+    {
+      "id": "recap",
+      "text": "A recap shows a woman in snow gear and a Valkyrie helmet, firing a fiery crossbow.",
+      "since": { "book": 1, "chapter": 20 }
+    },
+    { "id": "daughters", "text": "Her name is Hekla, and her all-woman party is Brynhild's Daughters.", "since": { "book": 1, "chapter": 39 } }
+  ],
+  "links": [{ "to": "hekla", "relation": "see-also", "since": { "book": 1, "chapter": 39 } }],
+  "sources": ["https://en.wikipedia.org/wiki/Valkyrie", "https://en.wikipedia.org/wiki/Brynhildr", "https://en.wikipedia.org/wiki/Shield-maiden"]
+}

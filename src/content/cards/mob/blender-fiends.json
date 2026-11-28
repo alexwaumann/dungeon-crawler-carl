@@ -1,0 +1,18 @@
+{
+  "id": "blender-fiends",
+  "name": "Blender Fiends",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 20 },
+  "tagline": "Mobs that grew stronger with every blend. Pulled after killing 15,000 crawlers.",
+  "aliases": [{ "text": "Blender Fiend" }],
+  "images": [{ "src": "blender-fiends-1.webp" }],
+  "art": "Never shown in the book. Emblem: a kitchen blender jar filled with swirling, shadowy monster shapes merging into one.",
+  "chips": [{ "kind": "floor", "value": 1 }, { "kind": "status", "value": "Removed" }, { "kind": "danger", "value": 5 }],
+  "facts": [
+    { "id": "removed", "text": "Removed from the First Floor after wiping out 15,000 crawlers in one day." },
+    { "id": "blend", "text": "Their collective grows stronger every time they, ahem, blend." },
+    { "id": "lower", "text": "Borant promises to bring them back on a lower floor." },
+    { "id": "unseen", "text": "Carl never meets one in Book 1.", "since": { "book": 1 } }
+  ],
+  "links": [{ "to": "first-floor", "relation": "located-in" }, { "to": "borant-corporation", "relation": "see-also" }]
+}

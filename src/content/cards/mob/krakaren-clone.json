@@ -1,12 +1,12 @@
 {
   "id": "krakaren-clone",
-  "name": "Krakaren Clone (Second Floor)",
+  "name": "Krakaren Clone",
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 34 },
-  "tagline": "Immobile tentacle monster covered in screaming mouths. Runs a moonshine scheme.",
-  "aliases": [{ "text": "Krakaren" }, { "text": "Kraken" }, { "text": "Krakaran" }, { "text": "Krakaren Prime" }],
-  "images": [{ "src": "krakaren-clone-1.webp" }],
-  "art": "A twenty-foot immobile octopus-like monster with a beak and clusters of eyes, its fifteen-foot pink tentacles covered in screaming human mouths with bright red lips. It drips snot, sells something, and looks like it wants to speak to the manager.",
+  "tagline": "Tentacle monster covered in screaming mouths, atop the Rev-Up moonshine scheme.",
+  "aliases": [{ "text": "Krakaren Prime" }, { "text": "Krakaren Clone (Second Floor)" }, { "text": "Kraken" }, { "text": "Krakaran" }],
+  "images": [{ "src": "krakaren-clone-1.webp", "since": { "book": 1, "chapter": 35 } }],
+  "art": "A twenty-foot octopus-like monster slumped against a cinder-block wall, with a beaked mouth, a cluster of eyes and black streaks running down its body like smeared mascara. Its fifteen-foot pink tentacles are covered in frisbee-sized human mouths with bright red lips, screaming and dripping snot. Safe from Book 1, Ch. 35; before that only the mouth-covered tentacles are seen.",
   "chips": [
     { "kind": "role", "value": "Neighborhood boss" },
     { "kind": "level", "value": 10 },
@@ -15,12 +15,16 @@
     { "kind": "status", "value": "Dead", "since": { "book": 1, "chapter": 35 } }
   ],
   "facts": [
+    { "id": "rev-up", "text": "Sits at the top of Rev-Up: laminaks manage, clurichauns fill the jugs." },
+    { "id": "mouths", "text": "Fifteen-foot pink tentacles lined with screaming, red-lipped human mouths." },
     { "id": "clone", "text": "Not the Krakaren, a Krakaren: kill one and the original births two." },
-    { "id": "mouths", "text": "Pink tentacles lined with red-lipped mouths that drip the Taint." },
-    { "id": "measles", "text": "A thinner tentacle sprays green mist carrying Vigorous Measles." },
-    { "id": "rev-up", "text": "The boss at the top of the Rev-Up moonshine pyramid scheme." },
-    { "id": "jug", "text": "Killed by a revived Clurichaun carrying a jug bomb into its room.", "since": { "book": 1, "chapter": 35 } },
-    { "id": "caricature", "text": "Mordecai says it is loosely based on a real alien species.", "since": { "book": 1, "chapter": 35 } }
+    { "id": "taint", "text": "Its dripping snot gives the Taint; a thinner tentacle sprays Vigorous Measles." },
+    { "id": "jug", "text": "Killed by a revived clurichaun carrying a jug bomb into its room.", "since": { "book": 1, "chapter": 35 } },
+    {
+      "id": "caricature",
+      "text": "Carl guesses it mocks a real alien species; Mordecai says he's mostly right.",
+      "since": { "book": 1, "chapter": 35 }
+    }
   ],
   "links": [{ "to": "second-floor", "relation": "boss-of" }, { "to": "jug-o-boom", "relation": "see-also" }],
   "sources": ["https://dungeon-crawler-carl.fandom.com/wiki/Krakaren_Clone_%28Second_Floor%29", "https://dungeon-crawler-carl.fandom.com/wiki/Krakaren"]

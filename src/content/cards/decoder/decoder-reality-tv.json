@@ -1,0 +1,32 @@
+{
+  "id": "decoder-reality-tv",
+  "name": "Reality TV and Game Shows",
+  "type": "decoder",
+  "tagline": "Survivor, The Running Man and other TV the book name-drops.",
+  "aliases": [
+    { "text": "Survivor" },
+    { "text": "The Running Man" },
+    { "text": "Running Man" },
+    { "text": "reality TV" },
+    { "text": "Jerry Springer" },
+    { "text": "Divorce Court" },
+    { "text": "Judge Judy" },
+    { "text": "COPS" }
+  ],
+  "art": "An old boxy television flickering between channels: a man running from spotlights through a neon game-show maze, a tropical island with torches, and a courtroom gavel.",
+  "chips": [{ "kind": "theme", "value": "Pop culture" }],
+  "facts": [
+    { "id": "survivor", "text": "Survivor (2000–) strands contestants in the wild; each episode they vote someone off." },
+    { "id": "running-man", "text": "The Running Man (1987): convicts flee armed hunters on a deadly TV game show." },
+    { "id": "mordecai", "text": "Mordecai loved Survivor, but calls the crawl more a Running Man situation.", "since": { "book": 1, "chapter": 4 } },
+    { "id": "springer", "text": "The Jerry Springer Show was a tabloid talk show known for brawls and a hooting crowd." },
+    { "id": "court", "text": "Divorce Court and Judge Judy put real squabbles in front of a TV judge." },
+    { "id": "cops", "text": "COPS follows real police on patrol with handheld cameras." }
+  ],
+  "links": [{ "to": "dungeon-crawler-world-show", "relation": "see-also", "since": { "book": 1, "chapter": 4 } }],
+  "sources": [
+    "https://en.wikipedia.org/wiki/Survivor_(American_TV_series)",
+    "https://en.wikipedia.org/wiki/The_Running_Man_(1987_film)",
+    "https://en.wikipedia.org/wiki/The_Jerry_Springer_Show"
+  ]
+}

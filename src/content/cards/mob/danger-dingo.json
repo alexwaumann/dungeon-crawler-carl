@@ -1,0 +1,24 @@
+{
+  "id": "danger-dingo",
+  "name": "Danger Dingoes",
+  "type": "mob",
+  "firstSeen": { "book": 1, "chapter": 30 },
+  "tagline": "Mastiff-sized dingoes with corpse-paint faces and absurdly long fangs.",
+  "aliases": [{ "text": "Danger Dingo" }],
+  "images": [{ "src": "danger-dingo-1.webp" }],
+  "art": "Huge wild dogs the size of mastiffs, with absurdly long, sharp fangs that look almost prehistoric and white fur patterns on their faces like heavy-metal corpse paint, snarling down a cinder-block corridor.",
+  "chips": [{ "kind": "level", "value": 5 }, { "kind": "floor", "value": 2 }, { "kind": "danger", "value": 2 }],
+  "facts": [
+    { "id": "metal", "text": "The dungeon's notes say they have a soft spot for black metal bands." },
+    { "id": "donut", "text": "Donut hates dogs; she kills the first two in seconds and shreds the corpses." },
+    { "id": "gold", "text": "They drop poor dingo pelts, and one drops Carl's first gold coins." },
+    { "id": "kennel", "text": "Ralph's kobolds keep them caged and scarred as fighters in a dog-pound pit.", "since": { "book": 1, "chapter": 45 } },
+    { "id": "biscuits", "text": "Carl feeds each caged one a pet biscuit; freed, they turn on their masters.", "since": { "book": 1, "chapter": 45 } },
+    { "id": "ralph", "text": "One swallows Ralph whole, then pays for it.", "since": { "book": 1, "chapter": 45 } }
+  ],
+  "links": [
+    { "to": "second-floor", "relation": "located-in" },
+    { "to": "ralph", "relation": "enemy", "since": { "book": 1, "chapter": 45 } },
+    { "to": "pets-and-taming", "relation": "see-also", "since": { "book": 1, "chapter": 47 } }
+  ]
+}

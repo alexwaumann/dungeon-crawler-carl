@@ -1,0 +1,21 @@
+{
+  "id": "king-rust",
+  "name": "King Rust",
+  "type": "npc",
+  "firstSeen": { "book": 1 },
+  "tagline": "King of the Skull Empire, newly arrived in orbit around Earth.",
+  "art": "King Rust is never seen or described in Book 1. Show Earth from orbit with a single bright point of light, an arriving royal ship, drawing close to it, and a heavy crown floating as an emblem above.",
+  "chips": [{ "kind": "role", "value": "King" }, { "kind": "allegiance", "value": "Skull Empire" }],
+  "facts": [
+    { "id": "orbit", "text": "Has recently arrived in Earth orbit." },
+    { "id": "father", "text": "Father of the Maestro and Prince Stalwart, and funds their show." },
+    { "id": "quiet", "text": "Stays 'oddly quiet' about the Pork Boy video, Odette reports." },
+    { "id": "spokesperson", "text": "His family's spokesperson asks fans to stop saying 'Carl's Naughty Little Piggie'. Nobody does." }
+  ],
+  "links": [
+    { "to": "skull-empire", "relation": "leads" },
+    { "to": "maestro", "relation": "family" },
+    { "to": "prince-stalwart", "relation": "family" },
+    { "to": "pork-boy-snick", "relation": "see-also" }
+  ]
+}

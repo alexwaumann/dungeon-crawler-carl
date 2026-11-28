@@ -1,0 +1,23 @@
+{
+  "id": "production-trailer",
+  "name": "Production Trailers",
+  "type": "place",
+  "firstSeen": { "book": 1, "chapter": 28 },
+  "tagline": "Rooms on Earth's surface where crawlers are beamed to film shows.",
+  "aliases": [{ "text": "production trailer" }, { "text": "green room" }, { "text": "rental trailer", "since": { "book": 1, "chapter": 41 } }],
+  "images": [{ "src": "production-trailer-1.webp" }],
+  "art": "A plush green room aboard a boat: a blue crushed-velvet couch, thick blue carpet, a bar with a fruit basket beside a stemmed bowl of cat food, and a round door that opens like a camera shutter.",
+  "chips": [{ "kind": "role", "value": "TV studio" }],
+  "facts": [
+    { "id": "surface", "text": "On the planet's surface; Odette's is a yacht-sized boat at sea." },
+    { "id": "no-menus", "text": "Crawlers' menus don't work inside, and the trailers have their own rules." },
+    { "id": "green-room", "text": "Odette's waiting room is plush blue velvet, with fruit and cat food." },
+    { "id": "holo", "text": "The set and audience are holograms; walk too far and you hit a wall." },
+    { "id": "rental", "text": "Cheaper shows rent a bare, closet-sized trailer: two chairs, no snacks.", "since": { "book": 1, "chapter": 41 } }
+  ],
+  "links": [
+    { "to": "after-hours-with-odette", "relation": "see-also" },
+    { "to": "senegal-production-systems", "relation": "see-also", "since": { "book": 1, "chapter": 41 } },
+    { "to": "death-watch-extreme-dungeon-mayhem", "relation": "see-also", "since": { "book": 1, "chapter": 41 } }
+  ]
+}
