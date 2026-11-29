@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "Floating brains with jellyfish tentacles whose psychic attack gives crushing headaches.",
   "aliases": [{ "text": "Mind Horror" }],
+  "images": [{ "src": "mind-horror-1.webp" }],
   "art": "Floating, brain-shaped bodies with tangles of jellyfish-like tentacles hanging beneath, drifting slowly like small blimps down a cinder-block corridor.",
   "chips": [{ "kind": "level", "value": 4 }, { "kind": "floor", "value": 2 }, { "kind": "danger", "value": 2 }],
   "facts": [

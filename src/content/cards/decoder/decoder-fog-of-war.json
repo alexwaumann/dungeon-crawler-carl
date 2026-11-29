@@ -4,6 +4,7 @@
   "type": "decoder",
   "tagline": "The blank, hidden part of a game map you haven't explored yet.",
   "aliases": [{ "text": "fog of war" }, { "text": "map fog" }],
+  "images": [{ "src": "decoder-fog-of-war-1.webp" }],
   "art": "A glowing map on a dark table: one half lit with corridors and coloured dots, the other half swallowed by swirling grey mist. A tiny green dot stands right at the edge.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

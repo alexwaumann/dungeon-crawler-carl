@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1 },
   "tagline": "Pricey gadget for stowing a bonded pet safely in your inventory.",
   "aliases": [{ "text": "pet carrier" }],
+  "images": [{ "src": "pet-carrier-1.webp" }],
   "art": "The book does not describe one. A sturdy little travel carrier with a glowing magical latch.",
   "facts": [
     { "id": "odette", "text": "Odette mentions it on her show." },

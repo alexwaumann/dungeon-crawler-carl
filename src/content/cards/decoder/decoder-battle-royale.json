@@ -4,6 +4,7 @@
   "type": "decoder",
   "tagline": "Last-one-standing format: everybody fights until a single winner remains.",
   "aliases": [{ "text": "battle royale" }, { "text": "last one standing" }, { "text": "last man standing" }, { "text": "Hunger Games" }, { "text": "Fortnite" }],
+  "images": [{ "src": "decoder-battle-royale-1.webp" }],
   "art": "A crowded round arena seen from above, dozens of tiny fighters clashing while a glowing ring shrinks around them. A single winner's crown hovers over the centre.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

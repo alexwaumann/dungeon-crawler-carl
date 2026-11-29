@@ -14,6 +14,7 @@
     { "text": "chonky" },
     { "text": "flat-faced" }
   ],
+  "images": [{ "src": "decoder-cat-words-1.webp" }],
   "art": "A fluffy, flat-faced long-haired cat with a mottled dark-and-amber coat, mid-sprint across a rug with ears back and tail puffed, motion lines streaming behind her.",
   "chips": [{ "kind": "theme", "value": "Cats" }],
   "facts": [

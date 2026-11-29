@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1 },
   "tagline": "King of the Skull Empire, newly arrived in orbit around Earth.",
+  "images": [{ "src": "king-rust-1.webp" }],
   "art": "King Rust is never seen or described in Book 1. Show Earth from orbit with a single bright point of light, an arriving royal ship, drawing close to it, and a heavy crown floating as an emblem above.",
   "chips": [{ "kind": "role", "value": "King" }, { "kind": "allegiance", "value": "Skull Empire" }],
   "facts": [

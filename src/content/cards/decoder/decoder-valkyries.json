@@ -14,6 +14,7 @@
     { "text": "Valhalla" },
     { "text": "Norse mythology" }
   ],
+  "images": [{ "src": "decoder-valkyries-1.webp" }],
   "art": "A Norse warrior woman in a winged helmet and breastplate on a rocky outcrop, spear raised, ravens circling overhead. A ring of fire glows faintly behind her.",
   "chips": [{ "kind": "theme", "value": "Folklore" }],
   "facts": [

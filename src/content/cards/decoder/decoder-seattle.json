@@ -16,6 +16,7 @@
     { "text": "I-5", "since": { "book": 1, "chapter": 21 } },
     { "text": "Wenatchee", "since": { "book": 1, "chapter": 22 } }
   ],
+  "images": [{ "src": "decoder-seattle-1.webp" }],
   "art": "A rainy city skyline of towers and a tall needle-shaped observation tower beside a grey sea inlet, a ferry crossing, with snowy mountains on the far horizon.",
   "chips": [{ "kind": "theme", "value": "Real world" }],
   "facts": [

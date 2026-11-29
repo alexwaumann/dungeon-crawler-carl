@@ -16,6 +16,7 @@
     { "text": "Porkchop Express", "since": { "book": 1, "chapter": 26 } },
     { "text": "Mike Tyson" }
   ],
+  "images": [{ "src": "decoder-action-heroes-1.webp" }],
   "art": "A wall of old action-movie posters reduced to silhouettes: a martial artist mid-kick, a tuxedoed spy, a man in long coat and sunglasses dodging bullets, and a trucker in a tank top. No titles.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [

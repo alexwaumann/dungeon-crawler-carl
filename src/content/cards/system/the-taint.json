@@ -9,6 +9,7 @@
     { "text": "Vigorous Measles", "since": { "book": 1, "chapter": 33 } },
     { "text": "death measles", "since": { "book": 1, "chapter": 34 } }
   ],
+  "images": [{ "src": "the-taint-1.webp" }],
   "art": "A blinking five-minute countdown and a sickly green health bar that refuses to rise, while a healing potion's glow fizzles out against a man's chest.",
   "chips": [{ "kind": "theme", "value": "No-healing debuff" }],
   "facts": [

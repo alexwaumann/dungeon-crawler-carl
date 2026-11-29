@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1 },
   "tagline": "The real dinosaur behind Mongo: small, feathered, and nothing like the movies.",
   "aliases": [{ "text": "velociraptor" }, { "text": "raptor" }, { "text": "Velociraptor mongoliensis" }],
+  "images": [{ "src": "decoder-velociraptor-1.webp" }],
   "art": "A turkey-sized feathered dinosaur in profile: long stiff tail, clawed forelimbs, a big curved claw raised on each foot. A museum skeleton stands beside it for scale.",
   "chips": [{ "kind": "theme", "value": "Science" }],
   "facts": [

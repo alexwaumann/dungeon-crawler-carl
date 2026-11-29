@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 33 },
   "tagline": "Someone a dying fairy screams for. He never comes.",
   "aliases": [{ "text": "Damian" }],
+  "images": [{ "src": "damien-1.webp" }],
   "art": "Damien is never seen or described. Show the moment he is called for: a crow-sized fairy with hummingbird wings, an inverted bob haircut and a pantsuit made of leaves, screaming toward an empty, dark doorway in a cinderblock corridor.",
   "chips": [{ "kind": "role", "value": "Location manager", "since": { "book": 1, "chapter": 35 } }],
   "facts": [

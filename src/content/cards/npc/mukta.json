@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "Substitute admin who books Carl and Donut onto a show without asking.",
+  "images": [{ "src": "mukta-1.webp" }],
   "art": "Mukta is never seen, only heard in chat and over a speaker. Show a cold, glowing system chat message marked with an admin badge, floating in a cramped, windowless room on a boat.",
   "chips": [{ "kind": "role", "value": "Substitute admin" }],
   "facts": [

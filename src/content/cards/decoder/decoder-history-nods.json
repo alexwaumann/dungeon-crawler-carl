@@ -15,6 +15,7 @@
     { "text": "Black Death" },
     { "text": "great gerbil" }
   ],
+  "images": [{ "src": "decoder-history-nods-1.webp" }],
   "art": "A scrapbook page of small engravings: two explorers in buckskin beside a canoe, an armored girl with a banner, a piper leading rats over a bridge, and a gunner in a bomber's tail turret.",
   "chips": [{ "kind": "theme", "value": "History" }],
   "facts": [

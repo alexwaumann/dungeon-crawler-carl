@@ -15,6 +15,7 @@
     { "text": "active duty" },
     { "text": "Bates boots" }
   ],
+  "images": [{ "src": "decoder-coast-guard-1.webp" }],
   "art": "A large white ship with a slanted red stripe on its bow cutting through grey waves. In the foreground, an open toolbox and a pair of black zip-up service boots.",
   "chips": [{ "kind": "theme", "value": "Military" }],
   "facts": [

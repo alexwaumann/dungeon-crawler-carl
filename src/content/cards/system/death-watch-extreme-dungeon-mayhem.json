@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "The Maestro's crawl show. Carl calls it the stupidest name ever.",
   "aliases": [{ "text": "Death Watch" }, { "text": "Death Watch Extreme" }, { "text": "the Maestro's show" }],
+  "images": [{ "src": "death-watch-extreme-dungeon-mayhem-1.webp", "since": { "book": 1, "chapter": 42 } }],
   "art": "A garish TV set: a curved, smile-shaped desk, an ornate dark-wood throne with red velvet cushions and pig-skull armrests, and a looping backdrop of an elephant-like monster with three spiked trunks under an exploding word, Extreme. Rows of shouting twelve-year-old boys fill the seats.",
   "chips": [{ "kind": "theme", "value": "Crude live show", "since": { "book": 1, "chapter": 42 } }],
   "facts": [

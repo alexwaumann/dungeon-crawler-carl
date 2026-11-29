@@ -16,6 +16,7 @@
     { "text": "kobold", "since": { "book": 1, "chapter": 30 } },
     { "text": "kobolds", "since": { "book": 1, "chapter": 30 } }
   ],
+  "images": [{ "src": "decoder-tabletop-1.webp" }],
   "art": "A kitchen table covered in a hand-drawn dungeon map, oddly shaped dice, pencils and character sheets, with a folding cardboard screen hiding the game master's notes.",
   "chips": [{ "kind": "theme", "value": "Tabletop RPGs" }],
   "facts": [

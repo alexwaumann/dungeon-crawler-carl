@@ -14,6 +14,7 @@
     { "text": "naga", "since": { "book": 1, "chapter": 43 } },
     { "text": "nagas", "since": { "book": 1, "chapter": 43 } }
   ],
+  "images": [{ "src": "decoder-monster-names-1.webp" }],
   "art": "An antique bestiary lying open on a desk, its pages crowded with faded ink sketches of creatures too small to make out, a quill and an inkpot beside it.",
   "chips": [{ "kind": "theme", "value": "Folklore" }],
   "facts": [

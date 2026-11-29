@@ -10,6 +10,7 @@
     { "text": "Menagerie" },
     { "text": "treasure room", "since": { "book": 1, "chapter": 47 } }
   ],
+  "images": [{ "src": "reward-rooms-1.webp" }],
   "art": "A dim room with a row of ten small cages: a loud long-beaked parrot thing, a green slime, a rat, a meatball with two legs and a mohawk, and at the end a tiny pink-feathered chicken-like dinosaur. A pile of bones looms nearby.",
   "chips": [{ "kind": "theme", "value": "Bonus prizes" }],
   "facts": [

@@ -15,6 +15,7 @@
     { "text": "camping" },
     { "text": "quick slot" }
   ],
+  "images": [{ "src": "decoder-gaming-slang-1.webp" }],
   "art": "A gamer's corkboard of sticky notes, each with a small icon: an hourglass, a starburst, a crowd of tiny monsters, a little tent, and a monster rising out of a glowing circle.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

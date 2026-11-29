@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 32 },
   "tagline": "Discontinued Rev-Up drink. The pamphlet calls it 'Invigorating!'",
   "aliases": [{ "text": "Rev-Up Smoothies" }, { "text": "smoothie recipe", "since": { "book": 1, "chapter": 33 } }],
+  "images": [{ "src": "immunity-smoothie-1.webp" }],
   "art": "A glass blender jar fixed to a child-sized stationary bicycle rigged with goblin pulleys, in a dusty corner under a dangling banner that reads 'Rev-Up Smoothies! Invigorating!'",
   "facts": [
     { "id": "blender", "text": "A bicycle-powered blender and its recipe wait in the moonshine filling room.", "since": { "book": 1, "chapter": 33 } },

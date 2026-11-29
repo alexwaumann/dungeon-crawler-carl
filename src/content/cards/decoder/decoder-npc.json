@@ -4,6 +4,7 @@
   "type": "decoder",
   "tagline": "Game characters nobody plays: shopkeepers, guides, quest-givers. Some never fight.",
   "aliases": [{ "text": "NPC" }, { "text": "NPCs" }, { "text": "non-player character" }, { "text": "non-combatant" }, { "text": "Non-Combatant NPC" }],
+  "images": [{ "src": "decoder-npc-1.webp" }],
   "art": "A friendly shopkeeper behind a counter, a small white dot floating over his head, while armed adventurers stride past. A hand-lettered sign on the counter reads 'Will not fight'.",
   "chips": [{ "kind": "theme", "value": "Gaming slang" }],
   "facts": [

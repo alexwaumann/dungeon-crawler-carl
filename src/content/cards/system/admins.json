@@ -9,6 +9,7 @@
     { "text": "Dungeon Admin", "since": { "book": 1, "chapter": 36 } },
     { "text": "Administrator", "since": { "book": 1, "chapter": 41 } }
   ],
+  "images": [{ "src": "admins-1.webp" }],
   "art": "A stern warning notice glowing in the air over a fresh puddle on a stone floor, while a crawler's floating menus blink out one by one.",
   "chips": [{ "kind": "allegiance", "value": "Borant" }, { "kind": "danger", "value": 5 }],
   "facts": [

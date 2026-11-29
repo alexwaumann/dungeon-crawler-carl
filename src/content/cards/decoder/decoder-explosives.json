@@ -16,6 +16,7 @@
     { "text": "napalm" },
     { "text": "Molotov cocktail" }
   ],
+  "images": [{ "src": "decoder-explosives-1.webp" }],
   "art": "A chalkboard diagram in a cluttered workshop: a stick of dynamite, a lump of grey putty with wires, a small barrel stamped XXX, and a corked bottle with a burning wick, each labelled with an arrow.",
   "chips": [{ "kind": "theme", "value": "Military" }],
   "facts": [

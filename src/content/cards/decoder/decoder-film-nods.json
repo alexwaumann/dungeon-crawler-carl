@@ -17,6 +17,7 @@
     { "text": "boombox" },
     { "text": "holodeck" }
   ],
+  "images": [{ "src": "decoder-film-nods-1.webp" }],
   "art": "Souvenirs on a shelf: a robed rat sensei figurine, a tiny wedge-shaped starship, an emerald curtain half drawn back from a lever panel, and an old boombox.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [

@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 42 },
   "tagline": "Human-sized hornets that hatch from Brindle Grub pupae and spit acid.",
   "aliases": [{ "text": "Brindled Vespa" }, { "text": "Brindle Vespa" }],
+  "images": [{ "src": "brindled-vespa-1.webp" }],
   "art": "A human-sized hornet bursting from a wet, pulsing pupa sac, with a pair of arms ending in grasping, clawed fingers. Only the top half of its bug face looks like the grub it came from. It spits a glob of white, sizzling acid.",
   "chips": [{ "kind": "level", "value": 8, "since": { "book": 1, "chapter": 47 } }, { "kind": "floor", "value": 2 }, { "kind": "danger", "value": 3 }],
   "facts": [

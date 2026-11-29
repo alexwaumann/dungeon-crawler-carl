@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 46 },
   "tagline": "Loud, long-beaked parrot thing caged in the pet reward room.",
   "aliases": [{ "text": "Riven Wing" }, { "text": "Riven Wings" }],
+  "images": [{ "src": "juvenile-riven-wing-1.webp" }],
   "art": "A parrot-like bird with a long beak, squawking at full volume inside a cage.",
   "chips": [{ "kind": "role", "value": "Pet-class mob" }, { "kind": "floor", "value": 2 }],
   "facts": [

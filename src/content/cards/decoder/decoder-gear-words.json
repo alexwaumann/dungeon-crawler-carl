@@ -14,6 +14,7 @@
     { "text": "bola" },
     { "text": "barding" }
   ],
+  "images": [{ "src": "decoder-gear-words-1.webp" }],
   "art": "A pegboard of labelled antique gear: a scaled armor skirt for a horse's rump, a leather archer's wristguard, a spiked army helmet, a long axe, and three weights joined by cords.",
   "chips": [{ "kind": "theme", "value": "Military" }],
   "facts": [

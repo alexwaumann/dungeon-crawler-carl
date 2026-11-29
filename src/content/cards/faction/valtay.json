@@ -11,7 +11,7 @@
     { "text": "Val Tay" },
     { "text": "the brain worms", "since": { "book": 7, "chapter": 29 } }
   ],
-  "images": [{ "src": "valtay-1.webp" }],
+  "images": [{ "src": "valtay-1.webp" }, { "src": "valtay-2.webp", "since": { "book": 1 } }],
   "art": "Image 1 (ch47): three pieces of glossy, high-tech alien gear: a compact pulse pistol, a personal shield emitter and a small communications relay, stamped with a sleek corporate mark. Later image (end of Book 1): the same mark over android war machines and pulse rifles.",
   "chips": [
     { "kind": "role", "value": "Corporate government", "since": { "book": 1 } },

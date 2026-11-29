@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 28 },
   "tagline": "The company behind Odette's talk show, the biggest private program going.",
   "aliases": [{ "text": "Titan Conglomerate" }],
+  "images": [{ "src": "titan-conglomerate-1.webp" }],
   "art": "The company is never shown. Use an emblem: a monumental corporate mark glowing over an empty talk-show stage, a host's desk and couch on black floor before a starry nebula backdrop.",
   "chips": [{ "kind": "role", "value": "Show producer" }],
   "facts": [

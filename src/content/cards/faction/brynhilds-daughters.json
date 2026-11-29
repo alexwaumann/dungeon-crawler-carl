@@ -6,6 +6,7 @@
   "firstSeen": { "book": 1, "chapter": 39 },
   "tagline": "Hekla's ever-growing band of women warriors. Donut is a fan.",
   "aliases": [{ "text": "Brynhilds Daughters" }, { "text": "Brunhild's Daughters" }],
+  "images": [{ "src": "brynhilds-daughters-1.webp" }],
   "art": "A band of women crawlers in snow gear and mixed armour, led by a strong woman in a Valkyrie-style helmet and a gaudy, glittering breastplate, aiming a repeating crossbow that shoots fire bolts.",
   "chips": [{ "kind": "role", "value": "Crawler party" }, { "kind": "floor", "value": 2, "since": { "book": 1, "chapter": 39 } }],
   "facts": [

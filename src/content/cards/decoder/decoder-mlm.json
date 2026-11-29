@@ -16,6 +16,7 @@
     { "text": "speak to the manager" },
     { "text": "Live, Laugh, Love" }
   ],
+  "images": [{ "src": "decoder-mlm-1.webp" }],
   "art": "A glossy trifold pamphlet showing a pyramid of grinning stick-figure sellers: the one at the top clutches a moneybag, the many at the bottom hold unsold boxes of product. 'Not a pyramid!' is scrawled across it.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [

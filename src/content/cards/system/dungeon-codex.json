@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 35 },
   "tagline": "The dungeon's hall of fame for inventions. Carl's firebomb is in it.",
   "aliases": [{ "text": "Codex" }, { "text": "Dungeonpreneur" }],
+  "images": [{ "src": "dungeon-codex-1.webp" }],
   "art": "A huge ancient ledger lying open, a recipe page glowing with a sketch of a clay moonshine jug corked with a burning torch. A stamp across the page reads Added to the Dungeon Codex.",
   "chips": [{ "kind": "theme", "value": "Invention royalties" }],
   "facts": [

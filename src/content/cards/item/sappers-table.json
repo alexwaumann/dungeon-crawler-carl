@@ -11,6 +11,7 @@
     { "text": "Proximity Trigger", "since": { "book": 1, "chapter": 41 } },
     { "text": "Trap Modules", "since": { "book": 1, "chapter": 44 } }
   ],
+  "images": [{ "src": "sappers-table-1.webp", "since": { "book": 1, "chapter": 41 } }],
   "art": "A sturdy, heavy workbench like an engineer's table, scattered with fuses and wire, a tiny black box the size of a dime trailing a long wire across its top.",
   "chips": [{ "kind": "owner", "value": "Carl", "since": { "book": 1, "chapter": 41 } }],
   "facts": [

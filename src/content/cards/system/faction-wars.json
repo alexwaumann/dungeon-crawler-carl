@@ -5,6 +5,7 @@
   "firstSeen": { "book": 1, "chapter": 43 },
   "tagline": "Ninth-floor war game between nine factions. Donut's crown drafted her in.",
   "aliases": [{ "text": "Celestial Ascendancy" }],
+  "images": [{ "src": "faction-wars-1.webp" }],
   "art": "A war map of a vast underground floor split into nine territories, each marked with a different banner. A small tiara with smoky dark gems lies on the edge of the map.",
   "chips": [{ "kind": "theme", "value": "Ninth-floor war game" }],
   "facts": [

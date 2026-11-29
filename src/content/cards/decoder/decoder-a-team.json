@@ -15,6 +15,7 @@
     { "text": "MacGyver" },
     { "text": "Stargate" }
   ],
+  "images": [{ "src": "decoder-a-team-1.webp" }],
   "art": "A battered dark van with a red stripe parked beside a sleek black talking car with a red scanner light, a roll of duct tape and a paperclip on the bumper. A boxy old TV glows behind them.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [

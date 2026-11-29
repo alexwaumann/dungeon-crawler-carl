@@ -6,6 +6,7 @@
   "firstSeen": { "book": 1, "chapter": 39 },
   "tagline": "Bopca who runs Big Shot Chicken. Fetches custard on command.",
   "aliases": [{ "text": "Quist" }],
+  "images": [{ "src": "qwist-1.webp" }],
   "art": "Qwist is not described beyond being a Bopca. A shaggy, gnome-like Bopca, hair so thick only black eyes and a bulbous nose show, standing behind the counter of a dusty, grubby fried-chicken restaurant, brushing a fluffy tortoiseshell Persian cat with a fur brush.",
   "chips": [{ "kind": "species", "value": "Bopca" }, { "kind": "role", "value": "Safe room attendant" }, { "kind": "floor", "value": 2 }],
   "facts": [

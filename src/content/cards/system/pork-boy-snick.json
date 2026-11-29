@@ -10,6 +10,7 @@
     { "text": "Carl's Naughty Little Piggie" },
     { "text": "Maestro sex tape", "since": { "book": 1, "chapter": 47 } }
   ],
+  "images": [{ "src": "pork-boy-snick-1.webp" }],
   "art": "A glowing video thumbnail with a play button, showing only the silhouettes of a big man and a tusked orc in a pink silk shirt, surrounded by trending arrows and laughing alien faces. Nothing explicit.",
   "chips": [{ "kind": "theme", "value": "Viral fan video" }],
   "facts": [

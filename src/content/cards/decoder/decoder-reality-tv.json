@@ -13,6 +13,7 @@
     { "text": "Judge Judy" },
     { "text": "COPS" }
   ],
+  "images": [{ "src": "decoder-reality-tv-1.webp" }],
   "art": "An old boxy television flickering between channels: a man running from spotlights through a neon game-show maze, a tropical island with torches, and a courtroom gavel.",
   "chips": [{ "kind": "theme", "value": "Pop culture" }],
   "facts": [
