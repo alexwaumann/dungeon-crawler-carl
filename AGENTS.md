@@ -10,6 +10,12 @@ Use [Conventional Commits](https://www.conventionalcommits.org/): `type(scope): 
 - Useful scopes here: `cards`, `art`, `site`, `validator`, `pipeline`.
 - Examples: `fix(cards): move boss-tier aliases to chapter 12`, `feat(art): add portraits for late-series stubs`.
 
+## Branches and merging
+
+- Work on a branch, never directly on `main`.
+- `main` only moves forward: merge with `git merge --ff-only <branch>`. No merge commits. If the branch is behind `main`, rebase it first.
+- Set this once per clone so git refuses anything else: `git config merge.ff only && git config pull.ff only`.
+
 ## Working on content
 
 - Read `CONTENT.md` before adding or editing cards. It defines the card format, the word caps, and how spoiler positions (`since`) work.
