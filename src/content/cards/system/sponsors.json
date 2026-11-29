@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Rich alien backers who buy crawlers loot boxes, as advertising.",
+  "intro": "A count in Carl's Ratings menu, currently zero.",
   "aliases": [{ "text": "sponsor" }, { "text": "patron" }, { "text": "benefactor" }, { "text": "patronage" }, { "text": "benefactor box" }],
   "images": [{ "src": "sponsors-1.webp" }],
   "art": "A wealthy alien corporation's logo hovering over a crawler like a halo, a benefactor box descending on a parachute. The crawler looks grateful and uneasy.",

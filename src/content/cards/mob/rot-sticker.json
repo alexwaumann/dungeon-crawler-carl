@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 19 },
   "tagline": "Little black ravioli-shaped bombs on legs. They stick to you, then explode.",
+  "intro": "Small, round, black monsters that run on walls and ceilings.",
   "aliases": [{ "text": "Rot Sticker" }, { "text": "the raviolis" }],
   "images": [{ "src": "rot-sticker-1.webp" }],
   "art": "A swarm of small, round, black creatures shaped like raviolis, each on tiny legs, scuttling across a stone wall and ceiling toward the viewer. One clings to a thigh, about to burst.",

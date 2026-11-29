@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 44 },
   "tagline": "Where Carl's invention royalties pile up, minus the dungeon's cut.",
+  "intro": "The single item in a new Accounts tab in Carl's interface.",
   "aliases": [{ "text": "Creator's Fee" }, { "text": "ACCOUNTS tab" }, { "text": "Cash Out" }],
   "images": [{ "src": "creators-fee-1.webp" }],
   "art": "A floating game-menu tab labelled ACCOUNTS, holding one line about a moonshine-jug royalty, a small Cash Out button, and fine print too tiny to read.",

@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 27 },
   "tagline": "Borough boss drop that labels which monsters lurk in nearby quadrants.",
+  "intro": "An item Carl loots from the tuskling's corpse.",
   "aliases": [{ "text": "Borough Field Guild" }, { "text": "field guide" }],
   "images": [{ "src": "borough-field-guide-1.webp" }],
   "art": "A small, battered pocket field guide lying among scattered tusks and tuxedo scraps, beside a glowing minimap divided into outlined squares, one tagged with a label.",

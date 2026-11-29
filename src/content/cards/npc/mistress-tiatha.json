@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 22 },
   "tagline": "Meadow Lark's tutorial guide, known only from what Brandon quotes.",
+  "intro": "The tutorial guide of Brandon's group, as he tells it.",
   "aliases": [{ "text": "Tiatha" }],
   "images": [{ "src": "mistress-tiatha-1.webp" }],
   "art": "Mistress Tiatha is never seen or described. Show the door of a tutorial guild with a hand-painted 'Tutorial Guild' sign, with a couple of walkers and a wheelchair parked outside it in a torch-lit dungeon hall.",

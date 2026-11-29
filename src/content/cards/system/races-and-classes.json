@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "On Floor 3, each crawler picks a race and class. Choose carefully.",
+  "intro": "Crawlers may pick a new race and class on the third floor.",
   "aliases": [{ "text": "class selection" }, { "text": "race selection" }, { "text": "Earth class", "since": { "book": 1, "chapter": 47 } }],
   "images": [{ "src": "races-and-classes-1.webp" }],
   "art": "A hall of glowing doors, each labeled with a strange profession or a monstrous body to try on. A man and a cat stand before it, overwhelmed.",

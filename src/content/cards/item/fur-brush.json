@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 35 },
   "tagline": "Donut's boss-box brush. Ten minutes of grooming a night means extra Constitution.",
+  "intro": "A brush from Donut's boss box.",
   "aliases": [{ "text": "Fur Brush" }, { "text": "Brush of the Ecclesiastic" }],
   "images": [{ "src": "fur-brush-1.webp" }],
   "art": "A grooming brush gliding through the long fur of a smug tortoiseshell Persian cat. The book does not describe the brush itself.",

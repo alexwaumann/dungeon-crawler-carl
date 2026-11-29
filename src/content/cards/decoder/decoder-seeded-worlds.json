@@ -4,6 +4,7 @@
   "type": "decoder",
   "firstSeen": { "book": 1, "chapter": 3 },
   "tagline": "Earth isn't the only planet with humans. It isn't the first, either.",
+  "intro": "Mordecai calls Earth the seventh or eighth human-seeded world.",
   "aliases": [
     { "text": "seeded world" },
     { "text": "human-seeded world" },

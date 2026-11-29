@@ -4,6 +4,8 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 13 },
   "tagline": "The crawler Rebecca W's corpse names as her killer. One bullet.",
+  "intro": "The crawler named on Rebecca W's corpse as her killer.",
+  "introPicture": false,
   "aliases": [{ "text": "Frank" }, { "text": "Frank Queue" }, { "text": "Night Elf", "since": { "book": 3, "chapter": 19 } }],
   "images": [{ "src": "frank-q-1.webp", "since": { "book": 1, "chapter": 20 } }],
   "art": "A tall, lean white man of about forty, unshaven for a few days, with a cop's posture and an apologetic smile. A knitted football-team beanie (no logo) covers what is probably a bald head. Filthy ripped jeans, black T-shirt, heavy boots, glowing black spiked shoulder pads like enchanted football pads, a massive single-headed iron battle axe over one shoulder and a belt of throwing knives. Both hands intact.",

@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "Boss-box membership that mails Donut a spell book every floor.",
+  "intro": "A club Donut says she has joined, thanks to her boss box.",
   "aliases": [{ "text": "Book of the Floor Club" }, { "text": "safe-room mailbox" }],
   "images": [{ "src": "book-of-the-floor-club-1.webp" }],
   "art": "A plain black suburban mailbox with a little red flag, standing on a pole inside a bare storm-shelter room. A glowing spell book floats out of its open door toward a fluffy cat sitting on top.",

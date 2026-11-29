@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 11 },
   "tagline": "First boss: a giant, frightened woman buried in a mountain of junk.",
+  "intro": "A level 7 neighborhood boss: a woman trapped in her pile of rubbish.",
   "aliases": [{ "text": "Hoarder" }, { "text": "Hoarder boss" }, { "text": "garbage troll" }],
   "images": [{ "src": "hoarder-1.webp" }],
   "art": "A fifteen-foot, enormously fat human woman of about 35, barefoot, with clumped black hair, open sores, a ripped t-shirt and stretched blue sweatpants with PINK down the leg. Half her face is burned and she has one misshapen tooth. She stands among fifteen-foot heaps of garbage bags, pleading rather than attacking, as cockroach-like bugs crawl out of her mouth.",

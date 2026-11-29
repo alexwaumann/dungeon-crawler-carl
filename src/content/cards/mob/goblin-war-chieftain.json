@@ -4,6 +4,8 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 15 },
   "tagline": "Leader of Rory's goblin clan. She calls him terrible, even soft.",
+  "intro": "A goblin rank above the shamans, named in an info box.",
+  "introPicture": false,
   "aliases": [{ "text": "War Chieftain" }, { "text": "Goblin chieftain" }],
   "images": [{ "src": "goblin-war-chieftain-1.webp", "since": { "book": 1, "chapter": 17 } }],
   "art": "The book only gives Donut's glimpse: a huge, ugly goblin sitting in a stone room, reading a book. Draw him big for a goblin, green and mostly bald, with pointed ears and sharp teeth, seated with an open book and unaware of anything outside the door. (Date the image Book 1 Ch. 17.)",

@@ -5,6 +5,8 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Rival producer whose seasons are a battle royale for one champion.",
+  "intro": "Another company that runs seasons, Mordecai says, with a different game.",
+  "introPicture": false,
   "aliases": [{ "text": "Squim" }, { "text": "Squim Conglomerate" }],
   "images": [{ "src": "squim-conglomerate-1.webp", "since": { "book": 1, "chapter": 14 } }],
   "art": "The company itself is never shown. Show its last production instead: a coliseum-like arena the size of a city, many storeys high, with mazes and a floor that is entirely water, the show's title written across its outer wall. (Seen in ch14; date the image there, or use a plain corporate emblem for ch4.)",

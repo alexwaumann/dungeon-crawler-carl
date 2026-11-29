@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Goblin-made dynamite. Carl's first sticks come from a loot box.",
+  "intro": "Sticks of dynamite from Carl's Silver Goblin Box.",
   "aliases": [{ "text": "goblin dynamite" }],
   "images": [{ "src": "goblin-dynamite-1.webp" }],
   "art": "A wet, sticky red stick of explosive with a long wick hissing and popping like a sparkler. A hand holds a lighter just below it.",

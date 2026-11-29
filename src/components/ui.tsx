@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { Hand, Lock, Maximize2, Volume2 } from 'lucide-preact';
 import { CHIP_KINDS, type CardType } from '../lib/schema';
 import { untilShort, type CardView, type ChipView, type FactView, type LinkView, type TileView } from '../lib/spoilers';
-import { getState, reveal } from '../lib/store';
+import { getState, openTyped, reveal } from '../lib/store';
 import { artSrc, cardHref, typeHref } from '../lib/url';
 import { CHIP_ICON, RELATION_COLOR, TYPE_META } from './meta';
 
@@ -193,18 +193,21 @@ export function TypeBadge({ type, link = true }: { type: CardType; link?: boolea
 
 // ---------------------------------------------------------------- tiles
 
+/** The badge on an introduction: a card from the chapter she is in, or one she showed ahead of her place. */
+const INTRO_BADGE = { now: 'New this chapter', early: 'Shown early' } as const;
+
 export function Tile({ tile, muted, size = 'md' }: { tile: TileView; muted?: boolean; size?: 'md' | 'sm' }) {
   const m = TYPE_META[tile.type];
   if (tile.locked) {
     // Keep "Book 1, Ch. 26" on one line (non-breaking spaces).
     const nb = (x: string) => x.replace(/ /g, '\u00a0');
-    const soon = tile.soon ? `From ${nb(untilShort(tile.until, getState().pos))}, the chapter after your spot` : '';
-    const tag = muted ? soon || `Spoiler until ${nb(tile.until)}` : tile.soon ? 'That is the chapter after your spot.' : '';
+    const soon = tile.soon ? `From ${nb(untilShort(tile.until, getState().pos))}, the chapter you are reading` : '';
+    const tag = muted ? soon || `Spoiler until ${nb(tile.until)}` : tile.soon ? 'From the chapter you are reading.' : '';
     return (
       <HoldReveal
         class={`tile tile-${size} is-locked ${muted ? 'is-muted' : ''} ${tile.soon ? 'is-soon' : ''}`}
         style={{ '--c': m.color }}
-        label={muted ? `A match is hidden until ${tile.until}${tile.soon ? ', the chapter after your spot' : ''}` : `${tile.from}${tile.soon ? ', the chapter after your spot' : ''}`}
+        label={muted ? `A match is hidden until ${tile.until}${tile.soon ? ', the chapter you are reading' : ''}` : `${tile.from}${tile.soon ? ', the chapter you are reading' : ''}`}
         onReveal={() => reveal(tile.revealKey)}
       >
         <div class="tile-art">
@@ -223,14 +226,17 @@ export function Tile({ tile, muted, size = 'md' }: { tile: TileView; muted?: boo
       </HoldReveal>
     );
   }
+  // Opened by typing its name: following the tile records that, so the card page shows the same introduction.
+  const key = tile.revealKey;
   return (
-    <a class={`tile tile-${size}`} href={cardHref(tile.id)} style={{ '--c': m.color }}>
+    <a class={`tile tile-${size} ${tile.intro ? 'is-intro' : ''}`} href={cardHref(tile.id)} style={{ '--c': m.color }} onClick={key ? () => openTyped(key) : undefined}>
       <div class="tile-art">
         <Art type={tile.type} image={tile.image} name={tile.name} />
       </div>
       <div class="tile-body">
+        {tile.intro && <div class="tile-new">{INTRO_BADGE[tile.intro]}</div>}
         <div class="tile-name">{tile.name}</div>
-        <div class="tile-tag">{tile.tagline}</div>
+        {tile.tagline && <div class="tile-tag">{tile.tagline}</div>}
       </div>
       <span class="tile-type" title={m.label}>
         <TypeIcon type={tile.type} size={14} />
@@ -304,10 +310,21 @@ export function FactList({ facts, interactive = true }: { facts: FactView[]; int
             </li>
           ) : (
             <li key={f.id} class="fact fact-hidden">
-              <HoldReveal class="redact" label={`Spoiler until ${f.until}`} disabled={!interactive} onReveal={() => reveal(f.revealKey)}>
+              <HoldReveal
+                class={`redact ${f.now ? 'is-now' : ''}`}
+                label={f.now ? 'From the chapter you are reading' : `Spoiler until ${f.until}`}
+                disabled={!interactive}
+                onReveal={() => reveal(f.revealKey)}
+              >
                 <Lock size={14} strokeWidth={2.5} aria-hidden={true} />
                 <span class="redact-label">
-                  Spoiler until <span class="nowrap">{f.until}</span>
+                  {f.now ? (
+                    'From this chapter'
+                  ) : (
+                    <>
+                      Spoiler until <span class="nowrap">{f.until}</span>
+                    </>
+                  )}
                 </span>
                 {interactive && <span class="redact-hint">hold to show</span>}
               </HoldReveal>
@@ -473,7 +490,13 @@ export function CardBody({ view, interactive = true, compact = false }: { view: 
               {view.say}
             </div>
           )}
-          <p class="tagline">{view.tagline}</p>
+          {view.intro && <div class="intro-badge">{INTRO_BADGE[view.intro]}</div>}
+          {view.tagline && <p class="tagline">{view.tagline}</p>}
+          {view.intro && (
+            <p class="intro-note">
+              {view.intro === 'now' ? 'The rest opens when you finish this chapter.' : `The rest opens after ${view.until?.startsWith('end of') ? `the ${view.until}` : view.until}.`}
+            </p>
+          )}
           {view.aliases.length > 0 && (
             <div class="aliases">
               <span class="aka">aka</span>
@@ -530,15 +553,15 @@ export function LockedCard({
 }) {
   return (
     <div class="locked-card" style={{ '--c': TYPE_META[type].color }}>
-      <HoldReveal class="locked-card-btn" label={`${from}${soon ? ', the chapter after your spot' : ''}`} disabled={!interactive} onReveal={() => reveal(revealKey)}>
+      <HoldReveal class="locked-card-btn" label={`${from}${soon ? ', the chapter you are reading' : ''}`} disabled={!interactive} onReveal={() => reveal(revealKey)}>
         <div class="locked-art">
           <Emblem type={type} locked />
         </div>
         <div class="locked-from">{from}</div>
-        <div class="locked-until">{soon ? 'That is the chapter after your spot.' : `Spoiler until ${until}`}</div>
+        <div class="locked-until">{soon ? 'From the chapter you are reading.' : `Spoiler until ${until}`}</div>
         {interactive && (
           <div class="locked-hint">
-            <Hand size={14} aria-hidden={true} /> Press and hold to show it
+            <Hand size={14} aria-hidden={true} /> Press and hold to see who or what it is
           </div>
         )}
       </HoldReveal>

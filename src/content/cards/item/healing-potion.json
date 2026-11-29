@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Small red bottles that restore at least half your health.",
+  "intro": "A small red corked bottle Mordecai gives Carl as a gift.",
   "aliases": [
     { "text": "Standard Healing Potion" },
     { "text": "Potion of Healing" },

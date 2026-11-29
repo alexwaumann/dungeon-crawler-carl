@@ -5,6 +5,8 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "Host of Death Watch Extreme Dungeon Mayhem. The title says it all.",
+  "intro": "The host of Death Watch Extreme Dungeon Mayhem, says Mexx-55.",
+  "introPicture": false,
   "aliases": [
     { "text": "Maestro" },
     { "text": "Mistro" },

@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 9 },
   "tagline": "Locked blank door in every safe room. A private base, someday.",
+  "intro": "Something the safe-room screen says can be bought on the fourth level.",
   "aliases": [
     { "text": "personal space" },
     { "text": "personal spaces" },

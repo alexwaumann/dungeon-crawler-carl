@@ -4,6 +4,7 @@
   "type": "decoder",
   "firstSeen": { "book": 1, "chapter": 15 },
   "tagline": "Donut names two goblin shamankas; the names echo a TV mother-daughter duo.",
+  "intro": "The names Donut gives the two goblin shamankas.",
   "aliases": [{ "text": "Gilmore Girls" }, { "text": "Rory Gilmore" }, { "text": "Lorelai Gilmore" }],
   "images": [{ "src": "decoder-gilmore-girls-1.webp" }],
   "art": "Two goblin shamankas posed like a cozy small-town TV poster, holding coffee mugs. One is taller and muscled, in a jet-black robe, her face crowded with piercings; the other wears a necklace of bones. The joke is in the names.",

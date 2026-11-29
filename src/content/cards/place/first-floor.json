@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Torch-lit tunnel maze under Earth. Five days, then it collapses.",
+  "intro": "The first level of the dungeon, at the bottom of the staircase.",
   "aliases": [{ "text": "First Floor" }, { "text": "Floor 1" }, { "text": "floor one" }, { "text": "level 1" }],
   "images": [{ "src": "first-floor-1.webp" }],
   "art": "A maze of rough stone tunnels as wide as a two-lane road, lit by torches, with side halls glowing with green lichen, junctions in every direction and plain doors set into the walls.",

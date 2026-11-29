@@ -113,6 +113,14 @@ export function reveal(key: string) {
   commit({ ...state, revealed: [...state.revealed, key] }, { kind: 'reveal', key });
 }
 
+/**
+ * Record that a card was opened by typing its name. Same effect as `reveal`, but it is not
+ * an event: she asked for this card by name, so there is nothing to announce or undo.
+ */
+export function openTyped(key: string) {
+  if (!state.revealed.includes(key)) commit({ ...state, revealed: [...state.revealed, key] });
+}
+
 /** Undo one reveal (the toast's Undo button). Only ever hides things, so it cannot leak. */
 export function unreveal(key: string) {
   if (!state.revealed.includes(key)) return;

@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Galactic government whose rules let Borant seize Earth.",
+  "intro": "The authority whose rules the announcement quotes.",
   "aliases": [
     { "text": "the Syndicate" },
     { "text": "Syndicate Government", "since": { "book": 1, "chapter": 28 } },

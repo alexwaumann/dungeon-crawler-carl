@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 6 },
   "tagline": "Fairy-class monsters, goblins' natural enemies. Carl's Goblin Pass makes them hit harder.",
+  "intro": "Fairy-class creatures: natural enemies of goblins, says the Goblin Pass description.",
   "aliases": [{ "text": "Fairy-class" }, { "text": "Winged fairies", "since": { "book": 1, "chapter": 9 } }],
   "images": [{ "src": "fairies-1.webp" }],
   "art": "No look is given when this card unlocks. Emblem: a tiny winged silhouette, just a spark of light between two insect-like wings, hovering in a dark stone tunnel.",

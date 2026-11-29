@@ -5,6 +5,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 46 },
   "tagline": "Tiny pink-feathered Mongoliensis Donut picks from a cage. Bites everyone.",
+  "intro": "The name Donut picks for a caged, pink-feathered creature, if it's a boy.",
   "aliases": [
     { "text": "Mongoliensis" },
     { "text": "Mungo" },

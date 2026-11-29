@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "Donut's purple jeweled tiara, put on despite a very scary warning.",
+  "intro": "A small jeweled tiara with a purple stone, from Donut's legendary box.",
   "aliases": [{ "text": "Sepsis Crown" }, { "text": "Donut's crown" }, { "text": "Donut's tiara" }],
   "images": [{ "src": "sepsis-crown-1.webp" }],
   "art": "A small, cat-sized jeweled tiara glittering with smoky, dark gems around a deep purple center stone whose depths swirl with clouds, as if liquid. It sits slightly crooked on a very proud, fluffy tortoiseshell Persian.",

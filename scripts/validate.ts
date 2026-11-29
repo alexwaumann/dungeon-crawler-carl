@@ -7,7 +7,8 @@ import os from 'node:os';
 import path from 'node:path';
 import { loadContent, type LoadOptions } from '../src/lib/content-node';
 import { leakCheck, samplePositions } from '../src/lib/leakcheck';
-import { buildDataset, viewCard } from '../src/lib/spoilers';
+import { buildIndex, normalize, search } from '../src/lib/search';
+import { buildDataset, cardKey, viewCard, type Access } from '../src/lib/spoilers';
 
 const RED = '\x1b[31m';
 const GREEN = '\x1b[32m';
@@ -166,6 +167,39 @@ function selfTest() {
       },
       expect: /LEAK at Book 1, Ch\. 3: a chip status "Petrified" is visible in card page "a"/,
     },
+    {
+      name: 'intro word cap',
+      files: { 'npc/a': good('a', 'npc', { intro: Array(15).fill('word').join(' ') }) },
+      expect: /intro is longer than 14 words/,
+    },
+    {
+      name: 'leak check catches a later name in an intro line',
+      files: {
+        'npc/zorblax': good('zorblax', 'npc', { firstSeen: { book: 1, chapter: 9 } }),
+        'npc/b': good('b', 'npc', { firstSeen: { book: 1, chapter: 4 }, intro: 'A stranger travelling with Zorblax.' }),
+      },
+      expect: /zorblax name "ZORBLAX" is visible in the intro line of "b"/,
+    },
+    {
+      // An intro line is written for a point part-way through its chapter, so it may name what that chapter has already shown.
+      name: 'an intro line may name something from its own chapter',
+      files: {
+        'npc/zorblax': good('zorblax', 'npc', { firstSeen: { book: 1, chapter: 4 } }),
+        'npc/b': good('b', 'npc', { firstSeen: { book: 1, chapter: 4 }, intro: 'A stranger travelling with Zorblax.' }),
+      },
+      reject: /LEAK/,
+    },
+    {
+      name: "leak check catches an intro line that gives away the card's own later fact",
+      files: {
+        'npc/b': good('b', 'npc', {
+          firstSeen: { book: 1, chapter: 4 },
+          intro: 'A stranger who turns out to be the Lost King.',
+          aliases: [{ text: 'the Lost King', since: { book: 1, chapter: 9 } }],
+        }),
+      },
+      expect: /b alias "the Lost King" is visible in the intro line of "b"/,
+    },
   ];
 
   let failed = 0;
@@ -215,6 +249,51 @@ function selfTest() {
     const ok = errs.some((e) => e.startsWith('LEAK') && e.includes(' image '));
     if (!ok) failed++;
     console.log(`${ok ? `${GREEN}✔` : `${RED}✖`}${RESET} leak check catches a view that shows a later image (${errs.length} leaks found)`);
+  }
+  // …and a view that shows a revealed card's tagline (a reveal is an introduction, nothing more).
+  {
+    const res = loadContent();
+    const ds = buildDataset(res.books, res.cards);
+    const leaky: typeof viewCard = (d, card, a) => {
+      const v = viewCard(d, card, a);
+      return v.locked || !v.intro ? v : { ...v, tagline: card.tagline };
+    };
+    const errs = leakCheck(ds, [], leaky);
+    const ok = errs.some((e) => e.startsWith('LEAK') && e.includes('after revealing') && e.includes(' tagline '));
+    if (!ok) failed++;
+    console.log(`${ok ? `${GREEN}✔` : `${RED}✖`}${RESET} leak check catches a reveal that shows more than the introduction (${errs.length} leaks found)`);
+  }
+  // Reading a chapter: typing a whole name from it opens an introduction; anything less stays locked.
+  {
+    const res = loadContent();
+    const ds = buildDataset(res.books, res.cards);
+    const card = ds.cards.find((c) => c.firstSeen?.chapter && c.firstSeen.chapter > 1 && c.intro && c.facts.length && normalize(c.name).split(' ').length > 1);
+    const checks: [string, boolean][] = [];
+    if (!card) checks.push(['a chapter-dated card with an intro line exists', false]);
+    else {
+      const { book, chapter } = card.firstSeen as { book: number; chapter: number };
+      const reading: Access = { pos: { book, chapter: chapter - 1 }, revealed: new Set() };
+      const hitFor = (a: Access, q: string) => search(buildIndex(ds, a), q).find((h) => (h.tile.locked ? ds.cards[h.tile.ref] === card : h.tile.id === card.id))?.tile;
+      const whole = hitFor(reading, card.name);
+      checks.push(['typing the whole name opens an introduction', !!whole && !whole.locked && whole.intro === 'now' && whole.tagline === card.intro && !!whole.revealKey]);
+      const part = hitFor(reading, normalize(card.name).slice(0, 4));
+      checks.push(['typing the first letters of the name leaves it locked', !!part && part.locked]);
+      if (chapter > 1) {
+        const early = hitFor({ pos: { book, chapter: chapter - 2 }, revealed: new Set() }, card.name);
+        checks.push(['typing the name a chapter early leaves it locked', !!early && early.locked]);
+      }
+      const v = viewCard(ds, card, { pos: reading.pos, revealed: new Set([cardKey(card.id)]) });
+      checks.push([
+        'an opened card shows its intro line and no chips, aliases, links or facts',
+        !v.locked && v.intro === 'now' && v.tagline === card.intro && !v.chips.length && !v.aliases.length && !v.links.length && v.facts.every((f) => f.kind === 'hidden'),
+      ]);
+      const done = viewCard(ds, card, { pos: { book, chapter }, revealed: new Set() });
+      checks.push(['finishing the chapter opens the whole card', !done.locked && !done.intro && done.tagline === card.tagline]);
+    }
+    for (const [name, ok] of checks) {
+      if (!ok) failed++;
+      console.log(`${ok ? `${GREEN}✔` : `${RED}✖`}${RESET} ${name}${card ? ` (${card.id})` : ''}`);
+    }
   }
   console.log(failed ? `${RED}${failed} self-test case(s) failed${RESET}` : `${GREEN}validator self-test passed${RESET}`);
   process.exit(failed ? 1 : 0);

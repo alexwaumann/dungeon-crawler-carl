@@ -3,13 +3,13 @@ import { useEffect, useRef, useState } from 'preact/hooks';
 import { BookOpen, Check, X } from 'lucide-preact';
 import { getData } from '../lib/data';
 import '../lib/nav'; // records each page as it is left, for the Back bar on the next one
-import { nextPos, posLabel, type Pos } from '../lib/spoilers';
+import { chaptersIn, nextPos, readingLabel, type Pos } from '../lib/spoilers';
 import { setPos, useReader } from '../lib/store';
 import { Picker } from './Picker';
 
-/** The pill reads as her place in the book: "Book 1" over "Read to Ch 6". */
-function pillLines(p: Pos): [string, string] {
-  return [`Book ${p.book}`, p.chapter === 0 ? 'Not started' : `Read to Ch ${p.chapter}`];
+/** The pill reads as her place in the book: "Book 1" over "Reading Ch 7" (the chapter after the last she finished). */
+function pillLines(p: Pos, chapters: number): [string, string] {
+  return [`Book ${p.book}`, p.chapter >= chapters ? 'Finished' : `Reading Ch ${p.chapter + 1}`];
 }
 
 /** The advance button names its target: "Done Ch 7", or "Done B2 Ch 1" at a book's end. */
@@ -55,12 +55,12 @@ export default function HeaderBar() {
     setPos(p);
     setOpen(false);
   };
-  const [bookLine, chLine] = pillLines(s.pos);
+  const [bookLine, chLine] = pillLines(s.pos, chaptersIn(ds.books, s.pos.book));
 
   return (
     <>
       <div class="pill" role="group" aria-label="Your place in the book">
-        <button type="button" class="pill-pos" onClick={() => setOpen(true)} aria-label={`You have read to ${posLabel(s.pos)}. Change it`}>
+        <button type="button" class="pill-pos" onClick={() => setOpen(true)} aria-label={`You are reading ${readingLabel(ds.books, s.pos)}. Change it`}>
           <BookOpen size={16} aria-hidden={true} class="pill-ico" />
           <span class="pill-lines">
             <span class="pill-book">{bookLine}</span>
@@ -97,8 +97,8 @@ export default function HeaderBar() {
                 </div>
                 <h1 class="welcome-h">Where are you in the book?</h1>
                 <p class="welcome-line">
-                  This is a spoiler-free picture guide to Dungeon Crawler Carl. It only shows what you have already read. Pick the last chapter you
-                  finished.
+                  This is a spoiler-free picture guide to Dungeon Crawler Carl. It only shows what you have already read. Pick the chapter you are
+                  reading now.
                 </p>
               </div>
             ) : (

@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "Donut's necromancy spell: a dead monster gets up and fights for her.",
+  "intro": "The spell from Donut's new book.",
   "aliases": [{ "text": "Second Chance spell" }, { "text": "necromancy" }],
   "images": [{ "src": "second-chance-1.webp", "since": { "book": 1, "chapter": 32 } }],
   "art": "A small dead monster lurching back to its feet, glowing neon purple, while a fluffy tortoiseshell Persian cat glows the same purple beside it, looking faintly disgusted.",

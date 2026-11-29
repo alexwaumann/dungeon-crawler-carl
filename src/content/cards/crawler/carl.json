@@ -4,6 +4,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Coast Guard vet from Seattle who chased a cat into the apocalypse.",
+  "intro": "The narrator. Twenty-seven, ex-Coast Guard, from Seattle.",
   "aliases": [
     { "text": "Karl" },
     { "text": "Crawler Carl" },

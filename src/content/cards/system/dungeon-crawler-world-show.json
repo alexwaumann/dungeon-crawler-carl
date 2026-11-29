@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "The galaxy's favorite reality show. Earth's survivors are this season's cast.",
+  "intro": "A show that debuts across the galaxy every season, Mordecai says.",
   "aliases": [
     { "text": "Dungeon Crawler World" },
     { "text": "DCW" },

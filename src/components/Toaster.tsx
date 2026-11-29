@@ -27,7 +27,7 @@ interface Toast {
 function toastFor(e: StoreEvent, id: number): Toast {
   if (e.kind === 'advance') {
     const from: Pos = e.from;
-    return { id, title: pick(ADVANCE), line: `Now showing up to ${posLabel(e.to)}.`, undo: { label: `Undo, go back to ${posLabel(from)}`, run: () => setPos(from) } };
+    return { id, title: pick(ADVANCE), line: e.to.chapter === 0 ? `Now showing up to Book ${e.to.book}.` : `Now showing all of ${posLabel(e.to)} and before.`, undo: { label: `Undo, go back to ${posLabel(from)}`, run: () => setPos(from) } };
   }
   if (e.kind === 'reveal') {
     const key = e.key;

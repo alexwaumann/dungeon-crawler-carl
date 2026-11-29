@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 12 },
   "tagline": "Scroll that fills a room with fog only the monsters can see.",
+  "intro": "A scroll from Carl's Gold Crowd Control Box.",
   "aliases": [{ "text": "Confusing Fog" }, { "text": "fog scroll" }],
   "images": [{ "src": "confusing-fog-1.webp" }],
   "art": "A rolled parchment scroll unfurling into a thick, wet, grey fog that fills a stone room, water beading on every surface.",

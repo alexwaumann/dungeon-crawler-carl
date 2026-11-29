@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Every crawler gets an official number and name, floating over their head.",
+  "intro": "The number and name the game assigns to each person who enters.",
   "aliases": [
     { "text": "crawler number" },
     { "text": "crawler name" },

@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 44 },
   "tagline": "Skull Empire crown prince who owns the Maestro's show.",
+  "intro": "The Maestro's older brother, a crown prince, who owns his show.",
   "aliases": [{ "text": "Stalwart" }, { "text": "Captain Enormous", "since": { "book": 6, "chapter": 35 } }],
   "images": [{ "src": "prince-stalwart-1.webp" }],
   "art": "Stalwart's looks are not described when he is first named. Show an orc crown prince as a regal silhouette in shadow: tusks, a crown and a fine coat outlined against a dim studio control room. He is the owner, not the host.",

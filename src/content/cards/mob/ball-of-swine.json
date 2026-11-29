@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 26 },
   "tagline": "A rolling ball of fused pig-nobles. Level 15 borough boss.",
+  "intro": "A massive ball of pink flesh that rolls past like a pinball.",
   "aliases": [{ "text": "Ball of Swine" }, { "text": "the Ball" }, { "text": "Porkchop Express" }, { "text": "Bowl of Swine" }],
   "images": [{ "src": "ball-of-swine-1.webp" }],
   "art": "A huge sphere of rippling bright-pink flesh rolling like a pinball through a round, fifteen-foot tunnel. Its skin is covered in eyes, stray hairs and tusks, with scraps of black-and-white tuxedo cloth and red-sequined gown fabric stuck in it. One tusked, warthog-like face spins in its side like a car-wheel rim. Rave lasers light the tunnel purple.",

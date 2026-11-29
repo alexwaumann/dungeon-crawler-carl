@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 9 },
   "tagline": "Surly, shaggy Bopca who runs the first safe room. Superb vindaloo.",
+  "intro": "A furry creature in a paper hat behind the safe-room counter.",
   "aliases": [{ "text": "Tally" }, { "text": "Bopca" }, { "text": "Bopca Protector" }, { "text": "Bobca" }, { "text": "Bopka" }],
   "images": [{ "src": "tally-and-the-bopca-1.webp" }],
   "art": "A shaggy, gnome-like cook barely taller than a fast-food counter. His brown hair has an odd green tinge and covers his face, so only black eyes and a bulbous, red-veined nose show. Blue apron, plain paper hat, name tag reading 'Tally'. Stiff and surly, not smiling. Behind him, a white-and-blue fast-food restaurant with a plastic slide and ball pit, and three big screens where the menu should be.",

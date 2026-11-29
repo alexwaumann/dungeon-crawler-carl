@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Rest stops where nothing can attack you. Always on your map.",
+  "intro": "Safe areas: the only places where loot boxes can be opened.",
   "aliases": [
     { "text": "safe room" },
     { "text": "saferoom" },

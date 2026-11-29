@@ -4,6 +4,8 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 20 },
   "tagline": "Frank Q's supposedly dead partner. Very alive, very armed, five skulls.",
+  "intro": "Frank's partner at work, a woman named Maggie, in the story he tells.",
+  "introPicture": false,
   "aliases": [{ "text": "Maggie" }, { "text": "Maggie Mai" }, { "text": "Maggie Mae" }, { "text": "Infiltrator", "since": { "book": 4, "chapter": 14 } }],
   "images": [{ "src": "maggie-my-1.webp" }],
   "art": "An athletic white woman of about forty with close-cropped brown hair and a hard, watchful face. She wears shining metallic trousers and boots and a leather jacket with both sleeves, a pistol in her hand, half-faded as if stepping out of a stealth field. No child or family cues.",

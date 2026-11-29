@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "Twelve-piece foot-care kit. Nightly pampering makes Carl's bare feet deadlier.",
+  "intro": "A little black zip folder of miniature tools.",
   "aliases": [{ "text": "Pedicure Kit" }, { "text": "Pedicure Kit of the Sylph" }],
   "images": [{ "src": "pedicure-kit-1.webp" }],
   "art": "A little black zip-up folder lying open to show twelve miniature foot-care tools, from a pumice stone to a cuticle pusher, next to a big, battered bare foot.",

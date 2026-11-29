@@ -4,6 +4,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 42 },
   "tagline": "Li Jun's party of four, put through the Maestro's cruel game show.",
+  "intro": "Li Jun is one of two crawlers the Maestro brings on his show.",
   "aliases": [
     { "text": "Li Jun" },
     { "text": "Li Na" },

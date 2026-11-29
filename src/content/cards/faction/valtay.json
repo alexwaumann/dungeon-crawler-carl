@@ -5,6 +5,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 47 },
   "tagline": "Alien corporation whose high-tech gear turns up in Carl's inventory.",
+  "intro": "A name on three unfamiliar items that appear in Carl's menu.",
   "aliases": [
     { "text": "Valtay" },
     { "text": "Valtay Corporation" },

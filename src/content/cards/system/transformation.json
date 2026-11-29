@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "The night every roofed structure on Earth was crushed flat.",
+  "intro": "What Carl calls the moment everything changed, at 2:23 one January night.",
   "aliases": [{ "text": "the Transformation" }, { "text": "the Collapse", "since": { "book": 1, "chapter": 10 } }],
   "images": [{ "src": "transformation-1.webp" }],
   "art": "A city street at 2 a.m. in winter where every building and car has just been crushed flat like a stepped-on tin can. Spotlights stab upward from newly opened stairways.",

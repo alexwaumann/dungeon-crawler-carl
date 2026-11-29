@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Extra-tough mobs that stand between crawlers and the way forward.",
+  "intro": "Monsters crawlers may have to defeat to reach a way down.",
   "aliases": [
     { "text": "neighborhood boss", "since": { "book": 1, "chapter": 11 } },
     { "text": "borough boss", "since": { "book": 1, "chapter": 12 } },

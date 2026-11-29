@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 26 },
   "tagline": "Meadow Lark's bolt-together fort, built to stop a rolling boss.",
+  "intro": "Brandon's name for the redoubt the group has built for the boss fight.",
   "aliases": [{ "text": "Speedbump" }, { "text": "the redoubt" }],
   "images": [{ "src": "the-speedbump-1.webp" }],
   "art": "A low, four-foot-high fort shaped like a lopsided tortoise shell, bolted together from steel workshop tables tipped on their sides, weight benches fixed on like shutters, and a lattice roof of weight-rack crossbars propped up by barbell poles. Its angled front table has a pitted wooden face studded with black throwing stars.",

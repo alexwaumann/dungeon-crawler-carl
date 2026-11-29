@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Free toilets all over the dungeon. The one place cameras can't follow.",
+  "intro": "Restrooms placed all over the dungeon map.",
   "aliases": [{ "text": "bathroom" }, { "text": "restrooms" }, { "text": "restroom" }, { "text": "hallway bathrooms", "since": { "book": 1, "chapter": 8 } }],
   "images": [{ "src": "bathrooms-1.webp", "since": { "book": 1, "chapter": 8 } }],
   "art": "A dungeon corridor lined with mismatched restroom doors taken from real buildings: one with a men's symbol, one with a women's, one with a handwritten Korean sign, one marked for paying customers only. One door stands open on a tiny windowless room holding only a silver toilet and a single roll of paper. No sink, no mirror.",

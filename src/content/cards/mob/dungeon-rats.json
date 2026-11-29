@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 8 },
   "tagline": "Screeching rats half Donut's size that infest every First Floor corridor.",
+  "intro": "Screeching, hissing rats about half the size of Donut.",
   "aliases": [{ "text": "Level two rats" }, { "text": "Giant rats" }],
   "images": [{ "src": "dungeon-rats-1.webp" }],
   "art": "A pack of five rats, each about half the size of a large long-haired cat and huge for rats, screeching and hissing as they charge down a torch-lit stone tunnel, teeth bared.",

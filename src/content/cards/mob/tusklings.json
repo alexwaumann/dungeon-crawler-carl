@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 26 },
   "tagline": "Short, tusked pig-orc aristocrats who rule the Orcish Supremacy.",
+  "intro": "The creatures whose battle formation makes up the boss, says its description.",
   "aliases": [
     { "text": "Tuskling" },
     { "text": "Tuskling Knight" },

@@ -4,6 +4,8 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 31 },
   "tagline": "Crude old Meadow Lark resident on a walker. Keeps peeing in hallways.",
+  "intro": "Someone Brandon says must be told not to pee in the hallways.",
+  "introPicture": false,
   "images": [{ "src": "jack-1.webp" }],
   "art": "A very old man, older than the other residents, leaning on a walker with a leer on his face. A too-small sports cap (no team logo) sits cockeyed on his bulbous head.",
   "chips": [

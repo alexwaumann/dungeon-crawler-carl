@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 21 },
   "tagline": "Knee-high, raccoon-headed mobs with needle spears. About as tough as goblins.",
+  "intro": "Knee-high, raccoon-headed monsters that walk on two legs.",
   "aliases": [{ "text": "Scat Thug" }],
   "images": [{ "src": "scat-thug-1.webp" }],
   "art": "A gang of knee-high, two-legged creatures with raccoon heads, each clutching a long, needle-like spear, charging down a dungeon hallway outside a restroom door.",

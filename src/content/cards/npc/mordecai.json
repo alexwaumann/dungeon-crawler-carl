@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Grumpy rat-man guildmaster who knows the dungeon rules cold.",
+  "intro": "The rat-like creature who answers the door Carl is pounding on.",
   "aliases": [
     { "text": "Mordechai" },
     { "text": "Mordekai" },

@@ -5,6 +5,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 22 },
   "tagline": "Quiet night-shift caregiver guarding the Meadow Lark residents, longsword in hand.",
+  "intro": "A woman in scrubs with a longsword and a magical cloak.",
   "aliases": [{ "text": "Imani C" }, { "text": "the stoic nurse", "since": { "book": 1, "chapter": 32 } }],
   "images": [{ "src": "imani-1.webp" }],
   "art": "A slight young woman of about twenty, perhaps ninety pounds, in medical scrubs and a magical cloak, gripping a longsword she is still learning to use. Her eyes are hollowed out and haunted; she looks like a nurse at the end of the worst night shift of her life.",

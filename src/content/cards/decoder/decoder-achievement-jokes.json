@@ -4,6 +4,7 @@
   "type": "decoder",
   "firstSeen": { "book": 1, "chapter": 6 },
   "tagline": "The pop-culture punchlines hidden in the AI's achievement messages.",
+  "intro": "Jokes tucked into the wording of achievements.",
   "aliases": [
     { "text": "You're a wizard" },
     { "text": "Harry Potter" },

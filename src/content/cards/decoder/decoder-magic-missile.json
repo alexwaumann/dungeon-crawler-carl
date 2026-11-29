@@ -4,6 +4,7 @@
   "type": "decoder",
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "The classic starter spell from Dungeons & Dragons. Donut learns it.",
+  "intro": "A spell book from Donut's loot box: the Tome of Magic Missile.",
   "aliases": [{ "text": "Magic Missile" }, { "text": "magic missle" }, { "text": "Tome of Magic Missile" }],
   "images": [{ "src": "decoder-magic-missile-1.webp" }],
   "art": "A small glowing bolt of force streaking from a fluffy cat toward a goblin. It looks impressive; it just doesn't always matter.",

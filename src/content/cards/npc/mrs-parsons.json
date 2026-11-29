@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Carl's grumpy ground-floor neighbour. The first death he sees.",
+  "intro": "Carl's downstairs neighbor, who likes to file complaints.",
   "aliases": [{ "text": "Mrs Parsons" }, { "text": "Mrs. Parson" }],
   "images": [{ "src": "mrs-parsons-1.webp" }],
   "art": "An old woman leaning out of a lit ground-floor apartment window on a freezing winter night, her head wrapped in a towel like a swami's turban, beady eyes narrowed in disapproval at someone below. A dark Seattle apartment building behind her.",

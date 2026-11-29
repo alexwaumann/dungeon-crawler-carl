@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Carl wanted shoes. The dungeon gave him a toe ring.",
+  "intro": "A toe ring from Carl's Gold Shoe Box. He wanted shoes.",
   "aliases": [{ "text": "toe ring" }, { "text": "Splatter Skunk ring" }, { "text": "Enchanted Toe Ring of the Splatter Skunk" }],
   "images": [{ "src": "toe-ring-1.webp" }],
   "art": "A small, plain enchanted ring that has resized itself onto the filthy index toe of a big bare right foot. The joke is that he wanted shoes.",

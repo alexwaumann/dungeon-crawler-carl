@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 27 },
   "tagline": "Little fire-breathing monkeys in lederhosen, fought by Meadow Lark early on.",
+  "intro": "Little fire-breathing monkeys in lederhosen that Brandon's group fought early on.",
   "aliases": [{ "text": "Lederhosen monkeys" }, { "text": "Fire-breathing monkeys" }],
   "images": [{ "src": "lederhosen-monkeys-1.webp" }],
   "art": "Little monkeys dressed like Oktoberfest waiters, in Bavarian leather shorts with braces and small alpine hats, breathing jets of fire. The book only has Brandon's description.",

@@ -4,6 +4,8 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 31 },
   "tagline": "Bathroom-rule enforcer from the 13th floor. Kills your whole party.",
+  "intro": "The penalty the announcement sets for going outside a bathroom.",
+  "introPicture": false,
   "aliases": [{ "text": "Rage Elemental" }, { "text": "the elemental" }, { "text": "Rage Elementals" }],
   "images": [{ "src": "rage-elemental-1.webp", "since": { "book": 1, "chapter": 38 } }],
   "art": "A fifteen-foot, equally wide mass of sizzling black and purple smoke on six legs, each tipped with rake-sized obsidian claws; the two front claws are longer, with extra finger joints. In the smoke flickers a huge horned skull, like a badger's with curved goat horns, its eyes glowing red fire that pours smoke. Only the claws look solid. (First described in Book 1 Ch. 38; date the image there.)",

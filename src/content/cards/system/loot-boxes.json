@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Prize boxes earned from achievements, opened only somewhere safe.",
+  "intro": "Prize boxes that come as rewards with achievements.",
   "aliases": [
     { "text": "loot box" },
     { "text": "boss box", "since": { "book": 1, "chapter": 12 } },

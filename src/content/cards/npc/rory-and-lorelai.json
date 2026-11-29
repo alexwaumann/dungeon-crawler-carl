@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 15 },
   "tagline": "Two goblin shamankas who trade Carl a ride for meth.",
+  "intro": "Two level seven goblin shamankas guarding the workshop wall.",
   "aliases": [{ "text": "Rory" }, { "text": "Lorelai" }, { "text": "Lorelei" }, { "text": "Laurel Eye" }, { "text": "Shamanka" }],
   "images": [{ "src": "rory-and-lorelai-1.webp" }],
   "art": "Two green goblin women with pointed ears and sharp teeth in a steam-powered goblin workshop. Rory: about five and a quarter feet tall, muscular, in a jet-black robe, her face crowded with about fifty piercings, sharpened teeth and a forked, pierced tongue, holding a wooden staff carved with a pineapple on top. Lorelai: shorter, wearing a necklace of bones. Sly and amused.",

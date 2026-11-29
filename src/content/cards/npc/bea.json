@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Carl's ex and Donut's owner, away in the Bahamas on day one.",
+  "intro": "Carl's ex-girlfriend. Princess Donut is her cat.",
   "aliases": [{ "text": "Bea" }, { "text": "Beatrice" }, { "text": "Miss Beatrice" }, { "text": "Bee" }],
   "images": [{ "src": "bea-1.webp" }],
   "art": "Bea is never physically described in the book, so keep her face generic or half-turned. A young woman at a cat show beside a fluffy, flat-faced tortoiseshell Persian cat on a judging table, surrounded by Best-in-Show ribbons, rosettes, trophies and framed photos. She is dressed for the camera.",

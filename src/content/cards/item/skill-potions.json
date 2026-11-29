@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 19 },
   "tagline": "Potions that raise one particular skill, like Carl's Determine Value.",
+  "intro": "A potion from Carl's gold Looter Box.",
   "aliases": [
     { "text": "Skill Potion" },
     { "text": "Determine Value" },

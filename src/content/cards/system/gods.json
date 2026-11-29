@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "Dungeon deities that Mordecai says are bought, not believed in.",
+  "intro": "Beings like Grull, the war god named on Carl's gauntlet.",
   "aliases": [{ "text": "deity" }, { "text": "deities" }],
   "images": [{ "src": "gods-1.webp" }],
   "art": "A gilded altar to an unseen god, with a price tag hanging off it and a coin slot where the offering bowl should be. A spiked war gauntlet rests on the altar.",

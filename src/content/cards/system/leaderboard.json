@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 9 },
   "tagline": "Safe-room scoreboard that stays blank until the Third Floor collapses.",
+  "intro": "A safe-room screen that will fill in when the third level collapses.",
   "aliases": [{ "text": "Leaderboard screen" }, { "text": "top ten", "since": { "book": 2 } }],
   "images": [{ "src": "leaderboard-1.webp" }],
   "art": "A big fast-food menu screen hung above a counter, showing only the heading Leaderboard and a line of small print beneath. Every slot below it is empty.",

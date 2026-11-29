@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Mystery pet treat with over a hundred effects, some of them disastrous.",
+  "intro": "A pet treat that comes out of one of Carl's loot boxes.",
   "aliases": [
     { "text": "pet biscuit" },
     { "text": "Pet Biscuits" },

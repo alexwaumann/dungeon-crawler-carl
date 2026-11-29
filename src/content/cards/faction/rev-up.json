@@ -4,6 +4,8 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 32 },
   "tagline": "Second Floor moonshine 'business opportunity'. It's not a pyramid!",
+  "intro": "A word in the clurichauns' title: Rev-Up Consultant.",
+  "introPicture": false,
   "aliases": [{ "text": "Rev Up" }, { "text": "Revup" }, { "text": "Rev-Up Moonshine Consultant" }],
   "images": [{ "src": "rev-up-1.webp" }],
   "art": "A cheerful trifold pamphlet: on the front, three laughing hillbilly fairy women holding clay moonshine jugs; inside, slogans like 'Be Your Own Boss' and a pyramid diagram covered in the words 'It's not a pyramid!'; on the back, a crossed-out ad for smoothies marked 'Discontinued'.",

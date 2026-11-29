@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 32 },
   "tagline": "180-proof Second Floor moonshine in clay jugs. Flammable. Do not drink.",
+  "intro": "A clay jug of 'toilet-grade moonshine' that each dead clurichaun carries.",
   "aliases": [{ "text": "toilet-grade moonshine" }, { "text": "Rev-Up moonshine" }, { "text": "moonshine jug" }],
   "images": [{ "src": "rev-up-moonshine-1.webp" }],
   "art": "A large clay jug with a little round handle and a cork, 'Rev-Up' written on its side, standing among dozens of empty and full jugs beside a filthy aluminium bathtub full of moonshine.",

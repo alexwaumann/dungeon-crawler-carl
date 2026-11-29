@@ -4,6 +4,8 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Floor Two. Its clock starts when the First Floor collapses.",
+  "intro": "The next floor down from the first.",
+  "introPicture": false,
   "aliases": [{ "text": "Second Floor" }, { "text": "Floor 2" }, { "text": "floor two" }, { "text": "level 2" }],
   "images": [{ "src": "second-floor-1.webp", "since": { "book": 1, "chapter": 30 } }],
   "art": "Narrow white-floored halls of magical cinder block that cracks but never breaks, splashed with orange-tinted lichen and littered with sharp rocks. It looks like the First Floor's meaner, shabbier twin. (Described from Book 1 ch30.)",

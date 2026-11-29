@@ -3,7 +3,9 @@
  * taglines. Ranking: exact name/alias → prefix → fuzzy/sound-alike → tagline.
  *
  * Spoiler rules: hidden aliases of a card are never indexed. A card the reader
- * has not met yet can match, but only ever comes back as a locked tile.
+ * has not met yet can match, but comes back as a locked tile. The one exception:
+ * a card from the chapter she is reading, when she typed its whole name, comes
+ * back as an introduction (see `typedWhole`).
  */
 import MiniSearch from 'minisearch';
 import { isUnlocked, searchableNames, tileView, type Access, type Dataset, type TileView } from './spoilers';
@@ -93,6 +95,24 @@ export function buildIndex(ds: Dataset, access: Access): SearchIndex {
   return { ms, names, unlocked, access, ds };
 }
 
+/** A whole name is at least this long before typing it opens anything. */
+const TYPED_MIN = 3;
+
+/**
+ * Did the reader type one of this card's names in full (or a spelling that sounds the same)?
+ * Part of a name, a prefix or a near miss does not count.
+ */
+export function typedWhole(names: string[], query: string): boolean {
+  const raw = normalize(query);
+  const qs = [raw, queryTerms(raw).join(' ')].map((x) => x.replace(/ /g, '')).filter((x) => x.length >= TYPED_MIN);
+  if (!qs.length) return false;
+  const sounds = qs.filter((x) => x.length > TYPED_MIN).map(soundKey);
+  return names.some((n) => {
+    const flat = normalize(n).replace(/ /g, '');
+    return qs.includes(flat) || (flat.length > TYPED_MIN && sounds.includes(soundKey(flat)));
+  });
+}
+
 function tierFor(idx: SearchIndex, i: number, q: string, fields: Set<string>): Tier {
   const names = idx.names[i]!;
   const qs = q.replace(/ /g, '');
@@ -177,7 +197,7 @@ export function search(idx: SearchIndex, query: string, opts: { loose?: boolean 
       const tier = Math.min(tierFor(idx, i, raw, fields), tierFor(idx, i, q, fields)) as Tier;
       // A locked card may only surface through its (first-appearance) names, never via tagline.
       if (!idx.unlocked[i] && tier === 3) continue;
-      const tile = tileView(idx.ds, card, idx.access);
+      const tile = tileView(idx.ds, card, idx.access, !partial && typedWhole(idx.names[i]!, query));
       // When only some of the words match, hidden cards stay out: one stray word must not fill the page with locked tiles.
       if (partial && tile.locked) continue;
       hits.push({ tier, score, tile, ...(partial ? { partial } : {}) });

@@ -2,7 +2,7 @@
 import { useState } from 'preact/hooks';
 import { Check, Copy, EyeOff, Smartphone } from 'lucide-preact';
 import { getData } from '../lib/data';
-import { posLabel } from '../lib/spoilers';
+import { readingLabel } from '../lib/spoilers';
 import { exportCode, hideAll, importCode, setPos, storageAvailable, useReader } from '../lib/store';
 import { Picker } from './Picker';
 
@@ -21,8 +21,8 @@ export default function SettingsPage() {
       {!storageAvailable() && <p class="warn">This browser is blocking storage, so your place will be forgotten when you close the tab.</p>}
 
       <section class="panel">
-        <h2 class="sec-h">Your position</h2>
-        <p class="big-pos">{posLabel(s.pos)}</p>
+        <h2 class="sec-h">You are reading</h2>
+        <p class="big-pos">{readingLabel(ds.books, s.pos)}</p>
         <Picker books={ds.books} initial={s.pos} onPick={setPos} title="Change it" />
       </section>
 

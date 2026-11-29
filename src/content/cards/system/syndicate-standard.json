@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 3 },
   "tagline": "The galaxy's common language, installed in every crawler's head.",
+  "intro": "The language a goblin says Carl is now speaking.",
   "aliases": [
     { "text": "Syndicate common" },
     { "text": "solars" },

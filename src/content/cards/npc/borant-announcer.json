@@ -4,6 +4,8 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "A woman's voice that reads out Borant's official announcements.",
+  "intro": "The voice that reads out the dungeon-wide announcement.",
+  "introPicture": false,
   "aliases": [{ "text": "announcement voice" }, { "text": "announcer lady" }],
   "images": [{ "src": "borant-announcer-1.webp" }],
   "art": "Never seen, only heard. Show an old public-address loudspeaker horn bolted high on a stone dungeon wall, sound waves rippling out of it, with a floating text panel beginning 'Hello, Crawlers!'.",

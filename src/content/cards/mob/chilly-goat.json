@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 21 },
   "tagline": "White, horned goats with mouths full of fangs. First met as corpses.",
+  "intro": "White, horned goat things with mouths full of fangs, found dead.",
   "aliases": [{ "text": "Chilly Goat" }],
   "images": [{ "src": "chilly-goat-1.webp" }],
   "art": "A white, horned goat with a mouth full of long fangs, snarling in a stone dungeon corridor. Its look comes only from the corpses Carl examines.",

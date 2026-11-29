@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "War god named on Carl's gauntlet. Meeting him is not recommended.",
+  "intro": "A name in the title of Carl's new war gauntlet.",
   "aliases": [{ "text": "the Exalted Grull" }, { "text": "War God Grull" }],
   "images": [{ "src": "grull-1.webp" }],
   "art": "Grull himself is not described in Book 1. Show his worshippers instead: a centaur and a horse-headed figure smeared with blue face paint, raising weapons and bellowing about glorious death, with a black, spiked war gauntlet in the foreground.",

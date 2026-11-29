@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 26 },
   "tagline": "Bopca who runs a Peruvian fast-food safe room. Smitten with Donut.",
+  "intro": "A Bopca who runs the Taco Bell safe room. He brushes Donut's hair.",
   "images": [{ "src": "sebastian-1.webp" }],
   "art": "Sebastian is not described beyond being a Bopca. A shaggy, gnome-like Bopca, hair so thick only black eyes and a bulbous nose show, sitting in a fast-food booth and lovingly brushing a fluffy tortoiseshell Persian cat with his own hairbrush. A big screen glows above the counter.",
   "chips": [

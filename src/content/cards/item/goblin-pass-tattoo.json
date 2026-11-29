@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Goblin-skull brand that a loot box burns onto Carl's forearm.",
+  "intro": "An item in Carl's Silver Goblin Box, shaped like a goblin skull.",
   "aliases": [{ "text": "Goblin Pass" }, { "text": "Desperado Pass", "since": { "book": 1, "chapter": 19 } }, { "text": "pass tattoo" }],
   "images": [{ "src": "goblin-pass-tattoo-1.webp" }],
   "art": "A goblin-skull tattoo burned onto the inner forearm of a big man, showing straight through the sleeve of his leather jacket.",

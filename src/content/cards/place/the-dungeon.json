@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Eighteen-floor maze built beneath Earth. Finish it to win the planet back.",
+  "intro": "The eighteen-level dungeon the announcement says survivors may enter.",
   "aliases": [{ "text": "World Dungeon" }, { "text": "18 floors" }],
   "images": [{ "src": "the-dungeon-1.webp" }],
   "art": "An endless torch-lit stone tunnel lined with carved doors and glowing signs, stretching under a ruined city. Above ground, ornate wrought-iron staircases lead down into it.",

@@ -4,6 +4,8 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 35 },
   "tagline": "Kua-Tin admin whose arrival switches the cameras off. Never attack her.",
+  "intro": "Someone Mordecai says is on her way. Cameras turn off when she arrives.",
+  "introPicture": false,
   "aliases": [{ "text": "Zeb" }, { "text": "Fish Sticks", "since": { "book": 6, "chapter": 12 } }],
   "images": [{ "src": "zev-1.webp", "since": { "book": 1, "chapter": 36 } }],
   "art": "A small fish-like alien about two feet tall, wearing a 1950s pulp-sci-fi spacesuit of white mesh with a round glass helmet full of bubbling water fed from a bulky backpack. She is nervous, eager and very corporate.",

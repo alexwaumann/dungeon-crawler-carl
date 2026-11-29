@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Floor Four, where stairwells stop being free and start being guarded.",
+  "intro": "The floor where, Mordecai says, each level starts to have a theme.",
   "aliases": [
     { "text": "Fourth Floor" },
     { "text": "Floor 4" },

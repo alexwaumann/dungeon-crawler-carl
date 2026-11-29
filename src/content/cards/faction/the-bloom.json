@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 36 },
   "tagline": "Ultranationalist kua-tin ruling party. Everyone just calls it the Party.",
+  "intro": "A political party, Mordecai explains. Now everyone just calls it the Party.",
   "aliases": [{ "text": "Bloom" }, { "text": "Bloom party" }],
   "images": [{ "src": "the-bloom-1.webp" }],
   "art": "Never described. Use an emblem: a small lapel badge shaped like a stylised opening flower, pinned to the chest of a fish-like alien's water-filled suit.",

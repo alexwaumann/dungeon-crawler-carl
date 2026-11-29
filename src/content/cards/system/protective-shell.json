@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 35 },
   "tagline": "Carl's emergency force bubble, courtesy of his boxers. Stops claws, not magic.",
+  "intro": "A spell Carl's new boxers let him cast once every 30 hours.",
   "aliases": [{ "text": "Protective Shell spell" }],
   "images": [{ "src": "protective-shell-1.webp" }],
   "art": "A glowing, transparent half-dome of force spreading from a big barefoot man's raised right hand until it fills a stone hallway floor to ceiling.",

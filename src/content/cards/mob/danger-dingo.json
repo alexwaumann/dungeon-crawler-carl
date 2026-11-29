@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "Mastiff-sized dingoes with corpse-paint faces and absurdly long fangs.",
+  "intro": "Level 5 dingoes, snarling and barking, that charge Carl and Donut.",
   "aliases": [{ "text": "Danger Dingo" }],
   "images": [{ "src": "danger-dingo-1.webp" }],
   "art": "Huge wild dogs the size of mastiffs, with absurdly long, sharp fangs that look almost prehistoric and white fur patterns on their faces like heavy-metal corpse paint, snarling down a cinder-block corridor.",

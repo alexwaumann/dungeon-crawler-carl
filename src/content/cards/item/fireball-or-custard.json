@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 39 },
   "tagline": "Lottery-style combat tickets: scratch a spot, get a random battle effect.",
+  "intro": "Lottery scratch-off tickets from the Platinum Lucky Bastard Box.",
   "aliases": [{ "text": "Fireball or Custard?" }, { "text": "Dungeon Gold Rush" }, { "text": "scratch-off" }, { "text": "scratch card" }],
   "images": [{ "src": "fireball-or-custard-1.webp" }],
   "art": "A gas-station scratch-off ticket, red on one side and pink on the other, with a small cartoon dragon in the corner holding a spoon and licking its lips, and five scratch spots. Beside it, a red-and-green ticket showing a troll-like creature tossing gold coins, with six spots.",

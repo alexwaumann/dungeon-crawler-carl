@@ -4,6 +4,8 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 12 },
   "tagline": "Dead level-3 crawler marked on Carl's map, close to the safe room.",
+  "intro": "A level 3 crawler's corpse, marked on Carl's map near the safe room.",
+  "introPicture": false,
   "aliases": [{ "text": "Rebecca" }, { "text": "Rebecca Wong", "since": { "book": 1, "chapter": 20 } }],
   "images": [{ "src": "rebecca-w-1.webp", "since": { "book": 1, "chapter": 13 } }],
   "art": "Head-and-shoulders portrait of a slight Asian woman of about thirty, hair pulled back in a ponytail, a bright, freshly inked full-sleeve tattoo of koi fish and a crane on her left arm and a few older tattoos. Plain clothes, quiet and wary. The book only shows her dead: draw her alive and respectfully, with no corpse, nudity or wound.",

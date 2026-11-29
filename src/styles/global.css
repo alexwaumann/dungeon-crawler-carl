@@ -1641,15 +1641,58 @@ select {
   color: var(--cyan);
   box-shadow: 0 0 10px rgba(46, 230, 255, 0.3);
 }
-.ch-zero {
-  grid-column: span 3;
+/* chapters she has finished: everything in them is shown */
+.ch-tile.is-done {
+  background: var(--panel2);
+  color: var(--muted);
+}
+/* the chapter she is reading */
+.ch-tile.is-current {
+  background: var(--cyan);
+  color: var(--bg);
+  font-weight: 700;
+}
+.ch-last {
+  grid-column: span 4;
+  border-color: var(--gold);
+  color: var(--gold);
   font-family: var(--f-body);
   font-size: 14px;
 }
-.ch-last {
-  grid-column: span 3;
+.ch-last.is-current {
+  background: var(--gold);
   border-color: var(--gold);
-  color: var(--gold);
+  box-shadow: none;
+}
+
+/* ------------------------------------------------------------------ introductions (a card from the chapter she is reading) */
+
+.tile-new,
+.intro-badge {
+  display: inline-block;
+  padding: 1px 8px;
+  border-radius: 99px;
+  background: var(--cyan);
+  color: var(--bg);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.tile-new {
+  margin-bottom: 3px;
+}
+.intro-badge {
+  margin-top: 8px;
+}
+.intro-note {
+  margin: 6px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+.redact.is-now {
+  border-color: color-mix(in srgb, var(--cyan) 70%, transparent);
+  color: var(--text);
 }
 
 /* ------------------------------------------------------------------ toasts */

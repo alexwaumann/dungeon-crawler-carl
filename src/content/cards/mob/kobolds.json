@@ -4,6 +4,8 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "The Danger Dingoes' riders and slave masters on the Second Floor.",
+  "intro": "The dingoes' riders and slave masters, says the info box.",
+  "introPicture": false,
   "aliases": [{ "text": "Kobold" }, { "text": "Kobold Rider", "since": { "book": 1, "chapter": 41 } }],
   "images": [{ "src": "kobolds-1.webp", "since": { "book": 1, "chapter": 41 } }],
   "art": "Upright, chihuahua-sized dog-people with yappy chihuahua faces, wearing chainmail made of beer-can tabs and tiny metal caps with a spike on top, riding huge dingoes with white, corpse-paint faces. (Their look is first shown in Book 1 Ch. 41; date the image there.)",

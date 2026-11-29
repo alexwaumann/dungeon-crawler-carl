@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 38 },
   "tagline": "Grubby chicken-joint safe room where everyone flees the Rage Elemental.",
+  "intro": "A dusty chicken restaurant the group ends up in. A Bopca runs it.",
   "aliases": [{ "text": "Bigshot Chicken" }],
   "images": [{ "src": "big-shot-chicken-1.webp" }],
   "art": "Inside a dusty, run-down fried-chicken fast-food restaurant set into a dungeon wall: grimy booths, a sign reading Big Shot Chicken, and a short, shaggy, big-nosed cook glaring from behind the counter. The heavy front door bulges as something huge pounds on it from outside.",

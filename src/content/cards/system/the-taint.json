@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 32 },
   "tagline": "A debuff that blocks every kind of healing while it lasts.",
+  "intro": "A warning says Carl is infected with it. A five-minute timer starts.",
   "aliases": [
     { "text": "Taint debuff" },
     { "text": "Vigorous Measles", "since": { "book": 1, "chapter": 33 } },

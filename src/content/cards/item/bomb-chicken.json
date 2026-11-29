@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 40 },
   "tagline": "Carl's rolling bomb-launching ramp, towed behind the chopper.",
+  "intro": "The name Carl spray-paints on the launcher they have built.",
   "aliases": [{ "text": "Bomb Chicken" }, { "text": "MOAB" }, { "text": "Mother of All Bombs" }],
   "images": [{ "src": "bomb-chicken-1.webp" }],
   "art": "A tall launcher on a squeaky trailer of scrap wood and spare goblin wheels: a curved ski-jump chute made from two motorcycle wheel wells, half-pipe channels at its foot and tiny wheelchair casters at the very end. 'Mother of All Bombs' is spray-painted in silver on its side. A tall seat behind it faces backward. Its bombs are snowboard-sized, weighted like derby cars, rolling on dumbbell-plate wheels.",

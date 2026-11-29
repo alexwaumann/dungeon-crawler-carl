@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 26 },
   "tagline": "Orc realm ruled by the Tusklings, a decadent warthog-headed aristocracy.",
+  "intro": "A realm named in the boss description. The Tusklings are its ruling class.",
   "aliases": [{ "text": "Orcish Supremacy" }, { "text": "Orkish Supremacy" }],
   "images": [{ "src": "orcish-supremacy-1.webp" }],
   "art": "No emblem is described. Show one of its rulers: a squat, neckless orc aristocrat with a warthog head, a very bulky torso and comically short legs, about four and a half feet tall, wearing a tuxedo and holding a full wine flute.",

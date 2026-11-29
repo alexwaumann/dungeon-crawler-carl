@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "Company renting bare-bones production trailers to shows about the crawl.",
+  "intro": "The owner of the rental trailer, according to Mexx-55.",
   "aliases": [{ "text": "Senegal Production Systems" }, { "text": "Senegal" }],
   "images": [{ "src": "senegal-production-systems-1.webp" }],
   "art": "The company is never shown, only its rental: a windowless, closet-sized room with a low plastic ceiling on a small boat, two cramped chairs at one end, and a jet-black floating disk with a single blue light humming overhead.",

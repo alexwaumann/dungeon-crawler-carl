@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Five numbers that define a crawler, plus levels, skills and spells.",
+  "intro": "The player stats menu: Strength, Intelligence, Constitution, Dexterity and Charisma.",
   "aliases": [
     { "text": "Strength" },
     { "text": "Constitution" },

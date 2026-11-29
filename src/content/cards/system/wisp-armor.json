@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 12 },
   "tagline": "Spell tome that wraps the caster in light against magic attacks.",
+  "intro": "A spell tome from Carl's Bronze Boss Box.",
   "aliases": [{ "text": "Tome of Wisp Armor" }],
   "images": [{ "src": "wisp-armor-1.webp" }],
   "art": "A heavy spell book glowing faintly, and above it a ghostly figure wrapped in drifting tendrils of pale light, looking wispy and druid-like.",

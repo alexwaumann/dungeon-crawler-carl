@@ -5,6 +5,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Fish-like alien species that owns the Borant Corporation.",
+  "intro": "The dominant species of the Borant System and main owners of the corporation.",
   "aliases": [
     { "text": "Kua-Tin" },
     { "text": "Kuatin" },

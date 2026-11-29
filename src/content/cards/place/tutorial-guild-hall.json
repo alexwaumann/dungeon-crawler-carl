@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Training hall where a guildmaster teaches new crawlers. Find one first.",
+  "intro": "A place the announcement told new crawlers to find.",
   "aliases": [
     { "text": "Tutorial Guild" },
     { "text": "guild hall" },

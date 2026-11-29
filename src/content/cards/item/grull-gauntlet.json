@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "Carl's spiked war gauntlet. It appears whenever he makes a fist.",
+  "intro": "A weapon from Carl's Gold Brawler Box.",
   "aliases": [{ "text": "Enchanted War Gauntlet" }, { "text": "Grull gauntlet" }, { "text": "Carl's gauntlet" }, { "text": "war gauntlet" }],
   "images": [{ "src": "grull-gauntlet-1.webp" }],
   "art": "A plain charcoal-colored bracer on a big man's right wrist, shown as his fist clenches and it becomes a black, angular gauntlet of orcish steel bristling with gleaming spikes. Brutal and unornamented, a tool. A wisp of smoke curls off it.",

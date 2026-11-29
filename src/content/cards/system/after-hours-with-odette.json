@@ -4,6 +4,8 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 27 },
   "tagline": "Show that pulls crawlers out of the dungeon for interviews.",
+  "intro": "A program whose associate producer appears, to invite Carl and Donut.",
+  "introPicture": false,
   "aliases": [
     { "text": "Odette's show" },
     { "text": "After Hours" },

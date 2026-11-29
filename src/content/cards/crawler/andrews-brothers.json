@@ -4,6 +4,8 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 21 },
   "tagline": "Two crawlers credited with killing a goat monster near a stairs sign.",
+  "intro": "Two crawlers named on a goat monster's corpse as its killers.",
+  "introPicture": false,
   "aliases": [
     { "text": "Brandon An" },
     { "text": "Chris Andrews 2" },

@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 30 },
   "tagline": "Fat, squeaking grubs that clean up corpses on the Second Floor.",
+  "intro": "A level 2 monster, first seen as a corpse on the map.",
   "aliases": [
     { "text": "Brindle Grub" },
     { "text": "grubs" },

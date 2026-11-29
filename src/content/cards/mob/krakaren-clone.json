@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 34 },
   "tagline": "Tentacle monster covered in screaming mouths, atop the Rev-Up moonshine scheme.",
+  "intro": "A level 10 neighborhood boss. Not the Krakaren, a Krakaren.",
   "aliases": [{ "text": "Krakaren Prime" }, { "text": "Krakaren Clone (Second Floor)" }, { "text": "Kraken" }, { "text": "Krakaran" }],
   "images": [{ "src": "krakaren-clone-1.webp", "since": { "book": 1, "chapter": 35 } }],
   "art": "A twenty-foot octopus-like monster slumped against a cinder-block wall, with a beaked mouth, a cluster of eyes and black streaks running down its body like smeared mascara. Its fifteen-foot pink tentacles are covered in frisbee-sized human mouths with bright red lips, screaming and dripping snot. Safe from Book 1, Ch. 35; before that only the mouth-covered tentacles are seen.",

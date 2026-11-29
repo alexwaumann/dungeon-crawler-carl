@@ -4,6 +4,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 27 },
   "tagline": "Elderly Meadow Lark resident whose walker goes click, click, click.",
+  "intro": "A man with a walker who pushes his way into the chamber.",
   "images": [{ "src": "randall-1.webp" }],
   "art": "An elderly man edging forward behind a walker, friendly and a little lost, wrinkling his nose at a terrible smell. The book gives nothing else about his looks; keep him plain.",
   "chips": [

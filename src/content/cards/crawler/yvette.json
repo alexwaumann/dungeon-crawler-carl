@@ -4,6 +4,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 43 },
   "tagline": "Frank Q and Maggie My's teenage daughter. Never joined their killings.",
+  "intro": "The teenager Frank and Maggie introduce as their daughter, in the footage.",
   "images": [{ "src": "yvette-1.webp" }],
   "art": "A frightened, tearful teenage girl half-hidden behind an adult's shoulder. The book describes nothing else; keep her features plain and the mood sad rather than gory.",
   "chips": [{ "kind": "species", "value": "Human" }, { "kind": "status", "value": "Dead" }, { "kind": "floor", "value": 1 }],

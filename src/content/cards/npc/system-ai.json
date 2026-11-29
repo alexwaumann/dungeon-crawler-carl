@@ -4,6 +4,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "The voice in every crawler's head. Runs the game and loves it.",
+  "intro": "The voice reading out the announcement to everyone left alive.",
   "aliases": [{ "text": "the AI" }, { "text": "System AI" }, { "text": "the game show voice" }, { "text": "Daddy", "since": { "book": 1, "chapter": 30 } }],
   "images": [{ "src": "system-ai-1.webp" }],
   "art": "An invisible narrator rendered as a glowing game-show announcement panel hanging in the air, full of exclamation marks, confetti and a slightly unhinged smile. It should feel like a booming, delighted voice made visible.",

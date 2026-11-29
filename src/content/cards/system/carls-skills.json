@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Skills behind Carl's bare fists and feet. They grow as he fights.",
+  "intro": "The skill list in Carl's menu, such as Unarmed Combat: 3.",
   "aliases": [
     { "text": "Unarmed Combat" },
     { "text": "Pugilism", "since": { "book": 1, "chapter": 5 } },

@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 20 },
   "tagline": "Boss promoted from neighborhood boss to borough boss by a patch note.",
+  "intro": "A boss the announcement says has been upgraded to a borough boss.",
   "aliases": [{ "text": "Street Preacher" }],
   "images": [{ "src": "street-preacher-1.webp" }],
   "art": "Never shown in the book. Emblem: a battered street-corner soapbox with a megaphone on it, standing alone in a dungeon corridor.",

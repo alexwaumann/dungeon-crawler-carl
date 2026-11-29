@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Animals in the dungeon too simple to train as crawlers become pets.",
+  "intro": "Animals that can't do the training are designated as pets.",
   "aliases": [
     { "text": "pet menu" },
     { "text": "pet-class mob", "since": { "book": 1, "chapter": 46 } },

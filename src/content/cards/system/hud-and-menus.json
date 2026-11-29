@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "The game interface wired into every crawler's brain: pop-ups, maps, menus.",
+  "intro": "The pop-up boxes that appear in Carl's vision, like tooltips in a game.",
   "aliases": [
     { "text": "HUD" },
     { "text": "heads-up display" },

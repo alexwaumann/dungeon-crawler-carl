@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 17 },
   "tagline": "A C4-like explosive and deodorant-stick triggers that set it off remotely.",
+  "intro": "A blob of C4-like explosive Carl finds, set off with a trigger.",
   "aliases": [{ "text": "Hobgoblin Pus" }, { "text": "hobgoblin detonator" }, { "text": "magical trigger" }],
   "images": [{ "src": "hobgoblin-detonator-1.webp" }],
   "art": "A greasy blob of putty-like explosive with a small broken-off tip pushed into it, next to a trigger shaped like a stick of underarm deodorant with a button on the end.",

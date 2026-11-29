@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Small, green, clever first-floor mobs who build steam-powered death machines.",
+  "intro": "Small, green and smart, says the tooltip. The first ones ride a machine.",
   "aliases": [
     { "text": "goblin clan" },
     { "text": "gobbo" },

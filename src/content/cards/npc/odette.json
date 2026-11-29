@@ -5,6 +5,8 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 27 },
   "tagline": "Talk-show host who interviews crawlers between floors.",
+  "intro": "The host of the show Lexis works for. She wants an interview.",
+  "introPicture": false,
   "aliases": [{ "text": "Odet" }, { "text": "Odetta" }],
   "images": [{ "src": "odette-1.webp", "since": { "book": 1, "chapter": 28 } }, { "src": "odette-2.webp", "since": { "book": 1, "chapter": 29 } }],
   "art": "On air: a talk-show host the size of a brown bear. Her lower body is a black-and-red king crab with twitching legs; her head is a black, triangular praying-mantis head with football-sized mirrored compound eyes and antennae six feet wide, with no human face visible. Long, curved blue-painted nails. A black stage with a blue-and-red nebula backdrop. Keep any human torso tasteful or out of frame.",

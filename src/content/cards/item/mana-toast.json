@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "Free toast from a safe-room toaster. Refills mana. That's it.",
+  "intro": "Free toast from a toaster on the safe-room counter. One per crawler.",
   "aliases": [{ "text": "Free Mana Toast" }],
   "images": [{ "src": "mana-toast-1.webp" }],
   "art": "A burned triangle of toast popping out of a plain metal toaster on a stainless steel counter, surrounded by crumbs.",

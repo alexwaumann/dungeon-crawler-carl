@@ -4,6 +4,8 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 35 },
   "tagline": "Borant staff with real power in the dungeon. Hands off, or die.",
+  "intro": "A stern loudspeaker warning forbids any violence against them.",
+  "introPicture": false,
   "aliases": [
     { "text": "Admin" },
     { "text": "Dungeon Admin", "since": { "book": 1, "chapter": 36 } },

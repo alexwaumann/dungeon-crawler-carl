@@ -5,6 +5,7 @@
   "type": "crawler",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Bea's prize-winning Persian show cat, stuck with Carl at the apocalypse.",
+  "intro": "The cat Carl is holding: a tortoiseshell Persian his ex-girlfriend owns.",
   "aliases": [
     { "text": "Donut" },
     { "text": "Doughnut" },

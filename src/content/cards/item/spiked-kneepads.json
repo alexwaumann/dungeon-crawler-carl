@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 12 },
   "tagline": "Carl's first leg armor: kneepads that sprout needle spikes when needed.",
+  "intro": "Kneepads from Carl's Gold Crowd Control Box.",
   "aliases": [{ "text": "Spiked Kneepads of the Shade Gnoll" }, { "text": "Shade Gnoll Riot Forces" }, { "text": "Carl's kneepads" }, { "text": "knee pads" }],
   "images": [{ "src": "spiked-kneepads-1.webp" }],
   "art": "A pair of slip-on knee braces made of skin and fur, bristling with thin, needle-like spikes about eight inches long, like a hedgehog's back. Worn on the bare knees of a big, pantsless man.",

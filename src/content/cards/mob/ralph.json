@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 45 },
   "tagline": "Adorable gerbil, kobold pit-fighting champion, and furious neighborhood boss.",
+  "intro": "A level 11 neighborhood boss. A frenzied gerbil.",
   "aliases": [{ "text": "Ralph" }, { "text": "frenzied gerbil" }, { "text": "Ralf" }],
   "images": [{ "src": "ralph-1.webp" }],
   "art": "A fist-sized, absurdly cute ordinary gerbil leaping out of a small metal-reinforced cage the size of a shoebox, its mouth gaping impossibly wide, a frothing ring of teeth big enough to swallow a man's head that hides its whole body. Cute and horrifying in the same frame.",

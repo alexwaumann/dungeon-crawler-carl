@@ -95,6 +95,8 @@ What a reader sees with this card:
 | `type` | yes | One of the eight types. Must match the folder. |
 | `firstSeen` | yes (except `decoder`) | When the reader first meets this. A [since](#since-the-spoiler-position). Until then the whole card is locked. |
 | `tagline` | yes | One line, max **12 words**. Shown on every tile. It must be safe at `firstSeen`. |
+| `intro` | no | One line for a reader who is part-way through the card's first chapter. See [intro](#intro-the-chapter-she-is-reading). Max **14 words**, 100 characters. |
+| `introPicture` | no | Set to `false` when the first picture shows more than the intro line says (a face the book has not shown yet). The introduction then goes without a picture. |
 | `aliases` | no | Other names: `{ "text", "since"? }`. Include nicknames, titles, and **audiobook mishearings** ("Mordekai", "Kwa tin"). They make search work. Max 12, 40 characters each. Don't add a plain English word that the name already contains ("level" on *Stats, Levels…*, "boss" on *Bosses*): search already finds it by prefix, and an ordinary word as an alias of a card that unlocks later trips the leak check every time another card uses that word. |
 | `images` | no | Portraits: `{ "src", "since"? }`. The newest one the reader may see is shown. Max 6. See [Images](#images-for-the-illustrator). |
 | `art` | no | Plain description of the subject for the illustrator. **Never shown on the site.** Max 80 words. |
@@ -118,7 +120,7 @@ A `since` says when something stops being a spoiler:
 { "book": 2 }                  // safe only once the reader has finished ALL of Book 2
 ```
 
-The reader sets "I have read through Book N, Chapter M". Anything whose `since` is at or before that is shown. Everything else is hidden.
+The reader picks the chapter she is **reading**. Everything up to the chapter before it counts as finished: anything whose `since` is at or before that is shown. Everything else is hidden, including the rest of the chapter she is in. The one thing she gets from that chapter is an [introduction](#intro-the-chapter-she-is-reading) to a card whose name she types.
 
 **Rules:**
 
@@ -133,10 +135,25 @@ How each hidden thing behaves:
 
 | Hidden thing | What the reader sees |
 |---|---|
-| Fact | A redaction bar in place: "Spoiler until Book 1, Ch. 20" or "Spoiler until end of Book 2". She can press and hold to reveal it. |
+| Fact | A redaction bar in place: "Spoiler until Book 1, Ch. 20" or "Spoiler until end of Book 2". A fact dated to the chapter she is reading says "From this chapter" instead. She can press and hold to reveal it. |
 | Alias, chip value, newer image | Nothing at all, and no hint that anything changes later. |
 | Link | Nothing, until the link's own `since`. |
-| A whole card (before `firstSeen`) | A locked tile: type icon + "Someone/Something from Book N, Ch. M", revealable by press and hold. Revealing it shows the name, tagline, first image, and whatever was true at `firstSeen`. Each later fact stays individually hidden. |
+| A whole card (before `firstSeen`) | A locked tile: type icon + "Someone/Something from Book N, Ch. M", revealable by press and hold. Revealing it shows an **introduction** only: the name, how to say it, the `intro` line and (with an intro line) the first image. No tagline, aliases, chips or links, and every fact stays individually hidden. |
+
+### `intro`: the chapter she is reading
+
+A reader looks things up while she reads, so the card she wants is usually one from the chapter she is in. That card is still locked, because a card dated to a chapter can hold that chapter's ending (a `status: Dead` chip, the last fact). So a card from her current chapter opens as an introduction:
+
+- If she types the card's **whole name or alias** in search (or a spelling that sounds the same), the introduction opens with no press and hold. Typing the name is taken as proof she has reached it. Part of a name still gives a locked tile. Lists and link tiles never open this way.
+- The introduction shows the name, the `intro` line and the first picture. Everything else waits until she finishes the chapter.
+
+Rules for the `intro` line:
+
+1. **Write it for the moment the name first comes up, and no later.** Say who or what this is using only what the book has told the reader by that sentence: "A small jeweled tiara from Donut's legendary box", not what the tiara turns out to do three pages on. The tagline is usually *not* safe to reuse, because it is written with the whole chapter in mind.
+2. **Check it against the book's text.** Find the first mention in the `firstSeen` chapter and read up to it. If you cannot check the text, leave `intro` out: the card still opens, with its name and type only. Never write one from memory or from a wiki summary.
+3. **It may mention things that chapter has already shown** by that point, and anything from earlier chapters. It must not mention anything later. The validator catches a name, alias or fact from a later chapter, and the card's own later details. It cannot check order inside a chapter; that part is on you.
+4. **The first picture comes with it.** If that picture shows more than the line says (the character is only named, on a corpse or in someone's story, and not seen until later), set `"introPicture": false`.
+5. `intro` is only useful on a card whose `firstSeen` has a chapter.
 
 ---
 
@@ -208,6 +225,7 @@ These are enforced by the schema. `npm run validate` fails if any is broken.
 | Thing | Limit |
 |---|---|
 | tagline | 12 words, 90 characters |
+| intro | 14 words, 100 characters |
 | fact text | 16 words, 120 characters |
 | facts per card | 6 |
 | name | 6 words, 40 characters |
@@ -257,6 +275,7 @@ npm run build         # validate, then build the static site into dist/
 - links to cards that don't exist, links to self, links written in both directions
 - any alias, image, chip, fact or link whose `since` is earlier than the card's `firstSeen`
 - chapters that don't exist in `books.json`
+- an `intro` line that holds anything still hidden after the card's first chapter
 - image files that are referenced but missing from `public/art/`
 - **leaks:** for a sample of reader positions (every book's start, middle and end, plus just before and at every `since` used anywhere), it computes exactly what a reader can see (card pages, link tiles, search results) and fails if any hidden text is in it. Details:
   - It compares **whole words and phrases**, ignoring case, accents and punctuation, and allowing a plural `s`: a hidden "Hekla" is caught in "Hekla's", but a hidden "race" is not caught in "Grace".

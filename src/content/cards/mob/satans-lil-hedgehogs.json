@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 39 },
   "tagline": "Second Floor mob pulled because its armor-piercing spines were overpowered.",
+  "intro": "A monster the announcement says has been moved to a deeper floor.",
   "aliases": [{ "text": "Satans Lil Hedgehogs" }, { "text": "Satan's Little Hedgehogs" }],
   "images": [{ "src": "satans-lil-hedgehogs-1.webp" }],
   "art": "Never shown in the book. Emblem: a small hedgehog silhouette with devil horns, its quills bristling like spears, one quill punching through a scrap of armor.",

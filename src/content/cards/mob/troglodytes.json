@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 23 },
   "tagline": "Hopping, venomous lizard-men in loincloths. Fast, dumb and poisonous.",
+  "intro": "Hip-high creatures like upright Komodo dragons with kangaroo legs.",
   "aliases": [{ "text": "Troglodyte" }, { "text": "Troglodyte Pygmy" }, { "text": "Troglodyte Basher" }, { "text": "Troglodyte Virtuoso" }],
   "images": [{ "src": "troglodytes-1.webp" }],
   "art": "Three-foot lizard-men like upright Komodo dragons from the waist up: small, muscular and scaly, with long, bent, kangaroo-like legs, giant fangs, loincloths and crude clubs. They hop and hiss. Behind them looms a bigger, near human-sized one, and another lashes out a long, thin tongue like a whip.",

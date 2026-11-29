@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 46 },
   "tagline": "Two-legged meatball with a mohawk, caged in a pet reward room.",
+  "intro": "A meatball with two legs and a mohawk, in a cage.",
   "aliases": [{ "text": "Tummy Achers" }, { "text": "Tummy Acre" }],
   "images": [{ "src": "tummy-acher-1.webp" }],
   "art": "A small, round creature like a meatball standing on two stubby legs, with a mohawk on top, peering out of a cage in a row of cages.",

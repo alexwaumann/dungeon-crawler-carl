@@ -5,6 +5,8 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 1 },
   "tagline": "Alien corporation that claimed Earth and now runs the dungeon.",
+  "intro": "A corporation the announcement names as the new ruler of the solar system.",
+  "introPicture": false,
   "aliases": [{ "text": "Borant" }, { "text": "the Borant Corporation" }, { "text": "Boron" }, { "text": "Borent" }],
   "images": [{ "src": "borant-corporation-1.webp" }],
   "art": "A sleek, sinister corporate logo of a fish-like creature over an alien mining-company boardroom of water-filled tanks. It is equal parts mining company and television studio.",

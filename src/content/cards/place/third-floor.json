@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Floor Three, where crawlers finally pick a new race and class.",
+  "intro": "The floor where crawlers may choose a new race and class.",
   "aliases": [
     { "text": "Third Floor" },
     { "text": "Floor 3" },

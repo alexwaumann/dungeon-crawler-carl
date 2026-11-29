@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 8 },
   "tagline": "Horse-sized llamas that spit lava. Criminal attitude, questionable merchandise.",
+  "intro": "A llama, but bad, says its info box. Don't get hit by its spit.",
   "aliases": [{ "text": "Bad Llama" }, { "text": "lava llama" }, { "text": "Lama" }, { "text": "Bad Lama" }],
   "images": [{ "src": "bad-llama-1.webp" }],
   "art": "A horse-sized llama with a scorched, tan-coloured head and giant yellow buck teeth, its neck glowing red as it rears back to spit a baseball-sized gob of lava. It looks dim, mean and smells of sulfur.",

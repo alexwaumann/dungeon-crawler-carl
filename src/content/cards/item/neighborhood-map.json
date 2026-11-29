@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 12 },
   "tagline": "Scrap of paper a neighborhood boss drops. Fills in your minimap.",
+  "intro": "A scrap of paper, the only loot the Hoarder dropped.",
   "aliases": [{ "text": "neighbourhood map" }, { "text": "boss map" }],
   "images": [{ "src": "neighborhood-map-1.webp" }],
   "art": "A plain scrap of paper lying on a stone floor beside a dead boss, while a glowing square of minimap hangs above it, suddenly filled with tunnels and red dots.",

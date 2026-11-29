@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 19 },
   "tagline": "Goblin grenades that hide you in a cloud of smoke.",
+  "intro": "A couple of smoke bombs from Carl's loot boxes.",
   "aliases": [{ "text": "Goblin Smoke Bomb" }],
   "images": [{ "src": "smoke-bomb-1.webp", "since": { "book": 1, "chapter": 20 } }],
   "art": "A small, round goblin grenade with a crackling wick, belching thick, stinking billows of multi-colored smoke.",

@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 22 },
   "tagline": "Eldercare staff shepherding dozens of wheelchair-bound residents through the dungeon.",
+  "intro": "The name on the plastic ID badge on Yolanda's scrubs.",
   "aliases": [{ "text": "Meadow Lark" }, { "text": "Meadowlark" }, { "text": "Team Meadow Lark" }],
   "images": [{ "src": "meadow-lark-1.webp" }],
   "art": "A camp of elderly nursing-home residents in wheelchairs and walkers gathered outside a dungeon maze, guarded by a few exhausted staff in scrubs and work clothes. Spray-painted signs on the walls point the way.",

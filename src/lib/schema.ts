@@ -61,6 +61,8 @@ export const CAPS = {
   sayChars: 32,
   taglineWords: 12,
   taglineChars: 90,
+  introWords: 14,
+  introChars: 100,
   aliasChars: 40,
   aliases: 12,
   images: 6,
@@ -175,6 +177,10 @@ export const CardSchema = z
     type: z.enum(CARD_TYPES),
     firstSeen: SinceSchema.optional(),
     tagline: text('tagline', CAPS.taglineChars, CAPS.taglineWords),
+    /** Who or what this is, as the book puts it the first time the name comes up. Nothing later. */
+    intro: text('intro', CAPS.introChars, CAPS.introWords).optional(),
+    /** `false` = the first picture shows more than the intro line says, so an introduction goes without it. */
+    introPicture: z.boolean().optional(),
     aliases: z.array(AliasSchema).max(CAPS.aliases).default([]),
     images: z.array(ImageSchema).max(CAPS.images).default([]),
     art: z

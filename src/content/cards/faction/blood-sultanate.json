@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "Ninth-floor royal family that Donut's crown has made her part of.",
+  "intro": "A royal line on the ninth floor, named in the crown's warning.",
   "aliases": [{ "text": "Blood Sultanate" }, { "text": "Sultanate" }],
   "images": [{ "src": "blood-sultanate-1.webp" }],
   "art": "The book describes nothing of them before Book 1's end. Use an emblem: a small jewelled crown with a swirling deep-purple centre stone, dripping blood, on a dark royal banner. No snakes or creatures.",

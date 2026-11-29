@@ -5,6 +5,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 12 },
   "tagline": "A monster race whose riot police lent their name to Carl's kneepads.",
+  "intro": "A name in the title of Carl's new kneepads: Shade Gnoll Riot Forces.",
   "aliases": [{ "text": "Gnoll" }, { "text": "Shade Gnoll" }, { "text": "Nolls" }],
   "images": [{ "src": "gnolls-1.webp", "since": { "book": 1, "chapter": 20 } }],
   "art": "A pack of dog-faced, goblin-like humanoids snarling in a dungeon corridor. (Their look is first shown in Book 1 Ch. 20; date the image there.)",

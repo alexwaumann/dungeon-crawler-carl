@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 46 },
   "tagline": "Hidden prize rooms with things loot boxes don't carry. Usually one pick.",
+  "intro": "A room of prizes not found in loot boxes, says a new achievement.",
   "aliases": [
     { "text": "reward room" },
     { "text": "pet reward room" },

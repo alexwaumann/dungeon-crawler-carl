@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Troll-hide shirt from Carl's apparel box. Mordecai gasps at the sight.",
+  "intro": "A shirt from Carl's Gold Apparel Box.",
   "aliases": [{ "text": "Trollskin Shirt" }, { "text": "troll skin shirt" }, { "text": "Shirt of Pummeling" }],
   "images": [{ "src": "trollskin-shirt-1.webp" }],
   "art": "A short-sleeved, form-fitting shirt of troll hide, faintly textured like leather and cool to the touch. It looks plain but valuable, the kind of thing you would not want to lose.",

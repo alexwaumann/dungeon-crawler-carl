@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 20 },
   "tagline": "Mobs that grew stronger with every blend. Pulled after killing 15,000 crawlers.",
+  "intro": "Monsters the announcement says have been removed for being too hard.",
   "aliases": [{ "text": "Blender Fiend" }],
   "images": [{ "src": "blender-fiends-1.webp" }],
   "art": "Never shown in the book. Emblem: a kitchen blender jar filled with swirling, shadowy monster shapes merging into one.",

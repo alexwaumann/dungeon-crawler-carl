@@ -4,6 +4,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "Donut's grand name for her two-member party with Carl.",
+  "intro": "The name Donut gives her party with Carl.",
   "aliases": [{ "text": "Royal Court" }, { "text": "Royal Court of Princess Donut" }, { "text": "Princess Posse", "since": { "book": 5 } }],
   "images": [{ "src": "royal-court-1.webp" }],
   "art": "A Persian cat on a big man's shoulder like a throne, the man posed as her bodyguard, under a hand-drawn royal banner. It is a two-member party pretending to be a kingdom.",

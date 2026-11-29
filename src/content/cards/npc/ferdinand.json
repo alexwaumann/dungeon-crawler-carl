@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 23 },
   "tagline": "Someone from Donut's past. 'Nobody you'd know,' she says.",
+  "intro": "A name Donut drops. 'Nobody you'd know,' she says.",
   "images": [{ "src": "ferdinand-1.webp" }],
   "art": "The book never says who or what Ferdinand is, so show nothing that hints at it: an empty, ornate picture frame with no photo in it, standing on a shelf among cat-show rosettes and ribbons, with a question mark scratched into the dust beside it.",
   "chips": [{ "kind": "role", "value": "Mystery" }],

@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "The crawl's scoreboard: how many aliens are watching you, and how closely.",
+  "intro": "The Ratings menu: views, followers, favorites and patrons, all at zero.",
   "aliases": [
     { "text": "followers" },
     { "text": "views" },

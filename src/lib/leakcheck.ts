@@ -25,10 +25,13 @@
  *   other card says nothing about this one. A later race or class name is
  *   also carried as a dated alias, so it is caught anywhere through that.
  */
-import { buildIndex, search } from './search';
+import { buildIndex, search, typedWhole } from './search';
 import {
   cardKey,
   chaptersIn,
+  introImage,
+  isMet,
+  isReadingNow,
   sinceTuple,
   isSafe,
   isUnlocked,
@@ -47,7 +50,7 @@ import {
 import type { Since } from './schema';
 
 /** View-model keys that hold fixed UI vocabulary or internal handles, never authored content. */
-const NON_CONTENT_KEYS = new Set(['revealKey', 'ref', 'kind', 'type', 'relation', 'dir', 'label', 'until', 'from', 'locked']);
+const NON_CONTENT_KEYS = new Set(['revealKey', 'ref', 'kind', 'type', 'relation', 'dir', 'label', 'until', 'from', 'locked', 'intro']);
 
 /** Lower-case, strip accents, turn every run of non-alphanumerics into one space. */
 export function wordNormalize(s: string): string {
@@ -127,22 +130,21 @@ function parts(ds: Dataset, card: RCard, a: Access): { visible: string[]; hidden
   const visible: string[] = [];
   const hidden: Hidden[] = [];
   const unlocked = isUnlocked(ds, card, a);
-  const vis = (since: Since | undefined) => {
-    if (!unlocked) return false;
-    const eff = since ?? card.firstSeen;
-    if (isSafe(ds.books, eff, a.pos)) return true;
-    return a.revealed.has(cardKey(card.id)) && sinceLE(ds.books, eff, card.firstSeen);
-  };
+  // Revealing a card shows its introduction (name, how to say it, intro line, first picture) and nothing else.
+  const met = isMet(ds, card, a);
+  const vis = (since: Since | undefined) => met && isSafe(ds.books, since ?? card.firstSeen, a.pos);
   const put = (ok: boolean, h: Hidden) => (ok ? visible.push(h.text) : hidden.push(h));
   put(unlocked, { card, what: 'name', text: card.name });
-  put(unlocked, { card, what: 'tagline', text: card.tagline });
+  put(met, { card, what: 'tagline', text: card.tagline });
   if (card.say) put(unlocked, { card, what: 'say', text: card.say });
+  if (card.intro) put(unlocked, { card, what: 'intro', text: card.intro });
   for (const al of card.aliases) put(vis(al.since), { card, what: 'alias', text: al.text });
   for (const f of card.facts) {
     put(vis(f.since) || (unlocked && a.revealed.has(`fact:${card.id}/${f.id}`)), { card, what: `fact "${f.id}"`, text: f.text });
   }
   for (const c of card.chips) put(vis(c.since), { card, what: `chip ${c.kind}`, text: String(c.value), numeric: typeof c.value === 'number' });
-  for (const i of card.images) put(vis(i.since), { card, what: 'image', text: i.src });
+  const first = unlocked && !met ? introImage(ds, card) : undefined;
+  for (const i of card.images) put(vis(i.since) || i.src === first, { card, what: 'image', text: i.src });
   return { visible, hidden };
 }
 
@@ -163,53 +165,82 @@ export function leakCheck(
   };
 
   /**
-   * `pos`/`revealed` is what the reader has done; `secretsAt` is the position whose hidden
-   * strings must stay off screen. Revealing a not-yet-met card promises only "what was true at
-   * its first appearance", so a reveal scenario is held to the secrets of that card's firstSeen.
+   * Plain scenarios: a reader at `pos` who has revealed nothing. Reveal scenarios: a reader in
+   * the chapter where a card first appears (the chapter before is the last one she finished) who
+   * has revealed that card. A reveal promises an introduction only, so everything else dated to
+   * that chapter, on that card and on every other, must still stay off screen.
    */
-  const scenarios: { pos: Pos; revealed: Set<string>; secretsAt: Pos; label: string; searches: boolean }[] = [];
-  for (const pos of positions) scenarios.push({ pos, revealed: new Set(), secretsAt: pos, label: '', searches: true });
-  const start: Pos = { book: 1, chapter: 0 };
+  const scenarios: { pos: Pos; revealed: Set<string>; opened?: RCard; label: string; searches: boolean }[] = [];
+  for (const pos of positions) scenarios.push({ pos, revealed: new Set(), label: '', searches: true });
   for (const c of ds.cards) {
     if (!c.firstSeen) continue;
     const [book, chapter] = sinceTuple(ds.books, c.firstSeen);
-    scenarios.push({ pos: start, revealed: new Set([cardKey(c.id)]), secretsAt: { book, chapter }, label: ` (after revealing ${c.id})`, searches: false });
+    scenarios.push({ pos: { book, chapter: chapter - 1 }, revealed: new Set([cardKey(c.id)]), opened: c, label: ` (after revealing ${c.id})`, searches: false });
   }
 
-  for (const { pos, revealed, secretsAt, label, searches } of scenarios) {
-    const a: Access = { pos, revealed };
-    const sa: Access = { pos: secretsAt, revealed: new Set() };
-    const views = ds.cards.map((c) => view(ds, c, a));
+
+  type Secret = { h: Hidden; re: RegExp; chipOnly: boolean; fileName: boolean };
+  /** What is hidden from a reader with access `a`, minus anything she can legitimately see somewhere. */
+  const secretsFor = (a: Access): Secret[] => {
     const visibleNorm = new Set<string>();
     const hidden: Hidden[] = [];
-    const visibleChips = new Map<string, Set<string>>(); // card id → "kind=value" allowed
     for (const c of ds.cards) {
-      const p = parts(ds, c, sa);
+      const p = parts(ds, c, a);
       p.visible.forEach((t) => visibleNorm.add(singular(wordNormalize(t))));
       hidden.push(...p.hidden);
-      const unlocked = isUnlocked(ds, c, a);
-      const ok = new Set<string>();
-      if (unlocked) {
-        for (const chip of c.chips) {
-          const eff = chip.since ?? c.firstSeen;
-          if (isSafe(ds.books, eff, a.pos) || (a.revealed.has(cardKey(c.id)) && sinceLE(ds.books, eff, c.firstSeen))) ok.add(`${chip.kind}=${chip.value}`);
-        }
-      }
-      visibleChips.set(c.id, ok);
     }
-    // A hidden string that is also legitimately visible as a source string somewhere is not secret.
-    const secrets = hidden
+    return hidden
       .map((h) => ({ h, n: wordNormalize(h.text) }))
       .filter(({ h, n }) => n && !visibleNorm.has(singular(n)) && !h.numeric)
       .map(({ h, n }) => ({ h, re: phraseRe(n), chipOnly: h.what.startsWith('chip '), fileName: h.what === 'image' }));
+  };
+  /**
+   * An intro line is written for the moment a name first comes up, part-way through a chapter, so
+   * it may mention what that chapter has already shown by then. Order inside a chapter is not in
+   * the data and cannot be checked here (CONTENT.md puts that on the writer). What can be checked:
+   * the line holds nothing that is still hidden once its chapter is finished.
+   */
+  const laterSecrets = new Map<string, Secret[]>();
+  const checkIntro = (card: RCard, pos: Pos, label: string, where: string) => {
+    if (!card.intro || !card.firstSeen) return;
+    const [book, chapter] = sinceTuple(ds.books, card.firstSeen);
+    const key = `${book}:${chapter}`;
+    if (!laterSecrets.has(key)) laterSecrets.set(key, secretsFor({ pos: { book, chapter }, revealed: new Set() }));
+    const text = wordNormalize(card.intro);
+    for (const { h, re, chipOnly } of laterSecrets.get(key)!) {
+      if (chipOnly && h.card.id !== card.id) continue;
+      if (re.test(text)) report(pos, label, h, `the intro line of "${card.id}" (${where})`);
+    }
+  };
+
+  for (const { pos, revealed, opened, label, searches } of scenarios) {
+    const a: Access = { pos, revealed };
+    const views = ds.cards.map((c) => view(ds, c, a));
+    const secrets = secretsFor(a);
+    const visibleChips = new Map<string, Set<string>>(); // card id → "kind=value" allowed
+    for (const c of ds.cards) {
+      const ok = new Set<string>();
+      if (isMet(ds, c, a)) {
+        for (const chip of c.chips) if (isSafe(ds.books, chip.since ?? c.firstSeen, a.pos)) ok.add(`${chip.kind}=${chip.value}`);
+      }
+      visibleChips.set(c.id, ok);
+    }
+    if (opened) checkIntro(opened, pos, label, 'revealed');
 
     /** `owner` = the card whose page or tile this is (chip values are only checked there). */
-    const scanView = (v: CardView | LockedCardView | TileView | TileView[], where: string, owner?: string) => {
+    /**
+     * `own` = a card the reader opened herself (revealed, or typed by name) when `v` is that card.
+     * Its name, its id (the URL) and its first picture's file name are hers to see word for word,
+     * so they are not searched for phrases. Its intro line is judged separately (`checkIntro`).
+     */
+    const scanView = (v: CardView | LockedCardView | TileView, where: string, owner?: string, own?: RCard) => {
       const leaves = contentLeaves(v);
-      const text = joinLeaves(leaves);
-      if (!text) return;
+      const mine = own && !v.locked && v.id === own.id ? [own.name, own.id, introImage(ds, own), own.intro] : [];
+      const text = joinLeaves(leaves.filter((l) => !mine.includes(l)));
+      if (!leaves.length) return;
       for (const { h, re, chipOnly, fileName } of secrets) {
         if (chipOnly && h.card.id !== owner) continue;
+        if (mine.length && h.card.id === own!.id && (h.what === 'intro' || h.text === mine[2])) continue;
         // File names are matched whole: "odette-1.webp" is not inside "after-hours-with-odette-1.webp".
         if (fileName ? leaves.includes(h.text) : re.test(text)) report(pos, label, h, where);
       }
@@ -218,8 +249,8 @@ export function leakCheck(
     // 1. Card pages (incl. link tiles)
     ds.cards.forEach((card, i) => {
       const v = views[i]!;
-      scanView(v.locked ? v : { ...v, links: [] }, `card page "${card.id}"`, card.id);
-      if (!v.locked) for (const l of v.links) scanView(l.tile, `a link tile on "${card.id}"`, l.tile.locked ? undefined : l.tile.id);
+      scanView(v.locked ? v : { ...v, links: [] }, `card page "${card.id}"`, card.id, opened);
+      if (!v.locked) for (const l of v.links) scanView(l.tile, `a link tile on "${card.id}"`, l.tile.locked ? undefined : l.tile.id, opened);
       if (v.locked) return;
       // Chip slots: every shown chip must come from a chip the reader may see (catches hidden numbers too).
       const ok = visibleChips.get(card.id)!;
@@ -237,33 +268,46 @@ export function leakCheck(
 
     // 2. Every tile a list, the floors view or a search can show.
     const tiles = ds.cards.map((c) => tileView(ds, c, a));
-    tiles.forEach((t, i) => scanView(t, `the tile for "${ds.cards[i]!.id}"`, ds.cards[i]!.id));
+    tiles.forEach((t, i) => scanView(t, `the tile for "${ds.cards[i]!.id}"`, ds.cards[i]!.id, opened));
 
     // 3. Search: the index itself, and the hits for every name and alias.
     const idx = buildIndex(ds, a);
     for (const card of ds.cards) {
       const names = searchableNames(ds, card, a);
-      const probe: Access = isUnlocked(ds, card, a) ? a : { pos, revealed: new Set([...revealed, cardKey(card.id)]) };
-      // Only this card's own later aliases matter here, judged by the reader's real access.
-      for (const h of parts(ds, card, probe).hidden) {
-        if (h.what === 'alias' && names.includes(h.text)) report(pos, label, h, 'the search index');
+      // A met card answers to the aliases the reader may see; any other card only to those it first appeared with.
+      const met = isMet(ds, card, a);
+      for (const al of card.aliases) {
+        const eff = al.since ?? card.firstSeen;
+        const ok = met ? isSafe(ds.books, eff, pos) : sinceLE(ds.books, eff, card.firstSeen);
+        if (!ok && names.includes(al.text)) report(pos, label, { card, what: 'alias', text: al.text }, 'the search index');
       }
     }
     if (searches) {
       const hitTiles = new Map<string, TileView>();
+      const typedTiles = new Map<string, TileView>();
       for (const card of ds.cards) {
         for (const q of [card.name, ...card.aliases.map((x) => x.text)]) {
           for (const hit of search(idx, q)) {
+            if (!hit.tile.locked && !isUnlocked(ds, ds.byId.get(hit.tile.id)!, a)) {
+              // The one way past a lock: she typed the whole name of a card from the chapter she is in.
+              const t = ds.byId.get(hit.tile.id)!;
+              const typed = isReadingNow(ds, t.firstSeen, pos) && typedWhole(searchableNames(ds, t, a), q);
+              if (!typed || !hit.tile.intro) report(pos, label, { card: t, what: 'name', text: t.name }, `search results for "${q}"`);
+              typedTiles.set(t.id, hit.tile);
+              continue;
+            }
             const key = hit.tile.locked ? `L${hit.tile.ref}` : hit.tile.id;
             if (!hitTiles.has(key)) hitTiles.set(key, hit.tile);
-            if (!hit.tile.locked && !isUnlocked(ds, ds.byId.get(hit.tile.id)!, a)) {
-              const t = ds.byId.get(hit.tile.id)!;
-              report(pos, label, { card: t, what: 'name', text: t.name }, `search results for "${q}"`);
-            }
           }
         }
       }
       for (const t of hitTiles.values()) scanView(t, 'search results', t.locked ? undefined : t.id);
+      // Held to the same promise as a reveal: an opened tile may show its own name, intro line and
+      // first picture. The rest of its card, and every other card's secrets, may not appear in it.
+      for (const [id, t] of typedTiles) {
+        scanView(t, 'search results (a typed name)', id, ds.byId.get(id)!);
+        checkIntro(ds.byId.get(id)!, pos, label, 'typed in search');
+      }
     }
   }
   return errors;

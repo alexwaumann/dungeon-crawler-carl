@@ -1,5 +1,5 @@
 /** Canonical card JSON layout, shared by `npm run format` and `npm run art`. */
-const ORDER = ['id', 'name', 'say', 'type', 'firstSeen', 'tagline', 'aliases', 'images', 'art', 'chips', 'facts', 'links', 'sources'];
+const ORDER = ['id', 'name', 'say', 'type', 'firstSeen', 'tagline', 'intro', 'introPicture', 'aliases', 'images', 'art', 'chips', 'facts', 'links', 'sources'];
 const INNER = ['id', 'kind', 'value', 'text', 'src', 'to', 'relation', 'since', 'book', 'chapter'];
 
 function sortKeys(v: unknown, order: string[]): unknown {

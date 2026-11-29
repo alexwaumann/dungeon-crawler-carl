@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 19 },
   "tagline": "Workbench Carl needs before his Demolitions Workshop menu will open.",
+  "intro": "A workbench the game says Carl needs for his Demolitions Workshop menu.",
   "aliases": [
     { "text": "Sappers Table" },
     { "text": "Engineer's Table" },

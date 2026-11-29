@@ -4,6 +4,7 @@
   "type": "decoder",
   "firstSeen": { "book": 1, "chapter": 10 },
   "tagline": "Plain-English versions of the Spanish that Carl can't read.",
+  "intro": "A weathered paper sign on a door, written in Spanish.",
   "aliases": [
     { "text": "No entrar" },
     { "text": "Centro de Salud" },

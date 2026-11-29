@@ -6,7 +6,10 @@
 import type { Book, Card, CardType, ChipKind, Relation, Since } from './schema';
 import { RELATIONS } from './schema';
 
-/** Reader position: "I have read through Book `book`, Chapter `chapter`". chapter 0 = not started that book. */
+/**
+ * Reader position: "I have finished Book `book`, Chapter `chapter`". chapter 0 = not started that book.
+ * The reader picks the chapter she is *reading*; that is the one after this (see `nextPos`).
+ */
 export interface Pos {
   book: number;
   chapter: number;
@@ -87,6 +90,12 @@ export function posLabel(p: Pos): string {
   return p.chapter === 0 ? `Book ${p.book}, not started` : `Book ${p.book}, Ch. ${p.chapter}`;
 }
 
+/** The same position said the way the reader thinks of it: the chapter she is in. */
+export function readingLabel(books: Book[], p: Pos): string {
+  const r = nextPos(books, p);
+  return r ? `Book ${r.book}, Ch. ${r.chapter}` : `Book ${p.book}, finished`;
+}
+
 export function posShort(p: Pos): string {
   return `B${p.book} · Ch ${p.chapter}`;
 }
@@ -126,13 +135,34 @@ export function isUnlocked(ds: Dataset, card: Card, a: Access): boolean {
 
 /**
  * Visibility of one tagged element inside a card. Untagged elements inherit
- * the card's firstSeen. A revealed (but not yet met) card shows only what was
- * true at its first appearance.
+ * the card's firstSeen. Revealing a card never makes its elements visible: a
+ * card dated to a chapter may hold that chapter's ending, so a revealed (but
+ * not yet met) card is an introduction only (see `viewCard`).
  */
 export function elementVisible(ds: Dataset, card: Card, since: Since | undefined, a: Access): boolean {
-  const eff = since ?? card.firstSeen;
-  if (isSafe(ds.books, eff, a.pos)) return true;
-  return a.revealed.has(cardKey(card.id)) && sinceLE(ds.books, eff, card.firstSeen);
+  return isSafe(ds.books, since ?? card.firstSeen, a.pos);
+}
+
+/** Revealed, or opened by typing its name, before the reader has finished its first chapter. */
+export function isIntroOnly(ds: Dataset, card: Card, a: Access): boolean {
+  return !isMet(ds, card, a) && a.revealed.has(cardKey(card.id));
+}
+
+/** Is `since` a chapter-dated position in the chapter the reader is in right now? */
+export function isReadingNow(ds: Dataset, since: Since | undefined, pos: Pos): boolean {
+  const next = nextPos(ds.books, pos);
+  return !!since?.chapter && !!next && since.book === next.book && since.chapter === next.chapter;
+}
+
+/**
+ * The portrait for an introduction. Only cards with an authored `intro` get one: writing the
+ * line is also the check that the first picture shows nothing the reader has not been told yet.
+ */
+export function introImage(ds: Dataset, card: Card): string | undefined {
+  if (!card.intro || card.introPicture === false) return undefined;
+  let src: string | undefined;
+  for (const img of card.images) if (sinceLE(ds.books, img.since ?? card.firstSeen, card.firstSeen)) src = img.src;
+  return src;
 }
 
 // ---------------------------------------------------------------- view models
@@ -144,10 +174,22 @@ export interface ChipView {
 
 export type FactView =
   | { kind: 'shown'; id: string; text: string }
-  | { kind: 'hidden'; id: string; until: string; revealKey: string };
+  /** `now` = it is dated to the chapter the reader is in. */
+  | { kind: 'hidden'; id: string; until: string; revealKey: string; now: boolean };
+
+/**
+ * How an introduction is framed: `now` = the card belongs to the chapter the reader is in,
+ * `early` = she revealed it ahead of her place.
+ */
+export type Intro = 'now' | 'early';
 
 export type TileView =
-  | { locked: false; id: string; type: CardType; name: string; tagline: string; image?: string }
+  /**
+   * `intro` = an introduction only: `tagline` holds the card's intro line (or nothing).
+   * `revealKey` is set when the search opened it because she typed its name; following the
+   * tile records that, so the card page opens the same way.
+   */
+  | { locked: false; id: string; type: CardType; name: string; tagline: string; image?: string; intro?: Intro; revealKey?: string }
   /**
    * `ref` is an opaque index into dataset.cards; it never reaches the DOM.
    * `soon` = it unlocks at the very next chapter after the reader's position (no name, no new date).
@@ -167,7 +209,11 @@ export interface CardView {
   type: CardType;
   name: string;
   say?: string;
+  /** For an introduction (`intro` set) this is the card's intro line, or empty when none is written. */
   tagline: string;
+  intro?: Intro;
+  /** Introductions only: when the rest of the card opens ("Book 1, Ch. 7"). */
+  until?: string;
   image?: string;
   aliases: string[];
   chips: ChipView[];
@@ -232,7 +278,25 @@ export function visibleChips(ds: Dataset, card: Card, a: Access): ChipView[] {
   return out;
 }
 
-export function tileView(ds: Dataset, card: RCard, a: Access): TileView {
+/**
+ * `typed` = the reader typed this card's whole name. For a card from the chapter she is in,
+ * that is taken as proof she has reached it, and its introduction opens without press-and-hold.
+ */
+export function tileView(ds: Dataset, card: RCard, a: Access, typed = false): TileView {
+  const opened = typed && !isUnlocked(ds, card, a) && isReadingNow(ds, card.firstSeen, a.pos);
+  if (opened || isIntroOnly(ds, card, a)) {
+    const image = introImage(ds, card);
+    return {
+      locked: false,
+      id: card.id,
+      type: card.type,
+      name: card.name,
+      tagline: card.intro ?? '',
+      ...(image ? { image } : {}),
+      intro: isNextUp(ds, card, a) ? 'now' : 'early',
+      ...(opened ? { revealKey: cardKey(card.id) } : {}),
+    };
+  }
   if (!isUnlocked(ds, card, a)) {
     return {
       locked: true,
@@ -275,8 +339,28 @@ export function viewCard(ds: Dataset, card: RCard, a: Access): CardView | Locked
   const facts: FactView[] = card.facts.map((f) => {
     const key = factKey(card.id, f.id);
     if (elementVisible(ds, card, f.since, a) || a.revealed.has(key)) return { kind: 'shown', id: f.id, text: f.text };
-    return { kind: 'hidden', id: f.id, until: untilLabel((f.since ?? card.firstSeen)!), revealKey: key };
+    const eff = (f.since ?? card.firstSeen)!;
+    return { kind: 'hidden', id: f.id, until: untilLabel(eff), revealKey: key, now: isReadingNow(ds, eff, a.pos) };
   });
+  if (isIntroOnly(ds, card, a)) {
+    // An introduction: who or what this is, and nothing else from its first chapter.
+    const image = introImage(ds, card);
+    return {
+      locked: false,
+      id: card.id,
+      type: card.type,
+      name: card.name,
+      ...(card.say ? { say: card.say } : {}),
+      tagline: card.intro ?? '',
+      intro: isNextUp(ds, card, a) ? 'now' : 'early',
+      until: untilLabel(card.firstSeen!),
+      ...(image ? { image } : {}),
+      aliases: [],
+      chips: [],
+      facts,
+      links: [],
+    };
+  }
   const image = pickImage(ds, card, a);
   return {
     locked: false,
@@ -295,7 +379,8 @@ export function viewCard(ds: Dataset, card: RCard, a: Access): CardView | Locked
 
 /** Names a card answers to for search purposes at this access level. */
 export function searchableNames(ds: Dataset, card: Card, a: Access): string[] {
-  // For a locked card, index what would be visible once it is revealed.
-  const probe: Access = isUnlocked(ds, card, a) ? a : { pos: a.pos, revealed: new Set([...a.revealed, cardKey(card.id)]) };
-  return [card.name, ...card.aliases.filter((al) => elementVisible(ds, card, al.since, probe)).map((al) => al.text)];
+  // A card she has not met yet answers to the names it had when it first appeared, and no later ones.
+  const ok = (since: Since | undefined) =>
+    isMet(ds, card, a) ? elementVisible(ds, card, since, a) : sinceLE(ds.books, since ?? card.firstSeen, card.firstSeen);
+  return [card.name, ...card.aliases.filter((al) => ok(al.since)).map((al) => al.text)];
 }

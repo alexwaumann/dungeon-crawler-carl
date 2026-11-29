@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 15 },
   "tagline": "Pig-sized blobs of green gelatin. Punch one and it eats your arm.",
+  "intro": "A pig-sized green blob. Kicking one only burned Carl's feet.",
   "aliases": [{ "text": "Green slime" }],
   "images": [{ "src": "slime-1.webp" }],
   "art": "A pig-sized blob of translucent green gelatin oozing across a stone dungeon floor, a half-dissolved fingerless glove floating inside it.",

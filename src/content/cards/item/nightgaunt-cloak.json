@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 5 },
   "tagline": "Carl's cloak, out of the same gold box as his shirt.",
+  "intro": "A cloak from Carl's Gold Apparel Box.",
   "aliases": [{ "text": "Nightgaunt Cloak" }, { "text": "Cloak of Stoutness" }, { "text": "Carl's cloak" }],
   "images": [{ "src": "nightgaunt-cloak-1.webp", "since": { "book": 1, "chapter": 6 } }],
   "art": "A black, leathery, hooded cloak cut from a demon's wing: thin skin stretched between rows of long, body-length finger bones. The hood has a pointed, ear-like flap on each side. It looks almost weightless, draped over a leather jacket.",

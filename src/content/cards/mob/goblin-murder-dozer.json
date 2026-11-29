@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 2 },
   "tagline": "Tractor-sized goblin war machine on treads, with a spiked wheel up front.",
+  "intro": "A goblin-built, steam-powered machine made to mow crawlers down.",
   "aliases": [{ "text": "Murder Dozer" }, { "text": "Murderdozer" }, { "text": "Killdozer" }],
   "images": [{ "src": "goblin-murder-dozer-1.webp" }],
   "art": "A tractor-sized war machine built from mismatched, rusting scrap, rolling on tank-like treads with a spinning, spike-covered wheel at the front and pipes belching black smoke. Three four-foot green goblins in leathery rags ride on top; the driver wears a kitchen pot as a helmet.",

@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 31 },
   "tagline": "Floor Five. Its opening brings the second patron auction.",
+  "intro": "One of three floors the announcement ties to patron auctions.",
   "aliases": [{ "text": "Fifth Floor" }, { "text": "Floor 5" }, { "text": "floor five" }, { "text": "the bubbles", "since": { "book": 4, "chapter": 1 } }],
   "images": [{ "src": "fifth-floor-1.webp" }],
   "art": "Stub; Book 1 never describes the floor. Image 1: a dark stairwell ending at a heavy closed door; nothing of the floor itself shown. Describe the floor only from Book 4 text.",

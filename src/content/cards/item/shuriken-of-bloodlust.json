@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "A hundred fragile ninja stars whose damage keeps compounding.",
+  "intro": "A pile of ninja stars from Carl's boss box.",
   "aliases": [{ "text": "Shuriken of Bloodlust" }, { "text": "ninja stars" }, { "text": "throwing stars" }],
   "images": [{ "src": "shuriken-of-bloodlust-1.webp" }],
   "art": "A scatter of plain black metal throwing stars, the cheap kind sold at swap meets, each glowing with a faint red enchantment. One is chipped and its glow has gone out.",

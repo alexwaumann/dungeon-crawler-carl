@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 25 },
   "tagline": "Donut's teleport spell: a short hop for her party, within eyesight.",
+  "intro": "The spell in the tome Donut has just read.",
   "aliases": [{ "text": "Puddle Jumper spell" }],
   "images": [{ "src": "puddle-jumper-1.webp" }],
   "art": "A fluffy tortoiseshell Persian cat glowing on a big barefoot man's shoulder as the pair flicker out of one spot in a stone hallway and reappear far down it.",

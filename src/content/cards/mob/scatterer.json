@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 8 },
   "tagline": "Chittering cockroach-like bugs, loaf-sized and very stompable.",
+  "intro": "Large cockroach things the size and shape of a loaf of bread.",
   "aliases": [
     { "text": "Scatterer" },
     { "text": "scatter bugs" },

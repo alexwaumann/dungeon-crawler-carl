@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "The round-table show Zev booked. Every guest leaves with a gift.",
+  "intro": "The program Zev had booked for Carl and Donut.",
   "aliases": [{ "text": "Crawl Tactics" }, { "text": "round-table show" }],
   "images": [{ "src": "dungeon-crawl-tactics-1.webp" }],
   "art": "An empty round table under bright studio lights, a few chairs around it and a small wrapped gift waiting at each place.",

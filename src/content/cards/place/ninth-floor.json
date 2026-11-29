@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 7 },
   "tagline": "Floor Nine. Donut's new crown has bloody family business there.",
+  "intro": "The floor named in the warning on Donut's crown.",
   "aliases": [{ "text": "Ninth Floor" }, { "text": "Floor 9" }, { "text": "floor nine" }, { "text": "Faction Wars", "since": { "book": 1, "chapter": 43 } }],
   "images": [{ "src": "ninth-floor-1.webp" }],
   "art": "Stub; the book never describes the floor. Image 1: a dark stairwell ending at a heavy, closed fortress door; nothing of the floor itself shown. Describe the floor only from Book 7 text.",

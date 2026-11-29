@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 41 },
   "tagline": "Floating black disk that runs a cramped rental studio trailer.",
+  "intro": "A floating, jet-black disk with a soothing female robotic voice.",
   "aliases": [{ "text": "Mexx" }, { "text": "Mex 55" }],
   "images": [{ "src": "mexx-55-1.webp" }],
   "art": "A jet-black, metallic disk the size of a frisbee, humming as it hovers under a low plastic ceiling, a single blue light glowing on its rim. Below it, a windowless room the size of a walk-in closet with two chairs crammed at one end.",

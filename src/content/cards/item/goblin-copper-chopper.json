@@ -4,6 +4,7 @@
   "type": "item",
   "firstSeen": { "book": 1, "chapter": 16 },
   "tagline": "Goblin-built steam motorcycle with a princess-sized sidecar.",
+  "intro": "A goblin contraption with a sidecar: a junkyard bicycle with a steam engine.",
   "aliases": [{ "text": "Copper Chopper" }, { "text": "the chopper" }, { "text": "the motorcycle" }],
   "images": [{ "src": "goblin-copper-chopper-1.webp" }],
   "art": "A steam-powered motorcycle welded from copper scrap of mismatched patinas, on two solid black wheels. Its seat is an alligator skull topped with shaggy white fur; a thumping engine with a coal hopper sits mid-chassis. The sidecar is a bar, one wheel on a giant spring, and a smaller fur-lined skull seat with a bone backrest painted purple.",

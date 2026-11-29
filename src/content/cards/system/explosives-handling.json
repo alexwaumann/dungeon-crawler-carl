@@ -4,6 +4,7 @@
   "type": "system",
   "firstSeen": { "book": 1, "chapter": 11 },
   "tagline": "Carl's bomb skills. The more he blows up, the better he gets.",
+  "intro": "A skill Carl gains after blowing up a group of monsters.",
   "aliases": [
     { "text": "Explosive handling" },
     { "text": "Dangerous Explosives Handling" },

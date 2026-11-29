@@ -5,6 +5,7 @@
   "type": "faction",
   "firstSeen": { "book": 1, "chapter": 31 },
   "tagline": "Big, heavily armed African crawler party featured on the show's recaps.",
+  "intro": "The party name of the group of men from Africa on the show.",
   "aliases": [{ "text": "Le Mouvement" }, { "text": "Le Movement" }, { "text": "Lemouvement" }],
   "images": [{ "src": "le-mouvement-1.webp" }],
   "art": "A large band of African soldiers armed with AK-47 rifles, moving in formation through a torch-lit dungeon hall, as seen on a TV recap.",

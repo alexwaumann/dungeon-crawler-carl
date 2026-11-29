@@ -5,6 +5,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 32 },
   "tagline": "Snotty, contagious little hillbilly fairies who bottle Rev-Up moonshine.",
+  "intro": "Coughing, sneezing little creatures with slingshots, playing a game.",
   "aliases": [{ "text": "Clurichaun" }, { "text": "Unvaccinated Clurichaun" }, { "text": "Clurichaun Rev-Up Consultant" }, { "text": "Cluricaun" }],
   "images": [{ "src": "clurichaun-1.webp" }],
   "art": "Small, troll-like humanoids with oversized heads, hook noses, ruddy cheeks and only a few teeth, mottled skin and curly black hair. They wear tattered, patched green overalls and buckled pilgrim shoes. Noses running, coughing and sneezing, they sit in a torch-lit circle playing dice, slingshots in their laps and clay moonshine jugs around them.",

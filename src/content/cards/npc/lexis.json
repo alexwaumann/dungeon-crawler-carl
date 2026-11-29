@@ -5,6 +5,7 @@
   "type": "npc",
   "firstSeen": { "book": 1, "chapter": 27 },
   "tagline": "Brisk associate producer who fetches crawlers for Odette's show.",
+  "intro": "A woman who introduces herself as an associate producer for a show.",
   "aliases": [{ "text": "Plexis", "since": { "book": 1, "chapter": 29 } }, { "text": "Lexus" }],
   "images": [{ "src": "lexis-1.webp" }],
   "art": "An absurdly thin woman about five foot five, human but not from Earth: her head is only three-quarters as wide as it should be, almost elf-like but without pointed ears. Asian features, long blonde hair in a tight bun, a simple black dress, clutching a tablet. Brisk and businesslike, in a plush blue room with a round iris door.",

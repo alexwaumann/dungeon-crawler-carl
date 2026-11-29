@@ -4,6 +4,7 @@
   "type": "place",
   "firstSeen": { "book": 1, "chapter": 31 },
   "tagline": "Floor Six. The season's last patron auction opens with it.",
+  "intro": "One of three floors the announcement ties to patron auctions.",
   "aliases": [
     { "text": "Sixth Floor" },
     { "text": "Floor 6" },

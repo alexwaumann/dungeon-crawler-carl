@@ -4,6 +4,7 @@
   "type": "mob",
   "firstSeen": { "book": 1, "chapter": 4 },
   "tagline": "Mordecai's example monster: four-legged, green, hairy, spits skin-melting darts.",
+  "intro": "A monster Mordecai names as an example while coaching Carl.",
   "aliases": [{ "text": "Shambling acid impalers" }, { "text": "Acid impaler" }],
   "images": [{ "src": "shambling-acid-impaler-1.webp" }],
   "art": "Drawn only from Mordecai's description: a shaggy, green, hairy beast lurching along on four legs, spitting a dart that drips skin-melting acid.",
